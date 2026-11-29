@@ -1,11 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81969",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83504",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83500",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83499",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83510",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83516",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83515",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83521",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83571",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83575",
@@ -2998,5 +2991,12 @@
  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnlodEttbkZXNy1ZMXBENjN6MjNEbGt6UVRSQnd6cXdNQmNHUXg3Sk5ZR0M5ZndhMU5jLUxaQk8tNjV5Wk1JWmREM3RuVVh5WFJRQUdqN0hSa3diNlhtU1g0alpYY3ZmdzRlS0Y5OUdITWlUUk9TRmxrNUtuUU5FemI0bUZFVkhwel9uelYxdjRFZzFZZ3I4WVQ2SFRpLWNjMFRZQlVKTURDZw?oc=5",
  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IV0ZvYXJsWFlfdVNKbFB6ZldnaTE0cmNqTGYwM29Jd0k5WHBIRkU5bTQ1dUlaZ2lJMUVQR2lpS3NadjZzX3daaXd4dm50NEl4UDVRSQ?oc=5",
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjJOYVJYTkt2a1p6eGV5MnZBdXlkNjJMQllPYVlQY0RjWUZocW40ZG1UbVZERFJwSFh4Y1dNTzJUUFB0b2pseXZXNUt5eFhfUTFzbnFfSVZjVkI3Qkp0QmlaV1cwQk1SaU9YenRHNzdubHBVLWRtbFVlWkQ1eHVjZURxeDhDUEdmWGI0?oc=5",
- "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wTEtQM3lrLW1xYjJ5dDFlUDVLaWhFLVR2d0x3d1lUYVpkNzg5X1l4c05WSjA0aGdQMmpfOFlMQ2Jrb284X1QxX25CZ1NDTVdvMXUwRHNBeDN5NXVJZmt0X2Y0eUJsNElsWnRyTGRySEZuSVpZWEJabHdNQQ?oc=5"
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wTEtQM3lrLW1xYjJ5dDFlUDVLaWhFLVR2d0x3d1lUYVpkNzg5X1l4c05WSjA0aGdQMmpfOFlMQ2Jrb284X1QxX25CZ1NDTVdvMXUwRHNBeDN5NXVJZmt0X2Y0eUJsNElsWnRyTGRySEZuSVpZWEJabHdNQQ?oc=5",
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3VxV1Q2OXpid003V3p2U3otdXBLMDE0Y2hoWUZuTXV3c05YWWtmOFNqbkllUm1TTmpwRDRtc09PVHFOOUdwRmhWQk56Vlc2ZFl6c0hNczNpLUNJRWhwVnRZMDUtb1NYUXhNNHREVF9BM2h3NUJUSmZodGYwMEFURUE5dw?oc=5",
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUG8tWndBSlprWjlxcEpUSWZPYkpSVF9WT0NWdVk1SUJqVUI0X3ZfUEZKS0hnSE9CaHZDV29SZ19WaENYNzVyWE42QThHTmNFZ0hYVlBaZ2VpbmJuYUdtMjRmSE9rNzNhTGZrOWstdE94Z2xKWDJmbEJjenpQdE83N0tKemdsb2R5YXB4M3dn?oc=5",
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRoVmo1YXB2cFI0dGhReEE4d3Y1dlpGMGMxd016bVJOYmxmaVB4TzBzSk56X2E1ZDRta2ZlSHhKcnIwVTdkLThJWEFJMTVEZkZxSno4WVBXMnVCNHRpT3huRVpPWnRMR2NuWFFWbFR4V2VYa01JZU9jVjRneHpXMG5mdlB4QjJfU0NueEVZT0hpQQ?oc=5",
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHNBQldyUzgzSUhfYzFwMWdQN3hVSmJqaEJiXzN3X1RSemU0bDJGT0EzQjVxbkRLR21sc0xkVHl2M20zUU9aSGlGX3FaQkFlbFJXb3dtbFZfRHJjNU9nNjJJb0RaQXhmVlpfR0RCNE0zSENoUzJ3MEVMajBWakRnM0ppT2JPelJ4MzZYVXIydXVBR2luSk00RGs1TnNKNzd0Zzl1ZDF3WTNTZWJTN3l3S2I1ZEZEVUZsN3VkcXlB?oc=5",
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IVUxsODZhYkM0SlAyZHFrYl9YUVhMV1ZtSjFxakZyMUphc0J3ZGJLSWd0T24tel9zaHQzRHp4WVQwS2xhanBwZ25pX3pJY3F4UmJBcm1nekFFUnZMMFhjeXlZT1RaVUFvT2l2SVNVd28tcl9ma2lhSw?oc=5",
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hWnBDNGJibnd3MnBOZFZmeXc0Q2NrZUYxOUJQaTMzWHRZakVSdzhJZElzRm1WSi1OWnd0NWp1MEN6aWZVSlpNSklhLVlRRGVScGpmN3FTT2NHRGFQU2J0WGhEcWJiLUQzNnN1LUY2RndkTWM?oc=5",
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON1djNDJLMjlEQWV3ZVgxLVFhTWpXWWdKOEF2dlRnY3BZQ2VMNFkyOWlka0RTSkd6RTdHa21GdmtqQUlSTzJkRVVYRWdtUmVYWWtabzd1NGJrZmV3YVZUV21LRjhTek9LTURST1J1ZXUxVjRiTVBqenl1OElPLU9Fc3RFRk1MUnBORFRzY2VIWlB3RFJ2TXZnSHl6TFBaalVZMF9oU3Zkb0Fmc0V1dzBPb3Y0eGxhcE1rR3ZvQlNmNEJmMzQ?oc=5"
 ]
