@@ -1,10 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85341",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85352",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85354",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85355",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85356",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85357",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85358",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85359",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85361",
@@ -2998,5 +2992,11 @@
  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdURHX1ZxT0lFc3lhWGZWa2tkblNWaGZKVE1HWnA1R0pySlBPZk5TT2VQSEh1REh6bjFQRGdoOUl3MEhOeVRFcjN2TG9nX0pBSklLNFZMVUNPTEJNSUxKRGNFMU1vcjRXa0RaUUxuYjN0YjVBcVB4V01uckpDZVpoZk55MGpBZC1tVkxnU2lfVVJ0ZlV1SS1uTE1qRFlEQVlXUVd6dGZmTlBhQ3ZHdGlNNkdfeVd4SkNJdTRub2w1NTB1TkhwazZaQW1maFk?oc=5",
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcTF3TXRxZnJTdmZza2NTdC1HUUphblJtVFV2cko2RG1VbWZQQUZ2LUd0SHNRSG8zRmkzZDBVa2xSQjBsNlVyZzg1YUxIYmx3VnJYVVNtM3BCeHprYjhiMzR2ZTVXcDNWNmtVemVLcFUwWlZzeFIwRDhKRnRJMjdBNGdndDhrUEtYTzRj?oc=5",
  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXQtUzg4Q0pqdURZNk92NW50TWs3b0dhZlBjbXhWa1VGaUR2am5tQThYNE4zbnlvV1JuS1EyTEZ6TkV6SXJGTXJISkw1SHdPbHktYWhKc2dUSDJSRGhzR2lYVC1oUW90VV9LUTllRUJOY3A2NTJHbWEtYmdrMVZrNndUbGJISi1zNGJiMkozcmkzd05vRmpaNHVPTXZPQkVzbVE?oc=5",
- "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3V4VGd1bGkzMk1SNko1X0t2aGdHWFRFR00waWFNQW13dVB6aHd4QnV4cGRtbXNKMmNBWFFKbW96QTJDckdNSzk0bENCSTFWbDJ0Ym1Wd0dWblJ0S3g5SjIxZWl3dy1nM3VVbUVWLTREN2V1bXRIbkZmRnFtNG9EMC1IaTdXNHZUeHQ1S0Q1UGV2MG82M25jUWVtSUVYQzBa?oc=5"
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3V4VGd1bGkzMk1SNko1X0t2aGdHWFRFR00waWFNQW13dVB6aHd4QnV4cGRtbXNKMmNBWFFKbW96QTJDckdNSzk0bENCSTFWbDJ0Ym1Wd0dWblJ0S3g5SjIxZWl3dy1nM3VVbUVWLTREN2V1bXRIbkZmRnFtNG9EMC1IaTdXNHZUeHQ1S0Q1UGV2MG82M25jUWVtSUVYQzBa?oc=5",
+ "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1RIMUhWUWlVVFltaGctcnNiaWJqSDJXem43RDUtMGNZclM0VXdrc19TUElhTWJxeGVRTUdiRXNaRFIwbkplbnhlZXB4SHRnRWZCbmpSdWh3YnZZeWExZXBpaUFZdEJpQU1wTHFfSjM3c094YnNYSkxxOHV1N2FOaGVvSzVGLVc1ZEwxUE0xVHJPZEVUeG4yMndPUnVqQV9iVlZqNlExSXBIMUk?oc=5",
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHYwXzBjNGhOT2ktSElIRWlPaUNuR204aTR4MC1tb0lLVmdPdlFnRWd1N0txbm9NQVUyV3JYQUVwSTNEcElic2k5REVfZVFjYXhJaDNYUjJBcmRmS0tld3pxdWItbWRYenVMLWhuSUxHV195bUFFS3duWVU1QmtTT0VBVVdYbUQ4cWY1U1dSdnc?oc=5",
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMc19FQUl0d0dYdzgtblIzei12b194U21Vc09XTFRiWTNtdGYzOHpOamVLa1hxR2pjRXVXSFJ3bEcxaFBCZFVRSXBlVDlnOWR6WDFkTm5OVXR1VkQxal9uZDZBMVltRzVpcHRZYlhsSThmQl9JdXNBMEphWC1pM2dPa1NrX2JxSUY0SEFzYjYtdXhJSDdQbUxDZ21YNm9tMFpLOEJUYjJxWWV0YUI4c0xpSGxQamNT?oc=5",
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmNLTHF5LVhGMy14c2d4M1Fld0ZsaWVzaURHOTE1OVc4VFBkVHc3aFNiMlZxYk5nN24tZU5kSE9BVzYxbnJacEJ1blpIcHlYbDB4a0RvdEJFbm5LY3JTSjlIX05qQXdlZWdjeEh4NXBubDB6a196UTE0Y3ctUTJVQzZpbU9QbUxaZUVFZU1xQW03UQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHE1UzgwQXlfeWl6c2FmTnZGTEtoSklBeDBWZ1ZpdXY5UFpnS2J0QXlIUFVIN3FTc2RkTXVBVU9fVnVFdzVRUEFQbEplVGwtclE5a3F3bEI5Yk1vRW1ERldGajF6cU5TTE12ZVVSZU16Z3FVeVJnakNFZExBcGVCaFNEdDhtNE5LMS1ackVTSXl2dkNlb0pYak5vS0oyZDZ6cmdBTnhqYkxXdUE?oc=5"
 ]
