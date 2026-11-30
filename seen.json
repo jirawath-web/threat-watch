@@ -1,12 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83865",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83872",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83875",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83869",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83876",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83866",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83882",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83901",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83868",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83867",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83879",
@@ -2998,5 +2990,13 @@
  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjRyQmM2Q1NzaDVPaGRlUl9LMU5UdnNPNzRZUkF4SjhYVHpQUlVncURaQ3ZhVUNaaHNQem15ZTVqSkhWMTM1QzVwa2VwRXpxYldILVpNUnR1ME94eFZxcWNnNlZTeVIyU3ZRVnFid3hncWNyOUNNNXlCYlNoX0NCZk9n?oc=5",
  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmN2b3F0RDdUMzB3TmExLWRESmRXbGxlUXlDZjUyaWdrT2JQTG1ablRIU09sdTF0OHRsaXphUGY5RkRYY2I2MmI0dFkxZUF1SnViSld3RmN3V3cxbGF5RkVIdWdFSHZxcURnTFhKS08tWm1aZjdnYnZ1LWNoWlhCdHdKRXZySHJO?oc=5",
  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTcDhfeXVGS2N3eEg4dTZpU1FrRU0wTW5udkhGY3hsdW45aFppTDJQQVllcm5VdlMtV2hUcWhWTGN2NlprdHE3bzR1LUdkeEo3bHROMThsN3dZbHlzVUIzN1FGT2J0RWJ1SjV3bW9hbGI?oc=5",
- "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjdaR05sal8wUWdGWFN6NjVDZWlNQWJtanVBNjNmbmQ2YmlsUEZ2aG9qeEZkM0tQQmFOY21KdlZtd2hfTTlpTjd1bUtmV1gwT0toV1Zwb1Rhd2ZzRmJvSXVIX2FaNWZaZHVHV0ozNnV2VVNZWWRuc01jcVlVWFVXOHVVYm5VbFpELUlvSldxcw?oc=5"
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjdaR05sal8wUWdGWFN6NjVDZWlNQWJtanVBNjNmbmQ2YmlsUEZ2aG9qeEZkM0tQQmFOY21KdlZtd2hfTTlpTjd1bUtmV1gwT0toV1Zwb1Rhd2ZzRmJvSXVIX2FaNWZaZHVHV0ozNnV2VVNZWWRuc01jcVlVWFVXOHVVYm5VbFpELUlvSldxcw?oc=5",
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VWThJaDRzZHN6OWJ1V3FKR2x5WWNaVjBtUWhObG9raHZTT2RrZklPYnhteDVDRzlERG9HNlVPQnllZ2pvRUp3X3pxN0pOeUVFVHc?oc=5",
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BbUdoaC1HNjNEekNyRVBLSXI2ZDJMN2F3bkpHV1BkVjVvTmtUUHRHR0Q2ekZJTVA0OGxjVWpDWXdpajktTFJjblBkMW9oZVlo?oc=5",
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oVjRicTNFd3pXNzZpTzZMWEpEbzlKRkxOZy1EN1pSZG9raW9GQktYRWJ3TEEwUUhzMEwyQWpCakdQOXhfcjkxbUFrUXM3NURteWpxT0JPN2FoS2NlMlY1MUtYSU1JVTBFdkVYUGYzRQ?oc=5",
+ "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVy1uUUw2YTNrbHg3d2YwNHJoQk5hRXBXZ0hNb21pSmZoNFdOajFVc2ZTamFYOUZwb2xYcVNXNXhLTk1ZMG5HWkdzNUJDRGxtWkFwYjl3ZFpwV2pyek5haDZLd2VBaFl4NGdKWkxVemZNZUNxQnlOaWFWZmNzTnRvcTBsdmVDTW5EeVlzaTdqNDA0ZkljSFdrbl9QaGJvT3pIVFR6c09BdERsbldUYVRUX3NFZmVyeHIwNDJ2UllTQTNEd3p0?oc=5",
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNvN2NsR1k1ZDJubzk1ZDhyYjFmSlV0aElTX0Nld3lIcVpWOGE0NUNmakVxQVNWN3UybnA2RWVmandFdEJZX2V1bVBzUlJjMUZtb0QzcGotY1c3TWE5MFk1MHg3M20yTnBZRUdsU0NnVjFmcVB4eFNuR0UxbTgwd3pmRGR0SFVCWThnTktmRDA3bllGb0tseTBVcmZpZ0k?oc=5",
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpfY1p0d0gzZDNfcHVnckM2M25EZGxub0gwdFFXS0pUTVBXMVhPNzN0RWZEZUNWN2F1Y0JpSGs1Mkc0VHdlb2xnSmJ6bTNvZ1FjRmplS2VGdGNDbURvWVFYbzh3LXF5ZGdBb1Z1ME1hUTE2Y3VjRGplWkx2cUpZRjFB?oc=5",
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxORklHSVAtUmlUTy1uYXRpazhrYllQQVFDTE9JSGRjSmJ3Q0hPUWhjbUN6Sm84Zkg1WVBvZ3hzZzhvb0RwVVkxaGFJR05IS1pwQXp6MUxKeXYxM0FoLTZtQXZidTlyeGl1OHVJakVnVS11a2YxTXYxWFVNSGJwaWdWTW5rZ0R2UU5BUk9KUHFYRDhEZGxPdkE?oc=5"
 ]

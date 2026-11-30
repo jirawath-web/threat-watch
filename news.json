@@ -1,5 +1,41 @@
 [
  {
+  "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย นำเทคโนโลยี Falcon Next-Gen SIEM และ Charlotte AI ทรานส์ฟอร์มสู่ Agentic SOC พร้อมขยายขีดความสามารถบริการ MDR เพื่อเสริมความแ",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VWThJaDRzZHN6OWJ1V3FKR2x5WWNaVjBtUWhObG9raHZTT2RrZklPYnhteDVDRzlERG9HNlVPQnllZ2pvRUp3X3pxN0pOeUVFVHc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-30T07:59:44+00:00",
+  "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย นำเทคโนโลยี Falcon Next-Gen SIEM และ Charlotte AI ทรานส์ฟอร์มสู่ Agentic SOC พร้อมขยายขีดความสามารถบริการ MDR เพื่อเสริมความแ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย - ไทยแทบลอยด์",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BbUdoaC1HNjNEekNyRVBLSXI2ZDJMN2F3bkpHV1BkVjVvTmtUUHRHR0Q2ekZJTVA0OGxjVWpDWXdpajktTFJjblBkMW9oZVlo?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-30T07:51:31+00:00",
+  "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย &nbsp;&nbsp; ไทยแทบลอยด์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Kaspersky เตือน 7 ความเสี่ยง Supply Chain ปี 2027 ชี้ AI Agents และ MCP Servers กำลังกลายเป็นช่องโหว่ใหม่ขององค์กร - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oVjRicTNFd3pXNzZpTzZMWEpEbzlKRkxOZy1EN1pSZG9raW9GQktYRWJ3TEEwUUhzMEwyQWpCakdQOXhfcjkxbUFrUXM3NURteWpxT0JPN2FoS2NlMlY1MUtYSU1JVTBFdkVYUGYzRQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-30T07:08:16+00:00",
+  "summary": "Kaspersky เตือน 7 ความเสี่ยง Supply Chain ปี 2027 ชี้ AI Agents และ MCP Servers กำลังกลายเป็นช่องโหว่ใหม่ขององค์กร &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+  "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "source": "The Hacker News",
+  "published": "2026-11-30T05:46:07+00:00",
+  "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communic",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
+ },
+ {
   "title": "True Digital Cybersecurity จับมือ CrowdStrike เปิด Agentic SOC ใช้ AI ช่วยทีมคนไทยจับภัยไซเบอร์ให้เร็วขึ้น - Techsauce",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjRyQmM2Q1NzaDVPaGRlUl9LMU5UdnNPNzRZUkF4SjhYVHpQUlVncURaQ3ZhVUNaaHNQem15ZTVqSkhWMTM1QzVwa2VwRXpxYldILVpNUnR1ME94eFZxcWNnNlZTeVIyU3ZRVnFid3hncWNyOUNNNXlCYlNoX0NCZk9n?oc=5",
   "source": "Google News: Security",
@@ -50,6 +86,15 @@
   "source": "Google News: Security",
   "published": "2026-11-30T02:36:40+00:00",
   "summary": "ข้อมูลทางธุรกิจมีความเสี่ยงต่อการถูกโจมตีทางไซเบอร์ &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward - Notebookcheck",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVy1uUUw2YTNrbHg3d2YwNHJoQk5hRXBXZ0hNb21pSmZoNFdOajFVc2ZTamFYOUZwb2xYcVNXNXhLTk1ZMG5HWkdzNUJDRGxtWkFwYjl3ZFpwV2pyek5haDZLd2VBaFl4NGdKWkxVemZNZUNxQnlOaWFWZmNzTnRvcTBsdmVDTW5EeVlzaTdqNDA0ZkljSFdrbl9QaGJvT3pIVFR6c09BdERsbldUYVRUX3NFZmVyeHIwNDJ2UllTQTNEd3p0?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T02:29:00+00:00",
+  "summary": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward &nbsp;&nbsp; Notebookcheck Qualcomm's SM8A75 may drop LPDDR6 support &nbsp;&nbsp; Mezha.net Snapdragon 8 Elite Extreme Gen 7 to drop LPDD",
   "severity": "info",
   "image": ""
  },
@@ -113,6 +158,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-29T23:27:04+00:00",
   "summary": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents &nbsp;&nbsp; Yahoo Sheriff warns parents about GTA6 &nbsp;&nbsp; Live 5 News DeSoto County sheriff’s warning to parents about GTA 6 &nbsp;&nb",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents - The Independent",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNvN2NsR1k1ZDJubzk1ZDhyYjFmSlV0aElTX0Nld3lIcVpWOGE0NUNmakVxQVNWN3UybnA2RWVmandFdEJZX2V1bVBzUlJjMUZtb0QzcGotY1c3TWE5MFk1MHg3M20yTnBZRUdsU0NnVjFmcVB4eFNuR0UxbTgwd3pmRGR0SFVCWThnTktmRDA3bllGb0tseTBVcmZpZ0k?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-29T23:27:00+00:00",
+  "summary": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents &nbsp;&nbsp; The Independent Sheriff warns parents about GTA6 &nbsp;&nbsp; Live 5 News DeSoto County sheriff’s warning to parents about GTA 6",
   "severity": "info",
   "image": ""
  },
@@ -365,6 +419,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-29T17:17:00+00:00",
   "summary": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money &nbsp;&nbsp; The Verge Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it &nbsp;&nbsp; CNN We review tech ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "How GoPro built a better action camera at the exact right time - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpfY1p0d0gzZDNfcHVnckM2M25EZGxub0gwdFFXS0pUTVBXMVhPNzN0RWZEZUNWN2F1Y0JpSGs1Mkc0VHdlb2xnSmJ6bTNvZ1FjRmplS2VGdGNDbURvWVFYbzh3LXF5ZGdBb1Z1ME1hUTE2Y3VjRGplWkx2cUpZRjFB?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-29T17:14:57+00:00",
+  "summary": "How GoPro built a better action camera at the exact right time &nbsp;&nbsp; The Verge",
   "severity": "info",
   "image": ""
  },
@@ -1395,6 +1458,15 @@
   "image": ""
  },
  {
+  "title": "My 15 Suggestions Of Strategy Games To Buy During The Steam Black Friday Sale - Strategy and Wargaming",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORklHSVAtUmlUTy1uYXRpazhrYllQQVFDTE9JSGRjSmJ3Q0hPUWhjbUN6Sm84Zkg1WVBvZ3hzZzhvb0RwVVkxaGFJR05IS1pwQXp6MUxKeXYxM0FoLTZtQXZidTlyeGl1OHVJakVnVS11a2YxTXYxWFVNSGJwaWdWTW5rZ0R2UU5BUk9KUHFYRDhEZGxPdkE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-28T11:01:24+00:00",
+  "summary": "My 15 Suggestions Of Strategy Games To Buy During The Steam Black Friday Sale &nbsp;&nbsp; Strategy and Wargaming Steam's Black Friday Sale Is Here With Some Great PC Gaming Steals &nbsp;&nbsp; Polygon.com Steam's Black ",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "‘Cities: Skylines II’ Boss: We’ve Only Just Got Started - Forbes",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXBBWnRNRENTQjA0SUdCQWRyYmZLU2RGTXVBRG5DaFRuX3FNMGM5bkRDTnR3Y2g2cVlIUl8tUnRIY0FBNnRCcWdLZzgzZjYyV0RlTlNNNWYwY3BvejRoaVZYQlZPUGgxbTE3bjdiSjMtRkRtMkt1TFdTVkRiY21mS1R0WUo5QlFSVkw3SXhlcUp1UlNtTUttRlIxeGpVVktnYklycXViSQ?oc=5",
   "source": "Google News : IT Technology",
@@ -1724,78 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-27T22:24:04+00:00",
   "summary": "Steam Black Friday Sale: 10 Best Games With Unmissable Deals &nbsp;&nbsp; ScreenRant Steam's Black Friday sale is live with some great PC gaming steals &nbsp;&nbsp; Polygon.com Steam's Black Friday Sale Is Back for 2026 ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google still doesn't have a new Nest Hub to sell me, and I'm pretty tempted by Amazon's Echo Show deals - 9to5Google",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0JpeHBYZWk0MGdKZVJFVnZzYmhQVlRsOENrVFUzRl9LaDFIcGgwem8zd0ZXUnBXRm1qeHkyaWdlcnpUVjR0M1JrTkVnekVZUm15QUdEYy1lYTQ0MXNzWFFuX1VVVzBtcVdlWlM4YndQeDE0UkswaTZfb0dxMXhaTXYtekR4ZUk?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T22:05:00+00:00",
-  "summary": "Google still doesn't have a new Nest Hub to sell me, and I'm pretty tempted by Amazon's Echo Show deals &nbsp;&nbsp; 9to5Google The Best Black Friday Deals on Amazon Devices &nbsp;&nbsp; WIRED Amazon Cyber Week sale: Top",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQVRTXzF1YWstVXUxWjJZb1V6ZFVUaEN3TGMwQVV6WHNsOU85MmtaRHM0ZmIwX0taand0eDRERHBhMVdnVjFkaFR2cTVOc0NOQ3VMSnlfVkgtdC10UTlEQnBtaTMzSjh5WEZGSWVkMjJJNEhyVlU4cGI4UTJreEQ0cmJWSzl3eExVMXNKSlpkVVYyb3lrd3Z5Wl9n?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T21:50:00+00:00",
-  "summary": "The 25 best gaming deals we’ve found so far for Black Friday &nbsp;&nbsp; The Verge The Best Black Friday Gaming Deals, Curated by Our Resident Gamer &nbsp;&nbsp; WIRED Black Friday 2026 Handheld Deals (and More) &nbsp;&",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Best Black Friday Apple Watch Deals Still Available - MacRumors",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhQOG1TckJnbmxZc000eWxuZ0FXTWc0WUZBYUtvUk1yb1prZjdVQjRDSzV2dGFVTzhVUWJWSmNBTUF6RW1PcjE3OVVSUXZiUzNfTkMwa1FtX0M3Qjl6VHV5emROdlR5Z1ZuNW5TN3VISUVJZXVBNnNMTnIxNThZd3BCNmI?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T21:43:36+00:00",
-  "summary": "The Best Black Friday Apple Watch Deals Still Available &nbsp;&nbsp; MacRumors Save $100 on the Apple Watch Series 12 for Black Friday 2026, a record-low price &nbsp;&nbsp; Mashable Apple Watch Ultra 4 falls to best $649",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Yooka-Laylee and the Impossible Lair Dev's Explanation for Skipping Xbox Sparks Backlash - IGN",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUzlYLVdWb1BxMXZjby1GSmp1d3lFLWJJdndHWVIxVEE1cU16MXR2WW1meDh3ZHpBbEd3TzRHZDJ2N2dZQUJtbmI4cFRvenJ0X1dZWjVlMnNvVFdsVDdSNlU1THJXOW96eXVEUlNSSkJjRmVsWFFrYXNrR2Z6T1pZQ2dJZzFPVG1j?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T21:42:50+00:00",
-  "summary": "Yooka-Laylee and the Impossible Lair Dev's Explanation for Skipping Xbox Sparks Backlash &nbsp;&nbsp; IGN Yooka-Laylee’s free upgrade is skipping Xbox &nbsp;&nbsp; The Verge New 'Yooka-Laylee' won't ship on Xbox due to \"",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vdnZVanhzZ1ptSzF3Yk5PV3ZON1lFMDkteFBDOU5kaWRlVDdVREtYODNPSXpaYTNUbm84NHo2dUNXZUdRanFWd013Y3VVSTNLeDU2dGxmMHhxRXVPYWdoV3hZRHNBS3Z3TkgxYS0yOHY4M3hRczN3NHQxWUcwQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T21:42:34+00:00",
-  "summary": "The Best Black Friday iPhone Deals Still Available &nbsp;&nbsp; MacRumors How to get a free iPhone with the best Black Friday phone deals &nbsp;&nbsp; USA Today Best Black Friday iPhone deals 2026: How to pay $0 at selec",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Sony's dog robot can't do chores but offers companionship - Japan Today",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTBsa3dNZjBRV0ViOHU0MU9kTzVZOHBWaEVTUlBfLUVRZ0JkcTVnd21BVV9tTGRGei1CV0xHRFFyQWstaHpzbDg1bHpCUml3cDVONy10YzhzODJ5MHM2U0hLd2JoZmZDeXR6bVItX0tBc3laUjdsWVE1RkZBNlJSXzQtUTNqazJKMHVna09XVXRXcEsyMGlocGxTSkV5Sjg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T20:47:00+00:00",
-  "summary": "Sony's dog robot can't do chores but offers companionship &nbsp;&nbsp; Japan Today See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Conductive dyes turn hair into electrodes for brain monitoring - Tech Xplore",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMjVIczI3M2N6QWY5dXp1RHVFMXY5Z3hkUUJzTXVISV9wajVqNWFhTDFJd0JSRW9USWVBZHIySjJ2UElrYno5enY3Y3RNUV9YcnlzbWdtbGlvNG8xMlpSRGMzRWlrWExldkNMSGl0Nk8wV2ZJdmc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T20:20:02+00:00",
-  "summary": "Conductive dyes turn hair into electrodes for brain monitoring &nbsp;&nbsp; Tech Xplore Conductive Dyes Could Turn Hair Into EEG Electrodes &nbsp;&nbsp; IEEE Spectrum Hair dye that turns your head into a brain-computer i",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Samsung Is Reportedly Giving Its Camera App An AI Mode - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEJCWWZqNTJnbnR2SG45N0toR2hhQlItN2MtQWF0RkFQb2Z0T256ZnpCOTlrMGlERGZuei1VT204RTdWSnBXNzlmRzYxMERTdi1JdVN3MDAwdHZrMW1ZYVZWZlNOZFFwNTcyM0M0Z3dZdU4xU1JWaXdnWHJlajQxSXYzcHRIRVFYWEc2ZWV2NjA0Zw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-27T20:06:02+00:00",
-  "summary": "Samsung Is Reportedly Giving Its Camera App An AI Mode &nbsp;&nbsp; Engadget Samsung is building a Siri-style Vision mode for its Camera app, along with Auto portrait &nbsp;&nbsp; Android Authority Samsung Recompose coul",
   "severity": "info",
   "image": ""
  }
