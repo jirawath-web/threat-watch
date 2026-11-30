@@ -1,10 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70241",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70243",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70248",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70286",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70299",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83569",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83586",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83741",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83769",
@@ -2998,5 +2992,11 @@
  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5",
  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGNjN2xTUndvX3hycjZzc1BSbi1aVG9iclJrNjVRZW9UeUJJdnRDS3NiOEltR3dQbG04eUdERUpacF9CSDlJWnFTamZaUzZ1d0hBbnUyXzM0anFTV2ZhUXROcERiWGxxZVFlR19WcGVqRnJudkgzMzQtdUkycEpCXw?oc=5",
  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEhadHNnN1VKT0JLV3l2V2pxZUlxNXhIY0xZTzdoV2syT0VLN3BhS3FaSXVsdEkxTjNVa1Vkd1QwVFh6YTd5NXdadjFUWEFJYU0tR3pkdDBmdy1fLVdPUlZvRExKRkFCcDJhR2hfeng1aHJkUjBlRFhUZC01WmJDR1UtMlB1MzFaSzRCd1MzWmtQWGVWdHhPUWZmcXNsVXBxOWJaY2RNeWU1V2VQMGhZTEtYMmJnOGhuMnRR?oc=5",
- "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xTnlvZ1hEd3hSMGx0c0hjei1QZ3N3bE96c3otS2hOa0dkeG9UeDZJeFp2S3gxTlNYYThURDFpRXlyNk1tT28tVVlrUEVDUjc0ZVI2VEc2NXBhM1NoS0JSSnJHa0R0RUNkYXFha3hyRHlTZllfR0djVEpINDg?oc=5"
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xTnlvZ1hEd3hSMGx0c0hjei1QZ3N3bE96c3otS2hOa0dkeG9UeDZJeFp2S3gxTlNYYThURDFpRXlyNk1tT28tVVlrUEVDUjc0ZVI2VEc2NXBhM1NoS0JSSnJHa0R0RUNkYXFha3hyRHlTZllfR0djVEpINDg?oc=5",
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1NMazJmTTRKNmNoRE41djJ6S0RuUWNGVFNJOVdackJTY29vRWh6Rl9sMVVpSTV0WUtzOE96eFE2QXp3UlNiWFhRQzk0TlU3am5YQ2hEd05UN0NLeExWVUFZU2o4SnhVLUZuQVdDSXdfQnlCZUhjdlJwVi12eVhqTW44U20?oc=5",
+ "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUjRrRlAySVFnOXBzNzNURmVaYVBENDRZZEFrNUR2MGlWWm5Lc0FsUHFGT3pRSEVKbEpENlU1d1locUNfdVZnTWNteXU3OFN2Zi1saXVrQzJrbWRsZXVxeEQtdWZkWkVDVkhnY2lQSktlYnpPVVk3VkxCZzVtT0E?oc=5",
+ "https://news.google.com/rss/articles/CBMickFVX3lxTE1FX09JRTktQkprc2dETFprQUx4bExIRjF3aG9KR2lmdTBOUlRoX2FIbU81ZndlNnI0OTZuQmdaQ2RDcEdqbGxiVTliVFNFcElTcVRlUkJKR1dtaDBNVXpVT3FpdEgydUJQZUhQMjhCeHBGZw?oc=5",
+ "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTm5xNktPS0YyREFRc3NfeFdzMVV1dHFfcGZRN29UbnQ1Q3F2SXlCQm1JRDQ4Znd4aDVEdEtCNVlOMVB2WlpPZEw0dUlNV2QwQ1pfTXIxazZ1ZW54VVhndURuMDVEVUU2dUJHcHlDY0xQNVNCTDFERy1EOXc0RWc2UVZZSHBDMmJhRUVIRE1MeHVBdW81dWI4V0ktRW95WjVjOHdWa2F1bG5MRVJldFBwcGhKSERuelNVa2ZjZTdMVENoNFNRNnRTbUI2bW5XbWpCS1dvRkZDT0JnUUI1VVE?oc=5",
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3hDNUp6VFdmajJzMlE2R1RYbUd6eU9XZmJza1dsNWNEVDVpeGtIVHNxZUpjQVpWT0xGeXQxU0hNT3puSzhlSWY4dXpOYjVCcjJpdWx3cTNUMXhQcWctSTVCWW9iX1NfcUZJNV85bnFtdURVNHRFNnZsaw?oc=5"
 ]
