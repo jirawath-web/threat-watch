@@ -9,6 +9,15 @@
   "image": ""
  },
  {
+  "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+  "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "source": "The Hacker News",
+  "published": "2026-11-30T12:23:02+00:00",
+  "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. T",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg"
+ },
+ {
   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
   "source": "The Hacker News",
@@ -16,6 +25,15 @@
   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the t",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg"
+ },
+ {
+  "title": "After 15 months with GrapheneOS, I won’t go back to stock Android - Ars Technica",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUdiYnBzOFVncGZoaGdDdjYyZHVmUDQwcUZ0TDZ6WE5pdy01ZktmbUJTZkVvaVhkN3hGVnl6UEZsREl1US0tOW90QTg1dVJsVU10N1pxMV9YREdlSzRVaWNydTh0SVltU0hBSHh2WnRYeDlKQmZTbkVETmxrWFJCblpqVWloZ01QNWs1QnM5N2l3SHRXdkk1c1E3TzBGdEZnd3BSVjdpUQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T12:00:18+00:00",
+  "summary": "After 15 months with GrapheneOS, I won’t go back to stock Android &nbsp;&nbsp; Ars Technica",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Save on Apple Watches, AirTags, AirPods, Macs and iPads for Cyber Monday - CNN",
@@ -27,11 +45,29 @@
   "image": ""
  },
  {
+  "title": "Save $50 on the Best Nintendo Switch 2 Bundle - WIRED",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzg2NlhZQTBsaWVYNUJZSEFYTGVPRklfUlVlYnVFbkhDM1FGbVByT01GcG5NVlROSVB5S3YtbGMyUUdvTk5XRXZhVjgwalFOdzZyd1dlSVhTeFlCVWZ5dk1LMkRxS0Yxd2RyUVRXZHR6Zi1pS0dURTFQWEllRllQZU5SakZOQQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T11:26:00+00:00",
+  "summary": "Save $50 on the Best Nintendo Switch 2 Bundle &nbsp;&nbsp; WIRED I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours &nbsp;&nbsp; CNN The limited-edition Nintendo Switch Black Friday",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "I test TVs for a living. Here are the 25 best Cyber Monday TV deals that are worth it - CNN",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUjRrRlAySVFnOXBzNzNURmVaYVBENDRZZEFrNUR2MGlWWm5Lc0FsUHFGT3pRSEVKbEpENlU1d1locUNfdVZnTWNteXU3OFN2Zi1saXVrQzJrbWRsZXVxeEQtdWZkWkVDVkhnY2lQSktlYnpPVVk3VkxCZzVtT0E?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-11-30T10:50:00+00:00",
   "summary": "I test TVs for a living. Here are the 25 best Cyber Monday TV deals that are worth it &nbsp;&nbsp; CNN You don’t have wait in line at midnight for a cheap TV — 21+ TV deals you can shop online now &nbsp;&nbsp; NBC News T",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Inside Google’s plan to turn Search into a ‘personal knowledge agent’ - Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ1Vnd293TWhwdkJpZEVTRGNkdDlOMnVMMHFyZEZDUUtQVzJwQWdNYTdCWFpLamFyc0VYcmhDVFRneXpjellKSXZweUJRaG9pMThPRHFiZENpS2RURXJfX1VsdEJIQnhxNDBPOUhpTGlFclFIMlA2SkVZcFJ2UUY5a25LTUZXTTNwazVEQUJhamhaZw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T10:45:00+00:00",
+  "summary": "Inside Google’s plan to turn Search into a ‘personal knowledge agent’ &nbsp;&nbsp; Business Insider Report: Google Search To Transform Into Personal Knowledge Agent In 2027 &nbsp;&nbsp; Search Engine Roundtable How Googl",
   "severity": "info",
   "image": ""
  },
@@ -162,11 +198,29 @@
   "image": ""
  },
  {
+  "title": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand - Energy News Center",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2RwRmNmT0M5dkV0U2kxb0dra2VJLXZzYjlPaFdUS3k2bnFOUU1hZmtnOW94ME9zMmhEaXMwWUFuU2VremFUTHhLWllmU09oSXlnNGpuTzhNQUF3MU9sSDdLLXdsMUdrTVpSVTFaazBiRGNYUUNZTlZEVnBGRVpBUlZnRFdrdG1Fbl90MDFhMms0SG50VTVrVmdTbmVyN1hDRE0zX2NXRy1RRDhWTEtvU1NOV2dTM2lpNlB3VXpmbjFDVGxKY2RGR2c3bG5RZGNaUHBiS01HRklUZDhSVUtwaFFkMkYwRHc0cXB0VS1PWWVRQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-30T07:57:13+00:00",
+  "summary": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand &nbsp;&nbsp; Energy News Center",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย - ไทยแทบลอยด์",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BbUdoaC1HNjNEekNyRVBLSXI2ZDJMN2F3bkpHV1BkVjVvTmtUUHRHR0Q2ekZJTVA0OGxjVWpDWXdpajktTFJjblBkMW9oZVlo?oc=5",
   "source": "Google News: Security",
   "published": "2026-11-30T07:51:31+00:00",
   "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย &nbsp;&nbsp; ไทยแทบลอยด์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills - Tom's Guide",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2htWXJwM2VrME5BdFpCMFZpUHdwMFJjUUtHeXdZYWg3TjZvY2tKVEZHdGRPZW45aDdEWW4yeGo5dkFvaVNqajhYMHhwUTF0QlZWa2VBVFY0LTNWVzRqZG9aSm44aWhpQnM4R2c4T1c2ZW13ZkU3TW9ZNzZjM211SGowREVpTXcxWUNmOHNWaXp0WDduTVVXWUwwUkQyZw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T07:30:00+00:00",
+  "summary": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills &nbsp;&nbsp; Tom's Guide From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022 &nbsp;&nbsp; The New York Times How to get OpenAI ChatGPT Plus ",
   "severity": "info",
   "image": ""
  },
@@ -1323,6 +1377,15 @@
   "image": ""
  },
  {
+  "title": "Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis - ScienceAlert",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1T2MxNy1zUDNrOVM4bTFTbDMxTWVCc0Z4TF96ZlhIQ2pNLXdaYkpvVWFGaGRpOVhwWEd3dGVIMXpodFQtUVNKOHlIMEU1d2hCZjJxbEw4WGZpMTdJcWUwN1hWVzF0TXhRbWtkRVcwbFFXYnA0cGlUc3dOZldlbFZwVEFYZURUanA5NmFjVF84OW9wemo5TU1UdEstMmc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-28T21:03:59+00:00",
+  "summary": "Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis &nbsp;&nbsp; ScienceAlert A single injection could help stop osteoarthritis in its tracks &nbsp;&nbsp; Science Daily Stanford team regrows cartilage i",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Today’s Wordle #1989 Hints, Clues And Answer For Sunday, November 29 - Forbes",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODJidGJ0bi1KNWxsLVF3WDAybTNzWDJ6Mk1fbk5Tbmg1cUY0b0hPa2Uzby1hVmpnVUVMamNTbGdFMVR6a3lnVEVETFhpNDEtSlFHYkItQVpoUmtoSXRDVnhDb2R3QjkwenRqR3RjM0d1V1JYU01uRno3LTFtT0dLd1lXcWJPSkVPWkhOWDhWTjkwY1pkSlVMMjRn?oc=5",
   "source": "Google News : IT Technology",
@@ -1733,69 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-28T11:28:09+00:00",
   "summary": "“Why Is It So Mid?” Shoppers Criticize Underwhelming Black Friday 2026 Sales as Rising Costs and Fake Deals Cause Widespread Disappointment &nbsp;&nbsp; IGN Best Cyber Monday Gaming PC Deals live — the best RTX 5090, 507",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Here's All The Ford GT41 Hypercar Easter Eggs We Could Find - Ford Authority",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPellPMkl5eU1ndlR6Sk1LbklpWTJad3hXeGd2RjNqVEMzekI4UGszOVQ3Q0poLXRiUGwwZ3JpUkowNlZBVlViMGFzRWw2U2hRcjZ0eXhzeFZyd3hZcHFBdTUtMkVON1doYjBnQkN1blctV0dVMW1rZkE3ZUs0X3k3UXV4d3BfMFdJbEFFcUJzN1hUUEEtc0ZaTA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T11:08:02+00:00",
-  "summary": "Here's All The Ford GT41 Hypercar Easter Eggs We Could Find &nbsp;&nbsp; Ford Authority Ford Racing's Return to Le Mans Brought to Life by Zack Snyder and Matt Damon in New Anthem Film &nbsp;&nbsp; Ford From the Road For",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "My 15 Suggestions Of Strategy Games To Buy During The Steam Black Friday Sale - Strategy and Wargaming",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORklHSVAtUmlUTy1uYXRpazhrYllQQVFDTE9JSGRjSmJ3Q0hPUWhjbUN6Sm84Zkg1WVBvZ3hzZzhvb0RwVVkxaGFJR05IS1pwQXp6MUxKeXYxM0FoLTZtQXZidTlyeGl1OHVJakVnVS11a2YxTXYxWFVNSGJwaWdWTW5rZ0R2UU5BUk9KUHFYRDhEZGxPdkE?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T11:01:24+00:00",
-  "summary": "My 15 Suggestions Of Strategy Games To Buy During The Steam Black Friday Sale &nbsp;&nbsp; Strategy and Wargaming Steam's Black Friday Sale Is Here With Some Great PC Gaming Steals &nbsp;&nbsp; Polygon.com Steam's Black ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "‘Cities: Skylines II’ Boss: We’ve Only Just Got Started - Forbes",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXBBWnRNRENTQjA0SUdCQWRyYmZLU2RGTXVBRG5DaFRuX3FNMGM5bkRDTnR3Y2g2cVlIUl8tUnRIY0FBNnRCcWdLZzgzZjYyV0RlTlNNNWYwY3BvejRoaVZYQlZPUGgxbTE3bjdiSjMtRkRtMkt1TFdTVkRiY21mS1R0WUo5QlFSVkw3SXhlcUp1UlNtTUttRlIxeGpVVktnYklycXViSQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T11:00:00+00:00",
-  "summary": "‘Cities: Skylines II’ Boss: We’ve Only Just Got Started &nbsp;&nbsp; Forbes",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Big List Of Upcoming Video Game Remakes - Game Informer",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSU1IbmROYTNqclhEMko3RlFXcXdXSW1qZHlLX2VVa0xZNlRhd1I0VVdCWXhBMDgyU3FUVVVzUWlkdS1ub2NmMUZXNDJiaWMwLWlhdFpyVEE2MlZtbEUwSEhmdEQ4NGJrRFotUGloRmxMTmVpSUJ0UC1mdVpac0xmM3U1ZXdVZw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T10:51:28+00:00",
-  "summary": "The Big List Of Upcoming Video Game Remakes &nbsp;&nbsp; Game Informer",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Why Some Websites Will Stop Working On Your iPhone In 48 Hours - Forbes",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNWhuZTk5d2IxVENnb1EwaW53TnZibmVyMkZlaExJZDlzclJfcXpna2tpcHlIeFJMVnBJa1JqLTZGZlU2OEZvTnJDZDVhRjAwczFIdFY0c3ItMVNTQXA5UzBFVGprSTIwbW43bjlDcF8xSG1JYi1jVFhFV2RjZzk2d2NLZUlGTEpWd1BmMDdKNGdQS0kxd3M4a0QzRUNVWGlNSkp6cWNlMUZlUHBHanItalZxVVQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T10:00:28+00:00",
-  "summary": "Why Some Websites Will Stop Working On Your iPhone In 48 Hours &nbsp;&nbsp; Forbes",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Apple might be about to make a huge mistake with the iPhone 20 - PhoneArena",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3hRUU44RVdrcmhqN2hwWXBzT29OZlc0WFpGSWpKVnR3eTU3cWlHaUVTSlpqTFhiQ1R3RDFPR1JhcWZ0eXVTU3Noa3l1ckFsY2VKX19mY1dTV3otM0FJZDB4YUtSTEJqTUpKSml1eEI0STVDVDlHcFVyV1puTGZ6U0lfNlFzNFI0R0ZHU29LX2NSVjgwRVV0VGlZcjdPeG13b0RPbVN3?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T09:08:01+00:00",
-  "summary": "Apple might be about to make a huge mistake with the iPhone 20 &nbsp;&nbsp; PhoneArena iPhone 20 Pro Could Feature Ceramic in Limited-Edition Model &nbsp;&nbsp; MacRumors iPhone 20: Everything We Know About Apple’s 20th ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Amazon kicks off Cyber Monday early with these Apple deals - AppleInsider",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkFJRjZnNkItZUV2QVNtenI1cXpFRk02SGpNRmFQV3VfZWJ1OGI5a2ZKUWNwZVZJQU9KMzdGYjFrVmZ0Y1AwYWx6akc3SS1XTUxqNzVNSDJQZ3lzT2NhYlhLYWpRQXktYlplV05yWnpvT3AxenlRVDhQYmozUnJLc1k5QWIxMEhDbmJ1a1pHd2lzQUxrTDlKTFFHeW11SENxNl9laG5tLXoxQ18wLXc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-28T09:04:00+00:00",
-  "summary": "Amazon kicks off Cyber Monday early with these Apple deals &nbsp;&nbsp; AppleInsider New low prices just landed on AirTags, AirPods and MacBooks after Black Friday &nbsp;&nbsp; CNN Every Black Friday Apple Deal We’ve Fou",
   "severity": "info",
   "image": ""
  }
