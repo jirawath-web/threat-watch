@@ -1,5 +1,32 @@
 [
  {
+  "title": "Xbox finds a way forward for its Blade game and Arkane - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRlhCSXlCOGpzVWZEcDh3dmNFbnBEVEw4UXdQZFZ5OVJ0c0NvaEVVUFE2YjRRV2xZNDZPWTJFaEhfblJ6SUVzbWcyQmZpMGRhVkU3LTVpdWptWU1oQUZpX1MyLUVwRWxiaGZyWjU3V2Vqa1hYXzRidjBaUlhiZU0?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T17:00:00+00:00",
+  "summary": "Xbox finds a way forward for its Blade game and Arkane &nbsp;&nbsp; The Verge Xbox reportedly nears Arkane Lyon sale, but Blade could keep its Game Pass invitation &nbsp;&nbsp; Digg Marvel’s Blade Reportedly Moves to 202",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+  "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T16:50:26+00:00",
+  "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating ",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
+ },
+ {
+  "title": "Physical PS5 and Switch 2 Game Sales Go Live at Amazon and Best Buy Right After Cyber Monday - IGN",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlNsc3V3UlNxX1RuMHFRVjdyR2x0dXZrZHFxN01pMUpmcDdSVjI1N3dfU1VaWkxWLVZOYTc1bHpjNExOVXQwdHBMTi1xcF90eEJHbFJ1WGptSG9KY0tNbnlTY0wxbEVBU2toZGtPQUFaWUhjTnFmWDFHdnlqUjRwWmptWl96dFBxRFZ5cU9MOUtxWlFVVEhz?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T16:46:18+00:00",
+  "summary": "Physical PS5 and Switch 2 Game Sales Go Live at Amazon and Best Buy Right After Cyber Monday &nbsp;&nbsp; IGN",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
   "source": "The Hacker News",
@@ -25,6 +52,15 @@
   "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approva",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
+ },
+ {
+  "title": "iOS 27.3: Three new changes just arrived in beta 3 - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2k0cjZ0THRja3F6M1dJTFJoRHRzMFNlcVhfV2xKRS1iZnVwVXBsaGhqUElMTW9WZVQ5NU5lSEJJNk9tUW5oNy1lRkdGVFlnWGhVYm9hQl9LOS1tNU5DWDZmTTZCcEowUUhBNEZmdjlWSHhDSUpWRHY0eVVha29XMXloSEx5N19B?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T15:28:00+00:00",
+  "summary": "iOS 27.3: Three new changes just arrived in beta 3 &nbsp;&nbsp; 9to5Mac iOS 27.3 Release—3 Things To Expect In Apple’s New iPhone Update &nbsp;&nbsp; Forbes Apple Calendar Users Are Getting Two New Features With iOS 27.3",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "บริษัท Viettel Cyber ​​​​Security เตือนว่า มีข้อมูลมากกว่า 481 ล้านรายการถูกนำออกขายในไตรมาสที่ 3 ของปี 2026 - Vietnam.vn",
@@ -99,6 +135,15 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
  },
  {
+  "title": "Eight Xbox Games Are Releasing Today, Including Two New Additions To Xbox Game Pass (December 1) - Pure Xbox",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYUNYWUl4SE9OckwwcmN6UUYzdmZBM3JGZW8zZWEtSHRiM2NIYkU4VFc4T2JiZW1ZcGpYdzUyOXh0MVM4eWZGOVdiMmtpWDd3NkNqd24zYjJjbWdacUFZeVlnTDZDLW90VmtTREJSb3doRTBsRTc4OC1KcktuSEF3aEhnT25UM3M3dW16SjdUVFZvaFNHWk5FSEZpMm9LTmFkeDBZZXI0LUVJR0F6czJGdDZ3YXY2UGpxNjJFM1pZdWVMVk1zSldNY0F5NA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T12:00:00+00:00",
+  "summary": "Eight Xbox Games Are Releasing Today, Including Two New Additions To Xbox Game Pass (December 1) &nbsp;&nbsp; Pure Xbox All New Games Coming To Xbox In December 2026 &nbsp;&nbsp; Pure Xbox The Grinch 2: Saving Christmas,",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history - Eurogamer.net",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVhMTG9fSThCeThJM0RqWE12NlhUYWhrTzJCczE5UWo0elJ4d0ZQVktjakJYNi15ZE9vdGZiLUdrVGduUzdNd0pUM25qWDhOSUhoTEc1MERCQkoxX1NJT201WEpOSUJaaXhEUEc1UDNXNE1MbGcyZkl5SXM0eTQ4NU5R?oc=5",
   "source": "Google News : IT Technology",
@@ -140,6 +185,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T11:27:23+00:00",
   "summary": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected &nbsp;&nbsp; VideoCardz.com Intel confirms \"Global Flagship Event\" at CES 2027 &nbsp;&nbsp; OC3D Intel promises a \"look at the future ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Longines Gives The Conquest Chrono A Titanium Makeover For The Ski Edition 2027 - Fratello Watches",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ29yR3BKdGRwclc5RkREd3JFTmVqaGRlSkJNb1ZUaTZwV0R3OHpVYkJUNVdZUFJYT212eGtpR3VjSkNiTng0WE43V3ZZd1UyNU5jWmNpMmo1N2VBMDhqblFrX2IzNVZBMl9CdFU3MFpuNjZqb1hpUmx1bk5nNExRc0N2Z0VqdXdNbGpzQk84a3NYMk9lMmhyamZVeWVnZHhrc01aNzd1MVVpdHV5WGFFNXN3?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T11:04:52+00:00",
+  "summary": "Longines Gives The Conquest Chrono A Titanium Makeover For The Ski Edition 2027 &nbsp;&nbsp; Fratello Watches First Look: The New, Lightweight Longines Conquest Chrono Ski Edition 2027 &nbsp;&nbsp; Monochrome Watches Lon",
   "severity": "info",
   "image": ""
  },
@@ -205,6 +259,15 @@
   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests ",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
+ },
+ {
+  "title": "The Next Way to Talk to A.I. Might Be Not Talking at All - The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVnJ1a1NMWjREUU9Kc016cmU0Q0Jsb01lZjUzWjQ0RkhheTJEa2FETEx5UVJ3RzF3emdPVnRLYmRUekhLUG9WS1dlWFhOTmUtZEtXRDJkRVBKNW5uRHh3WGVXRG9sYW1wTEFfelNOZEVRNmFnTnlGLQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:03:57+00:00",
+  "summary": "The Next Way to Talk to A.I. Might Be Not Talking at All &nbsp;&nbsp; The New York Times Tacit’s $499 headphones want you to lip-sync your AI prompts &nbsp;&nbsp; Digg Tacit Launches the World's First Platform for Silent",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026 - Polygon.com",
@@ -277,6 +340,15 @@
   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital ",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
+ },
+ {
+  "title": "Warcraft's Holly Longdale will lead a new Blizzard \"legacy game\" team - Windows Central",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS1NlZUQ0SGRRVnNDYkVLZFJWeUpLNDJGYVpiYTJ6dmxlZW9uZlVxNElLS01aV3FJWTcxR2ZiOGwtbjhpd2JZdnJpLVd5SU00ZFZDZ1MtUExiZWlMT3pmY3kzSWt0MjJCby1BQXNhNFhWQUF6dEhZLXcxSGZJVFI5MXBaQTRYM3FRekZ1WkIyeWNUX3pYYk1CdHpMQkhJTFlSYW1KcXQ4eEc5NGI2d0hMXzNlWWZ4WTlYWEJ1UU1GZ3A4b2ExazlPMnZ1V1JobVQ2c2lMMzZ5OXV3djgwSHNiXzJ2TkI1djUyNnBFMkNiT1A4bEVQcUdLNFBsUGZveW1PVGdaY0hKRmJTazVhckZ3?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T08:19:16+00:00",
+  "summary": "Warcraft's Holly Longdale will lead a new Blizzard \"legacy game\" team &nbsp;&nbsp; Windows Central A Note from Holly Longdale and Ion Hazzikostas - WoW &nbsp;&nbsp; World of Warcraft Blizzard Shakeup Suggests Diablo and ",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย",
@@ -549,6 +621,15 @@
   "image": ""
  },
  {
+  "title": "All 8 'GTA 6' Endings, Ranked From Worst To Best - MovieWeb",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQ25KVHVtNWZwbHgxNnlfdTFadnN4QmpuelZQNU9SMmlPcVM5MTJ2aDZWYTBMR1lUNk41RFhGNlNvckVEX04waVFUVkVQUUtndHNfUw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T01:00:00+00:00",
+  "summary": "All 8 'GTA 6' Endings, Ranked From Worst To Best &nbsp;&nbsp; MovieWeb Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending &nbsp;&nbsp; The Verge ‘GTA 6’ Has At Least 9 Distinct Endin",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "The Legend of Zelda: Ocarina of Time Remake Players React to Sheik Reveal - IGN",
   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVkVzODNmX2M5VllRWFo4cnQ2OF9tZEhmaDVYSWVDSzBvZlpqUlZTaDlkTGFMQzlZSE9HcUJTc29VeDVBLVlxU1NNelNuNnZKU3gzS242ZURXYTRlelROZjVIZHlpU2VqdjJDc0Vxd1IzaFRKdlhxNVU5cTB0NGM1b1haM0lFY0FhOGdOT1Q1Y1A1eXIxM2tRTTN4bThEVEFLQmpWMU42d3ZSZ1NuZ3ZCRkRhRjRfOEZqN2FlOG02elIxMU5HVFdpdy1lcnl5VHlVWm40TUV5U3JUeG5VRVlja3pGWXN0bGlEYW93QXV2RG1HYmF4Z2l1MW1n?oc=5",
   "source": "Google News : IT Technology",
@@ -563,6 +644,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T00:33:28+00:00",
   "summary": "Princeton scientists build a computer with living brain cells that could transform AI &nbsp;&nbsp; Science Daily The Blogs: From Lab to Life: Brain Plus Electronics &nbsp;&nbsp; The Times of Israel A Computer Made of Liv",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "GTA 6 Fans Made an Entire Website For Players to Show Off Their Outfits - IGN",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlZULV9XZXhDMmtPcWtYakRfdVFKM2YzU0dScmtVTzNMZlhDbkJTdEhfT0FIOUx5WW9ZZ21YUERUeksxTHV3YWlzb0NoSVVDU0tmY2drajA4akNxbTBXUGc2Q0N1YW9CVFgxcWk4UXplQVhILUo2MDdLa3BHM3hSSmoyZGkwVHA2YS1fd0dISVNyc1FWeHA0UkZEbE5jMGVOcVZSbDZsbndPSEs3Rllv?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T00:31:00+00:00",
+  "summary": "GTA 6 Fans Made an Entire Website For Players to Show Off Their Outfits &nbsp;&nbsp; IGN These GTA VI Players Can’t Stop Sharing Fit Pics &nbsp;&nbsp; GQ Shopping for Jeans in Grand Theft Auto VI &nbsp;&nbsp; The New Yor",
   "severity": "info",
   "image": ""
  },
@@ -594,6 +684,15 @@
   "image": ""
  },
  {
+  "title": "Hades 2 director Greg Kasavin praises Ocarina of Time remake - GoNintendo",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPelJhRW1MVC1IWjlkWTNZVDVrQjJ6TXhRQzBFUkRvQjFnX2VDQVlmbU9jLTV0bnRhNHpiM1BiYTNDc3lkR2xnQ3pSRzhJY04xT2kzdVJxa1ROU01EQXFxZk5SQkFGNTBITHppZ0lvMWdld0dLRU9nOU53MDRyY0dPUTFHNlNIMkFaRnJaa1RWSldLZndXaWM3ekxTWDY4MU0?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T23:51:16+00:00",
+  "summary": "Hades 2 director Greg Kasavin praises Ocarina of Time remake &nbsp;&nbsp; GoNintendo The Legend of Zelda’s Eternal Return &nbsp;&nbsp; The New Yorker Ocarina of Time Remake Reviews Are IN! Here's What Critics Are Saying ",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "New Google Authenticator update locks iOS 27 users out of accounts - BleepingComputer",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkFYS2ZGaHprY3Zfd1QwcW9ZMjByM3cweHlkd0piQk5kbzFVc1gzc3FOTU5hR2JzbmFiaGthOFdqYTl0dzhfejdKWjFNZ1d2NS1PbHJ2bnBqNXhWLVMwTmFQX0hkd2tTYklWeU4zREw0Y2ZNSl9mdGhwZk5NVjljb24zbTd1MmpsdU53S3A4Uk5mRWFNYXJ5WVpiTE5YU1pIY1FhcC1pMWY3WFJ4RnY4NTVmckE?oc=5",
   "source": "Google News : IT Technology",
@@ -608,6 +707,15 @@
   "source": "Blognone News",
   "published": "2026-11-30T23:01:31+00:00",
   "summary": "NVIDIA ประกาศโควต้าส่งออกจีพียูไปประเทศเสี่ยง, เปิดใช้ฟีเจอร์ตามรอยจีพียูนอกสหรัฐ Body NVIDIA ประกาศมาตรการด้านความมั่นคงและการควบคุมจีพียู อย่างเป็นทางการ ดังนี้ กำหนด \"โควต้า\" การส่งออกชิปไปยังประเทศกลุ่มเสี่ยง (countr",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Apple makes big move for Siri AI: Here’s what’ll happen - OregonLive.com",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWFWNkpNUkRRNm9fV2RhQ1RFWDM1dnI4ODBmbHRDQkllSXZodzZkVkIwcDNSMVBrMlBaZ25FNGMybTRPNUVfc2lxY3NSREJTcWZBZWlSNVNQN1JoaURiaVJOWFdPWFJpVG5tb1FrMXZURTdPeE9aZjlHQmxSLXE4NUZvMVdodkhiSjlVak8wNEZrMWZ6RGs5RVdURzV2LXVI?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T23:00:00+00:00",
+  "summary": "Apple makes big move for Siri AI: Here’s what’ll happen &nbsp;&nbsp; OregonLive.com Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers &nbsp;&nbsp; The Information Apple’s Rotten Source &nbsp;&",
   "severity": "info",
   "image": ""
  },
@@ -662,6 +770,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T22:10:30+00:00",
   "summary": "These TVs Are Selling For Less Than Half Price This Cyber Monday, With Up To $1,200 Off &nbsp;&nbsp; Engadget I test TVs for a living. Here are the 26 best Cyber Monday TV deals still up for grabs &nbsp;&nbsp; CNN This T",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Why Do Humans Shrink As They Age? A Biologist Explains Where The Height Goes - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNclZ5NVpjWWVydVA4N0ZENHhKLXZZYzZhWHljR0l4d0xPcEU5eUFMbVo1VFhnbTdLenBPeVlkSUVETjQzMTUzcm54OHBsNUZ0UHdfaTlXbE1mSkczMDlQZ0dXQmpzT1pBdE9KOWRqLV9WemljQkZvYkdhelo3MnBjbG90eWhYdmRadkwxdVo2U2s4ZmlrS2NiT3ZXbmtOOWhEUmIybllUQ1d4OHdPeHEzMUlzay1IeU9ISkRIY3R3Zm03WHRVZDNocA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T22:00:33+00:00",
+  "summary": "Why Do Humans Shrink As They Age? A Biologist Explains Where The Height Goes &nbsp;&nbsp; Forbes",
   "severity": "info",
   "image": ""
  },
@@ -797,6 +914,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T19:39:30+00:00",
   "summary": "You only have a few hours left to save up to $1,430 on these Cyber Monday TV deals &nbsp;&nbsp; Tom's Guide I test TVs for a living. Here are the 27 best Cyber Monday TV deals that are worth it &nbsp;&nbsp; CNN This TV i",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Joe Rogan Loses His Podcast Crown After Years at the Top — Report - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnc2bHJnODA3dVVSa1g4aS1aNjZWRFdibEY3YWh6b2EyOVVBWHNLOFZQNHhsM2hWaS1VVkgwYlBkMVU2c2dCVmlLbkJZb3d4bmg3UjRJSDFtTXpHbENPeHExWEFvQnc5bVhwU0ctYVpZOWJ3U0NydjZ3bjQwSzZSNnlQYlVXMHdJcFYtX0F2OFpDUHJWbTBZ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T19:31:05+00:00",
+  "summary": "Joe Rogan Loses His Podcast Crown After Years at the Top — Report &nbsp;&nbsp; Yahoo Apple Reveals Top Podcasts of 2026 &nbsp;&nbsp; Variety Apple Podcasts reveals the top shows of 2026 and introduces Replay &nbsp;&nbsp;",
   "severity": "info",
   "image": ""
  },
@@ -1014,6 +1140,15 @@
   "published": "2026-11-30T17:22:46+00:00",
   "summary": "Finding and fixing an 18-year-old vulnerability in server firmware &nbsp;&nbsp; Anthropic",
   "severity": "high",
+  "image": ""
+ },
+ {
+  "title": "Teens With Autism May Be at Higher Risk of Gaming Issues - Newser",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHJXYTBkcHFWVGM0b3RjcUxfSFZfWldIanRGWTVkZkNFWl9FQ2xteTRQUmlsdDh3WnJzeVVOVU1FOXV3S1pnREg1M2Noa0o5VXp0V3dyQ28yd1VsZ2dTOVI1RVUzeFk3QU5mcG5uUHRQTmNCQ2toVFhXSDEyMkVvV2VaMDlQZ0NvOXRtanRtTFZvdUc3S1RCVzBSaWRCQQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T17:18:00+00:00",
+  "summary": "Teens With Autism May Be at Higher Risk of Gaming Issues &nbsp;&nbsp; Newser Autistic teens more likely to experience problematic video game use, study finds &nbsp;&nbsp; The Washington Post Teens With Autism May Be More",
+  "severity": "info",
   "image": ""
  },
  {
@@ -1377,6 +1512,15 @@
   "image": ""
  },
  {
+  "title": "This is what GTA VI looks like on a 10-year-old GeForce GTX 1060 - VideoCardz.com",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlFySlhnamJrTE9LNDI4UEk1el9mZHF1Sl91SnAzMm9XRnVmQ2dMcEtjeG9HZ25pZTVpMXZxRXozUjdsV3A0MFJyaXo4WVlkdVN6UXRtMTJ1OWNBQW1OQktZZ0ZGeHZpS19Rc1daOUhfUzRiNXpoQXVyQW0tajNnWHRwclAzX2lfaTV3QzJVS2VPLUo0R2FN?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T14:20:51+00:00",
+  "summary": "This is what GTA VI looks like on a 10-year-old GeForce GTX 1060 &nbsp;&nbsp; VideoCardz.com GTA 6: The AI race to clone the world's biggest video game for PC &nbsp;&nbsp; BBC Unofficial 'GTA 6' PC port makes rapid progr",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "กูเกิลยืนยัน ไม่แบนบัญชีแม้ใช้ Antigravity ผิดเงื่อนไข แบนแค่รายบริการ",
   "link": "https://www.blognone.com/node/152278",
   "source": "Blognone News",
@@ -1652,150 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T09:00:00+00:00",
   "summary": "Improving Non-Invasive EEGs By Turning Hair Into Electrodes &nbsp;&nbsp; Hackaday Conductive Dyes Could Turn Hair Into EEG Electrodes &nbsp;&nbsp; IEEE Spectrum Conductive dyes turn hair into electrodes for brain monitor",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Two free updates announced for Octopath Traveler 0 (UPDATE) - GoNintendo",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOazBqcDY0NDc1dVIwMDJUMndvU2QxMi0tXzduZUROMDJyT0Rtb3J5TmFPbGloNE1FZS15VXhPazN5ZGM0a25hOHRteU5RMVpBNzFNU3ZoTHVPZTc1Z0ptR1hod2NqQ1d6Y3lVMHdNVkVRMWM1NG5NU2x5SVVyZmxRdmt1Sk5tTU84WkxYMG8zeXVSR3EzZEl3S00zVjl0ZWE5?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T08:55:52+00:00",
-  "summary": "Two free updates announced for Octopath Traveler 0 (UPDATE) &nbsp;&nbsp; GoNintendo",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-  "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-  "source": "The Hacker News",
-  "published": "2026-11-30T08:51:11+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto an",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg"
- },
- {
-  "title": "cyberattack เมื่อข้อมูลองค์กรยักษ์ใหญ่อย่าง FIFA ตกเป็นเป้า - TrueID",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZlpSVjE1ajJxcFYtdEtwN1hiZk55bFVSLTBMTGJkeFBCb2llaVpnZ09uQ0N2N1Y4SjlycTRnQlFTbzlGbUh0X2t1UXF0Um5ydDhFeVR3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T08:49:59+00:00",
-  "summary": "cyberattack เมื่อข้อมูลองค์กรยักษ์ใหญ่อย่าง FIFA ตกเป็นเป้า &nbsp;&nbsp; TrueID",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "pCloud Pass ยืนยันเหตุโจมตีระบบจัดการรหัสผ่าน พบอีเมลผู้ใช้บางส่วนถูกเปิดเผย",
-  "link": "https://www.thaicert.or.th/2026/11/30/pcloud-pass-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%9a%e0%b8%88/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-11-30T08:32:00+00:00",
-  "summary": "660/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 pCloud [&#8230;] The post pCloud Pass ยืนยันเหตุโจมตีระบบจัดการรหัสผ่าน พบอีเมลผู้ใช้บางส่วนถูกเปิดเผย first appeared on Thailand Computer Emergency Response Team (ThaiCERT",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/11/3_2-3-1024x768.png"
- },
- {
-  "title": "Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น",
-  "link": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-11-30T08:31:00+00:00",
-  "summary": "659/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 บริษัทด [&#8230;] The post Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น first appeared on Thailand Computer Emergency Respon",
-  "severity": "high",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/11/2_2-3-1024x768.png"
- },
- {
-  "title": "พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง",
-  "link": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-11-30T08:30:00+00:00",
-  "summary": "658/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 พบการโจ [&#8230;] The post พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง first appeared on Thailand Computer Emergenc",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/11/1_2-3-1024x768.png"
- },
- {
-  "title": "Best Buy Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3pkS0d4bG5IMU5maEJNY0llMnl6a0V0dnU1Y3UxNTBDSDVJcjJVNDZQcXJWY1ZlaU0yekN4bDVBU0tVajJLajg4c2Mxd0haeC0teWZGQS1ac19MS2tMcmxzcjF3ZmFWNVk4djhidno2dnRGaXYxNVBPU1JFQXljNmt2bUcxWnM?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T08:07:00+00:00",
-  "summary": "Best Buy Cyber Monday deals are officially here. Here’s the tech we recommend &nbsp;&nbsp; CNN Best Buy Black Friday 2026: Early deals, doorbusters, price matching, store hours, and more &nbsp;&nbsp; Mashable The Best He",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours - CNN",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFpBdUthNDlRNGNTUGFkNWhYT1FBcmh1ZTFaaWNVb1pPZVJHXzYweThBdkx1MXdkUEdiLXBYRmJtaHJyRkRKZkhjTHY2MGNHYUhfb2YxYTVITWQzeTczeW9kZmw0d2ZYVkE2cjF1dFczNFdfZ2xJaUhkd3FfTUpjTVNCY3d3VW84bXRnY2VtTE4?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T08:05:00+00:00",
-  "summary": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours &nbsp;&nbsp; CNN Cyber Monday Nintendo deals are now live: We found Switch 2 consoles, games, and accessories on sale &nbsp;&nbsp;",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Amazon’s Cyber Monday sale is going live. I found 101 deals worth shopping early | CNN Underscored - CNN",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xTnlvZ1hEd3hSMGx0c0hjei1QZ3N3bE96c3otS2hOa0dkeG9UeDZJeFp2S3gxTlNYYThURDFpRXlyNk1tT28tVVlrUEVDUjc0ZVI2VEc2NXBhM1NoS0JSSnJHa0R0RUNkYXFha3hyRHlTZllfR0djVEpINDg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T08:05:00+00:00",
-  "summary": "Amazon’s Cyber Monday sale is going live. I found 101 deals worth shopping early | CNN Underscored &nbsp;&nbsp; CNN Amazon's Fire TV Sticks, tablets and more are up to 60% off for Cyber Week &nbsp;&nbsp; Fox News Here's ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย - INN News",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sZjdaN0ptRHc1d0lKRW5pcVAyd0xTVVhTSEtaRzdid0JLeE9RaVQ5OTIya2QyUDdTRGllY0EyZmkwMUk4V0prZUVTWXZFRU9ybTZMbTFySQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T08:05:00+00:00",
-  "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย &nbsp;&nbsp; INN News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย นำเทคโนโลยี Falcon Next-Gen SIEM และ Charlotte AI ทรานส์ฟอร์มสู่ Agentic SOC พร้อมขยายขีดความสามารถบริการ MDR เพื่อเสริมความแ",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VWThJaDRzZHN6OWJ1V3FKR2x5WWNaVjBtUWhObG9raHZTT2RrZklPYnhteDVDRzlERG9HNlVPQnllZ2pvRUp3X3pxN0pOeUVFVHc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T07:59:44+00:00",
-  "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย นำเทคโนโลยี Falcon Next-Gen SIEM และ Charlotte AI ทรานส์ฟอร์มสู่ Agentic SOC พร้อมขยายขีดความสามารถบริการ MDR เพื่อเสริมความแ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand - Energy News Center",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2RwRmNmT0M5dkV0U2kxb0dra2VJLXZzYjlPaFdUS3k2bnFOUU1hZmtnOW94ME9zMmhEaXMwWUFuU2VremFUTHhLWllmU09oSXlnNGpuTzhNQUF3MU9sSDdLLXdsMUdrTVpSVTFaazBiRGNYUUNZTlZEVnBGRVpBUlZnRFdrdG1Fbl90MDFhMms0SG50VTVrVmdTbmVyN1hDRE0zX2NXRy1RRDhWTEtvU1NOV2dTM2lpNlB3VXpmbjFDVGxKY2RGR2c3bG5RZGNaUHBiS01HRklUZDhSVUtwaFFkMkYwRHc0cXB0VS1PWWVRQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T07:57:13+00:00",
-  "summary": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand &nbsp;&nbsp; Energy News Center",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย - ไทยแทบลอยด์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BbUdoaC1HNjNEekNyRVBLSXI2ZDJMN2F3bkpHV1BkVjVvTmtUUHRHR0Q2ekZJTVA0OGxjVWpDWXdpajktTFJjblBkMW9oZVlo?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T07:51:31+00:00",
-  "summary": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ ผนึก CrowdStrike ยกระดับ Agentic SOC และบริการ MDR ในประเทศไทย &nbsp;&nbsp; ไทยแทบลอยด์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills - Tom's Guide",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2htWXJwM2VrME5BdFpCMFZpUHdwMFJjUUtHeXdZYWg3TjZvY2tKVEZHdGRPZW45aDdEWW4yeGo5dkFvaVNqajhYMHhwUTF0QlZWa2VBVFY0LTNWVzRqZG9aSm44aWhpQnM4R2c4T1c2ZW13ZkU3TW9ZNzZjM211SGowREVpTXcxWUNmOHNWaXp0WDduTVVXWUwwUkQyZw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T07:30:00+00:00",
-  "summary": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills &nbsp;&nbsp; Tom's Guide From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022 &nbsp;&nbsp; The New York Times How to get OpenAI ChatGPT Plus ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Kaspersky เตือน 7 ความเสี่ยง Supply Chain ปี 2027 ชี้ AI Agents และ MCP Servers กำลังกลายเป็นช่องโหว่ใหม่ขององค์กร - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oVjRicTNFd3pXNzZpTzZMWEpEbzlKRkxOZy1EN1pSZG9raW9GQktYRWJ3TEEwUUhzMEwyQWpCakdQOXhfcjkxbUFrUXM3NURteWpxT0JPN2FoS2NlMlY1MUtYSU1JVTBFdkVYUGYzRQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T07:08:16+00:00",
-  "summary": "Kaspersky เตือน 7 ความเสี่ยง Supply Chain ปี 2027 ชี้ AI Agents และ MCP Servers กำลังกลายเป็นช่องโหว่ใหม่ขององค์กร &nbsp;&nbsp; TechTalkThai",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "A Flight Attendant Says Senior Travelers Make These 5 Major Mistakes on the Plane—and What to Do Instead - Travel + Leisure",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcXhqdzNiWS1WNngzZXJidGU4c1NhYkxXS20wZklQVnVGNllCQmZmVXVSSlpkTEFzd085SU1ySlpCUVhxTFJ5ajJ0Y1dnemlIOWVCamNmZFE2aXRsa0ZKaDQ4OTdkTzhIM2JOMC01WVQtSkNtNk1kY1ZqQmdTV2tYaGFpcF9RblhPd2JpZ2ViNXNSS1lnVk9zWWM3bzF3MFlKdFRSelJxNFlRaU1Cc213bA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T07:00:00+00:00",
-  "summary": "A Flight Attendant Says Senior Travelers Make These 5 Major Mistakes on the Plane—and What to Do Instead &nbsp;&nbsp; Travel + Leisure",
   "severity": "info",
   "image": ""
  }
