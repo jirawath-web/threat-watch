@@ -1,5 +1,104 @@
 [
  {
+  "title": "easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย",
+  "link": "https://www.thaicert.or.th/2026/12/01/easydns-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-01T07:42:00+00:00",
+  "summary": "663/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 easyDNS ผู [&#8230;] The post easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย first appeared on Thailand Computer Emergency Response Team (Tha",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1024x768.png"
+ },
+ {
+  "title": "บริษัทไซเบอร์ยังส่ายหัว ! AI Hacker ทำยอดโจมตีพุ่ง บางแห่งถึงขั้นปฏิเสธลูกค้า เพราะงานล้นมือ - BT beartai",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YNXVHZXJIVXgzMnFmdlpRd2UzY0xONTBzNEtmMDlHN1RGQkp5Q2hfemZKRjlvZTM1ZDdtMmh2eUpRMnJuc2dxN3dEam9yUQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T07:40:59+00:00",
+  "summary": "บริษัทไซเบอร์ยังส่ายหัว ! AI Hacker ทำยอดโจมตีพุ่ง บางแห่งถึงขั้นปฏิเสธลูกค้า เพราะงานล้นมือ &nbsp;&nbsp; BT beartai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น",
+  "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%ab%e0%b8%99%e0%b9%88%e0%b8%a7%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%a1%e0%b8%b1%e0%b9%88%e0%b8%99%e0%b8%84%e0%b8%87%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-01T07:40:00+00:00",
+  "summary": "661/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 นักงานความ [&#8230;] The post หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น first app",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1024x768.png"
+ },
+ {
+  "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+  "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T06:26:48+00:00",
+  "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
+ },
+ {
+  "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+  "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T06:20:22+00:00",
+  "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affec",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png"
+ },
+ {
+  "title": "Apple Music ประกาศอันดับเพลงยอดนิยม 2026 \"เมื่อไหร่จะมี (มีใจให้กัน)\" ครองอันดับ 1 ของไทย",
+  "link": "https://www.blognone.com/node/152286",
+  "source": "Blognone News",
+  "published": "2026-12-01T05:53:10+00:00",
+  "summary": "Apple Music ประกาศอันดับเพลงยอดนิยม 2026 \"เมื่อไหร่จะมี (มีใจให้กัน)\" ครองอันดับ 1 ของไทย Body Apple Music ประกาศอันดับเพลงยอดนิยมประจำปี 2026 หรือ Top Songs of 2026 ซึ่งแบ่งเป็นทั้งอันดับเพลงยอดนิยมทั่วไป, รายประเทศ, เพ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "แคนาดาถูกโจมตีไซเบอร์หนักจาก AI ปรับแนวทางปิดเว็บเพื่ออัปเดตหากมีความเสี่ยง",
+  "link": "https://www.blognone.com/node/152285",
+  "source": "Blognone News",
+  "published": "2026-12-01T05:53:09+00:00",
+  "summary": "แคนาดาถูกโจมตีไซเบอร์หนักจาก AI ปรับแนวทางปิดเว็บเพื่ออัปเดตหากมีความเสี่ยง Body สำนักงานประธานเจ้าหน้าที่สารสนเทศของรัฐบาลแคนาดา (Office of the Chief Information Officer of Canada - OCIO) แถลงว่ารัฐบาลแคนาดาถูกโจมตีต่อเ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google ระงับบัญชีคุณพ่อ หลังถ่ายรูปลูกส่งให้หมอ เพราะอะไร?",
+  "link": "https://it24hrs.com/2026/google-account-blocked-medical-photos-case/",
+  "source": "IT 24HRS",
+  "published": "2026-12-01T05:50:17+00:00",
+  "summary": "เหตุการณ์นี้เกิดขึ้นเดือนสิงหาคม 2565 The Guardian รายง [&#8230;] The post Google ระงับบัญชีคุณพ่อ หลังถ่ายรูปลูกส่งให้หมอ เพราะอะไร? appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Anthropic ขอเวลา 6 สัปดาห์ ทบทวนความปลอดภัยก่อนปล่อยโมเดลเอไอรุ่นใหม่ - bangkokbiznews",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MNzZaUUE3Y05ZdlFnd2w4aDdGVkZyLURGajNZYlJiZExmcXFPbnI5MndoRlBrekh3elJwSlU4TFRPY2ZhOUUzb1BFcGRkTzJMYnBQckxnQzlxUQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T05:40:00+00:00",
+  "summary": "Anthropic ขอเวลา 6 สัปดาห์ ทบทวนความปลอดภัยก่อนปล่อยโมเดลเอไอรุ่นใหม่ &nbsp;&nbsp; bangkokbiznews",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "TRUE ผนึก CrowdStrike ใช้ AI ยกระดับความปลอดภัยไซเบอร์ รับเศรษฐกิจดิจิทัลโต - ข่าวหุ้นธุรกิจออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VUlFhdHFDV2FrUzQwS0FkZmJRcVk4VjRHWk1Fdng3amc4eVppN0lkb3ZTQzZBYkdvZzVHaVU0c2NKV09XRVI3Tw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T05:39:15+00:00",
+  "summary": "TRUE ผนึก CrowdStrike ใช้ AI ยกระดับความปลอดภัยไซเบอร์ รับเศรษฐกิจดิจิทัลโต &nbsp;&nbsp; ข่าวหุ้นธุรกิจออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+  "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T05:27:31+00:00",
+  "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping thei",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
+ },
+ {
   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
   "source": "The Hacker News",
@@ -54,11 +153,29 @@
   "image": ""
  },
  {
+  "title": "Cyber Monday tech deals our readers bought most - CNN",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSE9WZVJ4OVVQRnRVZTVSbjJEMWZfcE9DM25qSUFha0ZHajVMdXZUeXNLYmVDOEdNU1lGNVNiNkNzbHh2ZHVGeUpTN2ZHOWpkWkRwdXRDeWhSbVRiUGp1S3V4MUdYcUJ1MFg3LTY3Wk02Sk5QSGZNbFRLX1NsUm0zZjBxUnVNaVhjamc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T03:18:00+00:00",
+  "summary": "Cyber Monday tech deals our readers bought most &nbsp;&nbsp; CNN I test TVs for a living. Here are the 26 best Cyber Monday TV deals still up for grabs &nbsp;&nbsp; CNN This TV is $2,500 off for Cyber Week, and it may be",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out - The Verge",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0s3QVprdG9vQWFnLTFrRF93T3lSUkU5U0FXZzlNT082VlI2UkxEU1RuNXJkQjJMSUlNNWJNRWFCQ0hQQkQyMWI2eGRncjEwVWZ2YndmOE1CSjVSX1loaHU3a0xYZ092RTQ0TUo3NDdxTTlXWDIzMWpPODhsRDFvcHhwNENidVFBc3BBQW9kTExaVVFZcHFJMWc2aHhEd0xETmhPUHpfZ0o?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-12-01T02:46:00+00:00",
   "summary": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out &nbsp;&nbsp; The Verge Cyber Monday is ending. I found the 30 best Nintendo Switch deals after years of play &nbsp;&nbsp; CNN The limited-edition N",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR3c3YW1UZUhzSjBjcHdBczdVQ001ZklmZVRkM0RhNUhvbjBfemlJRUoxSXhoTklZRzlLbE03OTNNeWtaTW53SEhfUlRMUUN6SzBKbS0zTlZ5Ul9OaUxoM210SVdHelVITnRCWHFFQ1JWdFVBQ1l4c011dVEyOVhxSF9sdlBGQlE1R2J5WHlwNVdlOWFrcG1tNW5xak11WUFza2hKeDdYTQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T02:46:00+00:00",
+  "summary": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] &nbsp;&nbsp; 9to5Mac PSA: Don't Update Google Authenticator on iOS 27 Right Now &nbsp;&nbsp; MacRumors Google Authenticator update cras",
   "severity": "info",
   "image": ""
  },
@@ -288,11 +405,29 @@
   "image": ""
  },
  {
+  "title": "Phantom Blade Zero: New Gameplay Content Already In Development As Studio Reflects On One Month Since Launch - Game Informer",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSHZJdmRDSUR5YXc1eGpJelFrc01oc1FkM205YTFvMUYyY05WS0JRV2lQUWQ1RkYzSjRzMWRIYTZneFQ1bUsyTFBybnZ3aHZlUVJKMEd6WTAyRkZWT0JFUmJYY1JJbUJwQnk4TXdLMTB3NUc1WUJMUl9JSkEzSjNpZWI0QXJLakRNUGhHVkJOUWx3MG1uNldPOUdUbWJpbTE0LUdYbGI0Wk4xdFZkVzVHVi1jUVZNLVRXSWVFM3RQVlVTdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T20:13:00+00:00",
+  "summary": "Phantom Blade Zero: New Gameplay Content Already In Development As Studio Reflects On One Month Since Launch &nbsp;&nbsp; Game Informer Phantom Blade Zero Developer Officially Confirms DLC Is on the Way &nbsp;&nbsp; Poly",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Our Favorite Headphones Are Down $112 For Cyber Monday - Engadget",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW1HZlJiVFVyZUZqN3k2a1VMcVNqUzZsUTN2eWUyNVdicXpWVlhqYnlCU1dRWU5wYjZPUU1wSHBxaUdIRklBTmxoZU4tN1B2ZUdhYkpPemE5NVl2eTU1ZUlPUEM0a2ZaOUpuUDZRUEFtVnI4UjBtV3RmVEpBbTNYQktMQQ?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-11-30T20:08:08+00:00",
   "summary": "Our Favorite Headphones Are Down $112 For Cyber Monday &nbsp;&nbsp; Engadget Cyber Monday is my favorite day to shop headphones. These 40 deals are truly worth it &nbsp;&nbsp; CNN Last Call on AirPods, Mini Hydro Flasks,",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday - GSMArena.com news - GSMArena.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUM2dUJERDVuSkZEVmhaOWhRbkFzQ3diRy1MQ3A2RHBrUFJLNTQ3MlRMR19CbTJnckRXQXdmTmh3MnBkSTNYeEhsSWtUREpVZmlxQmh3SGE4VzY4VDBoR2dNRUVrRjg4bERsUFBIR3JkMTkzUE1heWxwZHh1Nlp0dmNGTjhHRGsxUzByOUwwNTFBbVVOV3lpRmV4OVFFUTk5STlsVTFjdmZzUdIBpgFBVV95cUxNbnNuRk1RaE4tZ0R6TzRTS1gwUW1pamJPRzRucGtrdTRSdjIyQkJDdmpwVC1qTmdVRE13VFFzcXAyaHNvaHFvQkNESXJHSEV1SkFwd1dOTWJZQkhpc25XUFo4S013ZzA1M09oOWt2eUZya1JiblNqa25aTzZRcHR5eFZHNEpyc19RU2IyLVRDbl9NZUcwcGVXcjUtazRhTW51bEZ5TnlR?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T20:01:02+00:00",
+  "summary": "Deals: here are the top smartphone offers from Amazon's Cyber Monday - GSMArena.com news &nbsp;&nbsp; GSMArena.com Ring, Ring! It’s the Best Last-Minute Cyber Monday Deals on Phones &nbsp;&nbsp; WIRED Cyber Monday brings",
   "severity": "info",
   "image": ""
  },
@@ -342,6 +477,15 @@
   "image": ""
  },
  {
+  "title": "Sorry, GTA 6 Will Never Be a Great RPG - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WXV5MDA1R3JVdnFvWFFYVE5UbkNZUGtlQUZWVnVvZHFmYzl5WlhNNm5SblN5SGlvSnN0OUx2blV2Ymtxb1ZHTFEyMi1uclNrc1dtaTM4bzJxWHltSFNrMG5GSHR6eUE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T19:01:21+00:00",
+  "summary": "Sorry, GTA 6 Will Never Be a Great RPG &nbsp;&nbsp; Polygon.com I’ve Never Liked GTA Games. GTA 6 Changed My Mind &nbsp;&nbsp; Polygon.com ‘GTA 6’ Has Two Main, Mirrored Endgame Problems &nbsp;&nbsp; Forbes The 6 Most Co",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Fraimic Review: A Compelling AI Art Frame That Doesn't Need A Subscription - Engadget",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUzZnb1p2N3VZVUVlTE83V285UC1OUGYtRTZxU1l2akJoaHRxUXZ3RnFUMENHXzU2eThmVzdybS1qSFlXa2VvYlozRmNra1AzSnFia2NocFRUQkstb1hUSmxjR2VHWE1QNl92a1VBTzdqSUNLTlZOSEF1c1lOTEE?oc=5",
   "source": "Google News : IT Technology",
@@ -360,11 +504,29 @@
   "image": ""
  },
  {
+  "title": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games - IGN",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMXlNUXpsZkNwWU9OLWZlVXhvTjR1MGVFWUxmMEtPUS16VkxUR2dFeGpaMG05dUpxVFBpWWlMeEFZUm0yaWFWSHZpSERYTURmVzYwcExSUHFwemcyWV9HTFByTWpzd09OcXU4T19YYlJ3UFQtQmxTYmVkLUdfaVozV0hWUkJxbGpFRk12ZFVIV3RoTExGdTdzQjBwRQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T18:46:07+00:00",
+  "summary": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games &nbsp;&nbsp; IGN Microsoft Rebrands Zenimax into Bethesda Softworks, Absorbs IP into Xbox &nbsp;&nbsp; TechPowerUp It’s the End o",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Best Cyber Monday TV Deals 2026: LG, TCL From $140 - CNET",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85LVhoU0I4N24xUjM3RnlFYXk2aHh1WVRCWW1EdWZqVE1ISF9GZHgzX1E2NTQzV2Fyd3Q5OTFLbUdZUzZHTVVwcE1FOFVXY29pZVExWjNXY2x4SlNfdllvcEFtQjNnWVNXalE4?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-11-30T18:39:00+00:00",
   "summary": "Best Cyber Monday TV Deals 2026: LG, TCL From $140 &nbsp;&nbsp; CNET I test TVs for a living. Here are the 27 best Cyber Monday TV deals that are worth it &nbsp;&nbsp; CNN This TV is $2,500 off for Cyber Week, and it may",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video] - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XVjVzUDd2XzVxVERqOFpfdngtUTdtR1h5WENPOU5YWkpXTS1lRWdMZXBLd2pOWmtVWnVtUUZkbXZkcERrRnd5MHIwY2xBNjZHVllBam5DWTlIaGdsVThUdzdDVExGbW5qUzlfN2FPTjVOM0VtazRQaWxxV04tdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T18:39:00+00:00",
+  "summary": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video] &nbsp;&nbsp; 9to5Mac Save Up to $300 on a MacBook By Shopping During Cyber Monday &nbsp;&nbsp; WIRED Apple's 1TB M5 13-inch MacBook Air is $400 off",
   "severity": "info",
   "image": ""
  },
@@ -603,6 +765,15 @@
   "image": ""
  },
  {
+  "title": "Exclusive: Galaxy S27 Color Lineup Revealed Ahead of Unpacked - SammyGuru",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aYXBvSFA5SUw3UUlEN0ZXMWM1VWhXMndxdmtmYjc1MHpoS1dCbl9vcHZ6OHMzYTQ1dk9YdDREZWQ1WWNfWUNwSWlRNVJ4X1FXNVJlOXFUOUYybDFIN0NuZ0RHYXNPZEh1UWZv?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T15:54:08+00:00",
+  "summary": "Exclusive: Galaxy S27 Color Lineup Revealed Ahead of Unpacked &nbsp;&nbsp; SammyGuru Video shows off Samsung Galaxy S27 Ultra’s new design &nbsp;&nbsp; PhoneArena Galaxy S27 Ultra and S27 Pro could get upgraded front cam",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "AI can spot hidden changes in the way you walk - Fox News",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yZGdaN3hCRzZBRnRicUhPbm4zUk9VVm1jb05qQzQxU0ZZZnpvV3lwNkF5T3ZZd211RUlDbWFTbU9sR2oxT19qQVF4dVJhajRIYVBzREMzQ1pmbkpkOG1aLTc2YlFORjZJU2NpMll3X19tQdIBd0FVX3lxTE5Uc3djSFVZSkNGbkR0Z0h3N1pGLTdoMUd4OG9HMTJ3a3V5N2NXc0k0eTBpcTZOV0p6VmlDR2JXY0xUN3pGUFp1VmpIbVZSUVN1eUdWVC1KYzRlb2s1dVFzcTlLeWtRNHZtV0s1U1RlUHQwNmU1ZUlB?oc=5",
   "source": "Google News : IT Technology",
@@ -689,6 +860,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T15:00:00+00:00",
   "summary": "Dragon Quest Monsters: The Withered World Review &nbsp;&nbsp; IGN See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Rival Security ระดมทุนรอบ Seed ได้ 10 ล้านดอลลาร์ เพื่อพัฒนาเอเจนต์ด้านความมั่นคงปลอดภัยไซเบอร์ที่คิดค่าบริการตามความสำเร็จ - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWE2QThSTTI1eUR5ZGlpOU5xSjBwQmdTcDRLbGNRdkducU8zb3VFTlpuU2dZc2hVa0lPLTJRTHVaZUIxaGItVU4zY0M4eWo5eHpNMnJUMThkbWJ5YWpxdkpUWkZzc2FBZEd4V2RWa21EUlIzMnc5LTVSRUlVN3Z1M0xmbHhzRWJtd3k4cU5n?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-30T15:00:00+00:00",
+  "summary": "Rival Security ระดมทุนรอบ Seed ได้ 10 ล้านดอลลาร์ เพื่อพัฒนาเอเจนต์ด้านความมั่นคงปลอดภัยไซเบอร์ที่คิดค่าบริการตามความสำเร็จ &nbsp;&nbsp; Unite.AI",
   "severity": "info",
   "image": ""
  },
@@ -1616,186 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-29T19:35:00+00:00",
   "summary": "Outdated iPhones can be hacked by just visiting a compromised website, Telegram warns &nbsp;&nbsp; TechSpot Telegram issues security warning to iPhone users running older iOS versions &nbsp;&nbsp; 9to5Mac CEO, founder of",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google Search Console To Add Click Data For Generative Al Features Report - Search Engine Roundtable",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkVKQkZkaWpVWlZPY0l6TVpOUVJqWTNTbEVnVWRZODdpSXhWMG55TGNMV3RkcXo2QW9CNDRXWC1KNmViQlNYZ3lPbmRZVXFLMXdtV2tpbm85Njc1MzhBXzU2cng2blhFU09vOGk3czR4NjJoY28tM0ZyN2hqV2J2N1BTRVFmYl9BdmNoclVzX1lTNElwUmZKWXBTdWNfM3EtUk00cEtpR1gzdEdGRGh6LUo3TQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T19:10:00+00:00",
-  "summary": "Google Search Console To Add Click Data For Generative Al Features Report &nbsp;&nbsp; Search Engine Roundtable",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T19:05:27+00:00",
-  "summary": "Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition &nbsp;&nbsp; PhoneArena iPhone 20 Pro Could Feature Ceramic in Limited-Edition Model &nbsp;&nbsp; MacRumors Apple might be about t",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA 6 Has A Very Helpful Hidden Feature Once You Beat The Story - TheGamer",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjdaR05sal8wUWdGWFN6NjVDZWlNQWJtanVBNjNmbmQ2YmlsUEZ2aG9qeEZkM0tQQmFOY21KdlZtd2hfTTlpTjd1bUtmV1gwT0toV1Zwb1Rhd2ZzRmJvSXVIX2FaNWZaZHVHV0ozNnV2VVNZWWRuc01jcVlVWFVXOHVVYm5VbFpELUlvSldxcw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:59:19+00:00",
-  "summary": "GTA 6 Has A Very Helpful Hidden Feature Once You Beat The Story &nbsp;&nbsp; TheGamer Is ‘Grand Theft Auto VI’ prompting a wave of real-life flower purchases in Philly? &nbsp;&nbsp; Inquirer.com Grand Theft Auto VI lets ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Pixel 11 Pro Is Selling Out Fast – Here’s What Is Still In-Stock - Droid Life",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2p2UHNlNWtEUmdxcHUweTJKMmpULW1lQ3BYRnBGN0ljV2Nod2NrYXZXWmpzXzdMNEpieGRCMVUzS3FMc2J6UVlCdndLSEdidmIyWnp0WXV3NjRTdjNpMHlLYVduOXowTGVzbVpWQ1RaT0p3LWNEaGhINHhxYVlhWVN0X3RBX1ZqVXBscHh6SU44UjJqQXd3eW9Nb2Q1dWZmQXc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:54:17+00:00",
-  "summary": "Pixel 11 Pro Is Selling Out Fast – Here’s What Is Still In-Stock &nbsp;&nbsp; Droid Life Like clockwork, the Pixel 11 is a way better buy after a few months [Video] &nbsp;&nbsp; 9to5Google You can get a Pixel 11 Pro for ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "iPod Nano Can Finally Run iOS - MacRumors",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81QjZXSndWMUxlVTNVbXpULWpJLXpISDdJV2FvRHhEOWZ3a2JCSk1EY3d0MVpDaTB1YnJ1SEt0RF9iOGVXcU5fOWV2dERwd2VmN2I2UnFGRjBfdHliU3J5SzdOdmhjRXlDWnNuS0h6Nlluakp1aGc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:10:28+00:00",
-  "summary": "iPod Nano Can Finally Run iOS &nbsp;&nbsp; MacRumors",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA 6 hacker released from custody on day of seven-year sentencing - The Jerusalem Post",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V05UajJKd1ZRRkV0VEVuTlVOeFI4REN4RldUdUpMSlFGNkEzbHU2b3Z2UFJDdXlXWkFueHhWN1FOSXJ3cTZSY0NZeWI3LW5FXzA3VTNOcW54MUlFZjVR?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:04:43+00:00",
-  "summary": "GTA 6 hacker released from custody on day of seven-year sentencing &nbsp;&nbsp; The Jerusalem Post GTA 6 hacker released on licence with warning 'don't let this happen again' &nbsp;&nbsp; BBC Man who committed cyber atta",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online - Kotaku",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelBDWGFkRGVoWkk4d2JzN2JmQ2xhUXo4MHo3enFMQzI2TTUtTWhOQ21GR0l3V1RGU19WS0ZvY1RIRVo1ZUdLVkpHdzdVZ3k0QlRmS2JRMWtEd2JIRFFnclNRWk9DTnZONExuMzZzeHVLN2ptc0M3dWhsVDVrR3R3aHFGMkhlTVJvSnNkNUJwSk90MnVKRkFiSVlTaWhjRzB3azF5Y0FrVHJtaGQ4NURIMWxSb2N5d00?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:00:35+00:00",
-  "summary": "Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online &nbsp;&nbsp; Kotaku Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused a",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Z2RAM: A Layered, Twin Take On Single-Transistor DRAM - Hackaday",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3dqakRBaXJURWRMdlp0NXJlYlQ5OU1mSlo5azdfZF9fU2NKY3JLRmVzUnZ3U3J3OEV0RmRpWUZwT2RXTjl2NzktVFFRTFc5Wkh0SGhoZ0N2NmMxVFdkWGhhbEhJbXZoWGZXRC1XbWpwdHlhU2ItenYwMkZaWU5hRFNQbzFGanZSMnFQQw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T18:00:00+00:00",
-  "summary": "Z2RAM: A Layered, Twin Take On Single-Transistor DRAM &nbsp;&nbsp; Hackaday",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Sunday Preview – The Legion of the Damned materialise for Kill Team - Warhammer Community",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1lUeUVOcmlhdkNOM2lDRWU4TzFuT1BIQVVzYXFBVjFFaFVRT2hpOU82ajcyRHFHMU9FMDBQdjZlTXN0bUVzdDlGbVN5VXJwazlWem1fSHMyWVBhajgxU1FaSWtoc05SeVdtTmdwN2RzUGNMYUNqbTMtU29hWVRYLUoycFZucDJTQUNrTURrVF9Lemh1VTU2SkVLYXhydlNreUtzNi1VenhhR0RkNTEzVzN2QVBfYlN0dFM3QmlicXdrbGRP?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:59:45+00:00",
-  "summary": "Sunday Preview – The Legion of the Damned materialise for Kill Team &nbsp;&nbsp; Warhammer Community Warhammer Reveals Legion of the Damned Kill Team Expansion &nbsp;&nbsp; cwibc.co.id Warhammer Unveils Legion of the Dam",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Take up to 55% off on Dyson Airstrait, vacuums and more this early Cyber Monday - CNN",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGVDc040QkFqeThGVkcyMXBLdC0xSWNEYV9hcG1rdzdEUzJfMWtmQkFxSHJpUVNTUU9Ta0NPcnlJa214UnRCeXNhUFBnUmxpSFo5Z05oYnRwWnlEZ3M5eEl6VWZ5dE5iVk9CT1lpRXZiNkxEaGNVNWF2Q3RjT0FFbGdSdw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:55:00+00:00",
-  "summary": "Take up to 55% off on Dyson Airstrait, vacuums and more this early Cyber Monday &nbsp;&nbsp; CNN If you’ve been waiting to buy a new vacuum, now’s the time to do it — great sales to shop now &nbsp;&nbsp; NBC News Dreamin",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Cyber Monday gaming laptop deals are here — save up to $1,200 on Alienware, HyperX, MSI and more - Tom's Guide",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRnpOR05Wa1ZGOEtzUkJabXVFcGxEVGllYkthWTBMWVRGMHczaUIyUVBiQXp1NHlCUFM2VTc4UXM2bWNYOEltdzI4YjA0bkk2NEdZbnpEX1RDZjM2S2htTjMzZGMtN3BHNEgyOVJUNVRIZU9qenRod2VOY04xTUU5d1M0SmpvSHhibG13ejZNbWhQdw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:47:16+00:00",
-  "summary": "Cyber Monday gaming laptop deals are here — save up to $1,200 on Alienware, HyperX, MSI and more &nbsp;&nbsp; Tom's Guide The Best Cyber Monday Tech Deals on Laptops, Smartphones, and More &nbsp;&nbsp; The New York Times",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut - Pokémon GO Hub",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUJoUWdhLTUtWkVuTndPLWNja25SRkstNmwtWHhLTDJLRXZKQWV6WHo2QWV5Z0E5S1JVREdUeWxRNHdrMnFZRlQtUVFESHFJa1hNWGdla05JdWpiTDE3UFRjLUUtamwwSFJkdklpTzdUa1RkQzBYTnZ0QWJTY2dLVVg1MVo0dWJqSW1ZSmNDcGtXcXBUQnJ3NVYyUDE2SlV4MGJpb0VMNUp2bjFDT3VQNVRiN0poZ1pXZHNJdDEyUFFvaXRNY2pwRDVHYUFfQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:32:04+00:00",
-  "summary": "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut &nbsp;&nbsp; Pokémon GO Hub Pokemon Go Bringing Back Two Must-Have Pokemon Next Season &nbsp;&nbsp; IMDb Make a splash",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA 6 got much more enjoyable after I changed these 6 settings - MakeUseOf",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UTlk0Z19MY3VheEdtTEptbVY2dURWdTEwdEVySkZQblhzZnVHaTB3M1YxMm05WGg3T1RwZ19VR3VPaGxETmpxZEpZcWtsY2Y2VG54RTRTMGFWYTdJRjIyZkRzWGRraWM?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:30:16+00:00",
-  "summary": "GTA 6 got much more enjoyable after I changed these 6 settings &nbsp;&nbsp; MakeUseOf 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About &nbsp;&nbsp; Pure Xbox The Secret Controls GTA 6 Doesn't Tell You Ab",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1VZEhUaXRWVFZBTnowdWV3SGM2TllmTTZaOWdacE04M2I3WTlmX1piZDVLaXhTaFdpZndKNGlhSEkwRUhaUjlKYVlWVGFOSER3Mi1jWmVYTzhNck10SWZkSTFUdHJZQWwxTmo5ekZob19hX0JJckliQTNfV05ncjNZUDhDNUtuZUdnX1lOZ2pSTWh2RnlnaWJ0V0NvWExpbEhPUGJPYzZmQUFnNmF3?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:17:00+00:00",
-  "summary": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money &nbsp;&nbsp; The Verge Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it &nbsp;&nbsp; CNN We review tech ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "How GoPro built a better action camera at the exact right time - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpfY1p0d0gzZDNfcHVnckM2M25EZGxub0gwdFFXS0pUTVBXMVhPNzN0RWZEZUNWN2F1Y0JpSGs1Mkc0VHdlb2xnSmJ6bTNvZ1FjRmplS2VGdGNDbURvWVFYbzh3LXF5ZGdBb1Z1ME1hUTE2Y3VjRGplWkx2cUpZRjFB?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:14:57+00:00",
-  "summary": "How GoPro built a better action camera at the exact right time &nbsp;&nbsp; The Verge",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours - CNN",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEJlOEFURDlvR1h2NmNwejRoLXlZWkx4LVItOWhKUEdvWHRzV1JOM0haejRVSHdNYV9UNmItOU52N2QtZWlDYl82NVdNZF9NZUFfRkE4eW1ZVjNwTnloa1FRRFB3YktjMnluMWo5anh5OW1YVzlIOTNNaVNNc09hWWxBVXVJMHhpU2l4a3VEZkM?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:12:00+00:00",
-  "summary": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours &nbsp;&nbsp; CNN Our resident Nintendo Switch nerd found 29 great Black Friday deals you can still get &nbsp;&nbsp; CNN All the be",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Xbox Elite Controller Series 3 has leaked again — it's a bit silly now - Windows Central",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamlRd1lhNWVPeEpTSEVPbE9LWEt6emNObWlKXzNDU1Z6X01EdEJfdXlNbF9Pdk45V2x2RHdzdXpNa1hIOXNwYUxickNRd0NBUXZiOWUzRnhRMjV4ZXQ3a29FTTVaeGdUNGZkcmczNG5HTFNaYTVSWTMyajNQWmxEZWR6Yk9tTWo4czBFMDVoeEdMbEdXVFJkV0tJR05tUWo4ZXNKNGUwOUFwYzUxVnlIVVhtRmxtcXQtQmQ4cmNR?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T17:03:20+00:00",
-  "summary": "The Xbox Elite Controller Series 3 has leaked again — it's a bit silly now &nbsp;&nbsp; Windows Central See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Here's How Much It Would Cost To Build A PC Similar To The Standard PlayStation 5 - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3JEeGJfMFdmamxYQ0h1NjJ5QV9FV2tMTmpxM2RuT01qNnRWek14OHFWdVZOd0F5NEdKMkQwUzdxYjZxQVpMTmxhYkxzQmRTaGNJc2UwX1NJc1lkbnI3ZXhvWS1xclYta0FrNHpjVEpKOWhIXzNvUmk0d3RYaXMza2FnWlI1S3RYbmc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T16:45:00+00:00",
-  "summary": "Here's How Much It Would Cost To Build A PC Similar To The Standard PlayStation 5 &nbsp;&nbsp; Engadget",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "I test vacuums for a living, and this is the secret to a cleaner home this holiday season - AOL.com",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdURHX1ZxT0lFc3lhWGZWa2tkblNWaGZKVE1HWnA1R0pySlBPZk5TT2VQSEh1REh6bjFQRGdoOUl3MEhOeVRFcjN2TG9nX0pBSklLNFZMVUNPTEJNSUxKRGNFMU1vcjRXa0RaUUxuYjN0YjVBcVB4V01uckpDZVpoZk55MGpBZC1tVkxnU2lfVVJ0ZlV1SS1uTE1qRFlEQVlXUVd6dGZmTlBhQ3ZHdGlNNkdfeVd4SkNJdTRub2w1NTB1TkhwazZaQW1maFk?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T16:39:58+00:00",
-  "summary": "I test vacuums for a living, and this is the secret to a cleaner home this holiday season &nbsp;&nbsp; AOL.com I reviewed 11 stick vacs and found a $280 model that challenges a $800 Dyson &nbsp;&nbsp; The Guardian The be",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever - CNN",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRoVmo1YXB2cFI0dGhReEE4d3Y1dlpGMGMxd016bVJOYmxmaVB4TzBzSk56X2E1ZDRta2ZlSHhKcnIwVTdkLThJWEFJMTVEZkZxSno4WVBXMnVCNHRpT3huRVpPWnRMR2NuWFFWbFR4V2VYa01JZU9jVjRneHpXMG5mdlB4QjJfU0NueEVZT0hpQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T16:30:00+00:00",
-  "summary": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever &nbsp;&nbsp; CNN Sony’s 1000XM4C headphones are a Black Friday bargain at $198 &nbsp;&nbsp; The Verge Bose’s Best Headphones and Earbuds A",
   "severity": "info",
   "image": ""
  }
