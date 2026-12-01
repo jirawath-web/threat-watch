@@ -1,5 +1,41 @@
 [
  {
+  "title": "แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้",
+  "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-nfs2root-%e0%b8%9a%e0%b8%99%e0%b9%80/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-01T13:20:13+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้ first appeared on Thailand Computer",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/NFS2Root-1024x576.png"
+ },
+ {
+  "title": "Amazon เปิดตัวฟีเจอร์ Quick Docs, Quick Sheets, Quick Slides แก้เอกสารสำนักงาน",
+  "link": "https://www.blognone.com/node/152288",
+  "source": "Blognone News",
+  "published": "2026-12-01T12:53:12+00:00",
+  "summary": "Amazon เปิดตัวฟีเจอร์ Quick Docs, Quick Sheets, Quick Slides แก้เอกสารสำนักงาน Body Amazon มีแอพผู้ช่วย AI สำหรับตลาดองค์กรชื่อว่า Amazon Quick ที่ เปิดตัวมาได้สักระยะหนึ่ง ความสามารถของมันคือการจัดการไฟล์ภายในเครื่อง เช",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "FuRyu announces Soulslike action game ASTERCORD for PC - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmFjb2pPcVJfd2VKR0wxeFRkdHlnMVNkeUJXSzNhY1MtdWtyRmtTcTNVWGlIREJfYnRMRGVNelVHWkhnaldHZUFjRHVWOWZ4R2ZnczFpdHZpTjhiWU1NSzFNZ2xkdEp0d3JlbUtMSUpQcVQ3eVhZa3VEQmtidVoxalI3Z29VVHloT1U1cVJiaw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T12:43:16+00:00",
+  "summary": "FuRyu announces Soulslike action game ASTERCORD for PC &nbsp;&nbsp; Gematsu See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+  "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T12:36:27+00:00",
+  "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies,",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
+ },
+ {
   "title": "The Rumour Engine – 1st of December - Warhammer Community",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUk5qWUFGLVBjN2dMTXczQzI4VnpSSmZac2JxN2tsMjBtU21DWEkxbE1wT3ZHb19NLWNyT25JVHNPVEtubnk0YURjT0g5VGVjS2dhcV9rQTIyczBVemtOTGFQTG1oQkhHZDZ6YklDQzdDM3RQNEMtZ3p3UnJrdmJWYmZjWUNqaHotckZiVGRxWkVBSUphTjkyQTZR?oc=5",
   "source": "Google News : IT Technology",
@@ -16,6 +52,15 @@
   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult ba",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
+ },
+ {
+  "title": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected - VideoCardz.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVJ2bkxFUGM4azBORm9PYUVQX1BfWkg5M3A5WWtlZWZVOElkUVNZTjV4UXFDMnc2T2VWVFFxT0hRWVI3TDFBNGlMdmZ5a3d5Z1RiZWxCYVZKUVNZMHduS3oyeUd4TG1RRVE3Z0xaZkduZkQtaTdubkV6MTNhN2ZlUGZyQ0lxR01VdEFzTy1qNlJ3WElTeHl1RG56TnRyelRkUkFYRUNYMlk4YVZmNmFSb0xn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T11:27:23+00:00",
+  "summary": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected &nbsp;&nbsp; VideoCardz.com Intel confirms \"Global Flagship Event\" at CES 2027 &nbsp;&nbsp; OC3D Intel promises a \"look at the future ",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Viettel Cyber ​​​​Security ปกป้องเว็บไซต์ธุรกิจจากการโจมตีแบบฟิชชิ่งและ DDoS - Vietnam.vn",
@@ -45,6 +90,15 @@
   "image": ""
  },
  {
+  "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที",
+  "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-12/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-01T10:30:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที first appeared on Thailand",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Erlang_OTP-1024x576.png"
+ },
+ {
   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
   "source": "The Hacker News",
@@ -54,11 +108,29 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
  },
  {
+  "title": "Microsoft AI chief reveals when AI development should stop - Axios",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ1ZYbE90aWNFYWNjMkNTVFJncUxDREdoUlYzbkl1YnhnOHhvVWQxdngzZE5KSmE1SXdoLXBMcnBJeVFxNlRQcWRYY21iaVVlT0l0NWpEUE51ejU4X1doMTJ5YjM1dGJxWXFtVWxGZGhyX2tyMmtWVFRPYTVDbE1wVnNyYw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:00:09+00:00",
+  "summary": "Microsoft AI chief reveals when AI development should stop &nbsp;&nbsp; Axios Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’ &nbsp;&nbsp; Business Insider Microsoft AI chief",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome - The Verge",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVJlWl84bjJLZGk1bmNEWjY4QWNnLUJaTjVjY2djTnEzRXhHMEZYdkdiUFNCc3pVQkpWSFFlUll2Y0FzWEJOU0c2SWdFS0daSnJxZTJqMHM5WkZmdTVIVkpJQUEwUnZLS0VOYlFZVXI1OVlwTVVxVUVYSmRXaHkyZTZPOU9xUzBaNkdlbmdNc2FXWFk?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-12-01T10:00:00+00:00",
   "summary": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome &nbsp;&nbsp; The Verge Ikea Flips Out With a New Bendy Speaker &nbsp;&nbsp; WIRED IKEA reveals expressive speaker with “unexpected shape” ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "December 2026 PS Plus Essential Games Available to Download Now - Push Square",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEJBdWpOXzlTd1ZBWUZTUzVQa2YzVFNqOHVPTndxc256TG5USUdZbEx6b0c2cDNFa0FuV19ySGxRc0xWSzl6M3pTSkxBSUdqNlYyMTFtbldZWFZxLWpjTXlacFJoUk9keWFNcXBwRm5FbEpPbDNrNG5qR3p3MGFCN2dQQ2cyemF1VHdHSUtrbk96bW9sN2F5cDB0c0lDcUs0Yjd0TEJn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:00:00+00:00",
+  "summary": "December 2026 PS Plus Essential Games Available to Download Now &nbsp;&nbsp; Push Square PlayStation Plus Monthly Games for December: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker &nbsp;&nbsp; ",
   "severity": "info",
   "image": ""
  },
@@ -133,6 +205,15 @@
   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
+ },
+ {
+  "title": "Ridge Security กับ NodeZero: แพลตฟอร์มเพนเทสต์อัตโนมัติ - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjOURFVmk4VlhKZ1lMRlI2LUJVV0N2czZuSXlPWDV2RUNnanRmMDM0U3hOZHFXeFkxMFpMWF9hTi0ySXhjWWpkWFVvelZnSUcxbzNJRlN3RFp4bUppUFZXU1VtQ0RfbVpkQmphOQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T06:23:21+00:00",
+  "summary": "Ridge Security กับ NodeZero: แพลตฟอร์มเพนเทสต์อัตโนมัติ &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
@@ -684,6 +765,15 @@
   "image": ""
  },
  {
+  "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week - GamesIndustry.biz",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkUxMGR5ME1IMVJyVUpmVVBpSllSenpQNHdIVlpadjNSZnJVeGdwUkF4TjRKZ2hITTRCQ0RxYXFZRTBQLS1ZS3JXcU5ycU1fb3NyZVV4anF2ZXF0V1FPSFJNYnVWc2VkWFNJNTYzY2wyalpjS3Y2U05QSWQ1YnRsWGF6ckxMbjlUbEZNcUU4b3RTLURycUZ6ZzRsTW02RThiazUxdEFIaEpyUU5tUl9qdjcwWC00TEdRLU14cVdDMA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T18:35:30+00:00",
+  "summary": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week &nbsp;&nbsp; GamesIndustry.biz GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry &nbsp",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details - Pure Xbox",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRzE4TVhYMU9YU25ZSUhVUEJyUU0yNnV2b2ZHZXVVUmVjaEM0NUpkMnFzTmFlV0hQcFNRRl9jNDc0bkNodnFvM1JpQ1FrWWVqcFlCekpCUmpGLWtjUTItQVZveVVMQnpxMm91QmFZZGhISDFFTlFOckg2RGFrdEo3ay1BZHZyYmZXemFjd0hBY3FUZVpWUVU0T2NaZmZyOGZqc3BVRDVjRXQzN3dDWVFlZDJpdk1jXzlkTkZIYWlwa0o5aTB4NnFmVF9LSQ?oc=5",
   "source": "Google News : IT Technology",
@@ -734,6 +824,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T17:39:00+00:00",
   "summary": "Warhammer 40K: Dawn of War 4 PC Performance Analysis &nbsp;&nbsp; DSOGaming Warhammer 40,000: Dawn of War IV makes planetfall &nbsp;&nbsp; Warhammer Community Warhammer 40,000: Dawn of War IV Review: Strategically Sound ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Motorola Razr Flex photos offer our first real look at the wide foldable - Android Authority",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90OUtUV3IyOGZPTTdJR2JPR1NLdFdXZVJIWkVYaXJ0Qlh1dDVpclJxQUtWQ19JOHVaNS1wNGd4el9WVkd4YkJnbFZoUE9uV1h1alRESGZPR19oZnlrc0MzSUYzRlRyTnlJcDVMRm11MFNmTy1wZElScmlKSERNcUU?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T17:39:00+00:00",
+  "summary": "Motorola Razr Flex photos offer our first real look at the wide foldable &nbsp;&nbsp; Android Authority Exclusive: First Real-Life Images of the Motorola Razr Flex Are Here &nbsp;&nbsp; Android Headlines Motorola’s wide ",
   "severity": "info",
   "image": ""
  },
@@ -1103,6 +1202,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T14:37:29+00:00",
   "summary": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’ &nbsp;&nbsp; Forbes Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster' &nbsp;&nbsp; TweakTown Jason Schreier says GTA 6 story and ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google Search to become personal knowledge agent in 2027: Report - Search Engine Land",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjRKa2tZZUZVcnA3cXh4cGJjWkVDZ3J2dnBmNXI3dnptLU5mYUh4dmsxd0RNMlZMOUtESnZOeDZkU2sxM0lZWjBHRHBlVEtDZmNpRVItLTRNSUpfWWh5dzZnZF9JV0x2UGlRY1RpXzNCTzhUQVRwSXVaYUUzQ0Y0S19wWkZJaW53SVZwSmJlbUd0akx6TWRCMGwzMzlmVzUtS1pET2JzOA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T14:33:13+00:00",
+  "summary": "Google Search to become personal knowledge agent in 2027: Report &nbsp;&nbsp; Search Engine Land Inside Google’s plan to turn Search into a ‘personal knowledge agent’ &nbsp;&nbsp; Business Insider Google stock jumps amid",
   "severity": "info",
   "image": ""
  },
@@ -1688,114 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T01:16:19+00:00",
   "summary": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge &nbsp;&nbsp; Kotaku",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Liberty City may appear in GTA 6 as part of a major expansion. - GameGPU",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXBKUWNWQnhSTkYwS1lUUWJ6VXVFV3pPTWJkUUpHUEtaQ3QyU2hPRU5aWHk1M1FFeGk2NjhhUlFTUkFKOWx4VnRiTlBMMkFxVk9ZcWpfREQ4bHJKXzN4SmhXX2I0WXprZmtidHJ1T2FlVmFSWFZxUENMMzVXbWlFMEszMDVYeE1TQUM0Ykc1NTZDRXBoRlB4OVMxTXBGZ0VsRm1seg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T00:39:00+00:00",
-  "summary": "Liberty City may appear in GTA 6 as part of a major expansion. &nbsp;&nbsp; GameGPU ‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’ &nbsp;&nbsp; Forbes Rockstar plans 'sideways expansion' for GTA 6 to del",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "MFA คืออะไร ? - Thai PBS",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LTWpxV0ZNZVlxTDkyTGRnazFkcUo5aXBKS1Q4QS1hZTVVTXZ3ei05bUFSUHRQQXpsTTYwb2pXaHNjVmJmRHhiMmg5SW1UZHYta1g2dlBOUGpQRzNfa2lJNlFJRQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T00:01:44+00:00",
-  "summary": "MFA คืออะไร ? &nbsp;&nbsp; Thai PBS",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Unofficial GTA 6 PC project boosts RTX 3060 FPS by up to 71% and adds FSR 3 - Notebookcheck",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEhadHNnN1VKT0JLV3l2V2pxZUlxNXhIY0xZTzdoV2syT0VLN3BhS3FaSXVsdEkxTjNVa1Vkd1QwVFh6YTd5NXdadjFUWEFJYU0tR3pkdDBmdy1fLVdPUlZvRExKRkFCcDJhR2hfeng1aHJkUjBlRFhUZC01WmJDR1UtMlB1MzFaSzRCd1MzWmtQWGVWdHhPUWZmcXNsVXBxOWJaY2RNeWU1V2VQMGhZTEtYMmJnOGhuMnRR?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T00:01:00+00:00",
-  "summary": "Unofficial GTA 6 PC project boosts RTX 3060 FPS by up to 71% and adds FSR 3 &nbsp;&nbsp; Notebookcheck GTA 6: The AI race to clone the world's biggest video game for PC &nbsp;&nbsp; BBC Unofficial 'GTA 6' PC port makes r",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Canceled EA Star Wars Game Revealed in Huge New Leak - Polygon.com",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uVG1qa2RWR29WZDRrdnRFWjR2SU5hQmptNHpjSGg5ZVcyVmM1a2ZsRzg3bDFfZWRSMlhjTzhNWnEzdW5QaW1tNGh5WksyTHI4Q1FyaHY3YU9MTzNtbUs5NDZwdGwzYk8tajBxcEUtbmRIbUsybmxr?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T23:53:09+00:00",
-  "summary": "Canceled EA Star Wars Game Revealed in Huge New Leak &nbsp;&nbsp; Polygon.com See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHJuazBiVUp6Ukh5bU1zUmltbS1WSTR6V3F6X3R3TU5kN0NVSWN3YXIxNDRxNmd3MGRUOHNRWjEtckdmdVRia002QzFOMmJPelZTOUY3X3h3Z3NmTjd6aktlUUtFZE5Fc3NxY3NEQ19JaVRSOHVIUjUzX0FLMUFZelhweG9OT3B2Z1czalFRQ3pYNHFYaWo2bQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T23:27:04+00:00",
-  "summary": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents &nbsp;&nbsp; Yahoo Sheriff warns parents about GTA6 &nbsp;&nbsp; Live 5 News DeSoto County sheriff’s warning to parents about GTA 6 &nbsp;&nb",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents - The Independent",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNvN2NsR1k1ZDJubzk1ZDhyYjFmSlV0aElTX0Nld3lIcVpWOGE0NUNmakVxQVNWN3UybnA2RWVmandFdEJZX2V1bVBzUlJjMUZtb0QzcGotY1c3TWE5MFk1MHg3M20yTnBZRUdsU0NnVjFmcVB4eFNuR0UxbTgwd3pmRGR0SFVCWThnTktmRDA3bllGb0tseTBVcmZpZ0k?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T23:27:00+00:00",
-  "summary": "Mississippi sheriff sends stark message about GTA 6 — and a warning to parents &nbsp;&nbsp; The Independent Sheriff warns parents about GTA6 &nbsp;&nbsp; Live 5 News DeSoto County sheriff’s warning to parents about GTA 6",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xbox Elite Series 3 Controller Leaks Again - TechPowerUp",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYVlPNUx3TC14Qk9yakhOTDlEdXRWTWFNcUh6THVseTBoSDRhVHRkQTkwNS1JM1dSaFg0Y29GcUtRT0RCUWZ0R1NVbUVVc2tCYl94ZGJpN3g5X2t5NF9KSjRGZGJFd3M3YzJJWlVYZXF3OUhWMWhzeTF0aU9JNUJwMTEzY9IBiAFBVV95cUxPc0VZQnFnNURTNy1mZVRoQzF6eXRramJQOWlPR2pIdU1HMkxfM19jQkJwN1kzME9LMjBGWjNQYkJqNTdLa1Z2UTJ4YzdZMUplZmp6MXR5Mzk0V3pxcFd6dGE1cUNaYk5zWWx0cmxCMEluZkhlTm0zQkpCbVpwRzZWT25XYlN3bVlZ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:38:14+00:00",
-  "summary": "Xbox Elite Series 3 Controller Leaks Again &nbsp;&nbsp; TechPowerUp This Unannounced Xbox Controller Might Hint At Something Interesting &nbsp;&nbsp; Forbes The Xbox Elite Controller Series 3 has leaked again — it's a bi",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity - Phoronix",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OQ3R2OFdDZk1ZRVRxeTRHRldJdE1zUU1wQnZaQk5sZG1oYUhqeG1vUzZhYVowcnhMaUppRE5xSkNWaHhQMllnOGFNQm5fSFhteWZUanE1bzJSOWdpaFg1cEt3?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:38:00+00:00",
-  "summary": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity &nbsp;&nbsp; Phoronix Linus Torvalds: \"Tell Your AI Companion To Get Its Act Together\" &nbsp;&nbsp; Phoronix Linus Torvalds loses it over a 41,000-line L",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made - How-To Geek",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTlFNkdPcURJaUJHRWg0RnFrM25TZXZhdDNmaUF1dFFWeW1NSTNEaHA0RkZoaFNhZzJXdUFTRE02OF85Q2ltb2tacFIxM0lGRmdLV3A5azh0Rk96OUZSdWw1akFuQUNXcXh5Q3ZfYk9YSFI2cU1zUlc1em9jdzJOQ2VaSVg2RG5DaE1KZVAzblI3a2xvaEhWdkJnUmdzUlBFcHlvVzhsQ1kxejFYLW0yQlVR?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:30:15+00:00",
-  "summary": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made &nbsp;&nbsp; How-To Geek",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3h3NF9NV2JiQ0t6Q3dVbnJDOU1oOG55eHAteHFCcXpQZlU5dThzY0JnNm1OMF9qT2g3MXFLNzVFRFNXczlfZGZUTUlraVZCOHJ3ZkZ6OW9XTkVCTS1fVEJhdWlUal9sNkRlc0xCclZJT29CcDNfSmZqV2JJTWVaNlJnSXBGeXFLRnBOUjJFQWdhMVlrekNOcjNmTl84cENrVm1LLVZwV1NiTWVtZ2o5VnZlazI5Z9IBuwFBVV95cUxQbHRhUkhiQ01uNVlKMjlEelA3RDRTOFRiTjctZTJBRDAtUjNnM3MyakR0bDg3bEswekFRTmtfWEVoWnNkMlJUU21xTzE3d1dUVDQzTDVXODRFTWJYRVdiMHRJMVdxOGFnaGdSZmFSREo1clctZ19SenpUYTdnNG1ucHo1RGhZSTZ0NDd6engtNU5VWUpBOWlkZlpQSnUxa0syQkhnR0hRazItSTFSbUduT0ZzcmRfTnpheVhn?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:23:00+00:00",
-  "summary": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry &nbsp;&nbsp; Fox Business What the success of ‘GTA VI’ means for the gaming industry’s future &nbsp;&nbsp; NBC News Just How Big W",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3h3NF9NV2JiQ0t6Q3dVbnJDOU1oOG55eHAteHFCcXpQZlU5dThzY0JnNm1OMF9qT2g3MXFLNzVFRFNXczlfZGZUTUlraVZCOHJ3ZkZ6OW9XTkVCTS1fVEJhdWlUal9sNkRlc0xCclZJT29CcDNfSmZqV2JJTWVaNlJnSXBGeXFLRnBOUjJFQWdhMVlrekNOcjNmTl84cENrVm1LLVZwV1NiTWVtZ2o5VnZlazI5Zw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:23:00+00:00",
-  "summary": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry &nbsp;&nbsp; Fox Business GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week &nbsp;&nbs",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "CEO, founder of social media platform, warns iPhone users that they are getting massively hacked - PhoneArena",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-29T22:22:53+00:00",
-  "summary": "CEO, founder of social media platform, warns iPhone users that they are getting massively hacked &nbsp;&nbsp; PhoneArena Telegram issues security warning to iPhone users running older iOS versions &nbsp;&nbsp; 9to5Mac Te",
   "severity": "info",
   "image": ""
  }
