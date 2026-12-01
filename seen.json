@@ -1,13 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83710",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83888",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85329",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85867",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85904",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85914",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85916",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85926",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85928",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85930",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85931",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85933",
@@ -2998,5 +2989,14 @@
  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSE9WZVJ4OVVQRnRVZTVSbjJEMWZfcE9DM25qSUFha0ZHajVMdXZUeXNLYmVDOEdNU1lGNVNiNkNzbHh2ZHVGeUpTN2ZHOWpkWkRwdXRDeWhSbVRiUGp1S3V4MUdYcUJ1MFg3LTY3Wk02Sk5QSGZNbFRLX1NsUm0zZjBxUnVNaVhjamc?oc=5",
  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMXlNUXpsZkNwWU9OLWZlVXhvTjR1MGVFWUxmMEtPUS16VkxUR2dFeGpaMG05dUpxVFBpWWlMeEFZUm0yaWFWSHZpSERYTURmVzYwcExSUHFwemcyWV9HTFByTWpzd09OcXU4T19YYlJ3UFQtQmxTYmVkLUdfaVozV0hWUkJxbGpFRk12ZFVIV3RoTExGdTdzQjBwRQ?oc=5",
  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aYXBvSFA5SUw3UUlEN0ZXMWM1VWhXMndxdmtmYjc1MHpoS1dCbl9vcHZ6OHMzYTQ1dk9YdDREZWQ1WWNfWUNwSWlRNVJ4X1FXNVJlOXFUOUYybDFIN0NuZ0RHYXNPZEh1UWZv?oc=5",
- "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WXV5MDA1R3JVdnFvWFFYVE5UbkNZUGtlQUZWVnVvZHFmYzl5WlhNNm5SblN5SGlvSnN0OUx2blV2Ymtxb1ZHTFEyMi1uclNrc1dtaTM4bzJxWHltSFNrMG5GSHR6eUE?oc=5"
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WXV5MDA1R3JVdnFvWFFYVE5UbkNZUGtlQUZWVnVvZHFmYzl5WlhNNm5SblN5SGlvSnN0OUx2blV2Ymtxb1ZHTFEyMi1uclNrc1dtaTM4bzJxWHltSFNrMG5GSHR6eUE?oc=5",
+ "https://www.blognone.com/node/152287",
+ "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPRWw2a3VKYVc1eHdjVlY0eHRvSml3V0hqbXNhdWt0dlRRSzVnXzgxLVlZN1pPY3p3eEtyQklmclFXcTVIVU9rLUhtMFM1MFZ0Rll1RFdHRnhyU3JKREZIN3JKWHd4MTJnaUJmRjNicUtpNGxGWS00UzA1MnNzcUNyR3RZQU16MThvM2ZBeXhaY2tRVTBaa1l5N0RXQnVNbXZ5clVYRmk2MUpZR2tnaTcxR3lSQnNmbC1zb01jelFKZ2RGTlZ6c0ZRLW5YQV9XaXR0OVJZbk9PV3l2RnIyV183X1UzeFpBOG9kY1A2LUc0c2pieWhDaHN4Q0lZZVlKeHBJeW1HY3drYlVsRzJaSDVtQ2x4NTdRRDQ3b1NjZWRTS0NhWElNemxPa2lyN3hMd1RnS0JyYURfMERXM3RFNWFEN1RQVklFakpGYkNCT1hxVTFaZlhJR1RoY2h3djJBTDRxb2JpQUpZZUZ4aVFJSDZr?oc=5",
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sZjdaN0ptRHc1d0lKRW5pcVAyd0xTVVhTSEtaRzdid0JLeE9RaVQ5OTIya2QyUDdTRGllY0EyZmkwMUk4V0prZUVTWXZFRU9ybTZMbTFySQ?oc=5",
+ "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+ "https://it24hrs.com/2026/ai-slop-new-problem-internet/",
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWlVNkMzVkFjZUJlSEhZRWkzVzFsTG5ob3V5UHk2OVcyM0dLUDlOU2pQZW43Q2FEN1cxcDZJZUQxd0R5NXpZQ2hKS3pyRkZuSG0xU2Vfa2thbllkOHhVcVBFcHltMUlqVmxTWnYzbkd3SHp5cFVRdE5SU25jcVJCQ0FXN1pFVXgwc2xaRFltckxGTGxzeHdoelIzZWVMMjg?oc=5",
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE53eGlvSmF4RXFYLUJjSkNHZzFkVDc5V1BPVVdxbjJOVWtKRndoTG45cmFRSEtUX2NIcXJoRFd6WVZXVmE4S2FwdnRDMC1Bc1RBcUdPM1JmTmhCS242TzVuaXdvVW9nUV9BU0phQ2lISQ?oc=5",
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm1jTDVkNFhBVTFabklneHVvbEhQN3ZvbVVkSnhpYlBzNkc3TkkwSzRiSFBaQzZaVW9mVXFlSy1WVjRlMTFsMXdrTzd5NzBhMnE4QXBvamdfRXBlTnlkQVZDVVlmdTdwdURZNWhBM0xmUXpxY2N0YXV4YXp0X3NMS2hfS1BnQmtOVm9sUVhtSGxwcUM3cHB5Nw?oc=5",
+ "https://news.google.com/rss/articles/CBMibEFVX3lxTE53MFE0THNSN0xER2xsTUZXMURKTmtORjVieVh6UGpBTDk4R2MzZWpxdGZ2UmtYajhoYTJRMEdCUzFVNWcxdk51eFRJZHROYldQN3VYZ1hveUlRYWw1dlJlMDhPR1J4eWFhNXpIYw?oc=5"
 ]
