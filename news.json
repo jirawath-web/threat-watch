@@ -1,5 +1,68 @@
 [
  {
+  "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+  "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T16:31:45+00:00",
+  "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png"
+ },
+ {
+  "title": "Nvidia มอบหมายให้หน่วยงานกำกับดูแลดูแล Jensen Huang ซึ่งก่อให้เกิดคำถามเกี่ยวกับธรรมาภิบาล - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMk5IMzVJY3lUblQ0OXlCcURydy1MazFuRjNKdndtYUFNdjVLYUNmTjhva0NlU0dHbEJVME9uek43bEFkMG1sWHBoeHhQN3lWZkFFRHI4N3ZHdjF6N2hxTTA2NzY2c1hxTDBWZm15SDFyRVc2V3dNXzcxM0RtTk5lelFjRjJLb3l1aWk0WmxObUV4MGRfMFNEcHc0MFozYzIwMXQ2ZVZR?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T15:52:53+00:00",
+  "summary": "Nvidia มอบหมายให้หน่วยงานกำกับดูแลดูแล Jensen Huang ซึ่งก่อให้เกิดคำถามเกี่ยวกับธรรมาภิบาล &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+  "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-01T15:40:23+00:00",
+  "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approva",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
+ },
+ {
+  "title": "บริษัท Viettel Cyber ​​​​Security เตือนว่า มีข้อมูลมากกว่า 481 ล้านรายการถูกนำออกขายในไตรมาสที่ 3 ของปี 2026 - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWExWDdMWWVsOXNfUlF3X2NVX3ZjTEtDbHJqOTZNeVpWbExjX1liQlRSbks5S1NEYWhfUDZnenJZNE9WaHp2N3FCRTlscHBRcmw1ZXMzN3dQaV9HcW1ZTmtOV3lCdkg3R0liUFZ3azFMRmlzbkxEWWRCSERuNU5TUm1zY2xSbmtCREVrSFk4Y2hYaEFUeFo2U0k1WjMwWUJ2Mm5fUnVfWW5Nc3ZMUk9KdkZLZjROd2R4?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-01T15:04:44+00:00",
+  "summary": "บริษัท Viettel Cyber ​​​​Security เตือนว่า มีข้อมูลมากกว่า 481 ล้านรายการถูกนำออกขายในไตรมาสที่ 3 ของปี 2026 &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "10 Problems ‘GTA 6’ Should Patch As Soon As It Can - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQi1Ub3BmZE5nNGcyWkFGNDJtaGdJei16U1ZSQ0JuODhuel9kQzQ1N0J5U05IQUx6MzZjSmxpNk4yYk0zWkxKaVFJaFpZcWl1VndYS00tTTMzNGVSNnUxN0IyZW5uVFRJZUgxZEhRazgtbmY4ZVVfS3pLbU94VnpTb1hHM182TzBfMWRsM3ZPaHBiQ2wzRnkybXVLeXBDUGxD?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T14:22:11+00:00",
+  "summary": "10 Problems ‘GTA 6’ Should Patch As Soon As It Can &nbsp;&nbsp; Forbes Top 10 GTA VI Mods That Fans Are Requesting &nbsp;&nbsp; RockstarINTEL GTA 6 Players Reveal The Features They Want Most &nbsp;&nbsp; TheGamer GTA 6: ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2 - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0ZrSTlzeF8xbXVlQmstc0duRXZjd2ctcW9SREJWRmRNMWRvY0VlRWtwZWVSVmdQWWk5MnFEalBLTGhfYUx0Qkgtcmh0VHR5dzRCMmREbFNIOHV1RHlWb2tjSXNacy1tQWhnaGZ6R25kc2pWSkswZEU0NlM5SUIyVzdYM09jYkxTS3ROeGkycFQ2TnA2VUprV0VydjhaMklMbWJlcXkySWtlUjl5?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T14:17:00+00:00",
+  "summary": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2 &nbsp;&nbsp; Nintendo Life Kirby And The World Beyond Release Date Revealed In Stunning New Trailer &nbsp;&nbsp; Nintendo Life Nintendo Switch 2 Kirby Ed",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "New Google Search Console Generative Al Click, Query & Impression Share Data - Search Engine Roundtable",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW5hTTNRQXJBNUs0MXJ1NzJxLTl0eE8tNzJYdXpBU0kxUk1KajQtdkxMRFQ2cVdWZXlSbHZGaFZWNlp2eTI5c1dhTTVZUVAtNmhTNHlPem5NbWtJWjhELUxEcWhHWW9scV9WX3c2TFVqcV9tdW5PaHZWQV9ldUg5YnhpeG40enc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T13:30:00+00:00",
+  "summary": "New Google Search Console Generative Al Click, Query & Impression Share Data &nbsp;&nbsp; Search Engine Roundtable Google expands AI search click data to publishers globally &nbsp;&nbsp; Digiday Google Search Console Now",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้",
   "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-nfs2root-%e0%b8%9a%e0%b8%99%e0%b9%80/",
   "source": "Cyber News by thaicert.or.th",
@@ -36,11 +99,29 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
  },
  {
+  "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history - Eurogamer.net",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVhMTG9fSThCeThJM0RqWE12NlhUYWhrTzJCczE5UWo0elJ4d0ZQVktjakJYNi15ZE9vdGZiLUdrVGduUzdNd0pUM25qWDhOSUhoTEc1MERCQkoxX1NJT201WEpOSUJaaXhEUEc1UDNXNE1MbGcyZkl5SXM0eTQ4NU5R?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T11:56:50+00:00",
+  "summary": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history &nbsp;&nbsp; Eurogamer.net Warhammer 40,000: Dawn of War IV makes planetfall &nbsp;&nbsp; Warha",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "The Rumour Engine – 1st of December - Warhammer Community",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUk5qWUFGLVBjN2dMTXczQzI4VnpSSmZac2JxN2tsMjBtU21DWEkxbE1wT3ZHb19NLWNyT25JVHNPVEtubnk0YURjT0g5VGVjS2dhcV9rQTIyczBVemtOTGFQTG1oQkhHZDZ6YklDQzdDM3RQNEMtZ3p3UnJrdmJWYmZjWUNqaHotckZiVGRxWkVBSUphTjkyQTZR?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-12-01T11:55:47+00:00",
   "summary": "The Rumour Engine – 1st of December &nbsp;&nbsp; Warhammer Community",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Valve cancels indie game showcase amid a deluge of AI slop - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHZnMkp2WXpsMzVRcjc1WmN1eU1JM3F6THZPb0Q2c0NlQk1SbkR2Y1pvUHNteHZCMUNMVzIwc1hhSTdpaDZXQnVIcVhicWhjSlg3Q05aNUF0b2F6ZUlRZ2VxT1lnMkZkbkJtYXVwMU5Kd3JaOFRGTFVQVDFsQ28wSDc0Mm4tYVktek9ZXzNn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T11:48:41+00:00",
+  "summary": "Valve cancels indie game showcase amid a deluge of AI slop &nbsp;&nbsp; The Verge Steam :: Steamworks Development :: An update on February 2027 Next Fest &nbsp;&nbsp; Steam Community February’s Steam Next Fest is cancele",
   "severity": "info",
   "image": ""
  },
@@ -59,6 +140,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T11:27:23+00:00",
   "summary": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected &nbsp;&nbsp; VideoCardz.com Intel confirms \"Global Flagship Event\" at CES 2027 &nbsp;&nbsp; OC3D Intel promises a \"look at the future ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "First Look: The New, Lightweight Longines Conquest Chrono Ski Edition 2027 - Monochrome Watches",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0w3Q0NzODZKdEdUQnFWUE0wN3ZxZlhRYlpnT2JLY2tKQU5KX1FuRnN2Y1FLSFlGUVZHWjFDSWdoY3ZiN2xVNVRtREtsRi14VGZUQnkxUWVoSG9ORzNWOHRCTFpRdDRJZlNIbllvZVZoYmxpS2lrNEd5Y1NxQzBsTTN1b2hEY2RCNXZ6eDRrRlVPMk1hazBXMHdQbTA5YWlYMm1ycEREdlNlalBXa0s3MXdGbHNScVdk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T11:01:47+00:00",
+  "summary": "First Look: The New, Lightweight Longines Conquest Chrono Ski Edition 2027 &nbsp;&nbsp; Monochrome Watches Longines Gives The Conquest Chrono A Titanium Makeover For The Ski Edition 2027 &nbsp;&nbsp; Fratello Watches Lon",
   "severity": "info",
   "image": ""
  },
@@ -90,6 +180,15 @@
   "image": ""
  },
  {
+  "title": "Forget Elden Ring, This Fashion Game Will Crush You - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iVW1IQnFQSWRUSWNVc1ZjQkVDaWxnOFdwQ0o3TzREbDlWVWlSZ0VlR205WDM1dk9Ga1h1d1VnVEFUS1pQakktZDczU3FxNVdVb1N2MHpKaW5CQlk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:44:43+00:00",
+  "summary": "Forget Elden Ring, This Fashion Game Will Crush You &nbsp;&nbsp; Polygon.com See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที",
   "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-12/",
   "source": "Cyber News by thaicert.or.th",
@@ -106,6 +205,15 @@
   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests ",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
+ },
+ {
+  "title": "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026 - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04TkVwQ1FWanFpTVhmTTBiZDg0eGduYWp6NGlSYmNaN1RkYV9rSGdqUWNnM1k2NnlyQjVJOUpEdmVScVlXNXA4SWdRcTJia29DWDIzSkJiMjFZVTFZcHY1LS02SVUzQjREaVIw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:00:17+00:00",
+  "summary": "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026 &nbsp;&nbsp; Polygon.com Hela: Of Mice and Magic Review - Review &nbsp;&nbsp; Nintendo World Report Hela: of Mice & Magic Impressi",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Microsoft AI chief reveals when AI development should stop - Axios",
@@ -131,6 +239,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T10:00:00+00:00",
   "summary": "December 2026 PS Plus Essential Games Available to Download Now &nbsp;&nbsp; Push Square PlayStation Plus Monthly Games for December: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker &nbsp;&nbsp; ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "IKEA reveals expressive speaker with “unexpected shape” - Dezeen",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfLXE2bHBVX3o5WC14S1lVdlBxbU5YampvQTlYUDV3T1d0LWhRMzJ5WG5jZm1WSjhvZTdpSGcyaThPOTI4Y2tZRXFFbDN4SVA1S0cxa3lFc0tmZW5SclpmcDJ3bEtrcHFiMVRCZE1iUDk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T10:00:00+00:00",
+  "summary": "IKEA reveals expressive speaker with “unexpected shape” &nbsp;&nbsp; Dezeen Ikea Flips Out With a New Bendy Speaker &nbsp;&nbsp; WIRED Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome &nb",
   "severity": "info",
   "image": ""
  },
@@ -329,6 +446,15 @@
   "source": "Google News: Security",
   "published": "2026-12-01T04:30:00+00:00",
   "summary": "NVIDIA ขยายมาตรการด้านความมั่นคงแห่งชาติและการควบคุมการส่งออกชิป AI &nbsp;&nbsp; Thansettakij",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google Authenticator update crashes on iOS, while new Translate icon rolls out - 9to5Google",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZXgyQzA3SzdyRGV4dG9pdEFCaUR0LTA0RzhjRmRPQ0FBSDJRaUlMbDNUZGoyc0dXdE5OUmpyMlVrbkZvNmE3Zml4Zkk5OE5vdmFzYnN2Wlhrb1VVeHdLVzJVeWlnNE1lYzdEQ09pSDVmZzg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T04:12:00+00:00",
+  "summary": "Google Authenticator update crashes on iOS, while new Translate icon rolls out &nbsp;&nbsp; 9to5Google Google fixes Authenticator bug that locked iPhone users out of their accounts &nbsp;&nbsp; TechCrunch PSA: Don't Upda",
   "severity": "info",
   "image": ""
  },
@@ -536,6 +662,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T22:10:30+00:00",
   "summary": "These TVs Are Selling For Less Than Half Price This Cyber Monday, With Up To $1,200 Off &nbsp;&nbsp; Engadget I test TVs for a living. Here are the 26 best Cyber Monday TV deals still up for grabs &nbsp;&nbsp; CNN This T",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "A Spyware App Was Reportedly On The App Store For Six Months - Engadget",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3RhU1JpRDJSdC14MVlORko3UWVBSE1SVU9oNUNjRkktM1Q3M0dtVW4tWjNlNUJrLUtWeHZvNFEwNXpQdWVuOVVWbnFKUWlzTTNtWmdvNzBienpoM0U3ODZPVkYyYlJNWXdnLVk3d195WjBXUlFqTFlndU1VVUpUeHphMUV6bzB6d0VDMmZ0UnBuU29vWmt6cGVXb3pHSUNrR0NRYmZCMHA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T21:42:31+00:00",
+  "summary": "A Spyware App Was Reportedly On The App Store For Six Months &nbsp;&nbsp; Engadget Government Malware Was Just Sitting on the Apple App Store for Months &nbsp;&nbsp; 404 Media Spyware Disguised as Network Test App Hid in",
   "severity": "info",
   "image": ""
  },
@@ -788,6 +923,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T18:07:00+00:00",
   "summary": "A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says &nbsp;&nbsp; Forbes See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Motorola’s ‘Razr Flex’ foldable leaks in real-life images with Fold 8 shape, almost no crease - 9to5Google",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaGVnUmVlVWlET2hqRTdwenNZVmJ0TjBjakZPSld1ODdzRVFKY3JFc19BSjFpVTNoUkdPd21MenFWOGhlN0RrbFpRM201MWVHQVpfYXAtUjZHYV8wR2xsN3ZyS2RZUXY0Ui1MZ1lmQXdKYm9Va25LSWVkQU83MnNhUGtYV1pWWjRKTnpwSW9TTVhOaWhkR0QxRVhwbFJMSF8yYjNiczA4REplSHdsNDVKOGNRR0J3NHFac1g2OVdiaGdIdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T18:07:00+00:00",
+  "summary": "Motorola’s ‘Razr Flex’ foldable leaks in real-life images with Fold 8 shape, almost no crease &nbsp;&nbsp; 9to5Google Exclusive: First Real-Life Images of the Motorola Razr Flex Are Here &nbsp;&nbsp; Android Headlines Mo",
   "severity": "info",
   "image": ""
  },
@@ -1121,6 +1265,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T15:05:53+00:00",
   "summary": "Apple strikes deals with news publishers to make Siri AI more useful &nbsp;&nbsp; TechCrunch See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Dragon Quest Monsters: The Withered World Review - RPGamer",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmdZcFZReFBnN3h5dk5IZFMxX3hHWXBxeHluMDJsc3FTYnVHdy1yUEJvMmFFOGx5R2l1Q3p6NGdKVkRZUDFjYWxqbFo1azg0TW5MenpOa2JmZ1BQS1c4VDh4SUNOcTJNY1FrdUVLUjRLSzlYTFNLOVg4YmlQdEVSeA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-11-30T15:00:04+00:00",
+  "summary": "Dragon Quest Monsters: The Withered World Review &nbsp;&nbsp; RPGamer See more headlines & perspectives on Google News",
   "severity": "info",
   "image": ""
  },
@@ -1643,159 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T07:00:00+00:00",
   "summary": "A Flight Attendant Says Senior Travelers Make These 5 Major Mistakes on the Plane—and What to Do Instead &nbsp;&nbsp; Travel + Leisure",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "PTTEP announces five-year operational plan to strengthen Thailand’s energy security and drive international growth - Energy News Center",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd3NKNkpHN0Fjel9vTUdSY2EtWVgyLU5xVFliRFdhX2g3ME81ckR6RjNEdkktUUFONC1PNnRjdExoRlJzYW9VZmFZMGd1TUZnSkdOS2dMZ2ZzanRfVTJ5OUNjQ052YW5mbWRDTDNscjJQczZ0Umk1UGNBdl9MdVdsTzlsUmpmaEM4WkFWNHdqWW1xRmd0a1pNTTVXV0pCZ0k5SjZhTjNyYUxBQ0paYUx3SGJ2ZVVMenlGR3lHQjcxUzJGV3d2UWM5YW5WclZkZTNNZGhMRkYtRmF1NmFhci1FUQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T06:20:02+00:00",
-  "summary": "PTTEP announces five-year operational plan to strengthen Thailand’s energy security and drive international growth &nbsp;&nbsp; Energy News Center",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-  "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-  "source": "The Hacker News",
-  "published": "2026-11-30T05:46:07+00:00",
-  "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communic",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
- },
- {
-  "title": "Microsoft binning Telnet client in future Windows release - The Register",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzJ3ZWhKbGlxb01XRXZ5ODJYdjFlTEVQeVF0TWVnYl80WE05aDk5Vlc0QzNDU2l6UjRpVWpVcjNZSExzWUZNamxuUVU1SG9ORWJsYzJxSDNzVjg3SFVTOC1BVnpBSkd0NFd2cHAzTkxMTTNXT29ZZHdmcVNKRDA4Q3Z2TE95b0l1RWwzdkpqODlINFlHeHBpWlNmZk5IaWFKQVpBbUwyTS1jaTRXRGEwTnZxcTIxekxv?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T05:26:40+00:00",
-  "summary": "Microsoft binning Telnet client in future Windows release &nbsp;&nbsp; The Register A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says &nbsp;&nbsp; Forbes Microsoft is deprecating a network client it ad",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "True Digital Cybersecurity จับมือ CrowdStrike เปิด Agentic SOC ใช้ AI ช่วยทีมคนไทยจับภัยไซเบอร์ให้เร็วขึ้น - Techsauce",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjRyQmM2Q1NzaDVPaGRlUl9LMU5UdnNPNzRZUkF4SjhYVHpQUlVncURaQ3ZhVUNaaHNQem15ZTVqSkhWMTM1QzVwa2VwRXpxYldILVpNUnR1ME94eFZxcWNnNlZTeVIyU3ZRVnFid3hncWNyOUNNNXlCYlNoX0NCZk9n?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T05:25:11+00:00",
-  "summary": "True Digital Cybersecurity จับมือ CrowdStrike เปิด Agentic SOC ใช้ AI ช่วยทีมคนไทยจับภัยไซเบอร์ให้เร็วขึ้น &nbsp;&nbsp; Techsauce",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Best Buy's Cyber Monday sale is now live: We found the 53 best deals to shop - Mashable",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTcDhfeXVGS2N3eEg4dTZpU1FrRU0wTW5udkhGY3hsdW45aFppTDJQQVllcm5VdlMtV2hUcWhWTGN2NlprdHE3bzR1LUdkeEo3bHROMThsN3dZbHlzVUIzN1FGT2J0RWJ1SjV3bW9hbGI?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T05:13:36+00:00",
-  "summary": "Best Buy's Cyber Monday sale is now live: We found the 53 best deals to shop &nbsp;&nbsp; Mashable Best Buy Cyber Monday deals are already live. Here’s the tech we recommend &nbsp;&nbsp; CNN The Best Herman Miller Black ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "CrowdStrike ชี้ศึกไซเบอร์เข้าสู่ยุค \"AI ปะทะ AI\" เร็วกว่ามนุษย์ 89 เท่า - BiztalkNEWS",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVmVsU0NqWTZBM3J1VmFlY3ZJN0F2ODRpN2hJdVJzOS0wUTRkUFVSaVRMQ0t2WU9xVjhLaVF6TGhISEZUMWxnV0docDMteHhseHNvQk1xTG82NFpSTUdoaldtZzFOblE2YUZDVklGM0tTQ21fLU1MYUdxX3F2cnhzSkRHdFZacFo1VGNscjVFcHI1S3d1ZVRubDJFTlRBR2l5SDR5YnVZaDlPWXM?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T04:28:46+00:00",
-  "summary": "CrowdStrike ชี้ศึกไซเบอร์เข้าสู่ยุค \"AI ปะทะ AI\" เร็วกว่ามนุษย์ 89 เท่า &nbsp;&nbsp; BiztalkNEWS",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "DGA เปิดตัว “ทางรัฐ”เวอร์ชันใหม่ ชวนคนไทยมาอัปเดต บริการภาครัฐที่รู้ใจคุณมากกว่าที่เคย",
-  "link": "https://it24hrs.com/2026/dga-new-thangrath/",
-  "source": "IT 24HRS",
-  "published": "2026-11-30T04:28:19+00:00",
-  "summary": "สำนักงานพัฒนารัฐบาลดิจิทัล (องค์การมหาชน) หรือ DGA จัดง [&#8230;] The post DGA เปิดตัว “ทางรัฐ”เวอร์ชันใหม่ ชวนคนไทยมาอัปเดต บริการภาครัฐที่รู้ใจคุณมากกว่าที่เคย appeared first on iT24Hrs by ปานระพี .",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "PTTEP announces five-year operational plan to strengthen Thailand’s energy security and drive international growth - มิติหุ้น",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZUttSEdET1pibDZlSW9TM25sRm1WNWNvbzNHN1FwUGR5dmRGaXRiVUQwTXJUcVEwVG1FdGJtMW9rX0xHbU1OckY0Qy0tTG1iblVCWUd3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T04:10:43+00:00",
-  "summary": "PTTEP announces five-year operational plan to strengthen Thailand’s energy security and drive international growth &nbsp;&nbsp; มิติหุ้น",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GrapheneOS says Motorola jumped the gun with the Signature 27 launch - Android Authority",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2xiLVZFV1d1MU84bFRqNEVVdHBpbE1GRWs5Z0JFTU1sWUx3d0hOOTI2aTV1RXNnTEI0MXJiRHdieGl1cjlwdjNfOHlFbnpuVkVIcHZDU2p6M0hpcjZMZDdIdThFM2czMDMwN2JHbGpITVh4b3dSUU1lWmRGcm0xTUd6bTNpR096Rk5tRVd3UDVLMzQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T02:38:00+00:00",
-  "summary": "GrapheneOS says Motorola jumped the gun with the Signature 27 launch &nbsp;&nbsp; Android Authority Motorola Signature 27 delivery dates slip ahead of launch as it expands to more regions &nbsp;&nbsp; 9to5Google SoftBank",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ข้อมูลทางธุรกิจมีความเสี่ยงต่อการถูกโจมตีทางไซเบอร์ - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVQtWXB4X0V0Tm5rMU9GRFM5dXpHaE5kN3A2SnVac0x4NlBjcXFuUUYyRy1EX3BvVHZxbk9GcjZIQW9SQVRjNVB4TThzMHF0blEwMU1mSVBGd3NqNmxpa1BncEdGSHBQZHhLQUx2NnpaMHJ3TGRuQWZoanFFVXRYeEJ6QWY?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T02:36:40+00:00",
-  "summary": "ข้อมูลทางธุรกิจมีความเสี่ยงต่อการถูกโจมตีทางไซเบอร์ &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward - Notebookcheck",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVy1uUUw2YTNrbHg3d2YwNHJoQk5hRXBXZ0hNb21pSmZoNFdOajFVc2ZTamFYOUZwb2xYcVNXNXhLTk1ZMG5HWkdzNUJDRGxtWkFwYjl3ZFpwV2pyek5haDZLd2VBaFl4NGdKWkxVemZNZUNxQnlOaWFWZmNzTnRvcTBsdmVDTW5EeVlzaTdqNDA0ZkljSFdrbl9QaGJvT3pIVFR6c09BdERsbldUYVRUX3NFZmVyeHIwNDJ2UllTQTNEd3p0?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T02:29:00+00:00",
-  "summary": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward &nbsp;&nbsp; Notebookcheck Qualcomm's SM8A75 may drop LPDDR6 support &nbsp;&nbsp; Mezha.net Snapdragon 8 Elite Extreme Gen 7 to drop LPDD",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
-  "link": "https://www.blognone.com/node/152277",
-  "source": "Blognone News",
-  "published": "2026-11-30T02:23:49+00:00",
-  "summary": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว Body Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50% Cobalt ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Early Cyber Monday - Lifehacker",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTZUYzVrOEoybmhxVHhqTk5ETWdWS00wLW5fblFiM0RyVUxlbXJ4MGgtTXo2cG15amJVSnhqZmtWNTNxLWRmclcxaExQMUZiTGFyTzBtaTlTUFloMGhUVlB0LTdoTlVFbUkzNzBfanlraTNlV09HTTJJNE41Tkl4QVpxMVA2SkcyMUVPODhGVDh1czhiWWc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T02:18:53+00:00",
-  "summary": "Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Early Cyber Monday &nbsp;&nbsp; Lifehacker Garmin's Final Push on Its Forerunner 265 Running Smartwatch Brings It Down to a Wal",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request",
-  "link": "https://www.blognone.com/node/152276",
-  "source": "Blognone News",
-  "published": "2026-11-30T02:16:17+00:00",
-  "summary": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request Body สัปดาห์ที่แล้ว Anthropic ออกของใหม่ที่น่าสนใจคือ Claude Ship เพื่อนคู่ใจที่มาช่วยเติมเต็มงานของ Claude Code Claude Ship จะทำงานอื่นๆ ที่ไม่ใช่การเขียนโ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The 6 Most Controversial Decisions Rockstar Made With 'GTA 6' - MovieWeb",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NYzVBMjVUYUVwY0RRbG8xdGlKblhidXlDTV80NWQ0TDBoZ2tiY2MyOUhmR1hXdWx1WS01R3FraUFKd0FaS0prSGFleEVRQ0FKeUZSWVo4Y0ZfS2ttcFdhQUpzR0NzVnc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T02:00:00+00:00",
-  "summary": "The 6 Most Controversial Decisions Rockstar Made With 'GTA 6' &nbsp;&nbsp; MovieWeb ‘GTA 6’ Has Two Main, Mirrored Endgame Problems &nbsp;&nbsp; Forbes I’ve Never Liked GTA Games. GTA 6 Changed My Mind &nbsp;&nbsp; Polyg",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "การคัดกรองของ CrowdStrike vs Security Copilot vs Purple AI - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1NMazJmTTRKNmNoRE41djJ6S0RuUWNGVFNJOVdackJTY29vRWh6Rl9sMVVpSTV0WUtzOE96eFE2QXp3UlNiWFhRQzk0TlU3am5YQ2hEd05UN0NLeExWVUFZU2o4SnhVLUZuQVdDSXdfQnlCZUhjdlJwVi12eVhqTW44U20?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T01:54:43+00:00",
-  "summary": "การคัดกรองของ CrowdStrike vs Security Copilot vs Purple AI &nbsp;&nbsp; OrcaRouter",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge - Kotaku",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFIwa2hZQU1zNVNPcEhDSUpzWVQ0ZVJGS004TWNpclZLNVVtdEF6UDhzclhLOXdEdUUyZEJWdm1XYmxGTWtfRUw4by1sd21SaDVnQUw1U3N2YVV5NkFJaG1wVVRuaWs3UE5iaVR6WDQ5NmdmZnpNMXZkcm11a2tVVEdlbW1yamQydDZQNkszbkxJamFiYXpTZzlCeWN4SnZER3JGVFR3V2NXc3dZek5xbEQ1dkFfRDdIOXlkOEgzeDhHbDNQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T01:16:19+00:00",
-  "summary": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge &nbsp;&nbsp; Kotaku",
   "severity": "info",
   "image": ""
  }
