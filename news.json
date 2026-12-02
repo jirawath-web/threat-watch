@@ -1,5 +1,23 @@
 [
  {
+  "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+  "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "source": "The Hacker News",
+  "published": "2026-12-02T06:22:12+00:00",
+  "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStr",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
+ },
+ {
+  "title": "Warren Buffett เสียชีวิตแล้วในวัย 96 ปี สองผู้นำ Apple ร่วมไว้อาลัย",
+  "link": "https://it24hrs.com/2026/apple-warren-buffett-tribute/",
+  "source": "IT 24HRS",
+  "published": "2026-12-02T05:36:47+00:00",
+  "summary": "Warren Buffett นักลงทุนชื่อดังและประธานกิตติมศักดิ์ของบ [&#8230;] The post Warren Buffett เสียชีวิตแล้วในวัย 96 ปี สองผู้นำ Apple ร่วมไว้อาลัย appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "YouTube ออก Recap สรุปไฮไลท์และพฤติกรรมการดูเนื้อหาต่าง ๆ ตลอดปีที่ผ่านมา",
   "link": "https://www.blognone.com/node/152293",
   "source": "Blognone News",
@@ -72,11 +90,38 @@
   "image": ""
  },
  {
+  "title": "(เคาะซื้อ) แนะนำ LHCYBER-A และ CIBR ETF | ยิ่งโลกใช้ AI ยิ่งต้องลงทุนใน Cybersecurity - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52Q1AtNUFuZHpZSGZSVWVIRDVTdGx0VkIxbDNtUnZBUkNBV0gwUkk3YTB3SnA0UGtCYTZr?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-02T01:00:00+00:00",
+  "summary": "(เคาะซื้อ) แนะนำ LHCYBER-A และ CIBR ETF | ยิ่งโลกใช้ AI ยิ่งต้องลงทุนใน Cybersecurity &nbsp;&nbsp; Howl.Link",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Google Messages settings getting complete redesign on Android - 9to5Google",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uZGo1SUZOWU9rVW8tWUtmVUF4RDB1N3FBN0dzQ3ItOVEyNm9hV09aUGJ1bHdZZXJvRnRvN0txeC00OElFYzVGQWpvWV9JQVNRaENBaWZETDdvb3lTd1RaMEs4b1RoTjc4ejd2dTR1RmgyUTJESWk1WGdKUQ?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-12-02T00:20:00+00:00",
   "summary": "Google Messages settings getting complete redesign on Android &nbsp;&nbsp; 9to5Google Google Messages Has This Sweet New UI That Almost No One Can Get &nbsp;&nbsp; Droid Life Google Messages is testing a revamped voice m",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDFpMHVENk9RbldZa2lpVHBqT2YtNm1yN1JtYUxhX3VxektnRVB1SHU0ZkQ3UGRNTl9uaWJDTkRFdUxFejMtb2FrOWpucXBtc2V4RVJYNDZKOEk1WndoajY5djg5dXVfX2RCZkxSRExZVlluNlVkMlZmSEZSRl9TT3FVeHVURUdQeTA5QnYtVGNoUDJPRXF0Q3h6b2Zkdm9mZDN3QlJnRk5kdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-02T00:05:00+00:00",
+  "summary": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed &nbsp;&nbsp; Nintendo Life See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond &nbsp;&nbsp; Nintendo Nintendo Once Again Lets ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "The Accuracy Of Fitbit, Apple Watch And Other Sleep Trackers Might Surprise You - Engadget",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjNSMTZLRWtVRXN6VUEwS3FVZ0M5aXoxdUdrcGo1ZGtmc01GTjZIZ0llRHBMSjRiRTJHYnpONlNGVHFKVXdOQUU5a1RLX2VBZ2FMZC1GWUlJZjZYeVcxeTRDQjc2dF9pMms2cjFwSFJSMVA0TENWSGhkYVVYQzdvUFF2MldWbEM1?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-02T00:00:00+00:00",
+  "summary": "The Accuracy Of Fitbit, Apple Watch And Other Sleep Trackers Might Surprise You &nbsp;&nbsp; Engadget These Wearable Sleep Trackers Could Help You Finally Get Some Decent Shut-Eye — Here’s How &nbsp;&nbsp; HuffPost The O",
   "severity": "info",
   "image": ""
  },
@@ -180,6 +225,15 @@
   "image": ""
  },
  {
+  "title": "Meta beats OpenAI to market with $299 Muse Charm AI gadget - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW8yc2NFZmxyYXpmZGkxVTlCcFZCQXdtSXo5OTZjWWNfUTNFVTNQdFhudHVUdnFnSmZLUzRIeTB1UHFMNDYxSk9oWGJKVnR5Y1ZmbUdlYmpEY1ktcDFJQUtkSVFVREF2ZTIzVEd2czVSUi1ZcU12T3BpaUhtSl8tTmxnbF9RZ3UtT2ItYTROUThkcWVpZnZQX1FQZXItYzROLXlNaWhRSWprV25oQmFfdzE2OTVTSzBF?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T19:46:49+00:00",
+  "summary": "Meta beats OpenAI to market with $299 Muse Charm AI gadget &nbsp;&nbsp; Yahoo Finance Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones &nbsp;&nbsp; Bloomberg.com Meta's Muse Charm AI wearable launches f",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales - The Verge",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczlsX3JvMkRLR1dkM1BlYm5PeWZiWkVOelRsczV4TlluS015NG1XV0hZOHdkczRVcDFySmlQNlcyQ2ZVSHlZVThxbnN5MGRyQTQyQ0RWbFNvUzc5a2J5UWxhU1JGenp1QzVCcmJDZkFfamNzdXZ1RlZIQjFtQko5MmtiLVpRV1dSS0x5U3kwY2I?oc=5",
   "source": "Google News : IT Technology",
@@ -230,6 +284,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T19:00:28+00:00",
   "summary": "Happy Holidays From EA Play! &nbsp;&nbsp; XBOX Wire",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Android’s December update can tap to share Google Photos and turn ASL into text - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeU8teTl0LTI0NXZuWWtYMU1uNVVUZW1vMmlkeTVmUVVLWjY3RDM5WnRjSFBTOUJGNnZ0V3JHaldZNWdHMUU3bThEYlVLQkViaU5fV2Q0bVZlNVJ4NV96dWNnSFZxT0JJMFdPbldSdUFwMzJZSi1Eay1uOTZwMHVFeWVHb3ROX3kyWlVnUGlWNFBOOUZjajdNRg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T19:00:00+00:00",
+  "summary": "Android’s December update can tap to share Google Photos and turn ASL into text &nbsp;&nbsp; The Verge New Android drop makes it easier to multitask, share photos, and keep up with email &nbsp;&nbsp; Ars Technica Decembe",
   "severity": "info",
   "image": ""
  },
@@ -401,6 +464,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-01T17:15:28+00:00",
   "summary": "Meta’s next social app, IRL, is designed to get people offline &nbsp;&nbsp; TechCrunch Meta is launching a new app to help you find local events &nbsp;&nbsp; The Verge Meta’s New IRL App on iOS for Local Events And Conne",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Elon Musk Wants A Lunar Backup Of Human Knowledge To Safeguard Against A 'Dark Age' - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWndKeEowQUxOSDljYkhyT09SNVA4N1VzWlpMdGlaVFlmOGZfcUVoV3RUcWVqTkpaQkNRb0VacHJmbVVObWtrOTRTcnd4VWw5cmliLTFiM3NrRHlHcXBValZjaWVOMUZJckJYYnRXNno5Qi1nVVVQZVBrSnZwNEV5TlprSWR1NUpTOTJpTnhKWUtMUHBjMnBUWXNqNUhfemh5dERpOFliLXpwR3VNM1Noa2VMRk5fbkpIYlhaaTRuLWkzVGQxbVFtRDZlcVdDR1JWSWVVbFp3?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T17:03:09+00:00",
+  "summary": "Elon Musk Wants A Lunar Backup Of Human Knowledge To Safeguard Against A 'Dark Age' &nbsp;&nbsp; Forbes",
   "severity": "info",
   "image": ""
  },
@@ -621,11 +693,29 @@
   "image": ""
  },
  {
+  "title": "The Biggest New Game Releases Of December 2026 - GameSpot",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXhFTk92TUZTU1MtVmZYeW1PRFhQRlBzT3pNSTMxQlhTS2VYamd4bkNJd3EzbHJWbXM3NWRwYUhVTTNHSVVDazlwOEV4WHk1b1Q4ckU2eUR2RkoxY1V3V3VkRmVZWlU3UjRMU0hiSlJVNnNmek1TVkE2TEJNVl9pTVNGd08zaU94?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T14:00:00+00:00",
+  "summary": "The Biggest New Game Releases Of December 2026 &nbsp;&nbsp; GameSpot Upcoming Games – December 2026 &nbsp;&nbsp; Nintendo This Week in Gaming (Week 49) &nbsp;&nbsp; TechPowerUp 5 New PS5 Games You Need to Play in Decembe",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Mint Security ประกาศระดมทุน 35 ล้านดอลลาร์ พร้อมปิดรอบ Series A เพื่อรักษาความปลอดภัยให้เอเจนต์ AI - Unite.AI",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFc4M2d5RGZnN3puSnVyUFlkYzZ3TkJMb18xLWxXZlpwNU1xWHZrWkhIellmbmRnV1R5WHJ3SjQwTm05bG1LUGV5WmxsZWFFRkN4dHhIenJkOFMxbWpDczJXdXgyNGJvaVk5RmxrS3poLV8xVzNwYnhGcnhrckZjREFLQnBxN2t4eVMzTENDNjBQNGE2QXFJbWxVdlFBX1k?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-01T13:52:01+00:00",
   "summary": "Mint Security ประกาศระดมทุน 35 ล้านดอลลาร์ พร้อมปิดรอบ Series A เพื่อรักษาความปลอดภัยให้เอเจนต์ AI &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Dressmaker free update launches December 5 - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lR2IyU1dmS0JFNENJN0ZabVkxTWpLWlhiN0NxbXBCZ1VBTm9uSHpOS3Z5ZmNEbkczTmJ3T295ay13S2dHNFZJU2dzN3FyRF90NkRLeTdwU2p5RXVCQ3JYLTE2YVZkVVdOWjZGaXc0Nkh6cFU4MzdCVVJYVHlOeXM?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T13:33:17+00:00",
+  "summary": "Dressmaker free update launches December 5 &nbsp;&nbsp; Gematsu See more headlines & perspectives on Google News",
   "severity": "info",
   "image": ""
  },
@@ -1096,6 +1186,15 @@
   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping thei",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
+ },
+ {
+  "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History - The Hacker News",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-01T05:27:00+00:00",
+  "summary": "Google to Let Users Stop AI Training on Their Data Without Losing Search History &nbsp;&nbsp; The Hacker News Google Is Changing How It Uses Your Search History for AI Training &nbsp;&nbsp; Business Insider Google backtr",
+  "severity": "info",
+  "image": ""
  },
  {
   "title": "Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’ - Business Insider",
@@ -1697,105 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-11-30T19:01:55+00:00",
   "summary": "Project GTAC announced the development of an unofficial PC port of GTA 6 with native 60 and 90 FPS. &nbsp;&nbsp; GameGPU Unofficial 'GTA 6' PC port makes rapid progress &nbsp;&nbsp; Mashable We Got GTA 6 Online Before GT",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Sorry, GTA 6 Will Never Be a Great RPG - Polygon.com",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WXV5MDA1R3JVdnFvWFFYVE5UbkNZUGtlQUZWVnVvZHFmYzl5WlhNNm5SblN5SGlvSnN0OUx2blV2Ymtxb1ZHTFEyMi1uclNrc1dtaTM4bzJxWHltSFNrMG5GSHR6eUE?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T19:01:21+00:00",
-  "summary": "Sorry, GTA 6 Will Never Be a Great RPG &nbsp;&nbsp; Polygon.com I’ve Never Liked GTA Games. GTA 6 Changed My Mind &nbsp;&nbsp; Polygon.com ‘GTA 6’ Has Two Main, Mirrored Endgame Problems &nbsp;&nbsp; Forbes The 6 Most Co",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Fraimic Review: A Compelling AI Art Frame That Doesn't Need A Subscription - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUzZnb1p2N3VZVUVlTE83V285UC1OUGYtRTZxU1l2akJoaHRxUXZ3RnFUMENHXzU2eThmVzdybS1qSFlXa2VvYlozRmNra1AzSnFia2NocFRUQkstb1hUSmxjR2VHWE1QNl92a1VBTzdqSUNLTlZOSEF1c1lOTEE?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T19:00:00+00:00",
-  "summary": "Fraimic Review: A Compelling AI Art Frame That Doesn't Need A Subscription &nbsp;&nbsp; Engadget",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Five Useful Features You Will Only Find On Apple Devices - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4weWZ3bXB5cXZrb0ZCVnhXdXU1bGxjeFZZQ1JZZGtJaGdrNXhhV1RYMEhHaUpqYjlYcU5iZFBKaHhES20wbXRGcUJRZGhKZW04UndibmdLcmQza0l2bzBnVG42RUMwQVBtTkxPWUVMWXRkc0tp?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T19:00:00+00:00",
-  "summary": "Five Useful Features You Will Only Find On Apple Devices &nbsp;&nbsp; Engadget iPhone Duo Diary: Pros & cons in early real-life use &nbsp;&nbsp; 9to5Mac iPhone Duo: 20 Tips to Get the Most Out of Apple's Foldable &nbsp;&",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games - IGN",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMXlNUXpsZkNwWU9OLWZlVXhvTjR1MGVFWUxmMEtPUS16VkxUR2dFeGpaMG05dUpxVFBpWWlMeEFZUm0yaWFWSHZpSERYTURmVzYwcExSUHFwemcyWV9HTFByTWpzd09OcXU4T19YYlJ3UFQtQmxTYmVkLUdfaVozV0hWUkJxbGpFRk12ZFVIV3RoTExGdTdzQjBwRQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:46:07+00:00",
-  "summary": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games &nbsp;&nbsp; IGN Microsoft Rebrands Zenimax into Bethesda Softworks, Absorbs IP into Xbox &nbsp;&nbsp; TechPowerUp It’s the End o",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Joe Rogan Ousted From Top Spot on Podcast Chart - The Daily Beast",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTloQ3dlWjBaZXUtTmNMcTROREZIN3ZWVUl1ZFhEUm04X3VRN3c2QjNNS2VoWnhiWEV2TnhIeHFqNlVJYzlPbUNrYjN3d0pLWkNEaGJSVkJ6UkJoS0YtZ0Y0WmtqcnBaTmtTWE54VVRXRmtzQ0hiUGNtRHdwS3FYdjF5SFlDcWs?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:44:38+00:00",
-  "summary": "Joe Rogan Ousted From Top Spot on Podcast Chart &nbsp;&nbsp; The Daily Beast Apple Podcasts reveals the top shows of 2026 and introduces Replay &nbsp;&nbsp; Apple Joe Rogan loses top spot on podcast chart following year ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Best Cyber Monday TV Deals 2026: LG, TCL From $140 - CNET",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85LVhoU0I4N24xUjM3RnlFYXk2aHh1WVRCWW1EdWZqVE1ISF9GZHgzX1E2NTQzV2Fyd3Q5OTFLbUdZUzZHTVVwcE1FOFVXY29pZVExWjNXY2x4SlNfdllvcEFtQjNnWVNXalE4?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:39:00+00:00",
-  "summary": "Best Cyber Monday TV Deals 2026: LG, TCL From $140 &nbsp;&nbsp; CNET I test TVs for a living. Here are the 27 best Cyber Monday TV deals that are worth it &nbsp;&nbsp; CNN This TV is $2,500 off for Cyber Week, and it may",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video] - 9to5Mac",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XVjVzUDd2XzVxVERqOFpfdngtUTdtR1h5WENPOU5YWkpXTS1lRWdMZXBLd2pOWmtVWnVtUUZkbXZkcERrRnd5MHIwY2xBNjZHVllBam5DWTlIaGdsVThUdzdDVExGbW5qUzlfN2FPTjVOM0VtazRQaWxxV04tdw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:39:00+00:00",
-  "summary": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video] &nbsp;&nbsp; 9to5Mac Save Up to $300 on a MacBook By Shopping During Cyber Monday &nbsp;&nbsp; WIRED Apple's 1TB M5 13-inch MacBook Air is $400 off",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week - GamesIndustry.biz",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkUxMGR5ME1IMVJyVUpmVVBpSllSenpQNHdIVlpadjNSZnJVeGdwUkF4TjRKZ2hITTRCQ0RxYXFZRTBQLS1ZS3JXcU5ycU1fb3NyZVV4anF2ZXF0V1FPSFJNYnVWc2VkWFNJNTYzY2wyalpjS3Y2U05QSWQ1YnRsWGF6ckxMbjlUbEZNcUU4b3RTLURycUZ6ZzRsTW02RThiazUxdEFIaEpyUU5tUl9qdjcwWC00TEdRLU14cVdDMA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:35:30+00:00",
-  "summary": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week &nbsp;&nbsp; GamesIndustry.biz GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry &nbsp",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details - Pure Xbox",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRzE4TVhYMU9YU25ZSUhVUEJyUU0yNnV2b2ZHZXVVUmVjaEM0NUpkMnFzTmFlV0hQcFNRRl9jNDc0bkNodnFvM1JpQ1FrWWVqcFlCekpCUmpGLWtjUTItQVZveVVMQnpxMm91QmFZZGhISDFFTlFOckg2RGFrdEo3ay1BZHZyYmZXemFjd0hBY3FUZVpWUVU0T2NaZmZyOGZqc3BVRDVjRXQzN3dDWVFlZDJpdk1jXzlkTkZIYWlwa0o5aTB4NnFmVF9LSQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:30:00+00:00",
-  "summary": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details &nbsp;&nbsp; Pure Xbox Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day &nbsp;&nbsp; XBOX Wire The Maddest Wor",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Joe Rogan Ousted From Top Spot on Podcast Chart - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGtuczFucFU3UnozRXh1V3FJMFk3ZklyVTIwZzZZSWZPV3k5cjRsa2NoRWs0R1d3S3NmYThqVVlrYkxGUXFhMndWaFhFZ0JLLWoyNzVQeF9XUUc0OUg1bXg3dGVQdjFQdGRXWTFzdG9oN2RwSDJ2NFBXN2RTOFp5dzlPSUd6UmNNckZ0dXhvYjN0enlVSWtwMmlfMA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:27:02+00:00",
-  "summary": "Joe Rogan Ousted From Top Spot on Podcast Chart &nbsp;&nbsp; Yahoo Apple Reveals Top Podcasts of 2026 &nbsp;&nbsp; Variety Joe Rogan loses top spot on podcast chart following year of Donald Trump criticisms &nbsp;&nbsp; ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says - Forbes",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVM2cHR1czhJSXVLQkhNTUFfczFjSXZhRVJ1VHBVeHZpaVZwTFh2TjRIdzRqWjJuVWdNd29oUG9fUmlHdnR1ZmRsdHJYdXhxcG9fS01qNHlIQlYwMG9NTWF5SUtyZ180LU9pUjZwX2twOG5wM1FtZXE0ejh1eTF3V3VtT0NrNXFUcnV3blQ2d2pvdVgycXFGUW5mbUFvZmkyXzVMR002ZmlJWWpjMW84UTNncndyRW9UbFp5Tg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-11-30T18:07:00+00:00",
-  "summary": "A Windows-To-Android Feature Is About To Be Canceled, Microsoft Says &nbsp;&nbsp; Forbes See more headlines & perspectives on Google News",
   "severity": "info",
   "image": ""
  }
