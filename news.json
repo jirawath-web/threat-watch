@@ -1,10 +1,64 @@
 [
  {
+  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-03T16:40:08+00:00",
+  "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+  "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-03T16:27:49+00:00",
+  "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "‘Marvel’s Iron Man’ Takes Flight in Official Reveal Trailer - Gizmodo",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEs2X1lWc1ZQOW9vb2R6ZGJRYldzUVFneEp4eWU1U2hmZjc0Y2dzRDFfNF9ucXgydzVPQmFIQkRSRTlId2ZFVzNtRUZhZUdnRXNfd05mOGN1ZUtMWERIZHN4QnlmbG5nc05wU2szLW50Z2d4TjZHVXBFQlM1MXVxVE01bkdSM0YtZ3E3aHJjcmg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T16:03:39+00:00",
+  "summary": "‘Marvel’s Iron Man’ Takes Flight in Official Reveal Trailer &nbsp;&nbsp; Gizmodo Marvel's Iron Man Locks In 2027 Release With First Trailer &nbsp;&nbsp; Game Informer EA’s Long-Awaited ‘Iron Man’ Video Game to Finally Be",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+  "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-03T15:48:02+00:00",
+  "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Dew’s new web browser is an Arc alternative with AI agents",
+  "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-03T15:17:42+00:00",
+  "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "วีเอสที อีซีเอส ผนึก ZTE เปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI พูดไทยได้ - TheReporterAsia",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3WXJ1U051c0hSMVVKS2lPRDZ2WTBvZDVUVW5zRmVBQVo2ZDlLMGNOX0tHbS1rZDhKODJScEx0S2pkSmYzcFlWZVlNT0F4dFA2aTFSZkZ2bk10TkVzQTdGSnY5cTNzbWNJVUttU3E1dmQ?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-03T15:01:51+00:00",
   "summary": "วีเอสที อีซีเอส ผนึก ZTE เปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI พูดไทยได้ &nbsp;&nbsp; TheReporterAsia",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "The Witcher 4 Reveal Teased for The Game Awards 2026 - IGN",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2dUFJc1l6RHp0Nm1aU0g0N1p5MGVvWlBjMVZIWFJEWUxPTFJLenBVSzRJSEhuSTBETGlocVRidzZaVFU1dWxkZEJKMGwzMjJpM2VwdWlYbl9CcmlvcUdRVjlJbHlCYVFaQTFaZGg4czk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T14:54:37+00:00",
+  "summary": "The Witcher 4 Reveal Teased for The Game Awards 2026 &nbsp;&nbsp; IGN The Witcher 4 Teased for The Game Awards Next Week &nbsp;&nbsp; Push Square Geoff Keighley puts Witcher fans on Game Awards watch &nbsp;&nbsp; Digg Th",
   "severity": "info",
   "image": ""
  },
@@ -45,11 +99,29 @@
   "image": ""
  },
  {
+  "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVA3dlBCVVZQVUJFcTFERFpyU1JkUjlySHA0ckNZcWd1V25Ud29wOFB6WXJ2YWhGWWlwZU5MUU4zdTdJV2VxT0tDQXJFZ0FzRmJiaGRwVXhqMkZRYlppallQckRtaklXRjVQUTJrYzNUWVFHMXZZcDdKZEtSTVpHY0FWdFBXTW5uWnpzMEVvMWhIdkpobllqeUJB?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T14:30:00+00:00",
+  "summary": "Backbone made a free PC game streaming app for phones and TVs, and it rules &nbsp;&nbsp; The Verge PlayStation Link wireless technology expands to more gaming accessories &nbsp;&nbsp; PlayStation.Blog Backbone Neo’s $99.",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
   "source": "TechCrunch AI",
   "published": "2026-12-03T14:20:33+00:00",
   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeF9FaGpyLTdRVGF1a1JBMEhDMHoybHhHOTVVVkdaZTNsRXpTdHRwR011ZkNIUDAzeXo4OUxWbW5IM3RZZFU0eVJjeXZ5X1F2V3BYVWR3amhBR3BNUkdlZWp0NzlZeVhkaGxwdkJEZW1SM3V4dmxrX3N5X3RacXF5YTMzV09icU1IYVNiRUhZZDhIbUpkc2RoaU9UZ056d1NhVS1RSFg2M1ZLZFRRanc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T14:20:11+00:00",
+  "summary": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut &nbsp;&nbsp; Forbes GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most ",
   "severity": "info",
   "image": ""
  },
@@ -63,6 +135,24 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png"
  },
  {
+  "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZDUyRkotcWZsUmJCVzhlYzFDcFBZdDFnTzFYVkpWWTJxT3BzZzN2LTczQWdOWTR1TzFlc2ZtZkw3bjF2SXY3V3hlMVhtUHctMTNYa0tQajg2a1JZQ19kdlFYUzJ1UDEzSU5veEJR?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T14:00:00+00:00",
+  "summary": "Here are the winners of the 2026 App Store Awards &nbsp;&nbsp; 9to5Mac Apple reveals the winners of the 2026 App Store Awards &nbsp;&nbsp; Apple Apple’s iPhone App of the Year is a playful camera app that shuns AI &nbsp;",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Motorola Signature 27 Review: Technical Superiority - Engadget",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWVOLTZXc3Q3cVZZTzl0R01jQUxBSEtUa2M3ZjFzMVQxTVUxYlpmcnlJc082VzVZdm03ODd0VUVqNktxa0FUeFBzRkhXcjlxR2QzRzlRR21OelpSVlY0b1VCVk9kM2ZRbjJOSzczSHFQeURMZmtxVHlzQ3VwTEVPb0hEbnRVTDJTVk5DRA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T14:00:00+00:00",
+  "summary": "Motorola Signature 27 Review: Technical Superiority &nbsp;&nbsp; Engadget Motorola Signature 27 Review: A Fantastic Phone That Simply Costs Too Much &nbsp;&nbsp; PCMag GrapheneOS says Motorola jumped the gun with the Sig",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "เปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI จดจำเสียงเจ้าของ รับรู้ความรู้สึก ส่งเสียงได้ ราคาไทยเริ่มต้น 1,999 บาท - DroidSans",
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQUxJak9RcWsxMVZ5N1Y5eDY3QWlhcDlRN01NeUtpYjhJRG5GQzNLZ28wTUZENk1RYlktbmYydG1IeG5TWjE2SmE2SGQ1LVV4S2RWLTZIcVpGNVJZSzExZnRn?oc=5",
   "source": "Google News: AI regulation",
@@ -72,11 +162,29 @@
   "image": ""
  },
  {
+  "title": "Elon Musk Says Common People Are Just NPCs With Limited Dialogue Trees - Futurism",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRUNQZ2Fzc1RwR0gzMDhORnNUdEFVQXZkVHlYNjJUV2gxWmhVUVNNcFhEQmFjVVI5OEtRNzJiZXFlZERTOU1DTDF0QURHZklaVVZDZzE4VjJLbEV6NVBtMHB5VnZYOHpOb0hfakJYSWtCeGZ0VWNaUklEc0ItYVk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T13:46:58+00:00",
+  "summary": "Elon Musk Says Common People Are Just NPCs With Limited Dialogue Trees &nbsp;&nbsp; Futurism",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "เจ๋ง! นศ.ไทยพัฒนา AI ตรวจ SMS มิจฉาชีพ | Workpoint News Daily | 3 ธ.ค. 69 - Workpoint TV",
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mcjBDNUJRV3QtNEhOakY3WFd2UV9tU2RrY2F6QUJ2TTV1TUwtc2VmRmFSQXBBaklvNmpyaE90dTF0TE9ucmI2Y3gxZ2ViSzlrM2hpRjlaQQ?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-03T13:45:23+00:00",
   "summary": "เจ๋ง! นศ.ไทยพัฒนา AI ตรวจ SMS มิจฉาชีพ | Workpoint News Daily | 3 ธ.ค. 69 &nbsp;&nbsp; Workpoint TV",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Impressions: Xenoblade Chronicles 3 Gets A Stellar Upgrade On Switch 2, But Heroes' Vault Lets It Down - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcEtCVl9FWHoxay1kVWdwbXFxSU5Gc19HRVR4VkR1bnI2ZldSanRlLVpFX1V0SWFKUG1oekpIRDN6S19lcWhoTG1zUTUxYmxrSnNyOTdkU01CTXFFX05ZQ0oxZHJHYnhleVhDdEJ4Zk96Sjh3TFVrWkZfQVpIakwzcXNSZlVadTN6QjM0cUVKeGEzdE4tbUF6YkJocXI3WE5JYUpFTHZoOERFMkRqY0d4UHFwd1Q1UHFzeC1oNUVxZzF0a3lkd0RmdlpWR2hMdVU0N1Vz?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T13:45:00+00:00",
+  "summary": "Impressions: Xenoblade Chronicles 3 Gets A Stellar Upgrade On Switch 2, But Heroes' Vault Lets It Down &nbsp;&nbsp; Nintendo Life Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to liv",
   "severity": "info",
   "image": ""
  },
@@ -194,6 +302,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-03T11:50:00+00:00",
   "summary": "'8 บิ๊กเทค' ผนึกกำลังรัฐ ออกคำเตือนเร่งยกเครื่องระบบเข้ารหัส รับมือภัยคุกคาม AI &nbsp;&nbsp; bangkokbiznews",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union - Eurogamer.net",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzN0JYbVdqQktEX1dUeWU5dWtiV0htSEpvc0Q3THgtQzJmanVUVGwzbV9WUHVZajRoZ1VYbnI0OXJKeGFoZ1JTM1h1dW0zRXk4S1dEOHNNaUxVYjFYbUhac0xMcUt2NEpGZi1kYjhfbUx3dw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T11:47:00+00:00",
+  "summary": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union &nbsp;&nbsp; Eurogamer.net Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organi",
   "severity": "info",
   "image": ""
  },
@@ -1323,6 +1440,15 @@
   "image": ""
  },
  {
+  "title": "Major piracy group releases GTA 6 PC port with smaller size, in new threat to Rockstar - Notebookcheck",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVGM4TjRFOWw2OFdnVDRxTEcxd2dQeWw2dnhCbjlCUFFCSUd5OVpxb01zUFRmWVUwbjNFdXJiS2M0UFVvdjcxOFA5ckZvb296NFo0N1V0Uy16SFJRcjVCLXVzUUF1Q0h1c1hZODdpMXdJSG9HdWJ1NEFtbm1IYW5OaEl1OWpqUnBlWmFILTR0SWxCY3FIWk92dGxZeE1NdUNmenFBeVZyb2wtdUVIbEtDekhiOUlYTXU0RWhFWVQtVFdvV2FjZWNVbDd3?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T01:59:00+00:00",
+  "summary": "Major piracy group releases GTA 6 PC port with smaller size, in new threat to Rockstar &nbsp;&nbsp; Notebookcheck Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVI",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ดาวโจนส์ปิดบวก 321 จุด กลับมาขายหุ้น AI จับตาซีอีโอ Nvidia ให้การ - Hoonsmart",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkTnBSRlVjU1IzNzl1WEFtSW1qVXk0NnZjaVVmeUNwRzdhcU1zaTFUalhGRTRSNVBXNWFQcUNpVDFkRzRodGpfN2dLRE8tUQ?oc=5",
   "source": "Google News: AI regulation",
@@ -1395,6 +1521,15 @@
   "image": ""
  },
  {
+  "title": "GTA 6 Had a Profound Impact on Other AAA PS5 Games - Push Square",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVEzZEhzajljY3VFOWw2VThwNUEtLTVGaGNhZWZVMlJYWUlnNU9WaEw5aEtibkNIbDgtbEVFT3IydDVrb0daWmFZN2gtWXlVTFFjdm53UnVXTEtQR2xOVTF1cHZuWG90c0tKYkRTVGNGTTc0cjhTU040czZGXzJhU2oxdl9JN0NTbVhpbFlFU05jTWhG?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T01:00:00+00:00",
+  "summary": "GTA 6 Had a Profound Impact on Other AAA PS5 Games &nbsp;&nbsp; Push Square Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch &nbsp;&nbsp; GamesIndust",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ดาวโจนส์ปิดตลาดบวก 321 จุด รับแรงซื้อหุ้นเฮลธ์แคร์-การเงิน Nasdaq ร่วงจากแรงขายหุ้น AI - Thansettakij",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94OEtleUJmLW9oWDJkUGFMN0ZVaWo0R0E1X0V1c2VqZTk2eXhrQ243bm1DeFlNa1B4X3c4LVBVN0M0c3c0cThSdEVwZXdtcVNpcjdnWmJB?oc=5",
   "source": "Google News: AI regulation",
@@ -1418,6 +1553,15 @@
   "source": "Google News: Security",
   "published": "2026-12-03T00:50:30+00:00",
   "summary": "โพสต์ทั้งหมด | Airport disciplines security officer after altercation with Chinese artist's fans &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUXpMbWNYNWZVdmRpV09sWVU0d0xBR0Ryc3NRRjNiX1lsS1N0ZFlRU3RZcUdBbFRfclozZnRoaU5VY0JjMDd3TWZFVFJKWnhCeExtZUZEUUx2QS13SVVuNlk4bWQ4a3dsc3c?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-03T00:35:55+00:00",
+  "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows &nbsp;&nbsp; OpenAI",
   "severity": "info",
   "image": ""
  },
@@ -1467,11 +1611,29 @@
   "image": ""
  },
  {
+  "title": "Say Goodbye To a Major Free Streaming Service as Name Change & App Phaseout Begins - Comic Book Resources",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRTRnZWFjNTNZcGJaOXJ4ZzJsVk42OWZEdWF2akNJUU8xekxYMUtfMXNmMjFFMU9naDVoR3R0N2VTa2lIZGh0X0JFbjNBSzVZdm5QTHcwUThhSkQ0V3lPbQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-02T23:45:19+00:00",
+  "summary": "Say Goodbye To a Major Free Streaming Service as Name Change & App Phaseout Begins &nbsp;&nbsp; Comic Book Resources The Roku Channel might soon be a thing of the past &nbsp;&nbsp; Pocket-lint You don’t need a Roku to wa",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "HPE ขยาย HPE AI Factory with NVIDIA ช่วยองค์กรควบคุม AI Agent และค่าใช้จ่าย Token - TechTalkThai",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWEzTDZhYmttSG1sS01keUItOF9nQlE5WVhZd2NZYUh1QldiQXNsRUNQcGRmUllRaUkxWk1tSTBrYXgyUmZsLWIyNGlweHdNQnlpaHZJRi1YOVI4QndiUnhsUV95MnczdnpNNlRnUUZzekJhbWwyRXo0c28wa1V6Ulg1QTZlUElEbXRLQUVHSTA3al9B?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-02T23:41:54+00:00",
   "summary": "HPE ขยาย HPE AI Factory with NVIDIA ช่วยองค์กรควบคุม AI Agent และค่าใช้จ่าย Token &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Wood becomes strong, flexible and transparent with a new chemical method - Phys.org",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVk84dGFLMU5aWkFyTFpYY3lZcFV6dGNXaTMtZ2xldlBWd081QXpWUklRLUMtRE05R1k4QVVScDhkcTN6TUxTY1hfS2NtMGxRdmVWdkFkd2owVzZJZy12bWhpTmpBaXo4amphSWJZZ2RuckRrblEwVms3Y0JGM0UxeWZn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-02T23:40:03+00:00",
+  "summary": "Wood becomes strong, flexible and transparent with a new chemical method &nbsp;&nbsp; Phys.org",
   "severity": "info",
   "image": ""
  },
@@ -1593,6 +1755,15 @@
   "image": ""
  },
  {
+  "title": "2026 December Pixel Update Available for Your Pixel Phone - Droid Life",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcC1XOHJybHl3MlRCRFN1Um1NX0o1WXZxRjFfQndTSnlUaU5rYlV4MGtHdW1rbUJpdkI5ckJXVEdUaHUwVHRCNXEzUlRvXzhCRmRSV1hreHpmanpHRDNGMFhhNFBwQzVDUmI0SmE0dlF0R21WQ0VVeG9xUWh2cWlBT2RZWmswQnExQ1kw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-02T19:40:05+00:00",
+  "summary": "2026 December Pixel Update Available for Your Pixel Phone &nbsp;&nbsp; Droid Life Android 17 December update rolling out with eight Pixel fixes &nbsp;&nbsp; 9to5Google Pixel 6 and Pixel 6 Pro Get Surprising Update &nbsp;",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else - Kotaku",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVZJQmhLanlIRFA1VC1HSDJTWVJ0allGaUFyRTl1c053ZlI2WTFlTWwwLUZ1bDZpNHJ0cG9JMzBLc2xSbEVvTVh3ZlVQck5YSUpxQk5uWS1OazZla0NfXzJORDNxX0RwQVh1QUlpM21hZzNYMEZQb2V5WEpyT0ZWZmtBTmRzQUdsQ1dmdFdhRzFEOEpOeXhINDMzdV9tR0FLYVJ6QjZpcXJUdw?oc=5",
   "source": "Google News : IT Technology",
@@ -1625,177 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-02T19:21:36+00:00",
   "summary": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost &nbsp;&nbsp; Ars Technica Introducing Gemini 4 Live and Gemini 4 Live Translate &nbsp;&nbsp; blog.google Google rolls out faster voice and",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic เปิดตัวแอป Claude บน Apple Watch ให้คุยด้วยเสียงได้ทุกแผน - คลาวด์ปัง",
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlQ0ZDeHZoeDdTZHNRV3hWYUZObG1Ob3BMMGktZ0x3ODZHWnMyVnAxWUE3VHVzNUVOSWZ2MjNMM1c5V05ZdmFHN3FB?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-02T19:11:00+00:00",
-  "summary": "Anthropic เปิดตัวแอป Claude บน Apple Watch ให้คุยด้วยเสียงได้ทุกแผน &nbsp;&nbsp; คลาวด์ปัง",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T19:01:43+00:00",
-  "summary": "Google says its new Gemini 4 voice model is faster — and can speak before you do &nbsp;&nbsp; The Verge Google rolls out faster voice and translation models ahead of smart glasses launch &nbsp;&nbsp; Yahoo Finance Google",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xbox is cracking down on achievement stacking - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk5XZEstLVlSaGN1cExKTWc2T2VmcnF4MmNZZW5La0ZBLUNRSXlpSXAzYzdHWXBQYl92YkxJR1EzUi0xLVlsX3VyREMzNWdNWFFjdWhYRlpYS2JiXzh0ZVVmT2RCOGpkcGNGdl9RVTN4dUE3MHROdnk3c2U5VjlYd1BVcUp2aXc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T19:00:00+00:00",
-  "summary": "Xbox is cracking down on achievement stacking &nbsp;&nbsp; The Verge Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers &nbsp;&nbsp; Ga",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers - GamesIndustry.biz",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSktsMHBpNFhncFF1TlcydTlfNXNFOEFkV0otRUMyLVhqQm5COEUyQnBiZjdKQ0d2VGxVLWhLb3RNMjhyeE9ZNENHd21BMDZjNXQ1MzNVaE85Yl83WkRuaU9MVGU0Ml9tUXZDUDdQMEVyOE93RmJ6ZGM2enpoeWxEVC04b2JPSDlpdUpJWWxULWRLTFhLM1AzMFpjdFJxczZ4dVZWekVRNDRSVTUtdDI2ZHM4UW5hbk1hN3lEakZhck9LQmkxMWlPTzc5UDNfUi1OVGtRVmM5QVIyR0cyR0JXMmJ6b2xaei1HaDZXVjEtenlZTUUydkxn?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T19:00:00+00:00",
-  "summary": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers &nbsp;&nbsp; GamesIndustry.biz Making It Easier to Build and Ship Games on XBOX &nbs",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xbox is moving closer to Steam with a much less restrictive publishing process - Windows Central",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSm9IYzlRWGlPRl9lVGFWS0pFdkZjWU5LSWhuQUlwdVYzOUctTDU5Qnc1T01fS0taSWRPWnQ0RlZCV3ZRNF9NTTVEVzBYRV9MSm9JLVhXdzI5eHl2TmhnUVVpdTZ2dncwa2ktQ1VTbDFjMzBGdXFCQ0M5WS1pSlVNaE5SdTZ1NjNxZ082MWJhT0hiSWZrM3F6Nk1LNEh0Z2tBMjdsZE9LMXMxbV9PX1dRYl9MUQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:59:00+00:00",
-  "summary": "Xbox is moving closer to Steam with a much less restrictive publishing process &nbsp;&nbsp; Windows Central Making It Easier to Build and Ship Games on XBOX &nbsp;&nbsp; XBOX Wire Xbox announces raft of dev features incl",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Leaked pictures of the Nikon Z70 APS-C flagship camera - Nikon Rumors",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaFhpTWNfa1g4dWgyeXBhTkFvdXJ0VGpyOW1zbFBhcE1qLVVDRF80dGg5Q2t6RWp6MGVEektCWE5SMDhnM1JlbUdTa0VlOW1MT090RjgyRjc5TXJoVDJGR094dTAwNS12djYzbVNKTXBKWXI5TWdCNFlpd2ZSMFlwejd3dEVjeUVjWGtYa0doMW9IRTBDN0HSAZsBQVVfeXFMTmdLWTBYOTJ6ZTZ3ZDhjWHdUUl9PT3NHcUp2LXN6WktaMTJOMVk2R0REb1h3MFZFeE5BR3V0U2dZdFZaRjN5N0ExMXJRWFFHX3d4bnRBeGtFLTJCUXpTS3lUaXNMWjVhQ1pGNWJhN0ZlaE1nWG1rTS1wSG5xN3RqclBQWm1KdkhjNkFKVzhMLWI2MnFmWXdHV3QwZk0?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:56:11+00:00",
-  "summary": "Leaked pictures of the Nikon Z70 APS-C flagship camera &nbsp;&nbsp; Nikon Rumors Nikon releases the Z70, the APS-C mirrorless camera with the world’s highest pixel count and fastest continuous shooting &nbsp;&nbsp; Nikon",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Intel’s Flagship Nova Lake-S “4990X BFC” And “4980X BFC” To Carry Dual Compute Tiles With 44-52 Cores And Up To 288 MB bLLC Cache - Wccftech",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1dodmRMaGFvbGhoLWNycEhkWl9qX3o4dURRUV93NWhTazdqRTFydERLU1NDTEI2Y1R3ZTFOMG4xUW9sclpTV08xMkRuRGU2THJiaGJGSFhFdlNwOEpKMEl3WWIyNkd0NTFfRkxUaGFhX2YwSFRHTzRFWnBEQUhILUZLeG1MYVJlcmNReWNDYmhianRPeEHSAZsBQVVfeXFMUDBOcGpRbDFXcE9KWDdBbzB0bWlnNEdBcFZnSEpZWDBwRFBpUUtZZmhmOWFINURia3dKaUxBR21MYkdZemxZSmNQM3pGT2R1X1E1dVd1c1EtZXJRZU9tMC0yV0V4TlJRWWQ3SHZzVlZieGJSYWZlVEx6cTZWWVAtZC0zUUloTGZOS3lLWGhxcGFaRnBMWDA0YTNCQk0?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:46:56+00:00",
-  "summary": "Intel’s Flagship Nova Lake-S “4990X BFC” And “4980X BFC” To Carry Dual Compute Tiles With 44-52 Cores And Up To 288 MB bLLC Cache &nbsp;&nbsp; Wccftech Intel Posts First Teaser Video of Core Ultra Series 4 Processors &nb",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Apple’s HomeView just got a new software update to version 27.2.2 - 9to5Mac",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTk0ZVlTWmxwZVh5TUtjRzZENUF0UWxTaTMweVZ4V1d0elVJUF9NZzRzVllSWWJsOXlsc25wYW00aHo3WXVKYWgxTHdyR1FXMjNKbFFSbXFMMkxlUDlNbFhoVUhOVXpwREJ1YzhXanUtek1nZDR4a3Ixd1FRMkh4VHJXSC1PdW5faFBzdy1DOHVvaUp1QkpfY00xWks?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:44:00+00:00",
-  "summary": "Apple’s HomeView just got a new software update to version 27.2.2 &nbsp;&nbsp; 9to5Mac HomeView needs help. These 5 fixes are a good start &nbsp;&nbsp; Macworld Apple Releases 27.2.2 HomeView Software Update &nbsp;&nbsp;",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "This Quirky Titanium Dive Watch Is a Fitting Farewell to a Watchmaking Legend - Gear Patrol",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFd4TUhJV09GX2xjcXNuNFdwUGtUOXFuQzhtWHVudGNmZ2RsZnU0S21YcjhBTW9LQl9rTDFxdXF1RG9ZT19ncTFVWXdIMzRYMGRwY3FzZWE4ajRUSDNaZGwySUZNSVhpUUFtUkI4elJMalJjWElneEdrVC01MWFabU9JVTJIYTQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:34:14+00:00",
-  "summary": "This Quirky Titanium Dive Watch Is a Fitting Farewell to a Watchmaking Legend &nbsp;&nbsp; Gear Patrol Introducing: Alain Silberstein's Brand is Back, with a Set of Three Anniversay Pieces &nbsp;&nbsp; Monochrome Watches",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "New ‘Machine Resistant’ Font Can’t Be Read By AI - Kotaku",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDJKb1ctam9vSDFXVTZLSnhrNVcwOG5US1BjbGN0TXI2U3FFMUdDZGxiMjhuYW1qUUJ2SU9xcGFzYmt4TDVEMHJvS0VOa1VYNnUxNElQZ05ycnJ6cC1FVUwyV2Y3d3VYMTRnRHdyN3hmN1JaZkI4bVM3Yk9DWUllVQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:30:13+00:00",
-  "summary": "New ‘Machine Resistant’ Font Can’t Be Read By AI &nbsp;&nbsp; Kotaku Introducing Sans AI, a new font that AI tools can't read &nbsp;&nbsp; RUSSH Read this PDF to prove you're a human being &nbsp;&nbsp; PC Gamer this type",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Sony Has Integrated Newfangled Walkman Tech Into Its Latest External DAC - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHpncVlNdk1fOVNJUWpOZmdYeEs0Z3cyeVU1Y3VKZUdGWE9iQjJrNlZIc2VIMjM0SXJObklFY2RDQjNrYlFQLUZudGo5N0tfRVFhR0hjd1RFaUNyOEJncC1NcHlQWEZlRklJS0dUTWRmQlE2RzB3by1hR2lfa3pTX1FXTVVsdlYxbXRqNDhtNk1ac2ZCaXJrRUFER2haaHVjLUFLYWN2bG8xZw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:26:13+00:00",
-  "summary": "Sony Has Integrated Newfangled Walkman Tech Into Its Latest External DAC &nbsp;&nbsp; Engadget See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event! - Pokémon GO",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1heklNc3l0REJOMlFRN1Y2by1CTHdtb1lsdVZZS1pZbFFzQm1weTBOTXNDWDg3MXRJTm9TWDN3NlFoZWFTMG02OFRMa0Z5RmltTXFwS1R0UndqUQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:25:19+00:00",
-  "summary": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event! &nbsp;&nbsp; Pokémon GO",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more - 9to5Google",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZEhwMTBERkUzUHd0LTNDemVPUlFMaDhZYlk0S2NXTWFQdDhIb1FFLXhmUXRJc0x1Q29iX1RRVEU5UVFfQzBxazc3S1hheUZuRm9GLV9NWkRDUWtH?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T18:15:00+00:00",
-  "summary": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more &nbsp;&nbsp; 9to5Google Introducing Gemini 4 Live and Gemini 4 Live Translate &nbsp;&nbsp; blog.google Google rolls out faster voice and translation",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ปัญญาประดิษฐ์ (AI) เป็นสาเหตุให้การประกวดเขียนโปรแกรมเกม Atari ครั้งที่ 9 ถูกยกเลิก - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODFrcHJSelFfemtlMkwyWldBTXEwT01lNE1vT1lWeXdSMnh1c2h4RmZiTUhyTlZKV2hVOFVfMUZDTHgxQ1RtNngxZEFPcTVZdWVLN3dzNmFRd2hSU3Atb0ZoMG42a2pVQzF6SzVTLU1pWlNuazlCWkxOb2tMS2lxLXJBakVyVVg1NkdjVQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-02T18:01:26+00:00",
-  "summary": "ปัญญาประดิษฐ์ (AI) เป็นสาเหตุให้การประกวดเขียนโปรแกรมเกม Atari ครั้งที่ 9 ถูกยกเลิก &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "A Man Went in for Knee Replacement Surgery and Says He Woke Up With a Potential Surveillance Device Inside His Body - ZME Science",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNekNzdU8tYk0xbzhuVGdYTGFsWU9qdFBZTDhZbzRwWGYzcEtKRGxaaUJOYXI1amQ2czAwelRXdFVaMXYzWFVlNjRucF9tMHl0cldKSGpzbTdYTFpaYVdwLUpDTi1VNWxHemRmSk5fVVpobVdf?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T17:58:57+00:00",
-  "summary": "A Man Went in for Knee Replacement Surgery and Says He Woke Up With a Potential Surveillance Device Inside His Body &nbsp;&nbsp; ZME Science See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Detailed list of Nikon Z70 technical specifications - Nikon Rumors",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS19Mc0xxNm5XaFJDX25mM0UyZTRHYjVFcHJCM2dYOUtweElPZTJiaUtHNF9VM1dTU3o0bG5saWttS0N5YndOazdFS2o3R2xhYUt0d0ZlMklYdXVhaDhhWU42bXlhNnFTejlwNS1faFUtcjQyXzZQWlpJQl9WQ25ibDNCb01Qb1RjRTVIRzJSd3Y4cFBDUy1F0gGcAUFVX3lxTE8xSlJCY3JycHNnSmtyNnpzWlJJZkh1ZVJZT3dzVHZXdEt6RU94MmpwdkstamI5RTR5c01pU3hrcTFOVlpHb0R5amZIQ1hjSlNlcHJXYngwbGVrSXVhZUhZZElDMnJhWjlTMi1WN3F4RTFBZmVFSktob1dBaWx3ZXNpREtOSmxHNnZ5bndGU01pZEFHejgzZC12WDg5Yw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T17:56:05+00:00",
-  "summary": "Detailed list of Nikon Z70 technical specifications &nbsp;&nbsp; Nikon Rumors Nikon Z70: Last-minute leaks reveal extremely fast camera with OLED EVF &nbsp;&nbsp; Notebookcheck The first Nikon Z70 camera review is alread",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet - 9to5Google",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sSUdHZkFIVDV0NXNraVVPQkZ5MzBRU3NYYWN0Mnh5ejZ2NGZYb3FYTnhaeElHdFZWdXU0VHoyQjVKekNJLXpTMmRVZDFZaklKZlBnMXlvSEdPbkplWmhwdTlCbVYxZzVDVFJNSQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T17:55:00+00:00",
-  "summary": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet &nbsp;&nbsp; 9to5Google Android 17 December update rolling out with eight Pixel fixes &nbsp;&nbsp; 9to5Google Android’s new voice broadcast",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "NSA สั่งระบบความมั่นคงสหรัฐฯ เร่งใช้การเข้ารหัสต้านควอนตัม หลังห้องวิจัย AI พบจุดอ่อน - Siam Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeHNVMVBnN2UtNmlvWEdEOEVpUVdRX1JSSVJXX0xVZ2hzZ2tUUTQzUl9vaWtvYS1NQllfT0p3N2MtdGV3cUZCQl9YTWtNa0x0QUtLVG1pYlJnbDNxa3I5VEFDQjU3SU53cjVLRnY3em5pd0xuVzVGVTFKTDhmU21GU2MtYWJIQmRpaGV2c3FXd1I?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-02T17:46:13+00:00",
-  "summary": "NSA สั่งระบบความมั่นคงสหรัฐฯ เร่งใช้การเข้ารหัสต้านควอนตัม หลังห้องวิจัย AI พบจุดอ่อน &nbsp;&nbsp; Siam Blockchain",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Is ‘jelqing’ the secret to a bigger penis? Doc warns pain and bruising are the least of your worries - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0NUcmVoOUlhTGlXaWxKb2hGODNXSklWSUJIdkczcHJfUzRIQmo5QlZ5QW40eV9yS1NpUW5lWEM5TXg1eHIxNGdMY09WWlBNYk83VXR3ZUFsbkU5VE1CTW5FVHFYUERlVEpJdWc0eTFoYlZZMFVBZVRUOTVaUjRXMHlTQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-02T17:46:00+00:00",
-  "summary": "Is ‘jelqing’ the secret to a bigger penis? Doc warns pain and bruising are the least of your worries &nbsp;&nbsp; New York Post",
   "severity": "info",
   "image": ""
  }
