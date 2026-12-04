@@ -1,13 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87699",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88076",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87705",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87693",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87694",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87704",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87700",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87715",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87702",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88079",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88103",
@@ -2998,5 +2989,14 @@
  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeldEM2xPTmtTYmcwS0oxaUN5OGN1b3gzZG9XdFJVb3pSc01BX1g1a3NhNHp5eHJDZVA1cUZ4UUtIUTBFU1dNc3FlU1Fhd29JRWROd3RjNWx3TzFTQ1A4bURGUGliVTRITENGZWVIQU5yTVdZMFhGZWl4S1ZvTDRlNg?oc=5",
  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BanJFT29iZUE5c2NrSFg0Wkl4eTMtLXVNQWZkSDE4UkhyXzNjbG82dTFLNTcwVmo3endjWXhVeGNGQ1RQUkV0NzlsUU1RNmc?oc=5",
- "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJLWg4bmtZeUFMc19pbnlyZ1N6bjE2M2tjbEg0NnExLVlwWWhGVks4NXRvNlpvVW5QaDVyZDFwUTBka1VVMHFKeURWM2VBc0k?oc=5"
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJLWg4bmtZeUFMc19pbnlyZ1N6bjE2M2tjbEg0NnExLVlwWWhGVks4NXRvNlpvVW5QaDVyZDFwUTBka1VVMHFKeURWM2VBc0k?oc=5",
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTFByMXAyQ0RmZkpMMnRBYVRHdFpUaW56QjhWYndlN3RSZ2V0Q1NLenlIcVBFRWpQZS1hcF9QUEdkRkJTTDl2UEdzM0RLc2MzRmppTTRBN1lCZGNPRm5HbEFINlZncjhHZDNDN1FmNnExLW01NFh5d2JOaXBIUFo?oc=5",
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGpSR2wwNENWd2lMd29LR0FGUU40OEN1Sk5RVW1ZQ0NYSVF0NzRrbGYwU25jS2otcDdsSGpyNVIxMkhUNHJKN1A1c0JlNVZQM0NvcnMybVVRa2lxRjg2TlRDUU1LYXd5aW56Q3paQnh1YmFUaHY2VkZmNDE0WGpLN00zSEptem1Pd2JrMA?oc=5",
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZTVXlCT29XbWxjVnMxWkFyaGF4MlhUT1gwMFNFVkxlS3NWZEtBTmhJaGpiSVhYRXpXWWhxTC1OdzNYOFZ6TmxTcjVBd0M2d053VzQtNFhOcXpxN0Q0a3IwOWJTNUdZZmZMLUItTWlJWng1WlZlUXhtUmdSVi02SGVGR0JRbjVxSC1fQnptMEZBTlpfZTlvdFNxYWgxVnAxc29qZ0g1a1U?oc=5",
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcElxQ3NrRHhid21xTVh2QjdnR3VJeExXeWt3YWI4QmJLdFIxQzZyWXV2cnVGSWNoNnNodmxTcnQ5QVlxdDlUZjlUbXdVM0ZJME5MRXJSR0wxU1huV0pxY3g3LVBwUFdaZmFHbjB0TXhURE1abUNTNFdkd2s4cHViWTlSOTRSZ2lCRVQ2a0NySGprUUNGSC1qTUhfQXhUMGxyeDJmMXYxUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmdYYXVHYzJmMmNsVkdzY0t6SFVrZjRsRXk5WUNEWTlONUxaU1daQThKSDdHV1Z0MUgxbHRNVzNnTWFVM1VJR3hMOTlLTjlvWWRZa283ek14Tl80bGhvZmozd3I3dFdYc2tXUXRUSEZyQ1o2ckRhUWZkUDV2bXZpbDRSNXNVM2c?oc=5",
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnB3RlZFcjhzX0dfdjhQcHZOOHVLaVMyRy16QmhPWlU1RE5TbjBHRWdPWnFlaDVGRzhsZXZONHVQZ29PQXJnd2FqQkY0ZUc4UkZiZ2Q2OXNydm1xYnhnX2dzZmtobDJrR29nQTN6Qk4wazVmeGJiR0VTME5qaVFQVXBsTEt4b1FNSjlMc1JXUGdKX3lnSmtFSk5RbGhRUUpSb0Vpd2d5bGJUMUt0R29OMExvZw?oc=5",
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS3N1TU1jSGVmMF9GTE1DVlh3cWNHSTlUWkhqaWc4ZTVveFFVaURNR2FpZXVLem1lN0hrLWhyNjZjMXJjSUh2VXp0dHZPZEtWQ1Fqay1QVXhrTFhlclFmWWpqemxhX3FSYVhsbHZlZ1dpWTVvWXJhalNNTHplQ2ppMEdJVVlxaXFONWFZS3FBUVQ5aWxTTVBndXRVUWlQQkxBTFhNSg?oc=5",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZWxjZmFPOS16TzViZElWWGJiS0FzRGRkbHh1eTFaXzFCbko0TEhtRE50aEQ4amxyV0t5Q21uWVVXY3ZXRGhydEUyU2hsM0hkODNCYTJ3?oc=5",
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yaE81cVk1WGo5dDlXZTBHOTFXd1YzQzhHeHYzMGZtZ1NoT3drSHJjMGpMSVA5WUY5VTNuRXY3b0Y1clhYZ2lYWEI3Y0gwNlROVURVTWxRWTZ1QnA5MjZScXRGQ0hKdy1VNThzYnpqUk1vaW9RQkE?oc=5"
 ]
