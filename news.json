@@ -1,5 +1,77 @@
 [
  {
+  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+  "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "source": "The Hacker News",
+  "published": "2026-12-04T11:36:14+00:00",
+  "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
+ },
+ {
+  "title": "Facebook และ Instagram จะจำกัดการแนะนำเนื้อหาด้วย AI หากเนื้อหานั้นไม่มีการติดป้ายกำกับ - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaTdRMFI2bnJQTl9qN3J1aTQ2SWNGYURNaHNkTDc3Zmx0V2tKZUZjZkg0dkJKMk8yS3NsbV9QaHk1djRxS3IxcG5tNHhMS1htSDNRUlVZUXoxYmRSZVVCN2VLS281dnh0NVJidDFPbjNWWWx0cTZWNUI3dVFUMUNtVlNqcWtBQldfeTlBUzZHWVdGY2lo?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T11:05:40+00:00",
+  "summary": "Facebook และ Instagram จะจำกัดการแนะนำเนื้อหาด้วย AI หากเนื้อหานั้นไม่มีการติดป้ายกำกับ &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+  "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "source": "The Hacker News",
+  "published": "2026-12-04T11:01:47+00:00",
+  "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned i",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
+ },
+ {
+  "title": "Learning Focus: จับตาการศึกษา เจาะลึกการเรียนรู้ - AI ในห้องเรียนไทย พร้อมแค่ไหน? EP.1 วัดพลัง AI ไทยอยู่ตรงไหนในอาเซียน - Thai PBS",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nc2lvMDdYWFVTNHFCdXJWSG5GZXB1UHl0NFVuN2w0Mk9rZ3hOOFlqNjZUZkZ4ZGJ6Y3gzWXIwRk1aTEVIUUNITWV1N0NyLUlIMlp4UTZWTmFSampfeTdHRHYwM0hncVctNE96TWpnMW0?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T11:00:00+00:00",
+  "summary": "Learning Focus: จับตาการศึกษา เจาะลึกการเรียนรู้ - AI ในห้องเรียนไทย พร้อมแค่ไหน? EP.1 วัดพลัง AI ไทยอยู่ตรงไหนในอาเซียน &nbsp;&nbsp; Thai PBS",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "SET ปิดลบ 10 จุด แรงขาย DELTA-อิเล็กฯถ่วง กังวล AI ชะลอตัว จับตาประชุมเฟด | ข่าวหุ้นธุรกิจ - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpaEkteTBhVTNneU9hYlMyR0xZSDVlT21NYXJMT29leWxSWmxRcTVGVGJrcjRSN19HOV9jd2pMZ3c3OHBya3EtUlFuNW1NLU53THQwTVRB?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:55:38+00:00",
+  "summary": "SET ปิดลบ 10 จุด แรงขาย DELTA-อิเล็กฯถ่วง กังวล AI ชะลอตัว จับตาประชุมเฟด | ข่าวหุ้นธุรกิจ &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "การเปลี่ยนผ่านด้านพลังงานที่ขับเคลื่อนด้วย AI - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRZTJHdF9RUnZ5NmdVdzZuQkgxQzUzV2xjVjl5N1F3a25sTlZ6Wno1dURMZ2tSU1VjUE56aEtXZEFWV216WjV1VEJrNzZzRGVyQ2VpdnlWclRwTGtsZHp3Y3Q5RTZFdw?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:51:39+00:00",
+  "summary": "การเปลี่ยนผ่านด้านพลังงานที่ขับเคลื่อนด้วย AI &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Meta อัปเกรดป้ายกำกับสำหรับผลงานที่สร้างจาก AI หวังผู้ใช้สามารถแยก AI จากของจริงได้ ใครไม่ใช้ยอดอาจหด - BT beartai",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lZm9XYXIyMlVFU3pCM0dfWWVPc1RDdmNGdFVHR3UxWVVaMndnaW9WYkxjZXN1TTlpYzgtSldqOFh1M253ekhLbHJmQlZrUQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:47:52+00:00",
+  "summary": "Meta อัปเกรดป้ายกำกับสำหรับผลงานที่สร้างจาก AI หวังผู้ใช้สามารถแยก AI จากของจริงได้ ใครไม่ใช้ยอดอาจหด &nbsp;&nbsp; BT beartai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "หุ้นไทย ปิดลบ 9.85 จุด แรงขาย DELTA -อิเล็กฯถ่วง กังวล AI ไม่รุ่ง จับตาประชุมเฟดสัปดาห์หน้า - วารสารการเงินธนาคาร",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTVTVLMDg2UjFhYkZPS1VLT2RCdzhHNG5SMmkza2VFRy1LYzljR1c5X1BQUVVLcmdWWlh2SVROSk5UTS1VbnVMTWpYVHYxYVdreXNVbA?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:40:55+00:00",
+  "summary": "หุ้นไทย ปิดลบ 9.85 จุด แรงขาย DELTA -อิเล็กฯถ่วง กังวล AI ไม่รุ่ง จับตาประชุมเฟดสัปดาห์หน้า &nbsp;&nbsp; วารสารการเงินธนาคาร",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ยุค AI ครองโลก หุ้นไทยจะโตจากอะไร ตลาดหลักทรัพย์ชวน - thestandard.co",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LRUdZOWN2V1lQczZqWlVOSGllVzBYdFpMelF6bDViXzczRnRraG9aZ3NHRWwwdUdQRVVxbjQ1UTJpS1RLdEs2QWkybG1tREFsWDlsSzhiUVRPR1pZOWROM0RCRTVZdw?oc=5",
   "source": "Google News: AI regulation",
@@ -23,6 +95,24 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T10:38:06+00:00",
   "summary": "AI เริ่มต้นที่ Data: เตรียมรากฐานวันนี้ เพื่ออนาคตของภาคการผลิตไทยโดย นายจุน ฮาชิโมโตะ &nbsp;&nbsp; RYT9",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "“เราต้องลงทุนกับงาน”: AI ความเหลื่อมล้ำ และอนาคตของแรงงาน | Sangheon Lee - The101.world",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80U0lnY2xBQUlNS2Jnc1ptQnpjckRVbEdzbUQ0ai1XMUltWl9fV3BrMF9GdUIzWXVQUzQzUDVrOXpkSXlWWG44akxZdWZOTXl4ZV9CMG9IaExzcW1PUUNDRGNPVWhIY3VTWmIwTjFB?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:32:56+00:00",
+  "summary": "“เราต้องลงทุนกับงาน”: AI ความเหลื่อมล้ำ และอนาคตของแรงงาน | Sangheon Lee &nbsp;&nbsp; The101.world",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ภาวะตลาดหุ้นไทย:ปิดลบ 9.85 จุด แรงขาย DELTA -อิเล็กฯถ่วง กังวล AI ไม่รุ่ง จับตาประชุมเฟดสัปดาห์หน้า - สำนักข่าวอินโฟเควสท์",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1QUhWb21MclVRZTEzT2JLR0EzbkY3SFE1ekswdmNIc3VfM210eWpBTVpzMnVaQVRJbHZJdkZDSG9EYWQ5RnJHSkNEdUlHYzlX?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:32:52+00:00",
+  "summary": "ภาวะตลาดหุ้นไทย:ปิดลบ 9.85 จุด แรงขาย DELTA -อิเล็กฯถ่วง กังวล AI ไม่รุ่ง จับตาประชุมเฟดสัปดาห์หน้า &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
   "severity": "info",
   "image": ""
  },
@@ -450,6 +540,15 @@
   "image": ""
  },
  {
+  "title": "AdHoc Confirms Dispatch Season 2, Reveals Early Details and New Teaser Video - IGN",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelA0dTBjTDcwbUZxQWtodlllUHRYazJKclVldHNFWk5Yc1pocDBaR2ZBd0lUSWlkNW5WbTc4WFRNN2VrbVg0MmdSYnB3RF9nazhIZVg2Z3FQR3J0WFlwaFpTeXRzOGFCaFBfNG1Xc0lkT2Z2UkttSTZ6eFZabXlicXJwVFJCTGw1OHRNTE55UUNMd0Q4alRz?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T07:22:00+00:00",
+  "summary": "AdHoc Confirms Dispatch Season 2, Reveals Early Details and New Teaser Video &nbsp;&nbsp; IGN Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2' &nbsp;&nbsp; Nintendo Life Dispatch Season 2: Aaron Paul sa",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "สหราชอาณาจักรเตรียมห้ามหน่วยงานภาครัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่แก่กลุ่ม Ransomware",
   "link": "https://www.thaicert.or.th/2026/12/04/%e0%b8%aa%e0%b8%ab%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%ad%e0%b8%b2%e0%b8%93%e0%b8%b2%e0%b8%88%e0%b8%b1%e0%b8%81%e0%b8%a3%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b8%ab%e0%b9%89%e0%b8%b2/",
   "source": "Cyber News by thaicert.or.th",
@@ -734,6 +833,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T05:01:00+00:00",
   "summary": "iMoochi หุ่นยนต์สัตว์เลี้ยง AI เรียนรู้อารมณ์เจ้าของ ราคาเริ่มต้น 1,999 บาท &nbsp;&nbsp; ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "อีริคสัน เปิดเส้นทาง 120 ปีแห่งการเชื่อมต่อ เมื่อ 5G และ AI กำลังเขียนอนาคตบทใหม่ให้ประเทศไทย - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4M1Q5b1ZDdURoMUIweFlvS0NFeHV5dFZiWmJVZWVreUpDUzJZLUIydU5TUWNhc1pGdTdJbHo3blpWdUtONG41MXVpUnVuTUtoYmZ1QmtB?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T04:54:57+00:00",
+  "summary": "อีริคสัน เปิดเส้นทาง 120 ปีแห่งการเชื่อมต่อ เมื่อ 5G และ AI กำลังเขียนอนาคตบทใหม่ให้ประเทศไทย &nbsp;&nbsp; LINE TODAY",
   "severity": "info",
   "image": ""
  },
@@ -1476,6 +1584,15 @@
   "image": ""
  },
  {
+  "title": "Google gives Googlebook OS some much-needed attention in big December update - Ars Technica",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T20:01:42+00:00",
+  "summary": "Google gives Googlebook OS some much-needed attention in big December update &nbsp;&nbsp; Ars Technica Googlebook’s December update makes organizing, multitasking, and gaming easier. &nbsp;&nbsp; blog.google Googlebooks ",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "กรุงเทพธุรกิจ. . 'บิทคอยน์' ระส่ำหนัก 'บิ๊กเทค' เตือนเสี่ยงสุด AI เจาะ | Highlights กรุงเทพธุรกิจ INSIGHT . ตลาดสกุลเงินคริปโทเคอร์เรนซีเผชิญแรงเทขายอย่างรุนแรง ภายหลังหน่วยข่าวกรองสหรัฐฯ และ 8 บริษัทยักษ์ใหญ่ด้านเทคโนโล",
   "link": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxQaE5fU213NEFMWmhZM1QwMElKMDNoNTVpZzlrWFpmY2pmaU96ekJqU2VrVnpsbGV2cC16ejBrRXhKbU1FWWdCN1VTeWFCamVkSkplemgwc2ctNHBoRjRKUjUwNHJJa1VLZWxUNkhtTTFNWFV3d2FGTENYdDRHdWZhb29WR3huMzAzT0xJaW1aVDZZTlVnM1k0a1RwWmhmeGswcWNnNURzQkpLZE91VnZ4NV8tUXEzM2FzanV5OGFCWXJGZHJkYzluZjREN1FsdUN3WEkwVWxZVXJCX3Zvb203ZnJjU1RKeHB1ZVE0SHZXRFVCYTk3VnNyYTJLdkJZanVBejMtdW1CRmwyRVJEcmVOclFvRVVGd0V4Z193NEMzSVU4SHdBbTMtbzFLUFVsRG5DYUxZMTJELUJiYUQ0VnZXMnFNd3VFSXBfeGpOV1MtcVdRTjRITVpBZlh2blIwTU1HUGpkWDJhaktlUWkySk9BMUM0ckw3Q3lXY0hiRVQyRnFtVXk2YlZ5LUFJMVY3bnVoeXJ5TFNlczdvZ1FnbXFIOTAybmFLWDF6bzR0QzkxbnRUNkZCNGc2NUw0aUFUdTB6Z3ZHQzRha2l6b2tYQWRZWVNiSEhzZzB3ZXFkOU5Ca2V1a0dyVGNJT0lTRVhFUHpJYnowQkY2RWFlOThPUy1OV0djVE5uWjhldXJ6Q21PS3FpRHpWOHhYVWV6ZVVtbktaTVJBN0RreWx1QWNCNzk3amRua1BhdzdtUWFzcE5aRmI0OGJQc1F3N05WU1BpNXN0MDRKQ0I2ZHlYT2tIYXN2MkJEbVBCZWFVZk9teVdMeml4dTlBY29XbUY2aDAyeGp1UUlkSlphb28tamVVM1QtYjl4ZVZiMDV0VmpGVG5kY3FuQWd2aENGTzV3OFNEWGVPaUhWRXMySVljR3lkdEtiWklUYjd0WnZlb3lZdVJkZmkxVmJ4YkgxTnc5S0staG44eDFkNHpNcTRxSjN3dklpN2NWZExzMDU1ZTdZUzhIZDRUNGVReVd5ajVWLVVzSXpVVTU3VEQtUGI4dmNEUEZQcUtFNl9zZXhm?oc=5",
   "source": "Google News: AI regulation",
@@ -1490,6 +1607,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-03T19:59:55+00:00",
   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "EU ทุ่มงบฯ 50,000 ล้านยูโร เร่งเครื่อง AI และควอนตัมคอมพิวติง - Thai PBS",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYeFRNSWdUak5hMk5EbmJyU2NwQ3MzVWpVcGU0aF9CNmozMVlBVUExcC1MWUZ0SExtNWpobTJ4dXF5TVRDaHRoY2daSjVBMkZrYnQtTlFmUko2b18yX2c?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-03T19:56:52+00:00",
+  "summary": "EU ทุ่มงบฯ 50,000 ล้านยูโร เร่งเครื่อง AI และควอนตัมคอมพิวติง &nbsp;&nbsp; Thai PBS",
   "severity": "info",
   "image": ""
  },
@@ -1517,6 +1643,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-03T19:40:13+00:00",
   "summary": "Focal – สตูดิโอวิดีโอ AI สร้างวิดีโอจากบทและแก้ไขผ่านแชต &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Zelda: Ocarina of Time holiday ornament now available on My Nintendo - Nintendo Everything",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRE02M1RfZFBlNjZrZEVad3JWc3JJbVBwVndpYVhGZ0pxaDcyY2pWZEZOOHFXZXBvYUxpalpZeEd5bnRkSXZWNGUtMjdHb1RFY2I0RXVEMzVNN3NQYVNHUFlxLWp5dFUzUTRaUk9vSHpvZVJVVUF3Sk02SnQyazR6S3QzRDlvWmlIMWFOMGFLRUxBNXBKRWwtMl96azI2Vmlk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-03T19:31:14+00:00",
+  "summary": "Zelda: Ocarina of Time holiday ornament now available on My Nintendo &nbsp;&nbsp; Nintendo Everything My Nintendo November Wrap-Up - News - Nintendo Official Site &nbsp;&nbsp; Nintendo Reminder: Enter the My Nintendo LEG",
   "severity": "info",
   "image": ""
  },
@@ -1662,141 +1797,6 @@
   "published": "2026-12-03T18:17:36+00:00",
   "summary": "GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit &nbsp;&nbsp; Yahoo Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its",
   "severity": "high",
-  "image": ""
- },
- {
-  "title": "Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gift - RockstarINTEL",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:07:03+00:00",
-  "summary": "Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gift &nbsp;&nbsp; RockstarINTEL See more headlines & perspectives on Google News",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues - Polygon.com",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zQlJwRmFRSVVKOXlLM21wLVcwQ1NEMG9ZRzJwOEV1aTktRmtoMjBXLThDbkE1bHdoYkxhS1MtZzd2MzN4bnR2S0dDZnkwcXlxRnNPQWdERU9GMkF0amc2UDN2RGxlT21xNFRpRWdmMnA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:06:53+00:00",
-  "summary": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues &nbsp;&nbsp; Polygon.com GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Introducing: The Ultra-Sleek Neode N01 now available in Slate Grey - Monochrome Watches",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkd2Vm9RS1lka0VoUnFIOENfbDFNV2hFRm1xU3Z5aTJILVJUa1R3XzlmRjVob3lySkNaVTUzVGlKSGI5bWdzbERxT21QREhaQjlSekZQcmx6U0h6VkZRNC13bG93UE9uSUxHZkFTWjZWZTcyejJqdnRZcVJSdmdfclE2eDN5bUlZSlVxc2ppcFpVb2xZYlpEUXpBVTd2dEtJYUIta0ljeVUzcjNLX0tWQVd2bllXQl9rOVY1elJ4Y0o?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:05:44+00:00",
-  "summary": "Introducing: The Ultra-Sleek Neode N01 now available in Slate Grey &nbsp;&nbsp; Monochrome Watches",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic พบช่องโหว่การเข้ารหัสหลังควอนตัมใน Claude AI ส่งผลกระทบต่อตลาดคริปโตฯ - Head Topics",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSUp6QmZfdWRUMWY1X0hqaV9GZHpLazliR3p1cks1TGlGblYzU0VBUF9lU1llaE8wbGN1THZKLTY4U2Z2dDA5aUhSYjU4NGZjaVctV1FWOTBEOHVHS0RHcFFCYWEtR0E3SERaanV3?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-03T18:03:00+00:00",
-  "summary": "Anthropic พบช่องโหว่การเข้ารหัสหลังควอนตัมใน Claude AI ส่งผลกระทบต่อตลาดคริปโตฯ &nbsp;&nbsp; Head Topics",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "One Of GTA 6′ s Best (And Creepiest) Side Quests Is Easy To Miss - Kotaku",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXFzdUJtWkd1RGNNSFdRQ1BqNFJKTnZsNE1QMHVOSXN1YTUxSEFhR09weGhwT0szNVR6ZDFZcUM0RFRmaXpxVnllMGlNWmRwMk1fZGVQenJ5TkF1R09VODhmNlRTYUhCLVF1VjIwLTVLSDhhcF9TbVlXZDg3LWZoNTBWcENGNk43d0Z4LTIzNTE0TUlH?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:00:28+00:00",
-  "summary": "One Of GTA 6′ s Best (And Creepiest) Side Quests Is Easy To Miss &nbsp;&nbsp; Kotaku GTA 6's Best Missions Aren't Even On The Map &nbsp;&nbsp; ScreenRant",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google has a new game-making tool for ‘co-creation’ with AI - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa3Z0dFhEeDhaMnlZZXJOYzRJNlV4TlZiTkx4eHlNSVR4VXVHcHRCMHVORDlFUEVxRXZFQXBRSzFYYXM0Nk1naWY4ZUtKYWZoTE1kcGRsRmJQTkdSYXZ0MExpOWk0UTNMcEZ2MjM0SHVsN3lCakVCQVZJRXJnLVU5YzJBOFQ2SVI0?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:00:00+00:00",
-  "summary": "Google has a new game-making tool for ‘co-creation’ with AI &nbsp;&nbsp; The Verge Try Pillowfort, an experimental game creation tool built with game creators &nbsp;&nbsp; blog.google Google’s newest app is a collaborati",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google’s newest app is a collaborative game builder, Pillowfort - TechCrunch",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZtVEhXak1lR3JFVGFySGkxOG03a19qMWFBcTRvay1tYWFYQU12NXhuVUJHSnNvSVZNQnJyYlgzQ04yVWZoeC1wNUh3LV9VTzJzQmw0dzhFaUdrM3Rud2FkMjR2M1JWM01yTW9MUDJGV2xvV0VqS2I0bW9GNktQTHBxTC1YaWh4Nk96bDhneTJIQlMtbUtET1U0Mm8?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T18:00:00+00:00",
-  "summary": "Google’s newest app is a collaborative game builder, Pillowfort &nbsp;&nbsp; TechCrunch Try Pillowfort, an experimental game creation tool built with game creators &nbsp;&nbsp; blog.google Google has a new game-making to",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Claude AI เขย่าคริปโตฯ อีก ผวาเจาะ Bitcoin ได้ ตลาดร่วงกว่า 13% - ประชาชาติธุรกิจ",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RNEtBakc1SGNRa1BMTXVUelZjT1F0dzVUTFdSSEFJdUtLZ3Exd2FhTXJZNHd6d0pXWi1UMy1BZmVmU2xHRkxsWjBLLUxIUXBSNFhGTF9Xcw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-03T17:52:48+00:00",
-  "summary": "Claude AI เขย่าคริปโตฯ อีก ผวาเจาะ Bitcoin ได้ ตลาดร่วงกว่า 13% &nbsp;&nbsp; ประชาชาติธุรกิจ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-  "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-  "source": "The Hacker News",
-  "published": "2026-12-03T17:45:35+00:00",
-  "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
- },
- {
-  "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-  "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-  "source": "The Hacker News",
-  "published": "2026-12-03T17:43:10+00:00",
-  "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. T",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
- },
- {
-  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-  "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-03T17:36:34+00:00",
-  "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Thief: The Dark Project Remastered Reviews - OpenCritic",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSOHFMUVY1Z2NEM3hsSGFycmFqUDl6WUgybDJOVVdIT2tCcUFrTzhQeDA5SVg4T3ZWbmFwYXNiMjQ0aU9XbE40NTZ1NmNlc0hib2JKMVBFbktlUmZXdkNVT29yaUU0UUQ5Y1hCVmJOcmY5XzgzNHc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T17:34:49+00:00",
-  "summary": "Thief: The Dark Project Remastered Reviews &nbsp;&nbsp; OpenCritic Review: Thief: The Dark Project Remastered (Switch 2) - Groundbreaking, Silly Stealth Makes A Faithfully Frustrating Return &nbsp;&nbsp; Nintendo Life Th",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-  "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-  "source": "The Hacker News",
-  "published": "2026-12-03T17:24:41+00:00",
-  "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png"
- },
- {
-  "title": "Method Security ระดมทุนรอบ Series B ได้ 140 ล้านดอลลาร์ ที่มูลค่าบริษัท 1.4 พันล้านดอลลาร์ เพื่อขยายธุรกิจด้านการป้องกันภัยไซเบอร์ด้วย AI - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGtLWEFEUEFGcFZaX3ZfTzJOb1ZPeThzQUszVDlMeU9wNDRGM0U5U1RhMmJBRjlRUXkxV3RwdlI5Vk9XdWZxMC1QakRPSTR5Xzd2OGZQbEJfeHV6dUtVMmVBeklWMXRJekh5UlJPTU5Va1hBNTlXbDFoaGlkdjVOWjJpMFRPbmh5OE9aa1ZHYmpXbFlJM1ZKclI2SHVxU0k?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-03T17:22:02+00:00",
-  "summary": "Method Security ระดมทุนรอบ Series B ได้ 140 ล้านดอลลาร์ ที่มูลค่าบริษัท 1.4 พันล้านดอลลาร์ เพื่อขยายธุรกิจด้านการป้องกันภัยไซเบอร์ด้วย AI &nbsp;&nbsp; Unite.AI",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Earn Rewards During Mega Malamar’s Battle Marathon in Pokémon TCG Live - Pokemon.com",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGxSSkpHUXdlbHhUeS1YMURXZng5MW9QZUl6UFphdS1KT2JaSlhQeDBaQXNFeHA4T2lpdk00MVZWeGxWbGJ2VkRaNHNQMzBHcDVTc3Q0ZFJ4T2MtTjNZcEk1R1U2dE9DbmVOaFBHVmRkdkxYQi1IMTZGcUpDLWtySkk0WUdreGljWmJSb0UxVTZTLXdRdU8zaWZyNU00SWFsOHlF?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-03T17:07:01+00:00",
-  "summary": "Earn Rewards During Mega Malamar’s Battle Marathon in Pokémon TCG Live &nbsp;&nbsp; Pokemon.com",
-  "severity": "info",
   "image": ""
  }
 ]
