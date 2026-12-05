@@ -1,13 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88094",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96944",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96945",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96946",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96947",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96948",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96949",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96950",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96953",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96952",
@@ -2998,5 +2989,14 @@
  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjJsTW4xVlZsYkdnam4tUDhZU0RNNDFDMmRqdDVTcWRoekNxUEN2cWtsU1Ftelo1UVpJYlh3TkZURkNMNEUweGliMHpJRjZrVjc2Y3k4MUZQNE90UXpoZTlSUWl6WXBhUDJYVmw3emNOZ1pPZGxvUU1URHE5VS1EZERmQUxvVnU1bXp4MkJveG1GUlY4emdGV0pYdC0xTVYySGJvZGw2S0NZOUU2SEUtLUMybkZnSU9Jdm1mLWFIUQ?oc=5",
  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YXF6U0E1OUFxSlNCaThWWlVSajVTWWdrYmt5ZGd3cGVOTURtMlRLMXctVXh0R0x0ZVFUanROV0l2ZXNyWDFFLVBKSkJQdHE2ZjBmSFp0MUlXcUNfTEhaRVNGVkJtSmFn?oc=5",
- "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HajRybTZjeDRjTWMxRU1keVNNSGo5ZTFRb245a1o2YzNHX1dTMjM3MVk1NG1LdWQ3S29TbWItc1c3Q0RRNkdiNTNZSk5NcFQ3MTBTM0VCSmFBbm42?oc=5"
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HajRybTZjeDRjTWMxRU1keVNNSGo5ZTFRb245a1o2YzNHX1dTMjM3MVk1NG1LdWQ3S29TbWItc1c3Q0RRNkdiNTNZSk5NcFQ3MTBTM0VCSmFBbm42?oc=5",
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pdVZPX2FqRmNKeXZPUlh4ZlYtQU5JZm9BcEVFdDhVaEZtUGhDRmRzNUN1c05oY3RhMFFaV2JxNFFlOTlrdjlTSFJJeHFJQVVETGhoNHM1QXBXV1dvYzMxQlBWSEtVRUhaYXNDNEd5ak5NU2FMQXVSREVhSQ?oc=5",
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzQVBuczFPLUZXaXRMSG9HckpveE4wUDA3MVg2VE5WZVdLajZEWDhncEhkcHRRNUFWeS00X3F3Y0dROGowOXdPejUzOW9QTFZqNVhKUGprMWtUcHA4TXljTXdqZFhyanFqTmY0NS1DWnJ3QXFhYk5LSk1keDM?oc=5",
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUZiUnJ6RFExS2lGcmFES0dVVWdWM3JZV3JwN1pMd0Jod25Ob3J4ZmEzVUFSWFlMNUdXUlQzNVNhNVZPdHlTQkluc2pFVDB1OWlZdzRYMlVrZUJodkVIdnNnaXdpN2VMLTJlVklIcW5QWjVTajVfZnpOSGY5a0Z1S09EVi0tR244al9OVXlkY3pmT1JYUWo5ZFhDUjJJZHdEOG5XbEpiU2pOR2NFRy1sWW5TeFltZE51VFhibHkwWE93cUk?oc=5",
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wUHJraGhlLUpvQnhPbUNxNU5BRGdsOG4yVUxzNDZtajdCbTY5T1BsSko0ZVdfVFhuVExVWkpDMFlpT3FtS1kydGVlbjE?oc=5",
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zV19FYklTV0x1VHFob08xdXViaklJQ005MXRmNHNVcEpBQkNJaW0zZVJvU2xkQ0V1aXpSaUNfcVAxR3hiRTU0OE5QRXl5TnVWTnc2aWRUVkN3Zw?oc=5",
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YLUhGUElaYkJRaFM5aThiTHJVUER1MFhHMlU1OWhScDB3MnFGMUhGUTRKQ05OaGlNRmhyb2d0Y3dhV3JPV1VfQldXbkxKNnh3eE1XT0cyRS0?oc=5",
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zcGVDMk5uRzEwSWVsS1ZMV25kdGYyd0ZNWHhDNW5POEh0ZHJTUVdtMm9GZm5SU2tnUGhkcFJZbXB3NkY3QkVsa2NocThSTzJuX1EwdzNmNEFnN2NDZnVNczdwaUhNdEgwcWppVTJ2RQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV09FUUwzSHVHdXRjRXZybElnYmJYcEN5MTdMQlFqd0xmbGxDSUVwNG1UNHhSSk9iRHFNQ1Z0Y2JQWDJjNDZVYUhHSEQyMk1aUDNYa0V0bkhGcDBIYnVaNTUyMXRCUERKOTdjQm55aDN6OUNwN0JtRkVIR0x0RWExNkZaZ3ZCcnl3?oc=5",
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qa1o1TWFuRWlpMmpVRlB5OEZQOGhMU09QTmk3RXVCUDhCTTExNV85QldLaDFfM3dOdE1XSjVmMVZ1ZUd5SllxQllTUkhIeUo1ZFRIYlNHTjVJUQ?oc=5"
 ]
