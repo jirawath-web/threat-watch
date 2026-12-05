@@ -1,5 +1,23 @@
 [
  {
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-05T18:51:03+00:00",
+  "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "จีนเร่งพัฒนาชิป AI ให้พึ่งพาตนเองได้มากขึ้น - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14WlNPalFSdEVNcGNsTnNHMERfenF4TVJJaS1PaTJmQUhuMUpzZDVXaGRQaW5aZlFnLUxWdS16WnJ3SjdLZmlJYjVtbHVndFlCRTVPbkRud2FFdkc3blRMLTlOWVo4QzBxS1hSWWFR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T18:42:22+00:00",
+  "summary": "จีนเร่งพัฒนาชิป AI ให้พึ่งพาตนเองได้มากขึ้น &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "การใช้ AI สำหรับนักเรียน: ทำไมบางโรงเรียนจึงเรียนได้ดีกว่า ในขณะที่บางโรงเรียนเรียนได้แย่กว่า? - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEtYZUJlbXVuaFU1a0k4QnBqd2tRdnFXRWZ4S0U0UGhDXzdrWUVGRDJueE56WGF6NW5LNmlLMU5FWERod2J6aHM5bFgzbURORExsTW9yNEZBUWVvYlpZNXJJU3NUYld1LUdjMGhsU2NIOXQ5LXA5cVMtTWNUZkdvN1dvQl8zRzhKbnRNcFBva00?oc=5",
   "source": "Google News: AI regulation",
@@ -7,6 +25,15 @@
   "summary": "การใช้ AI สำหรับนักเรียน: ทำไมบางโรงเรียนจึงเรียนได้ดีกว่า ในขณะที่บางโรงเรียนเรียนได้แย่กว่า? &nbsp;&nbsp; Vietnam.vn",
   "severity": "info",
   "image": ""
+ },
+ {
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+  "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "source": "The Hacker News",
+  "published": "2026-12-05T18:12:30+00:00",
+  "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
  },
  {
   "title": "Anthropic และ OpenAI เผย AI ที่ยังไม่เปิดตัวพบจุดอ่อนการเข้ารหัสบนเว็บ เร่งใช้ Post-Quantum ภายในกลางปี 2570 - Siam Blockchain",
@@ -45,11 +72,29 @@
   "image": ""
  },
  {
+  "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHpsY1dtVXU2LWFTLTRxMUJ3ZjFNeERfbnYxN1lKeDJSeWN5VVpWYlhIc3ZrRHhPZzhFN1dUSzJfeHVuakJCamZERnVRazhETTM0VWRoeGdUb05xQ0JuaXE1OFZmSDBMQWpKbWpWMU5WejNaR19wYVhDd2F3VEtoc0JQck5vandx?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T16:49:00+00:00",
+  "summary": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI &nbsp;&nbsp; Futurism Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea? &nbsp;&nbsp; The New York Times With the New Appl",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Jensen Huang does not recall",
   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
   "source": "TechCrunch AI",
   "published": "2026-12-05T16:45:11+00:00",
   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Apple Wallet Driver's Licenses Coming to These U.S. States - MacRumors",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPclRRZXJxRHZTYzBzY2xkektrNldXRXNkLUtUb2EyWVZnY0lNN1JsdHZhWTBpT1o0Z21qMjdXaDh4VmQ3N1ZFZkJ3LTUxV0t0NkowR3pDNWdBQ0FicFBBenNqY0praFd5MHl4ajlEeE1EVmVIZFBrdnFzTktmbEREME1vWQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T16:20:00+00:00",
+  "summary": "Apple Wallet Driver's Licenses Coming to These U.S. States &nbsp;&nbsp; MacRumors See more headlines & perspectives on Google News",
   "severity": "info",
   "image": ""
  },
@@ -117,6 +162,15 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Django4Shell-1024x576.jpg"
  },
  {
+  "title": "8 more iPhone Duo apps that put its foldable screen to good use - TechCrunch",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT09JLTRHZ0U5MFVSTldiZjFqbVVnXzZsOWtTajdHdEtTNHpXNERnZkVDYnVPNVNUSEJFaXhxN2FaSmY2U25IQWlUMDNOekJZYmUtV0pKaDJ5eXNqOEdpRjBNenBUOTduT0R4NXZmeUU0ZWgtaVlWNlhRMEtVbkNrdnZLQUwwbGw2UlBnV3duR3NHWkh1cWVHcWFVZWtUalU?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T15:18:36+00:00",
+  "summary": "8 more iPhone Duo apps that put its foldable screen to good use &nbsp;&nbsp; TechCrunch iPhone Duo App Optimization Hits 400,000 &nbsp;&nbsp; Gizmodo Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo &nbsp;&",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "บุกอาณาจักรนวัตกรรมหัวเว่ย ณ เมืองเซินเจิ้น เจาะลึกเทคโนโลยีพลังงานสะอาดและขุมพลัง AI พลิกโฉมอุตสาหกรรมโลก - BT beartai",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yTjFFU2RoNEpNOFl2MkxSV1hubWhIb2pDa3F3akxKYnViM2pfdnVhMU1aTU52OEpZVWRMSGZycUNTa1dXQ3pRbHpzSXJCQQ?oc=5",
   "source": "Google News: AI regulation",
@@ -135,11 +189,38 @@
   "image": ""
  },
  {
+  "title": "Another 99 Incredible Details in GTA 6 – From Gameplay Secrets and Easter Eggs to Astonishing Animations - IGN",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRGdMMm5PX3A2blo5VkRkQ0hMQTdjQ1hhUENpTXo3Rk5nanJLeDBoYlVnaDhfaHF5UzZqZjVGNW82VVpUbExIaEhSV3ViaGVkSkV5Z2k3dUVZQXo4S2VZODFqdVJnZTZLTzhGUndxRktIU1o2VHc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T15:00:00+00:00",
+  "summary": "Another 99 Incredible Details in GTA 6 – From Gameplay Secrets and Easter Eggs to Astonishing Animations &nbsp;&nbsp; IGN GTA VI is so big that I keep discovering new things even after beating it &nbsp;&nbsp; The Verge I",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "You Have A Secret Private Jet And Speedboat In ‘GTA 6’ - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFFmbXc2TmdSWEVYRUdzZFg0X0xLUEk1VU5zSEhFV00zcWhYN29Ec0NUcl9iSGZaSW1DbGtkZGY2U215ZWRKT0VsdkJnOE9LcWgyYjNIY1RQQURoWUpwXzBmTWlGcG5QNG9DQjVXSTV5bDV6a19ZMlRDMkVtUnpXRTk3V1labWJVbzFoS1JOVXhyTXRkVDlON2I1THBtdzhRVW5WVDdn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T14:57:35+00:00",
+  "summary": "You Have A Secret Private Jet And Speedboat In ‘GTA 6’ &nbsp;&nbsp; Forbes",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "อิตาลีแนะเอกชน-ภาครัฐเร่งสำรวจระบบเข้ารหัส รับมือภัยคุกคามจาก AI - ผู้จัดการออนไลน์",
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdjFYQ3BDcVk0V1lsalV1V2VmeUxYWXZ6aDF1cV9NdVhudkpfNWZfLXhsYzRHQnd0NjI4VFFlaXZEaV9vMld0YTFCVjRiNTBlX3Ztb1BuSE00ODdjSlE?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-05T14:56:00+00:00",
   "summary": "อิตาลีแนะเอกชน-ภาครัฐเร่งสำรวจระบบเข้ารหัส รับมือภัยคุกคามจาก AI &nbsp;&nbsp; ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Intel Core Ultra Series 4 \"Nova Lake\" CPU Badges Surface - TechPowerUp",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblpzQmtMTXpucGNiYVBtMFBLOUtzSXFCMGVoc2ZlSHRoX0F3cTRLVTlzYjJOU3A2b21ZSEZhY1RoNWpUWGE4N0g4VzNMSWpsZF8xcVl4QnZpRXNHRjZzMHhvNUFmQ2hvZm9yVW9uSm85Nm1CazNJU1Z0VnZHT2l1VURkWEVRNDUyRktzczg1V0ZLNFHSAZgBQVVfeXFMUG5abHlRQmVYRDF6QUlEek56SzNRMnBBWHlJWFNmZFkwbnFqWmVVbGNSM2EzRnF5LTh1ZE1qR1EzNFh4aTJFM0V0NmhkaF9GamlKc01JNFVxcFRBcmJXUm5uLVJ4RVN4SE5BaG5mWEV1YXMwYllPNVg5cFp0MkFXdTZNcUpkbVA3V0xJQUNHWFZrMV9sWFo0TVg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T14:42:52+00:00",
+  "summary": "Intel Core Ultra Series 4 \"Nova Lake\" CPU Badges Surface &nbsp;&nbsp; TechPowerUp Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day &nbsp;&nbsp; TechPowerUp Intel’s Nova Lake processors will no",
   "severity": "info",
   "image": ""
  },
@@ -1197,6 +1278,15 @@
   "image": ""
  },
  {
+  "title": "Need a console for ‘GTA 6’? We’re tracking PS5 restocks - CNN",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BMjBCajNJUmZ2MFhKeU55YWFOY00xMzJTRDZOcTdTNFNBczU1TDB2RUVKbnl3eEQxMHcwSXNfT1ZqNDlMd3RtTUt0ZW9vNlBKNTFJNGl5TVFXVURuYzNJTWhOcmdTSHFMX3J4eHVrWjZScmdMNHc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T20:00:00+00:00",
+  "summary": "Need a console for ‘GTA 6’? We’re tracking PS5 restocks &nbsp;&nbsp; CNN Cyber Monday PS5 and PS5 Pro deals: Check deals at Amazon, Walmart, Target, and Best Buy &nbsp;&nbsp; Mashable PS5 Cyber Monday deals 2026 — consol",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "EBay to Remove $100 Million GameStop Auction Citing ‘Violation’ - Bloomberg.com",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlFaZm93bG5UMEw4SDdia185eE1VM1ZzaUlYZ3JVbl95VS0zcFZnVU9mWGxzZHAxNFF4OXFpTTNqdEZ0SG13R0wzMXZpZk9UcVcyZ2tra3kwZDJpMWJaSzVSLXdmMVdSNmxMMklQUmRXa3k3c2w1azBtQTJtMUZxNmVQZWNyOUphSHZuaTFocjdsamRkTW9jdWkxeTJObzZaQTJCYnh1U3d5UHBCeUhKVw?oc=5",
   "source": "Google News : IT Technology",
@@ -1229,6 +1319,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T19:39:04+00:00",
   "summary": "Anthropic เผยเส้นโค้งการสูญเสียและเสนอให้กำหนดจังหวะการพัฒนา AI โดยใช้ตัวชี้วัดหลายด้าน &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Luminox Drops a Lightweight Tactical Dive Watch for Under $500 - Gear Patrol",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ydGJadTVoOHhwMEVtR18xcklQZGxURzc1Sk12SmJMSXc0SngwSnppMGpSRy1Zb0doM2t4LVJTZkhCUFhSUXFxcWFtV3l2ekNyOG9YWHlKTVlxMHNvWmdOQlp1a3gtQVgzR2pKOXlpbV9wSi12U1pORVFyQXc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T19:30:01+00:00",
+  "summary": "Luminox Drops a Lightweight Tactical Dive Watch for Under $500 &nbsp;&nbsp; Gear Patrol Luminox Launch the Green Sea Turtle 0320 Series for Everyday Adventure &nbsp;&nbsp; Oracle Time Luminox Green Sea Turtle 0320 Series",
   "severity": "info",
   "image": ""
  },
@@ -1292,6 +1391,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-04T18:35:24+00:00",
   "summary": "Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day &nbsp;&nbsp; TechPowerUp Intel’s Nova Lake processors will not require new CPU cooler &nbsp;&nbsp; Tom's Hardware Intel Core Ultra 9 4990X And ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Play the Deep Freeze on December 8 - Minecraft",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nODBZTEh4V0hhbDN4NHpUanFSdVpkdG1TMmVPckc4ZXZKNXlqUUY4dE9ZNXZTZVB1aF9pU2h2alZNM2JyZDFhdHc1V09GNGlubjVfb2h4NU1GSEFWc3hIWTBrVTdienh3dkJqVXRSNTctQzlINkdRdld2eW84Zw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T18:26:05+00:00",
+  "summary": "Play the Deep Freeze on December 8 &nbsp;&nbsp; Minecraft Minecraft Deep Freeze Update Set for Release on December 8, 2026 &nbsp;&nbsp; India News Network Minecraft Deep Freeze release date is set for Dec. 8 &nbsp;&nbsp;",
   "severity": "info",
   "image": ""
  },
@@ -1688,114 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-04T14:02:11+00:00",
   "summary": "All Confirmed & Rumored Games For The Game Awards 2026 &nbsp;&nbsp; Insider Gaming Watch The Game Awards 2026 Live On Disney+ &nbsp;&nbsp; Disney Plus Players' Voice Voting Begins For The Game Awards 2026 &nbsp;&nbsp; 80",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion - 404 Media",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzd3MkVwS2xPaWhsTi1IbG9UNy1JdXEzTkd0YmF6aUliclI4OW80bzFHSEtlR0QzUkUybUpSVUdRQ1hFSlNhYkZCeVByMnlVdmw2T0N0cWRIY1dfeXIxX1R6aWxyTEd6SDdwdG4yZFBDZFk3ZHpiTVQtcGFYNVI4eUhpTmo4UWkzN3NzYW5EbHE?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T14:01:43+00:00",
-  "summary": "The U.S. Government Wants to Mine the Moon and Make $300 Billion &nbsp;&nbsp; 404 Media The Cislunar Economy: A Framework For Economic Development &nbsp;&nbsp; Business Facilities Moon Mining – New Report Flags Policy Is",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Boston Husband Lets Wife Believe He Forgot Her Birthday Before Revealing Sweet Surprise - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3V2SjZhMElLeVpyVFlmREx5X19QajI3VzluLWw5VGZ0RW84X1ItdFc3TXpBaGpxZ0wwYzlXV1Y1S0c1N3FtSy1CRENGRThfR1FGb3JodGhvXzlmZXZmcm9kdjBPVE1XMWJyRzY3bmRZckVBQ1ROTnI3b3dDSDE4ZXR6Z0FyMzhITjB2cnVMcw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T14:00:28+00:00",
-  "summary": "Boston Husband Lets Wife Believe He Forgot Her Birthday Before Revealing Sweet Surprise &nbsp;&nbsp; Yahoo",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Kindle is finally a great gadget - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubmltVDlsdmRQTGFVaXNZRmNGaTh5Yl92VjlGcE9VczhySHNyYkM1bGJIbFNRMlA0U3hPUkZBb3dKVGpsQ3Z4Yk5LUXVBWklnTkdxaHZpcTRYZVdzM3VsdGZDY1pQdDBnVlFlT294LThpbEU3amVXOWZZNHI?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T14:00:00+00:00",
-  "summary": "The Kindle is finally a great gadget &nbsp;&nbsp; The Verge",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Path of Exile 2: First Impressions of the Big 1.0 Release - IGN",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxxbWNyTGxfVm45U3YwamVRdDhYYkRhdGYtMDdwYmNrS3RsQllYZG9xQWRSNmNMd3JibUh0MEZUcVFucnloVHlfNEcxcExadlE5Q0tCR3lNeHotM2FnRE9hTlpOclJNUldYNkIyZ01KRU9xaGk5cWhRclNFa0dPUnlsVXV6NG1sd19FRQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T14:00:00+00:00",
-  "summary": "Path of Exile 2: First Impressions of the Big 1.0 Release &nbsp;&nbsp; IGN Tencent’s ‘Path of Exile’ Studio Shrugs Off Fear of ‘GTA6 Effect’ &nbsp;&nbsp; Bloomberg.com Path of Exile 2's Brand-New Classes Are Both Amazing",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did - IGN",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSlc0dko3ZXdtR1NDVlBFSDFzcTNuVThLdVhUSjJHem02Y044NjM0SlV2ZlFybWlNMnNiR2Y3TUluS0VpaEg1am5mUzVoejZ3VHRxb1Y0Vm9KcDF2VmtEdnFZNk9CdlVrMS1tRHVEc295Sy00cDZCX3BtemVqdVVHQnRjeWV6N1Bjd3haX1RSMEpjdS0zZHBFeWUzUzZ2ekt6UzljMHJTUmVxX0Mxc0tTbkQ2cUFDRWcyRko0VUFNOWthUUJFLVEzTy13Ym8?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T13:37:30+00:00",
-  "summary": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did &nbsp;&nbsp; IGN A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut &nbsp;&nbsp; Forbes GTA 6 Lead Says T",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic ขยายการใช้งาน Claude ไปยัง Apple Watch - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05NmJWdlFkdFIxVjBjYXpyZFVRTnRRZDJQZzRncUlMd3g4cmNXTVl4VTNiTjlYbTFRVks3bXVkTmZKRmJxRkhFOHo5dTdkckpMWXh3XzNwcF9iWkp3S0xiNmRac3h5NGkxRGRINkdhcW54dEND?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-04T13:36:17+00:00",
-  "summary": "Anthropic ขยายการใช้งาน Claude ไปยัง Apple Watch &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "แคนาดา: เหตุละเมิดข้อมูลที่ใช้ AI กระทบเอกสารใบอนุญาต 125,000 ฉบับ - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlNvZVRhcl92aFZJVGlNRGJKTnhfTUtGeFdvNkNITjZobHp6aDZoSU1KZkI5dzZWMzhfYjRlZUxzZm1pSW9EU3hOWU9JYVZtNnFFQ1BJRU5kMy1JY3h5eHNvWDBHU1d5b2QzQXdjUHRwWVhHN1A1a2pXdUVoMkd4MG9Id0tfQQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T13:33:57+00:00",
-  "summary": "แคนาดา: เหตุละเมิดข้อมูลที่ใช้ AI กระทบเอกสารใบอนุญาต 125,000 ฉบับ &nbsp;&nbsp; OrcaRouter",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "PS5 Feature Update Quietly Adds Beautiful Nostalgic Theme - PlayStation LifeStyle",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXBhdXNkVUZzVDVjUU5BTjlEUzdJdlJHTEMyeDRhUTVUaWo2OVB2UlZwTG9PNDJMc1VrQ0VRU21XQjhiLXdBdEtkZXhyWHZIRkNZeFZyWXk3by1hSkdLcWR4UWpwcnlIdURnOHRrdkhNWWs5YlE1OTcxRHZGcl9IcGxsNkdFUnQyRFRQSlNpWmdwbGVz0gGaAUFVX3lxTE5yall4OVlkN3kxRDgybHpfOW5WRGdMNTdkN1o2WG5YeURSdE10RTNaRXRBZzZ0Y0cwbzNJbXJ5Tjhhc0FkbzBNZ0pBY3RBaGF4WVg3WWV4UGFlMHdaVFBpX1R3NEl5cm5ya3dGZFBTQzRpaEhsYkl0azdVdG5yTnNGdHJyTi1PWFVtUXljSTBIZDFEdnBCNkxfSHc?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T13:30:00+00:00",
-  "summary": "PS5 Feature Update Quietly Adds Beautiful Nostalgic Theme &nbsp;&nbsp; PlayStation LifeStyle Celebrating 25 Years of Jak and Daxter &nbsp;&nbsp; Naughty Dog PlayStation Drops 4 Free Downloads, No PS Plus Required &nbsp;&",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "OECD ปรับจีดีพีโลกปีนี้โต 3.2% เตือนเสี่ยงฟองสบู่ AI กันชนเศรษฐกิจเริ่มร่อยหรอ - bangkokbiznews",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZE9aNEtMNE5EOFk5RE92UmtGeDBYaW52QWNweEtVV2xDSTdwM1BjeWlMMlBDdEl3QUhiQ0FOMk4wdTVsUGRXV0dFQ3cyYkVNZnE0LTBLWmwzVklOclpWY3BWLU0?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T13:25:00+00:00",
-  "summary": "OECD ปรับจีดีพีโลกปีนี้โต 3.2% เตือนเสี่ยงฟองสบู่ AI กันชนเศรษฐกิจเริ่มร่อยหรอ &nbsp;&nbsp; bangkokbiznews",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เมื่อวันที่ 2 ธันวาคม 2569 นายวิชาวัฒน์ อิศรภักดี ผู้ช่วยรัฐมนตรีประจำกระทรวงการต่างประเทศ หารือทวิภาคีกับนายเฟริดุน ซินิร์ลิโอลู เลขาธิการองค์การว่าด้วยความมั่นคงและความร่วมมือในยุโรป (OSCE Ministerial Council: OSCE) ณ ",
-  "link": "https://news.google.com/rss/articles/CBMiswdBVV95cUxNVnpBaVFTUUNYb2lJZ1lhQmlsMldiNGdwNzNIaWw2MlVjUTFNckdLVXI2dW5hVWNmRGd2bjk5a21tY2RaemVmWmpYTURvU2x2bEFqcWhIVk1sOGJoMVpPVUUyVnVoamItVHRzTlJNQ1BjdVR4a21RWHJ5Wk1WVjNwa2FTN3FHRktxb0dxSXNiNklQM0cycWE3c0JMVEdONDA4NENBOFhQd3BfXy1aLTBVQW1COFhWMktNd292bFRaWlNDUUEyc1N4UnluWHcyUzhCWXR1NERPVVhMY212ekxTWVh0bFZMT01nTzNUb3l0cnJjS1NtYmVVX2FoQUlYY1hpeUZWdzR5SXd2Q09ibG5ZdkRiRGdlazNuS3BJZnU4Vm9YSTB2bUZ4Y0dGYmpGUjdrRVRISmx3aFpKZm80NTBNejh5MWVISC1TU0ZBYjZEbzBUUmZKTTIzanRxajZXNXJzcjZSaVRSdnk3bzdhaHhxUWN5cVE5bklpMV9DdTEwcUVTRWpOSEtIMDl4bUtpcmUydFA1bmNPQjZzYWp6Tk5pUE52SzJZaUZ6TVFrZ0RZZ2gyMHgxb3B4RFZOVENhTENkaUZIbTZzR0QySkt4RUlaUk9WRWVMYUcxaHQyZ2NFX2U5cDFvQzdKaG8zc3VhY0hNNEtLc3o4dUhmOHdxSHBRNnFxUkJOZmdkZzVBX1AwNHJ5UXlrQ2M3OUo5YTZ4M3dzOTdtTUZ4aDhJZlVQVWdvbXBiM1lwMHE3c1lhdGM4QnY3ZmJMRTVlZHd1SjB3dWlUNVpYc3JwYUcyaDFMSTR2TGM1WmlvTFNlX3NtZUdULXA2QmhVcW9HeTB5dEhXMGp0YWRGTlNPekI3SnNFU2tGT25RVHcxNFk1XzhuTXJRTkpXSUtnc3dlc1lEZDBDZUJKdTg2VUVwajVkZ2xISXhqRUowbV9SbVZacmY4N1FVUExnV3lxeERpWTNoanliQjVMMGp1dzVwOGxCell5d1poOURLaVZaQWViVDNPb3FVTXNQUTl5WFluVkVIc1piNDNRY3BIR29NVFZxLWxmYVU0eGRVVHlMMm9wZ1RQdGNuZnlkSUF3Tmg3dGJfU1dyOXE2TGFVZmlhM1FOOVdDc083QWlWTWpZb05kWG9qaElMUHJId3NFOVRlcldLUVNxWVJRYXZ1aTlON21IVE12TTFfUlZPM2owdExlZDlEeVFQcEdqcVBvZm9hZnBfTWR3b3I3Smo3a0dVZVhTQnhRZl9IYUctbw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-04T13:23:28+00:00",
-  "summary": "เมื่อวันที่ 2 ธันวาคม 2569 นายวิชาวัฒน์ อิศรภักดี ผู้ช่วยรัฐมนตรีประจำกระทรวงการต่างประเทศ หารือทวิภาคีกับนายเฟริดุน ซินิร์ลิโอลู เลขาธิการองค์การว่าด้วยความมั่นคงและความร่วมมือในยุโรป (OSCE Ministerial Council: OSCE) ณ ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "‘AI-proof’ font launched by Australian university - The Hill",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczB3Q3BKa3hXS1BQUDNYQnhyVUNraWxteTQ1MkwzLUhCVG9vNmlodXNxX19ENHQ5bGVkek9qVlFXbEtOTEFaUW5WbFk4LUhkZlh0ZHFZVm9ha3E2T1AzZGg3LTlzVjdURk5ocWdOWWhJU1pobE9USkxFMWxRQkFkSnU0R2dNYmN5RWFpbk1XMm80eHpETnR5R0d4LUdaRnNEZ3lEWjM4bnJidlRvc0VtSHZuY9IBuAFBVV95cUxQUFN1amJSbmZJUlc3aXdyLWp5aGM2TEpsNGhLTE50Mnd0akJzMU5tTW5ET3N0SjlQZkpEVlU2VnoyaFl3UmlWMFNnOGExZWpQazJaTmdwOE5WaVBKVEJhVUlGakVlZ1hmT0hrbE5LZGMybTN1eGg5dnp1d0phS0pGeGxMVGpGREwza1ZQaVUzdzdva2pxamxFcFZBWXBEclZFTldvNUhMRVdHRmtaUE9SNzVLMmZjaDRJ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T13:23:00+00:00",
-  "summary": "‘AI-proof’ font launched by Australian university &nbsp;&nbsp; The Hill RMIT launches ‘Sans AI’, a new machine resistant font that can’t be scraped by AI &nbsp;&nbsp; ArtsHub Introducing Sans AI, a new font that AI tools",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5 - Nintendo Life",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2VIdFNDZHEzSFQxN0lDUWF4NkdCTWVST2FhV0c4Tl9WS0NoRTc4MFQ0eTQ0ZGFVSlpaWFBLWmtiM1ZVOUZRaUZLaHJPbXZFMUY2R0tfZzNVYUVEdXNjbTI3Q0VRbUIzU3NLNURmOWx5MUV3YzZLbElIY3dDaEo3NmhSbkVYdXBMdlBPTVdrWFNQSGpCLUVBSGFBVlNFcWtfYWhOQmJzdTRpRVNTOFRKaEdHSFdZYzg?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T13:15:40+00:00",
-  "summary": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5 &nbsp;&nbsp; Nintendo Life The First Review For Professor Layton And The New World Of Steam Is In &nbsp;&nbsp; Nintendo Life Come Off It, Leve",
   "severity": "info",
   "image": ""
  }
