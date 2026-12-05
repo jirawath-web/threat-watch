@@ -1,13 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97816",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97817",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97819",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97820",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97821",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97822",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97823",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97824",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97825",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97826",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97827",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97828",
@@ -2998,5 +2989,14 @@
  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5",
  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFI5VkdCRzk1Rm1IOEtacGFncktsNVhuLXpUNTBScFlqYlJybFB2b2xXVk01a3h4N0FCb21BdThTMEw1TE81X3VlRkFpdndlNFhUR19TTUd2YzRGWUx2X3VabWNKMGFVU1JRTHdEN3U5SjNYYlRycVRGR25TZFlUV0Z1QjBkZ2RRSjRsNE9kX3hYVE85TW1SM2RIUklteXpvQ2NOYmFZeXhGOFMzcUpV?oc=5",
  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Pd01ZSzNVaFVVcWhaNEJSMDFuMG41Vi1ScjYwSGNzV1hESlZzdllBMjNGZnlfUEU5MlprN09BSlJGNVNadmpWWEdaYmhlbWU0VzJSUzVWby0tU2RrSms3YW9RbUd1MVd4WldCNnpoWHc0Zjg?oc=5",
- "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+ "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yc2tTdHMtemhSalpCRHRvaG44cnMyckFHVUJUODJDTzRWcGd2WU00QTJWOVJ3a0tERldLVFJrYnNfRzVZYlJMYk55bU1tQTBUT2tsX1Z6MXFlSkNxVW8zTTJsZ1pGTGx5RlNqQ3plVGpUWWVXZHc?oc=5",
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVRwVUtmUmZiS01HZm5ZdnI5UjdVcWROLURBZy1nOVZyQXlQaTVidlhiSnI0WHJOU3F6R0IzU29jdHRSLUQ4d3JIXzA0WUdnMVpkc3FpWlNrZTQyMElmMzV6VmlYakJoWHRtb1N2bGd6R2hfQjVsMENISFA3NWRoaERQVFVjaWRhbTdxM1FUMA?oc=5",
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR05BV0Z6eEZBRXFydFloLVhvd25RVjVnU0d2SnRmT2dBRjdLblBTQURBMkw3UnYydXFmU3RMbnB2RDFvNDJrQTUyZWMzVC01Vlg1MmZGQjhoY2cxN0RIRkY4NjdKRlM5ejBlNzJ1U0JaRVFkNkY5eEhXWTZqdjM2VkN1Y01qT1FscHlacnBzRXdGaUphUWRkOFdWWmZTLXZTeVB1Yks4WkxyZw?oc=5",
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sTGlDTk82dHVfS25YXzhfNkFWTEw4YjVRWHpZQlpLZEFRUFFKTjBKSVZZZG1kTTJQaFoyY2JJQnQ4eVljV0E1c050eHBBdzdBWXFSRnNZOA?oc=5",
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE5fN240cEE0RTg1WUNsWjV5dTFRWXppc2N6OHBLZHVXTV9WZFpkb2ttVHprTVlFR1Y0cnB0QzN4MG9pVXdsendVejBLVG5CNkFxR0VXVndhM1BZc0l0a0Y3ekdKYnRlWlI3dFJtRmhWcUFhQ3BkY3NaTlNXUXJtaG5tRGhacXdEcVFKNlZwanRqaDJCeEpGZjZWVkpjd19JQ0tWWS1Wc1RfNS1VUHdBWVF3MmM?oc=5",
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zeDROZ2J0VGlIOXpZTll2c0pmYkREdG9laGFNU2N2NGZkNnY5QVZ2Qjd6cWViRHpjOEZfYnFNN2pBZFVZUjFQNTVoSC1pcEJMRVNjeTJtMTh4ZnA2ZXAxQ21FbUw5VTRCaHlCV19uVkM?oc=5",
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzZmktYUNsQ1pQci1SSW1nVmJRbi1PTVI0Wjd2LUpPNFRxWDhQYTNtanlmN0pSb24tRF80RjJWdjIyUU5YdGw2ZDVPY3N5VnhFamN5eFJNOG9HLWRfWEFZZQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xc1U4dm9XODNBTEF3WkltREJCRkN4Y0lnbmljWUcyTVlha3ZQX2tZQWpaZnN0U2EwYjAwMG5OdjMxTUlUS09MMVp6bThDcWZPY0Fqc1hjM3F2VkpUS1pEMw?oc=5",
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42dXBFUnFYNmJmeGcwcUVfVGtkTnlwV0U2SlVNd3o0Y2JENHczNXhBd0QtazAzWEpwSENwYVFhQWRWM1daRy1PcW5XRXdfYlg0TUV2a1F3dERMdzZ3Q1VFWA?oc=5"
 ]
