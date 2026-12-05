@@ -1,8 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97812",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97813",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97814",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97815",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97816",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97817",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97819",
@@ -2998,5 +2994,9 @@
  "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ydGJadTVoOHhwMEVtR18xcklQZGxURzc1Sk12SmJMSXc0SngwSnppMGpSRy1Zb0doM2t4LVJTZkhCUFhSUXFxcWFtV3l2ekNyOG9YWHlKTVlxMHNvWmdOQlp1a3gtQVgzR2pKOXlpbV9wSi12U1pORVFyQXc?oc=5",
  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
  "https://news.google.com/rss/articles/CBMibkFVX3lxTE14WlNPalFSdEVNcGNsTnNHMERfenF4TVJJaS1PaTJmQUhuMUpzZDVXaGRQaW5aZlFnLUxWdS16WnJ3SjdLZmlJYjVtbHVndFlCRTVPbkRud2FFdkc3blRMLTlOWVo4QzBxS1hSWWFR?oc=5",
- "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02aUxyTDBTMDBOQTFRUUwtWGswQXpFUUxFU1lXLUtsRHQwaUtROWVQMGl1N3FXeWFYOXBxR0ktbnlzZzR3NTd0bFNsMEg4dnFCUUZKbDdPZF9ZamhBdy1kVWp6cHpjLVk?oc=5"
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02aUxyTDBTMDBOQTFRUUwtWGswQXpFUUxFU1lXLUtsRHQwaUtROWVQMGl1N3FXeWFYOXBxR0ktbnlzZzR3NTd0bFNsMEg4dnFCUUZKbDdPZF9ZamhBdy1kVWp6cHpjLVk?oc=5",
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5",
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFI5VkdCRzk1Rm1IOEtacGFncktsNVhuLXpUNTBScFlqYlJybFB2b2xXVk01a3h4N0FCb21BdThTMEw1TE81X3VlRkFpdndlNFhUR19TTUd2YzRGWUx2X3VabWNKMGFVU1JRTHdEN3U5SjNYYlRycVRGR25TZFlUV0Z1QjBkZ2RRSjRsNE9kX3hYVE85TW1SM2RIUklteXpvQ2NOYmFZeXhGOFMzcUpV?oc=5",
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Pd01ZSzNVaFVVcWhaNEJSMDFuMG41Vi1ScjYwSGNzV1hESlZzdllBMjNGZnlfUEU5MlprN09BSlJGNVNadmpWWEdaYmhlbWU0VzJSUzVWby0tU2RrSms3YW9RbUd1MVd4WldCNnpoWHc0Zjg?oc=5",
+ "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
 ]
