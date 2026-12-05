@@ -1,10 +1,55 @@
 [
  {
+  "title": "NT Cloud ยกระดับความปลอดภัยคลาวด์ คว้ามาตรฐานสากล ISO/IEC 27017 และ 27018 เสริมแกร่งคุ้มครองข้อมูลส่วนบุคคล - BiztalkNEWS",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVkVqNnVqTEljZVNncGdEdGlPZXhvcWxlZmJCSUhIRHdtd0ZHRUZMY3AybGJkV0xBYm9WTF94X1JmUlVER3dBVmhCMElKQlNpSGRVQVd4Y0NFdGY0aXlobW45WWMtMmNuVjAwZ2NWN0V5d1pQRWg4aWlUZWpZQVZTZ3dpWW03TGRmN2NRMk9vcGFQWWs5?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-05T16:03:25+00:00",
+  "summary": "NT Cloud ยกระดับความปลอดภัยคลาวด์ คว้ามาตรฐานสากล ISO/IEC 27017 และ 27018 เสริมแกร่งคุ้มครองข้อมูลส่วนบุคคล &nbsp;&nbsp; BiztalkNEWS",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "แจ้งเตือน ช่องโหว่ระดับ Critical ใน Linux Kernel เสี่ยงถูกโจมตีเพื่อหลบเลี่ยงการป้องกันของ Firewall ผ่านแพ็กเก็ต IPv6",
+  "link": "https://www.thaicert.or.th/2026/12/05/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-14/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-05T16:00:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน ช่องโหว่ระดับ Critical ใน Linux Kernel เสี่ยงถูกโจมตีเพื่อหลบเลี่ยงการป้องกันของ Firewall ผ่านแพ็กเก็ต IPv6 first appeared on Thailand ",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Linux-kernel-v.2-1024x576.png"
+ },
+ {
+  "title": "Researchers Develop Physics-Informed AI for Landslide Prediction - biztalknews.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb2R2OGJ2MkN3R1RzbEk5dDNpbUdaeXgxRUNfNDlmcW53ZEYxM0YyTktNRVg1aVNDNmp2Tzd0R1I2VG9RSDZqYTF2YXY4d3dFQU1DVW42MERESk9rRWVqZ2ItODRXWXlMRUJKZlFrb29sb0h4X1NkcVgtNlZmeW9FTTI1UVJGak0zWTlB?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T15:48:58+00:00",
+  "summary": "Researchers Develop Physics-Informed AI for Landslide Prediction &nbsp;&nbsp; biztalknews.com",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "อัปเดตด่วน! พบช่องโหว่ใหม่ “Django4Shell” บน Django เสี่ยงถูกแฮกเกอร์เรียกใช้คำสั่งอันตราย ผ่าน GeoDjango",
+  "link": "https://www.thaicert.or.th/2026/12/05/%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%ab/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-05T15:33:18+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post อัปเดตด่วน! พบช่องโหว่ใหม่ “Django4Shell” บน Django เสี่ยงถูกแฮกเกอร์เรียกใช้คำสั่งอันตราย ผ่าน GeoDjango first appeared on Thailand Computer Eme",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Django4Shell-1024x576.jpg"
+ },
+ {
   "title": "บุกอาณาจักรนวัตกรรมหัวเว่ย ณ เมืองเซินเจิ้น เจาะลึกเทคโนโลยีพลังงานสะอาดและขุมพลัง AI พลิกโฉมอุตสาหกรรมโลก - BT beartai",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yTjFFU2RoNEpNOFl2MkxSV1hubWhIb2pDa3F3akxKYnViM2pfdnVhMU1aTU52OEpZVWRMSGZycUNTa1dXQ3pRbHpzSXJCQQ?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-05T15:06:33+00:00",
   "summary": "บุกอาณาจักรนวัตกรรมหัวเว่ย ณ เมืองเซินเจิ้น เจาะลึกเทคโนโลยีพลังงานสะอาดและขุมพลัง AI พลิกโฉมอุตสาหกรรมโลก &nbsp;&nbsp; BT beartai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXNDNE9qZ1hXdDRwRnU0WUpVSENMd2VNT2tQR01IN0NjYmtIS3dXVWtCMTJpT05XcWE0NEhybENtd0FZTDRtNmliZGlCRmEyMkNPMDJudEs3M1RRdlBHMzNDSWJlTUNoWWpMLThZTWVfelNkSlZwcTZ6cEtPQlpvRFE4czhrakpRV2pHX0ZTTlJSZ1ZfNE9vcV9hMkF4MzUtQ3VQTGwzSzR4ZDI3ZFZQOEZvVERBRWFKMWoyV05VNA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T15:00:00+00:00",
+  "summary": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online &nbsp;&nbsp; Digital Foundry GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago &nbsp;&nbsp; Insider Gaming",
   "severity": "info",
   "image": ""
  },
@@ -108,6 +153,15 @@
   "image": ""
  },
  {
+  "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up - Wccftech",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T11:50:13+00:00",
+  "summary": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up &nbsp;&nbsp; Wccftech",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "MI6 เตือน \"ช่วงเวลายากลำบากรออยู่ข้างหน้า\" ชี้ต้องร่วมมือกับ ‘จีน’ คุม AI หวั่นเร่งความขัดแย้ง - bangkokbiznews",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SjhoS212Y2hrOGc3VzluZTE4QzA2OVQxallwVUR3dlpmTGtDWjVDbllUM3FlaEEwYzl3ZWhXUlB4MDQzTWtJVFBXaHZrczhkMmhkZzFuUWNUVHZGYUtlZkV3RjZYT1U?oc=5",
   "source": "Google News: AI regulation",
@@ -176,6 +230,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-05T09:55:14+00:00",
   "summary": "GTA 6 Online will be released in May 2027 and will be sold separately for $40. &nbsp;&nbsp; GameGPU GTA VI Online December 3 Date: Did Rockstar Launch Online Today? &nbsp;&nbsp; stupidDOPE These ‘GTA 6 Online’ Leaks Can’",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "\"สมาคมกีฬา\" จำใจ รับงบจาก \"กองทุนกีฬา\" ที่ใช้ AI ตัดเกรด ฟันธง อนาคตผลงาน \"ทัพไทย\" ในเวทีโลก ตกต่ำแน่ - เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NR01vWXdDTG53LTRZVkJ6X09GQU5wSUxLUEF6M2F0NW9TT0dmUjdjWUxMblk2VHdWcnRNQV8wcnNGWVZRVE9feHJEb3JOUy1XUnhR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T09:53:00+00:00",
+  "summary": "\"สมาคมกีฬา\" จำใจ รับงบจาก \"กองทุนกีฬา\" ที่ใช้ AI ตัดเกรด ฟันธง อนาคตผลงาน \"ทัพไทย\" ในเวทีโลก ตกต่ำแน่ &nbsp;&nbsp; เดลินิวส์",
   "severity": "info",
   "image": ""
  },
@@ -1143,6 +1206,15 @@
   "image": ""
  },
  {
+  "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa010UXJRYWRSM3JvN3JnZEhLY29BZEhweVdXSXJPa2dQelJQTHkycm1NNUt5RjZwUV9NZ1AwcVNPMkpUWGJJSjMyc2U2X1h0dWVFdUE5MmZVenV1MWNiZEtpd01vM0FHWEo4Q29hQ29DT2RBY3NObDNWbGR0MkJ2WGd3XzE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T17:54:26+00:00",
+  "summary": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles &nbsp;&nbsp; Polygon.com Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’ &nbsp;&nbsp; The New York Times Sony is offering pre",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news - GSMArena.com",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXR0YVhDQ1VKb0pmd1NLNEtBb29FSGh6bjJUSnltMUFmV08xbEZ5Q2RhX2tuajBPdV9fQzRTbFQ5dU1UY3pjUVY3M21YbUdjLUhid25Cc1lRUV9FVjBZdTVMZUVMeEJ0Zm9ybDBYdUJpdDA0WUJteS1kNnJzVzNRMTZtV3dlQ2FYUzAzbGZtV2c5VlctcW41aWhmOE8ycDBMbEHSAZ4BQVVfeXFMTmxVcjJ4ZDBreU9FS0FoVk5BazRzRkJRR0ZTNkZpRUlwanQ5dWt3VjVZQUZReHU3TzBBRm5PQ0ZSa0ZYZGpaRTROMURiOGxpYjEybXJQMUtEVGZ0RUVSNVhHa21uUFF2cVFuQXNlUC04UWdWX2x0UHJ4RTE4RUgwUGE0SlVwUzBOR3lmSEF1eTNMelNKYjY0SDlsTDlfOXc?oc=5",
   "source": "Google News : IT Technology",
@@ -1724,78 +1796,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T12:20:18+00:00",
   "summary": "แคมเปญ AI ของคณะกรรมาธิการ EU: ยืนยันความเสียหายแล้ว แต่ไม่เปิดเผยชื่อเครื่องมือ &nbsp;&nbsp; OrcaRouter",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "AI ในทางปฏิบัติ 2026: การประยุกต์ใช้ AI เพื่อบอกเล่าเรื่องราวของมรดกทางวัฒนธรรมที่จับต้องไม่ได้ - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa01mWGRhcVBsLTZpVnFlaEFoZkpySGtSdU5oR0dVTi1lVWQ1YThIVWczSTh6d3VaeWI5a0JaRENSMkVpTzJwMGFKVmZQOHVqQXVfOERBZ2pSWWZ6Q1ZDVDg5enNyNWpUVVp0ekhpOUMwNHdNaUt2NS0waldleEIyazRoZTMzWE95alJ3LU9TX29TaUFRM0s4bXpXdXJ0QQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T12:05:57+00:00",
-  "summary": "AI ในทางปฏิบัติ 2026: การประยุกต์ใช้ AI เพื่อบอกเล่าเรื่องราวของมรดกทางวัฒนธรรมที่จับต้องไม่ได้ &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding - Fratello Watches",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUl2Qkg1TG5kcXZYWm11MkMtTk1xYldCazZwQmFYeE50YW80X0pNZGVBU29TSzVWSjdVSWtUa2wwUmh1dWRDVVVRSnZYeFRHVEZqQ0paYVp0UlFQbVhzWWJ0TnU3eTZscVBsc19NQlAtbWVKQ1ZIUXBsOUhSYi1HYTUxLVdWS0FUNEJJamNKc1diZ1VSMEw5ZndPTDB3eXBwQ1hwMVRJdC1VVjRnYXVkSXNnZlRPeXM1LWFB?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-04T12:04:06+00:00",
-  "summary": "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding &nbsp;&nbsp; Fratello Watches",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-  "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-  "source": "The Hacker News",
-  "published": "2026-12-04T12:02:04+00:00",
-  "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHu",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
- },
- {
-  "title": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้ - Techsauce",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BclA0RTljcFpRMGktNjdETEdNR2Jta2Y2STlJUTBpZE9Bc3c2c3g2Szlxdmh5WlVuOGlKRmhXSU5ZQTNPZHh4WURJa083NzR2M2FwQkx5Sm03b3cySU11bm0zZlhuaHBxUmk4?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T12:01:02+00:00",
-  "summary": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้ &nbsp;&nbsp; Techsauce",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ซีอีโอ Gorilla Technology คว้ารางวัลเกียรติยศระดับโลก ‘Nobel Sustainability Trust Medal 2026’ ชูวิสัยทัศน์ขับเคลื่อน AI เพื่อสังคมอย่างยั่งยืน [PR] - Brand Buffet",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVEydHBZcXVlLWdlc21SWVdTSUZkY01GT2ZHZDIxcDNaNThiMkhQbWVSeDJhalFoRnFod1RBcTlLYU03dU9BbV92ejlXd0NwT2tJdUNGYTZqbm5mY0FVU0VDYkV3aHE0LUxwQ2FJcEpqZEtnVFd2YWl3STZraVB2Uy1LV0lEVWxhVVBaSnUxOU5hZklrNGZSM3ZaczJ2QlItRTFBY21KNA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T11:59:19+00:00",
-  "summary": "ซีอีโอ Gorilla Technology คว้ารางวัลเกียรติยศระดับโลก ‘Nobel Sustainability Trust Medal 2026’ ชูวิสัยทัศน์ขับเคลื่อน AI เพื่อสังคมอย่างยั่งยืน [PR] &nbsp;&nbsp; Brand Buffet",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "การละเมิดต่อเนื่องของญี่ปุ่น: เอเจนต์ AI บนเซิร์ฟเวอร์ที่ถูกโจมตี - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWl1Uk9WTnd0UGM2SEdVWnZ1dnB3eGlMM0dOMUIteS1LRUdBQjdXY055U3lXZW4yZmhrdEJPS0htTkt0clVOeVBhNG1nUnNhUUJIaTlWUHJYOTUwUEVIVk5CTjVDOFlLS2Q2SmNTR0l0UlctMW9LVmllc2Q5VmZPVFpaZEF5ekVVc3c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T11:50:55+00:00",
-  "summary": "การละเมิดต่อเนื่องของญี่ปุ่น: เอเจนต์ AI บนเซิร์ฟเวอร์ที่ถูกโจมตี &nbsp;&nbsp; OrcaRouter",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-  "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-  "source": "The Hacker News",
-  "published": "2026-12-04T11:36:14+00:00",
-  "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
- },
- {
-  "title": "Facebook และ Instagram จะจำกัดการแนะนำเนื้อหาด้วย AI หากเนื้อหานั้นไม่มีการติดป้ายกำกับ - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaTdRMFI2bnJQTl9qN3J1aTQ2SWNGYURNaHNkTDc3Zmx0V2tKZUZjZkg0dkJKMk8yS3NsbV9QaHk1djRxS3IxcG5tNHhMS1htSDNRUlVZUXoxYmRSZVVCN2VLS281dnh0NVJidDFPbjNWWWx0cTZWNUI3dVFUMUNtVlNqcWtBQldfeTlBUzZHWVdGY2lo?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T11:05:40+00:00",
-  "summary": "Facebook และ Instagram จะจำกัดการแนะนำเนื้อหาด้วย AI หากเนื้อหานั้นไม่มีการติดป้ายกำกับ &nbsp;&nbsp; Vietnam.vn",
   "severity": "info",
   "image": ""
  }
