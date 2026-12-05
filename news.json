@@ -1,10 +1,91 @@
 [
  {
+  "title": "GPT-6.2 Cyber กับ Claude Opus 5 Security: สองประตู สองความเสี่ยง - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xNVZrTDg2QXpmSFlKcnRoZnUtTjJGWm9IeFk3V0VmbnRuTGZZbklNYVZzRGcxdjdZWVUtbTlBUTBqaGt2bnVBZjZQYmFrM2FxY0hZaDd0dFF3OXcxZ2lNbEo5NU8xRFdxRGs5ekdDMV9FNGZLMlQ3NEtBSGhvZw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-05T03:17:48+00:00",
+  "summary": "GPT-6.2 Cyber กับ Claude Opus 5 Security: สองประตู สองความเสี่ยง &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "คำเตือนเกี่ยวกับภัยคุกคามด้านความปลอดภัยจากปัญญาประดิษฐ์ (AI) - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qeGNnTjZGTWJHRV9JQkJsOWMtcThZNVJHODRpMS0wYTF0YWY1REhRR0hMbkJfdWtkbzV0eWgwb0lwWTJnWUR6SFhPNEN6TXNRaHc4ZUJheEpxVG5TREljZWlYcFBwaV9uWEM4?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T03:13:00+00:00",
+  "summary": "คำเตือนเกี่ยวกับภัยคุกคามด้านความปลอดภัยจากปัญญาประดิษฐ์ (AI) &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "KTC กางแผนปี 2570 ดันยอดรูดบัตรโต 8-10% ใช้ AI ช่วยพิจารณาสินเชื่อ คุมหนี้เสียไม่เกิน 2% - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZmJieEZMN0ZvVG9rUXhvTWhWd1B2enAySmk5bHd6cmh2QXRRa2tkTzEzdzJnNmxSV2tZUGdYZ2JUZ3piaGNDSDYzMUNSMmo4dWtxTVAwdXluT0lXYXdiQl8wanM2UEtJTU80?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T02:52:19+00:00",
+  "summary": "KTC กางแผนปี 2570 ดันยอดรูดบัตรโต 8-10% ใช้ AI ช่วยพิจารณาสินเชื่อ คุมหนี้เสียไม่เกิน 2% &nbsp;&nbsp; thestandard.co",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "TDRI เปิดความเสี่ยงดาต้าเซ็นเตอร์ 7.5 แสนล้าน สหรัฐคุมชิป AI ไทยติดเกมมหาอำนาจ - ประชาชาติธุรกิจ",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WQ29FcDh5ckl5OTR4UGJYUm1pTUhuMGs2aDBucEdUU2owVW5vOUs2eWVWZHRMWXJpcUp0Z0VQWm03SzFfcHdfLUxBTl9adDQ4Q2dHWGJ1LUdsMDln?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T02:49:22+00:00",
+  "summary": "TDRI เปิดความเสี่ยงดาต้าเซ็นเตอร์ 7.5 แสนล้าน สหรัฐคุมชิป AI ไทยติดเกมมหาอำนาจ &nbsp;&nbsp; ประชาชาติธุรกิจ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "‘Solidarity AI’ เอไอที่รวมเอาทุกคนเข้าด้วยกัน - มติชนออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HM0hKMXRpN3dHWmZzck4tVXFyVVVqd1RIY29EMzVZUHhMem12YUJSSGlaUExsems4MzRpb1RPZzFDTEpKSEpDQW5zcEhTb0VVc2NFRF9DQXFxWEJ5NEU5VGRqVVg0UQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T02:40:00+00:00",
+  "summary": "‘Solidarity AI’ เอไอที่รวมเอาทุกคนเข้าด้วยกัน &nbsp;&nbsp; มติชนออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "สกมช. ผนึกข่าวกรองไซเบอร์ GSP ยกระดับเกราะป้องกันไทยเชิงรุก - posttoday",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JdnZRZ0dkTm9SMW55d1A3aXdjSm9McXlDWEdESEJacUl2RExZelZUTmRCXzNOTm10QzFVdHlkQ2ptMlFLd0xXbTNWNmZTTlNSWjE0?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-05T02:30:00+00:00",
+  "summary": "สกมช. ผนึกข่าวกรองไซเบอร์ GSP ยกระดับเกราะป้องกันไทยเชิงรุก &nbsp;&nbsp; posttoday",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Bitcoin ดิ่งหลุด $42,000 ต่ำสุดรอบเกือบ 3 ปี! ตลาดผวา AI-ควอนตัมคุกคามความปลอดภัยคริปโทฯ - efinanceThai",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NXYjZNcmRKMXpibnBCaUJnWjFOYWpnNGw4ZFRod1F1UXh2Q3B4aHFTcFA4U01OUVVrU04xTUJFMDNRb0JsRDZNRldHZ0RNS2dYcUNLdWhPdG1iWDM4RWl5eTlFTzRucmxZU0VGNnZKdDk0WVEwMnJVRVJLVWY1Unk1ZTRRaGFwaTdWRENra2cySHhOeUxj?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-05T02:25:54+00:00",
+  "summary": "Bitcoin ดิ่งหลุด $42,000 ต่ำสุดรอบเกือบ 3 ปี! ตลาดผวา AI-ควอนตัมคุกคามความปลอดภัยคริปโทฯ &nbsp;&nbsp; efinanceThai",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ตลาดหุ้นสหรัฐฯ ปิดร่วง! Nasdaq ดิ่ง 2.37% หลังหุ้น AI ถูกเทขาย กังวล Nvidia-OpenAI | การเงินธนาคาร - LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWlR1enJuQ1FqZlJDQ1hrSVBYbDRsNUpETFZLTEpoeVVtOTR2QkRsTjA4QU41RVVmM0RyMTdhOGhiU3FQU0luczdaOHMtdnJuVy1rX2N3?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-05T02:19:52+00:00",
   "summary": "ตลาดหุ้นสหรัฐฯ ปิดร่วง! Nasdaq ดิ่ง 2.37% หลังหุ้น AI ถูกเทขาย กังวล Nvidia-OpenAI | การเงินธนาคาร &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "OpenAI รายงานว่าต้นฉบับวิจัย 6 ฉบับหักล้างข้อคาดการณ์ปวงกาเรแบบเรียบใน 4 มิติ - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjdYLVNRYUxtbm1pWUJkaEt3c21UVHJ1aFpFaUJreFkwZDR5ZTRCZzBfU1h6c0xXREp6R2hUYVVQdXAzMHhNbF8yUUhoY3BiQWhWeUtBdzlEeDNHZVhVVUtiRU5OcUMtWVVtT3FVTU8yczMzVVlyRDdudXRmZ0JkM3BUUFRiRHRXN25LODN1Uk9wVUk1VzRaT3V3?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T02:17:04+00:00",
+  "summary": "OpenAI รายงานว่าต้นฉบับวิจัย 6 ฉบับหักล้างข้อคาดการณ์ปวงกาเรแบบเรียบใน 4 มิติ &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Claude 6.9 ที่ยังไม่เปิดตัวทำคะแนนนำ Fable 5.2: หมายความว่าอย่างไร - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclA5MG0yYTZ6RTE4WUhDMGoxT2VPTUlZcU9xVE1oYWVWaTRXRjJrZHNyaDI4RHk5SUxjcGN0bHZqTDR6NVQ0OGg1MVRFeGU0eThfWHlWcFVFeWM0TlNrODNMM1BmYjNudXhrNGVQTGJCR1QxVVd1SEtEQU9ERzFzLV80Mjc?oc=5",
+  "source": "Google News: Anthropic",
+  "published": "2026-12-05T02:15:46+00:00",
+  "summary": "Claude 6.9 ที่ยังไม่เปิดตัวทำคะแนนนำ Fable 5.2: หมายความว่าอย่างไร &nbsp;&nbsp; OrcaRouter",
   "severity": "info",
   "image": ""
  },
@@ -54,6 +135,15 @@
   "image": ""
  },
  {
+  "title": "ASPS เตือนเงินเฟ้อพุ่ง-AI ป่วนตลาด แนะเก็บ ICHI-AOT-BEM หลบผันผวน | ข่าวหุ้นธุรกิจ - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45UGlPM0dWZUpmRUtON3BLQzQxajlZQnM5V3JDeFFIbVVxaUJCSGRyX3BzUWlFS2JyZ1RPZVBHMW9PX0haRzFvTnV5YXZLN1ZvelVZaG1R?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T01:08:37+00:00",
+  "summary": "ASPS เตือนเงินเฟ้อพุ่ง-AI ป่วนตลาด แนะเก็บ ICHI-AOT-BEM หลบผันผวน | ข่าวหุ้นธุรกิจ &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดทรงตัว แต่บวกต่อเป็นสัปดาห์ที่ 2 นลท.โยกเงินหนีแรงเทขายหุ้น AI ในสหรัฐฯ : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZ01WWXgtOHVFdllDbEl0M1o3SjhfSVBNLTlFc3gySGhhUU5mdFFmeTBOaXhDTXA3OWpMVnJUQ2hjY2tjd1V4Zl9mcGpLejVw?oc=5",
   "source": "Google News: AI regulation",
@@ -95,6 +185,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-05T00:14:47+00:00",
   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ภาวะตลาดหุ้นนิวยอร์ก ดาวโจนส์ปิดลบ 396.08 จุด หุ้น Nvidia-หุ้น AI ร่วงฉุดตลาด - RYT9",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCME5KSHRPNm1mQzVBemZyUFpoc2RDeG1ydWgxZWFvUmhHcVE3WjZUekxPZnRLTUJvTFlMOWNvbHV1bUtuMGhPTjZR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T23:39:06+00:00",
+  "summary": "ภาวะตลาดหุ้นนิวยอร์ก ดาวโจนส์ปิดลบ 396.08 จุด หุ้น Nvidia-หุ้น AI ร่วงฉุดตลาด &nbsp;&nbsp; RYT9",
   "severity": "info",
   "image": ""
  },
@@ -279,6 +378,15 @@
   "image": ""
  },
  {
+  "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End - IGN",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZEhMOFlsdWpSS0h4dV9UTGlkNjZvSUpialNEZ3hpaG9NbWp0RGd0TnFDUklSMEJWV3FVTTdwblcyZnRTQm5kUE9SQUwzRmJ4NGphVGlPX2tCWTlsbFV3b0NjenZLcm1sTTlGa1VpV0dXeV8zV2ViOVZMWXE5SWV1dzlmbHBTNEwzOGxNc3Y2Q1d1Q0t6UkFncUVLUmFUNHRiZUpYRU5HSFFVSTBoMHBqRlFNaFNHcFRLSFVIOWdoS3FxbmRp?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T20:17:05+00:00",
+  "summary": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End &nbsp;&nbsp; IGN Out of Time Chapter Finale Event | December 5 &nbsp;&nbsp; Epic Games Fortnite Adds Surprise Treasure Ho",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "OpenAI รายได้ต่ำกว่าเป้าภายในเกือบ 20% กดหุ้น AI ทั้งกลุ่ม จน Oracle ดิ่งกว่า 6% - Siam Blockchain",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRExGc1V3ZjFOaTVraVBzcTBRcFd5czVlSTZyOEd6eUk1RW51VEZwM0N4dGJtUFJ5WjlSVXREZkhsbGF5cTRBNFkzcHM4WmZrMndZbzFvTGxTcXVnOWs1SkY1c2NzczBtQUNPU3ZBSkxfSHF3eEFLeldrV3A5R01SSDh5ajI?oc=5",
   "source": "Google News: AI regulation",
@@ -392,6 +500,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T17:56:07+00:00",
   "summary": "IBM เปิดซอร์ส CoFrNets สำหรับโมเดล AI ที่ใช้พารามิเตอร์อย่างมีประสิทธิภาพ &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news - GSMArena.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXR0YVhDQ1VKb0pmd1NLNEtBb29FSGh6bjJUSnltMUFmV08xbEZ5Q2RhX2tuajBPdV9fQzRTbFQ5dU1UY3pjUVY3M21YbUdjLUhid25Cc1lRUV9FVjBZdTVMZUVMeEJ0Zm9ybDBYdUJpdDA0WUJteS1kNnJzVzNRMTZtV3dlQ2FYUzAzbGZtV2c5VlctcW41aWhmOE8ycDBMbEHSAZ4BQVVfeXFMTmxVcjJ4ZDBreU9FS0FoVk5BazRzRkJRR0ZTNkZpRUlwanQ5dWt3VjVZQUZReHU3TzBBRm5PQ0ZSa0ZYZGpaRTROMURiOGxpYjEybXJQMUtEVGZ0RUVSNVhHa21uUFF2cVFuQXNlUC04UWdWX2x0UHJ4RTE4RUgwUGE0SlVwUzBOR3lmSEF1eTNMelNKYjY0SDlsTDlfOXc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T17:54:02+00:00",
+  "summary": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news &nbsp;&nbsp; GSMArena.com Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo &nbsp;&nbsp; MacRumors iPhone Duo App Optimization",
   "severity": "info",
   "image": ""
  },
@@ -626,6 +743,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-04T14:00:00+00:00",
   "summary": "Path of Exile 2: First Impressions of the Big 1.0 Release &nbsp;&nbsp; IGN Tencent’s ‘Path of Exile’ Studio Shrugs Off Fear of ‘GTA6 Effect’ &nbsp;&nbsp; Bloomberg.com Path of Exile 2's Brand-New Classes Are Both Amazing",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did - IGN",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSlc0dko3ZXdtR1NDVlBFSDFzcTNuVThLdVhUSjJHem02Y044NjM0SlV2ZlFybWlNMnNiR2Y3TUluS0VpaEg1am5mUzVoejZ3VHRxb1Y0Vm9KcDF2VmtEdnFZNk9CdlVrMS1tRHVEc295Sy00cDZCX3BtemVqdVVHQnRjeWV6N1Bjd3haX1RSMEpjdS0zZHBFeWUzUzZ2ekt6UzljMHJTUmVxX0Mxc0tTbkQ2cUFDRWcyRko0VUFNOWthUUJFLVEzTy13Ym8?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T13:37:30+00:00",
+  "summary": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did &nbsp;&nbsp; IGN A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut &nbsp;&nbsp; Forbes GTA 6 Lead Says T",
   "severity": "info",
   "image": ""
  },
@@ -1670,132 +1796,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T07:05:00+00:00",
   "summary": "หุ่นยนต์ฮิวมานอยด์ AI ฟิวเจอริสต์เดินฟิฟธ์ อเวนิว หวังพิชิตใจชาวนิวยอร์ก &nbsp;&nbsp; spacebar.th",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เปิดตัว ‘iMoochi’ บุกตลาดสัตว์เลี้ยง AI เมืองไทย หุ่นยนต์ขนฟู-มีหัวใจ-พูดไทยคล่อง | การเงินธนาคาร - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NaTlPZDJrNzVMTVl6dGp2MWNCbTdDWEJlRThYcEF1LXpJRWowcm9fYm9qS3d2NzA2SEpqN3pDM3VzNzE3LVhhX0VRWFR1UVY1VUpwOW1B?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:04:55+00:00",
-  "summary": "เปิดตัว ‘iMoochi’ บุกตลาดสัตว์เลี้ยง AI เมืองไทย หุ่นยนต์ขนฟู-มีหัวใจ-พูดไทยคล่อง | การเงินธนาคาร &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "AiPASS 3.0 จับมือ NVIDIA แจก 50,000 สิทธิ์ API Key วันละ 10 ล้านโทเคนฟรี เป็นระยะเวลา 3 เดือน เปิดโอกาสนักพัฒนาไทยสร้างนวัตกรรม . โครงการ TH-AI Passport โดยกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม เปิดตัว “AiPASS 3.0: Develop",
-  "link": "https://news.google.com/rss/articles/CBMikgVBVV95cUxQc0N1aHg3WFRJVXc2R3UybzVibHlTRWMzWlU1Ri05LVFhZ3ZNUVJZZmNpRkZLampKaVhBc0lyZ19tWDJkWHd0bExJUmRFTHBmNWJDS1k2c2tTZnQ4a2hzREt1aEEzbk4tVEhuSmgzQXBWdWQxMWNnazhub2hPSnM2VGVBZjBwVTZjM3d1aEF4OWNWWGVkMXdaVUN5NjNPLVJsQlZIVG5pelY1WmR0WDJRX1NfdzMzcUVrX1NLcTlST0JDckY5RFpOMkNVU2o3T3pSQlJwSjhYVTVQNGI5Z0FuUnR5TU5ucXFWU1pOc3VyZzN4cFBnUGs5NHlWUE0tNXlDZDdsdjlLd2xjejBDbHVkUGlFZUhMakhSTFlSMGRRS3U4UW44VEZhWWd0UnNyTFYwRlR5WjVmcGxJQ2RKNE5KSEUyUUl2WDRZd3ltVGVvMkNXM25zSG0zbDQ2MFdLQ05DaUpPVGllcU9Sb2VaSGVMaUJVVzFiby1mRWZWVHAxX3NZeUoxU2tUNng3WENtOEhELTdBajBWTl8wZklEZEdUTjJyR2JFZzZxZTU5YmF6SUdhS3dkU1NJdlBDSFE5SXQzX0o0a01tRERMbDZuOGxQRlpxcDJGYnlTdEtLUFA2YlBpOVJNOUdjRFlybmpSUGQ3ZU9fVkZZa3lSZUUybXNKUkdsUDlQUE4xZGJwcjRhX0FESW9Ia3dYN05CUzd2MVgwcXNXMWpuTE9YbFFXQjdiZ1FDb2FtcndieldSWTNqU0VYc1ZVNzFrVWF0eDdXTEdoOEgzVk1WSU5GUFV2NnpHc3lUZjdReEZGS3ljc25MMm45U0xYeFB6b1VMZXUxZ3gyRHQtblJMQW1pVHI5NkNWSnN3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:00:06+00:00",
-  "summary": "AiPASS 3.0 จับมือ NVIDIA แจก 50,000 สิทธิ์ API Key วันละ 10 ล้านโทเคนฟรี เป็นระยะเวลา 3 เดือน เปิดโอกาสนักพัฒนาไทยสร้างนวัตกรรม . โครงการ TH-AI Passport โดยกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม เปิดตัว “AiPASS 3.0: Develop",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เปิดตัว ‘iMoochi’ บุกตลาดสัตว์เลี้ยง AI เมืองไทย หุ่นยนต์ขนฟู-มีหัวใจ-พูดไทยคล่อง - วารสารการเงินธนาคาร",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wSHkxRWxIQ2RydDVpZDFnbEJsTEZqUlRvZW15ZHB1TUFnbXBFOUQwd0xLem5YVFBseVEyZlJfZWNEbnNpTXJKd3I2MkFwNHVPU3pIMw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:59:54+00:00",
-  "summary": "เปิดตัว ‘iMoochi’ บุกตลาดสัตว์เลี้ยง AI เมืองไทย หุ่นยนต์ขนฟู-มีหัวใจ-พูดไทยคล่อง &nbsp;&nbsp; วารสารการเงินธนาคาร",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "SET พ.ย. ปิด 1,470 จุด ร่วง 3.2% รับแรงกดดันขายหุ้นเทคโนโลยี - AI - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXajhpNmx3aER5aE40X2llNnVUb1RkUjdabjJvcTdZS3hmcVYxWlE4VDljSjNkcGNzS3h3THZFNXVBS0dIY3lPSnJOcV9kS0pWT0thcXJR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:58:00+00:00",
-  "summary": "SET พ.ย. ปิด 1,470 จุด ร่วง 3.2% รับแรงกดดันขายหุ้นเทคโนโลยี - AI &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Metthier รุกตลาดภูเก็ต เจาะกลุ่มธุรกิจโรงแรมและท่องเที่ยว ชู Smart Facility Management และระบบ Security ยกระดับการบริหารจัดการอาคารด้วยเทคโนโลยีครบวงจร - techhub.in.th",
-  "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPenZCbm45emdscDdsUjI0bEVkMDJLaFVmZjJSbDlGX09hcmNVNVFYdFdzUXBPS0w0QzIzREsycUplZG04bUwza1RwdFVyaGhBVm8yUUdhalZfeVY0VFlpN1Ezclh5cjdNUVlCakE4SWs3dHpsN01ScEVKVkJ1QWpRM1g0UjlRTmNVQUJxbjRyWDJfNFpSbEQzOUpsUWMtZzdqcFhHdkk4R0c2bFdHczM4QjB3SkI0WGVBQWVOOHA3bF95WEl3THVLcm1KT19icFFTWFNrbHQwZ0c4THlTNlI1WDlEcmExU04zUTJyYVBVbjIyMHd0QmxseFhmWVZVVnk4dEt5aXJfNzh4Mjc4bFZDZEo1Uk5xRTVKSlBZT2lQdDE3Qm40djZ4YVFBRWFQWENhMHg5Yi1VOG5kcC1DdG5iWWIwUDFJM1N2?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-04T06:53:48+00:00",
-  "summary": "Metthier รุกตลาดภูเก็ต เจาะกลุ่มธุรกิจโรงแรมและท่องเที่ยว ชู Smart Facility Management และระบบ Security ยกระดับการบริหารจัดการอาคารด้วยเทคโนโลยีครบวงจร &nbsp;&nbsp; techhub.in.th",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GLM-5.4 เทียบกับ Claude Mythos 5: $1.40 เทียบกับ $10 และไม่มีการจำกัดการเข้าถึง - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54WkxrNUZlMy05cWVYQ3NWaXJtcUJSOWlNWm5ub2xFMmFYdmZQWmdFOGNZM24tZFFqb3luQmpHeW92UW9oeDF6UDlrYTJ6bGZuSmw0S1RlYmYwQ2lJaUs1UmhiTFItN3FEM1JvWQ?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-04T06:51:44+00:00",
-  "summary": "GLM-5.4 เทียบกับ Claude Mythos 5: $1.40 เทียบกับ $10 และไม่มีการจำกัดการเข้าถึง &nbsp;&nbsp; OrcaRouter",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ผสานศักยภาพของแพลตฟอร์ม AI CRM อันดับ 1 เข้ากับ ChatGPT - Positioningmag",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CTWdvc2FvX1lnYkZxbWlWR1FTMi1NMURiYm5VQmwyeUFJQUstQTF4QjljN3hDTUoxSm9ILU10UzlaeEtqeXRNcmljY1RMbkF3a1Nj?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:49:17+00:00",
-  "summary": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ผสานศักยภาพของแพลตฟอร์ม AI CRM อันดับ 1 เข้ากับ ChatGPT &nbsp;&nbsp; Positioningmag",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เปิด 5 ดาต้าเซ็นเตอร์ AI ใหญ่สุดปี 2569 ‘Colossus 2’ นำที่ 1,246 MW - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6dUhocUtHNE5XNDlhQXV2cjFQT1IwUmtXeDRReVVQTlhxNEN5MlE0SEEzQUdOUVI2bjJZTlBQODNtVElWZjU3enJEM3BseXlvSVZzajFwaFd1Mm1LYmc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:47:00+00:00",
-  "summary": "เปิด 5 ดาต้าเซ็นเตอร์ AI ใหญ่สุดปี 2569 ‘Colossus 2’ นำที่ 1,246 MW &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ฟีเจอร์ AI ใหม่บน Apple Watch ส่อกระทบความเป็นส่วนตัว - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSHdPYVdoNGdkVVJKeHJNTXc0N0NpV2xISFQ5NE5HS1czZ3M5c1RPUUlPYkNTMG05R2hmOUtJdW9Od1BlQVlJTGI3ejNZOGtfZExlR2VVZGk2cFpDS1FTTFZhSE02dVB1VGc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:42:00+00:00",
-  "summary": "ฟีเจอร์ AI ใหม่บน Apple Watch ส่อกระทบความเป็นส่วนตัว &nbsp;&nbsp; เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "SCBX โชว์นวัตกรรมการเงินฝีมือคนไทย จาก AI ทำธุรกรรมตามคำบอก ถึงเงินฝากในรูปโทเคน ในงาน Singapore FinTech Festival 2026 - The Momentum",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PX18zQUZRZWZ1ODA0TExxM280QmVXVk94UGxuU193aEw5VGttOGY5SElXbGx3UW5xbTlKdnZGVXVtc0x5c01HWHNuQnpCdTlUaDBhbHRJQ1p1QWY2RFpSaE5aYWVIZVdVOFpxUHNDOA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:32:15+00:00",
-  "summary": "SCBX โชว์นวัตกรรมการเงินฝีมือคนไทย จาก AI ทำธุรกรรมตามคำบอก ถึงเงินฝากในรูปโทเคน ในงาน Singapore FinTech Festival 2026 &nbsp;&nbsp; The Momentum",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Degree Plus ผนึก 4 มหาวิทยาลัยดัง ปั้นคนไทยเก่ง AI-EV-Robotics รับอุตสาหกรรมอนาคต - สยามรัฐ",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qN2lfX1k0U2FwTGROTVA2Sm1hbUVkTG5RUzVhS09yaFlWLXJDQ3RGT1pyZDFRSE1kMlNkNTEySjFTTFpHWVN2YXNYX1I3dW9xZ3c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:25:00+00:00",
-  "summary": "Degree Plus ผนึก 4 มหาวิทยาลัยดัง ปั้นคนไทยเก่ง AI-EV-Robotics รับอุตสาหกรรมอนาคต &nbsp;&nbsp; สยามรัฐ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Gorilla Technology ตั้งศูนย์ข้อมูลAIที่โคราช-ชูประธานฯคว้ารางวัลระดับโลก - ประชาชาติธุรกิจ",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mdlZIQ1VrR0V3b0RBMFozVlUtNnd3RndURTYzTmV6RWhuSXc0Wnd5WFRRRmVlWDZVenpYa2FnYTJ2cnNGeElJU1BxTVRMaWkyV01SQmlfcw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:18:17+00:00",
-  "summary": "Gorilla Technology ตั้งศูนย์ข้อมูลAIที่โคราช-ชูประธานฯคว้ารางวัลระดับโลก &nbsp;&nbsp; ประชาชาติธุรกิจ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "BBIK–CPALL กำไร Q4 เด่น รับแรงส่ง AI–ไฮซีซัน LHSEC แนะพื้นฐาน–เทคนิคลงทุน - Facebook",
-  "link": "https://news.google.com/rss/articles/CBMirwVBVV95cUxQRl9qNlo2UG01TjAxMmZFWTB6ZFBBVUlHMXBSaFdCVllqdlpydUV2cXJKeXl6dHBlSWxZdjFleUxtTDFaYi1FSHZNQTJXVzlwUEV6OWVIMlZLdUlvVXFiUE5TMTFTQzE1SHk3UWNvYnRaSHF0TmZDZnFYR3FLZGktUTF6MU9nU0NpRk1FZXk3VXVSd3ZJMWVRc1VHREx4WlFHZVRjdjlVY3gwbTZJa1JPZW1WUTRGUmFSOXRXd1BJclYteW9aZDE5SzlGNGVxdXdnakNzNFJxb29HZ2t2X3JsM1VKQ21QMDd4cGtHM0t0ZlRSWllkSUt1UzZZUnVMZkM1QzFYRm8wYTU0SEhRRGFUT3pieHk5VXhyNmY4Vy1UUTdtTDZjNjB5T3d0amxXWjZSMVBSd0hSYTl6QkxLUFBHb2FaWFVTYUdPcUZFTGd1YXBCMnptR0V6ZlZkRDJWVXAxV0tZR2FyWThlU2JkNk4xMzNOd2Jqb0pyX0x0cWhGOHd1RE1NdFdjemI2RG5MbkhXUkg2YWxoMnJJZnFFRHk3OUhLVFRjUjIxQWhfeDIwZnN2RG1sZmhoM3BVVzFCVXVTMk1vRGphR1pjekRfbFFNUzlsa0ZzbXRkREhMU2EzbENCQ3ZJTE5OSThaYVpzcXRfcGdMSUNGVTlJU1Y0Y0NRblhEQTJ4MjIxbnYxall4d3JzbDh4NWIwRzBERWRuM0Z3ZEJRbGlydzFMbXNoTm1LNmNwRUFoc2pBQ0tsRFBBMmFNWlU5akRCUWRkSkNYdm9NWEZsODJpZ0NkQ2M0SGtSZGFPeVNsOWFyUldkYzBfWmhPZTJYcjMwV1VHbFowcFAtLUtXN0FSazdtQjZZRllLTHhDam81el9wWGNnRF80emIxUDh6UXlmSXRNT2tzMWc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:18:15+00:00",
-  "summary": "BBIK–CPALL กำไร Q4 เด่น รับแรงส่ง AI–ไฮซีซัน LHSEC แนะพื้นฐาน–เทคนิคลงทุน &nbsp;&nbsp; Facebook",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "BBIK–CPALL กำไร Q4 เด่น รับแรงส่ง AI–ไฮซีซัน LHSEC แนะพื้นฐาน–เทคนิคลงทุน - Thunhoon",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BanJFT29iZUE5c2NrSFg0Wkl4eTMtLXVNQWZkSDE4UkhyXzNjbG82dTFLNTcwVmo3endjWXhVeGNGQ1RQUkV0NzlsUU1RNmc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T06:17:25+00:00",
-  "summary": "BBIK–CPALL กำไร Q4 เด่น รับแรงส่ง AI–ไฮซีซัน LHSEC แนะพื้นฐาน–เทคนิคลงทุน &nbsp;&nbsp; Thunhoon",
   "severity": "info",
   "image": ""
  }
