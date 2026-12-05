@@ -1,10 +1,46 @@
 [
  {
+  "title": "นิวยอร์กไทม์สแฉ 'แฮกเกอร์จีน' ใช้ AI เจาะระบบหลายหน่วยงานในสหรัฐฯ รวมถึง CIA และ FBI - ผู้จัดการออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga21FVm1ZeGdrSmhra2gtbjF4NTJOeFlKSlE1RWJhYnkzeTFodXpOY3pxanM3cm5oTmIzRjJvMUdrUXZ1UGJ3cXBWdE1uNjZlNWktME9kYnRIMDNOUGc?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T06:35:00+00:00",
+  "summary": "นิวยอร์กไทม์สแฉ 'แฮกเกอร์จีน' ใช้ AI เจาะระบบหลายหน่วยงานในสหรัฐฯ รวมถึง CIA และ FBI &nbsp;&nbsp; ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Meta กำลังจะเปิดตัวสมาร์ทโฟนที่มี AI ในตัวหรือไม่? - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3dmQzVaUjRKTThoWkd1aXpLXzhGTGdoWktsOGkxQVFiaDFGZUk1NnFqaGtlQXJrcDl1bTN1b1NYN3Q1bDhVaHFJSm1qeGRJOVBRRDhCV3ViQmFDNnNvUnhFYUZmNWJIa1c5OVZQYXZrbFVZZG9xdmlsajJoWUpqUjZR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T05:51:36+00:00",
+  "summary": "Meta กำลังจะเปิดตัวสมาร์ทโฟนที่มี AI ในตัวหรือไม่? &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-05T05:51:09+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+ },
+ {
   "title": "รัฐบาล “อนุทิน” เดินหน้าหนุนเศรษฐกิจฐานราก เปิดรับสมัครโครงการ Digital Village by DBD ปี 2570 ปั้นผู้ประกอบการชุมชนใช้ AI – การตลาดออนไลน์ เพิ่มยอดขาย - ภูมิใจ ไทย",
   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93eVdaS3FheWNLT3h1OHpEUFpMT25GM25ndkRSWFRXZHgyOEJZYzRSR1ZfcHdtOFFybDQxNklIWGFsU25RZHVqY3JWTQ?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-05T05:22:32+00:00",
   "summary": "รัฐบาล “อนุทิน” เดินหน้าหนุนเศรษฐกิจฐานราก เปิดรับสมัครโครงการ Digital Village by DBD ปี 2570 ปั้นผู้ประกอบการชุมชนใช้ AI – การตลาดออนไลน์ เพิ่มยอดขาย &nbsp;&nbsp; ภูมิใจ ไทย",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "When a vaunted video game auction hit $100 million, eBay pulled the plug - The Seattle Times",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2dTT3YxdlYxU2pwdldMLWZDTG1vUUs2QVVLQjhHLUtXSkhyNTBpVEtkaUgxUzlfSFl4SnczNlJyMHdnc0FQdnUwT0FMcGxtcjJsLW1PQjUxdnlaMGZGOHI2SFhKZWt4RTVjbFpJRXVBcUVsSzNTWGJkZXJfcUZ2bkJaelJ6azdfZzZsdk1BN2xxOFcwTHZla3FYb0FERnZJbW9wb2d5YWxOanU5d2c?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T05:11:02+00:00",
+  "summary": "When a vaunted video game auction hit $100 million, eBay pulled the plug &nbsp;&nbsp; The Seattle Times Remembering The Game Informer Game Vault &nbsp;&nbsp; Game Informer GameStop is auctioning a vault of 14,000 gaming ",
   "severity": "info",
   "image": ""
  },
@@ -252,6 +288,15 @@
   "image": ""
  },
  {
+  "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUENPN1M1Rm1TemdRcTQ1SWhLaTYwc2RBelpQZjctN0NRanZHSFFCNVFrb3p2b011LTZhUldEWVpjRTMzdjlNWk9nNGdhWVM4TnhBekppN3ZnQnJ2VXhDQU1SUEYtbEVIOXB6eVVwY09pM0NtSmxhN3VSN1JORGNPWDBtODRIN2RBajZYS29JREZFX3VhM0xQOHpxcVdNQXNkeklYUTFn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T00:45:00+00:00",
+  "summary": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately &nbsp;&nbsp; Nintendo Life Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena? &nbsp;&nbsp; The Guardian Rayman Lege",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Bitcoin ราคาลดลง 25% เหลือ 45,000 ดอลลาร์ หลังมีข่าวจุดอ่อนการเข้ารหัส",
   "link": "https://www.blognone.com/node/152317",
   "source": "Blognone News",
@@ -405,6 +450,15 @@
   "image": ""
  },
  {
+  "title": "Apple Raises AppleCare+ Prices for Several Macs - MacRumors",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNXJ0bThGV0w5b0dNWFZVRFo2Vzk1SEdRWlFJaC1icGQxTGh2UC10UElaaFVvYTRtcHZvMDlNUlJRNG5pdUJrSXYzMGE2TzNkWkpTcjVIckVVQnVNMklmLU5OU2pwQS1nVGF5UG51d1ItdTdXZ0E?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-04T21:48:28+00:00",
+  "summary": "Apple Raises AppleCare+ Prices for Several Macs &nbsp;&nbsp; MacRumors See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vaHZzem1ISDl2UUdzLS1tcWpXemtBR3N1RXZuZFpMS29YWnhjdFhmWWZLLWhlMnRxMVg0TFU0bUlydkFNX3RHSmdCem5uX1ZGU2taYkdGTm1QZjh6Qk0xOHZmdHNwUkZ4MTRIYnlhZVZpdVhKcWY5SGIxZUFnQQ?oc=5",
   "source": "Google News : IT Technology",
@@ -500,6 +554,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T20:09:26+00:00",
   "summary": "OpenAI รายได้ต่ำกว่าเป้าภายในเกือบ 20% กดหุ้น AI ทั้งกลุ่ม จน Oracle ดิ่งกว่า 6% &nbsp;&nbsp; Siam Blockchain",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Anthropic เพิ่มการตรวจสอบไฟล์ก่อนจัดเก็บใน Claude Enterprise - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdy02WmNTcGRWQm81NklqNnpqUnVWX3ZKZGZ4U0FmczRpV0FNT2p3eVExcm1NaG1pZi1xbjhTNlBmdXl4bHZPRlg4VG90MEM2VVpXMEVfU3huclB1Q3B1dGlyUHF6a19kM0lDN29GaHpKMmpnWDN2YXpNV1ZITTdzeVVDUXE2WE5PN0t4Zw?oc=5",
+  "source": "Google News: Anthropic",
+  "published": "2026-12-04T20:05:03+00:00",
+  "summary": "Anthropic เพิ่มการตรวจสอบไฟล์ก่อนจัดเก็บใน Claude Enterprise &nbsp;&nbsp; Unite.AI",
   "severity": "info",
   "image": ""
  },
@@ -1332,6 +1395,15 @@
   "image": ""
  },
  {
+  "title": "Media Talk: ครีเอเตอร์ชั้นนำ เผยเทคนิคทำคอนเทนต์ยุค AI หัวใจอยู่ที่ \"ความเป็นมนุษย์\" : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BSVFjbkNkdTdCMk9RY0d0YnFKUW9XbjFXWlZBcWg2TGFCQUptcV8wS3JldEV4eC1fOFBETzRVY09zMVBlQjN2Sk5nS1VEcE9W?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-04T10:32:00+00:00",
+  "summary": "Media Talk: ครีเอเตอร์ชั้นนำ เผยเทคนิคทำคอนเทนต์ยุค AI หัวใจอยู่ที่ \"ความเป็นมนุษย์\" : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "AI เริ่มต้นที่ Data: เตรียมรากฐานวันนี้ เพื่ออนาคตของภาคการผลิตไทยโดย นายจุน ฮาชิโมโตะ ผู้แทนประจำประเทศไทย บริษัท ฟูจิตสึ (ประเทศไทย) จำกัด - ThaiPR.NET",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LTE4tY1lzaHBwcnBaOU1xMkRCVWRLT3BPMjVpWlFVeXhrd25qUnVIbGo5bzA1U0d1bl91SlRYX3B2QWZQYmdIRTk4ZVJFbklH?oc=5",
   "source": "Google News: AI regulation",
@@ -1724,78 +1796,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-04T08:01:00+00:00",
   "summary": "Papaya ชู “Pip” ผู้ช่วย AI ในระบบขายหน้าร้าน ช่วยร้านอาหารจัดการงานประจำวัน พร้อมรับเงินลงทุนรอบ Series Pre-A 3 ล้านดอลลาร์สหรัฐ &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Manao Software ชี้อนาคตธุรกิจการเงินยุค AI ต้องขับเคลื่อนด้วยซอฟต์แวร์ที่ปลอดภัย เชื่อถือได้ และรองรับการเติบโต - เดลินิวส์",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54OC14ZG9yTGJ4TjA4Y1ZPRHo2cm5WRzhrSVRzMFJtMjhXYXFZMm1yek5fai1ZMXl2RVZqaENKQ0pFaXVBRTJ2UDFYaDBscThkYVJj?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:59:00+00:00",
-  "summary": "Manao Software ชี้อนาคตธุรกิจการเงินยุค AI ต้องขับเคลื่อนด้วยซอฟต์แวร์ที่ปลอดภัย เชื่อถือได้ และรองรับการเติบโต &nbsp;&nbsp; เดลินิวส์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "SET พ.ย.ร่วง 3.2% ตลท.เตือนจับตา AI-ชิป-ดอกเบี้ย-Fed-ภูมิรัฐศาสตร์ ปัจจัยเสี่ยงตลาดหุ้นปี 70 - efinanceThai",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUURmX0o4NWpkNXVidXFua2k1UWdjZGlXY01hZ2RYNDE5RlRwM09ENkttdXlsY2wyWW9nWU9aRXJvR1JCRm1qcXJCb2lhWk5maUJQQTNFMmdpWXN0blRnU3IwM2JfcmlqNWZvY2g4VUVCNTdBT0p3dVJYQk5FZjFpaFVPYm14WDA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:51:52+00:00",
-  "summary": "SET พ.ย.ร่วง 3.2% ตลท.เตือนจับตา AI-ชิป-ดอกเบี้ย-Fed-ภูมิรัฐศาสตร์ ปัจจัยเสี่ยงตลาดหุ้นปี 70 &nbsp;&nbsp; efinanceThai",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Bitcoin Falls on Mounting Encryption Security Concerns - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0h6b2JRcUo4UjhjN3JQUG1LWFlXZWhvcnFUNVRzM3JqbFlJUmpCZFViMTl2S25NRmZiTXpTejl2YnJ2dlpsdXJxMnZYUk9pZVZ2VXdCaGZMdllWNU9iMVF1bzNxNmlvcXZPalJubTRBeVNKYjFmR19URVZBSnIzNHdyaTdSUlJkOGJiZ29wbHA0Y0NqSzA3REFfaE52TDBHUjNr?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-04T07:51:00+00:00",
-  "summary": "Bitcoin Falls on Mounting Encryption Security Concerns &nbsp;&nbsp; Moomoo",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "พลิกโฉมธุรกิจไทยด้วย Full-Stack AI: ถอดรหัสกลยุทธ์บริหารต้นทุนและ สร้างผลลัพธ์จริงจาก 3 องค์กรชั้นนำบนแพลตฟอร์ม หัวเว่ย คลาวด์ - Marketing Oops!",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VbEpNdmJkbHJJZHViQkw4cDNybUZkamJEWGtzbm44SWdxRXF2eGQ1bWtuTXVqRW5WcGYxWVZpNV9PaUFGQlBLY0hJalJPTWppLWwwcEZIVkRLNE9SMHdYTDg4T0d0Vm9hY1ZDSUVleHlJSml2?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:50:51+00:00",
-  "summary": "พลิกโฉมธุรกิจไทยด้วย Full-Stack AI: ถอดรหัสกลยุทธ์บริหารต้นทุนและ สร้างผลลัพธ์จริงจาก 3 องค์กรชั้นนำบนแพลตฟอร์ม หัวเว่ย คลาวด์ &nbsp;&nbsp; Marketing Oops!",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ทำไมมนุษย์ถึง \"หลงรัก\" Ai - TrueID",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IR2FORFBoc2l6Uko5dS14ZE50MEdUUE9TMkVxdDNuSFI5a2labjFyTlpxWW9CdjZWQ1pXcEJKNC0ybk92TlBLUUEwMnIwTmN3QTZfenZB?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:49:44+00:00",
-  "summary": "ทำไมมนุษย์ถึง \"หลงรัก\" Ai &nbsp;&nbsp; TrueID",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Dow Jones futures dip amid fresh AI jitters with NFP data on tap - tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkNrQXpwcVFRc29YN282ZkloOHB6dFNSbHNobUtTRDZFMGpOc2xIMndDQ0RIZzh2WjJqWHpKc19FVl9NZ0hHODdjTUIybU1OcFVBdmE1dHcyWV9MNHhCcnhwN2VzNGprQUl6NW9DNmExUWhlZ21nZEp5QVV3WHhIckhYaFhJZzRMa0lWT05teXZDak90RjVKVlRLYVVJbkZVZFAtbE84eUVFVnFLUjVFTWp5dmRTb1prRTVFbjVPb2dVRmlGcFhrcnh3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:47:50+00:00",
-  "summary": "Dow Jones futures dip amid fresh AI jitters with NFP data on tap &nbsp;&nbsp; tmgm.com",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "SET Index ปิดเดือน พ.ย.69 อยู่ที่ 1,470.67 จุด ลดลง 3.2% หลังเผชิญแรงขายหุ้นเทคฯ-AI กดดัน | The Better - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWklYdTEwZHBjWDhZVHh0TW9rYmhQZk1nOHR2YklLNF85SDBwR3ZoMDc4c2xhTExGVXB6LWFGUktkc1NQaTE0N2VYRVpJX241bTNfTnpaTXBvd3FyOFlWVUg1N3pheG1FRHZOMW02WTBGaEVfSFdkVTc4ZVpVd0lyUw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:47:33+00:00",
-  "summary": "SET Index ปิดเดือน พ.ย.69 อยู่ที่ 1,470.67 จุด ลดลง 3.2% หลังเผชิญแรงขายหุ้นเทคฯ-AI กดดัน | The Better &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Manao Software ชี้อนาคตธุรกิจการเงินยุค AI ต้องขับเคลื่อนด้วยซอฟต์แวร์ที่ปลอดภัย เชื่อถือได้ และรองรับการเติบโต - Positioningmag",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vMW5iMnZsazdEWDdNLWdyM0JSeDJrNXNYbURmYzNIRmVYUWV1NTlaNVdyekVNTXhZeXNaa0JkUkc4S25sTnhKQmw4YWRZTlRldENV?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T07:44:12+00:00",
-  "summary": "Manao Software ชี้อนาคตธุรกิจการเงินยุค AI ต้องขับเคลื่อนด้วยซอฟต์แวร์ที่ปลอดภัย เชื่อถือได้ และรองรับการเติบโต &nbsp;&nbsp; Positioningmag",
   "severity": "info",
   "image": ""
  }
