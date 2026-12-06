@@ -1,11 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95326",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95327",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95328",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95329",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95330",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95331",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95332",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95333",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95334",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95335",
@@ -2998,5 +2991,12 @@
  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb09lWmJqSkxuMVFURlJhbTVReUxCUnBUSlNmQ3J2blExblpiZXFkRnAxTWRrT2dnMWF3NWNqbDZZa2h3bFk1S2R0X282eXBPUUlyRDkwYV9mQmxMc2lhSjJRMkJGTHYtYm9PNUdQUzN3ZS0zXzFzVUgtbndUTDNWTDg5TEc?oc=5",
  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GYWpkRjFWX18xTUswSUk0UmpzZUVoT3JuYjNlTV9HM3dUWFlTVUZKLS1RTTVoSmdobGxTb1VCUzFrU05mbG52Z2ZEOGNfRGs1MjllUjdSQjlqZy1CeWwwTFNVN1dwSzRsd2dtQmRDT3dnRkFy?oc=5",
  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2ZLcFNRcGlJNW81Z05VVFRxdXNLRUROLUFOR2V4OXJEdGJJZ1NnMkRVc1VHcUk0QnJCd3lQOXRLYmVlSGdHWDBPVTR0RktsdFl5S0lmR294ekZxYVhUUTRhUnMwSU5UUDZiejcxa2JYZU9nNGlOMlN0WlpMUUhEMFBwcVNwd1VuWTQ0di1wNHBRX2tMWFkzY0UxTkRRS25DSmZKM2JUbkY?oc=5",
- "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlNDWi1RR256RHJPa2JHRlJ1QVhTU1plcl9mQm9HTGpoOVM1aHF3U04xTW9tWmdIRFpNUDU3RW5EQjZ4MXVmdmhxMDJnQmJNeEVSSEt4bmY4d2FsRzR5eDB6R293X1FnZ0c2WHRMS3g1R0p1ZlhnN3ExRE9sQ3E3ZWdLT05jOVgyUGlHSWNR?oc=5"
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlNDWi1RR256RHJPa2JHRlJ1QVhTU1plcl9mQm9HTGpoOVM1aHF3U04xTW9tWmdIRFpNUDU3RW5EQjZ4MXVmdmhxMDJnQmJNeEVSSEt4bmY4d2FsRzR5eDB6R293X1FnZ0c2WHRMS3g1R0p1ZlhnN3ExRE9sQ3E3ZWdLT05jOVgyUGlHSWNR?oc=5",
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlNqRE5iOExQeHlmdWx1VXNSWEk1TnFVVno2cmhVTkZfamRoM3VWaDFyb3VmaHVUNzJfbjNRLWE4YVdqQ0Vhcmg0QXZNUG53THVYdzR5QkhieXIwYjRYbUUyam5nekw2UGZ3TUtnSzFVaWVQLXJLSzFPVEhWVTUwQk1IdGpsQzlGVEV1cktIMDZPZDRub2JkY0FNRDgxVnJtdVAw?oc=5",
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0k1TUpBbnIyRDhKVlFCbHhpc0NvamJaZHhnQnF5Q1lxcW1fclZFRWxpcWk3QTRFU0NtNVgtR3U1Smh5Nk03bExMOFMxdFk1eXpNS0xFWVdKNGdXV2pKMl9nMG5sRUY2TmctQkpieXVCdEljR2piQTRBT3Y2a1RUQTBuV2tHYnN5R3o0?oc=5",
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXM5cjBtYVdpbWROY2RLUWRWa1JPck53VUZnOGZTa2pCUzhBMUtBM1dBV2Q0bDA3NkUtaUZzeDc2SGNsTXBMN0tjcUJVRXRjUklMUDBGWFp3VmVObkhTUDlESFNicnlzZExkV1NQWHdKazI3UnJmRFlvREJPVTRyUDVhaHlrTFVTM0dPOUNTNE9CZlJTSGFGRmpmbHNCazh1RkVtMW1zTVFpYXhOZENEWE5FV0hrX2xZQkpxVQ?oc=5",
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZsQ0hLbWUyWlV6MHllaFo5Tk1IQjR6QzhqRi1jTnl6MVFHcmVIN3d6TXNhTGpXcjJSOEUteUZnU1lVU1V0UFFqTEh5R0tiUHV4UkYySldSQTZvd0JGbGhZaWY3a1hWNG5lZzFLeENKY3hmOXAtTmtkZkxvRE02Qno0NW3SAYoBQVVfeXFMUENSUU9kXzM3OGZ3Z3FCQzBJNklQZm9oS180RVpBczVLajZ3SkZyb1VqcUdwREVxSlFzcE9JdGxTWHlHWWUzT2pqLTNhRGJwU0FwdTlLQkQ3dFZPQWhFQlVIRDhTbHlNbk1uNlZwdTlHYlZrU3hsQ2RWcWcxenQ3QWhSMVZ2Z1E3SjZR?oc=5",
+ "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+ "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Vkt4dkN1X1U1aUpvU3RYcUlNZmN6dTdOdUYyeDNZcXA4eEEtUnZRUGxXUnFnYV9mX2g0VmlRZG5RVTFqVkYzQjdLNkNvcC1va0JlUm1Rc3JFVUhBSk1JWEZ4VVFtNS1paG9vTkJnNDFkSlVO?oc=5"
 ]
