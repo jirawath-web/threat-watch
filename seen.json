@@ -1,10 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50677",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50375",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69435",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77900",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83947",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88131",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-94510",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96207",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50441",
@@ -2998,5 +2992,11 @@
  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WaWtzX2RBWkpxS3VvS1NEZ3RYWWRlcmNwOFFrU3M1ZGs3UW5JUjRibUVvd0E5aUl4eGQ2YVEyeFdjVlZUdmZuVDI3bXkxSjFreVJB?oc=5",
  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ieXg0V2dsZ1paZkFEdUVDX3BzZGh3MUwyWnY0ZzBkQ3FOSy1id0cyWFl3YVIxUVoyQklWWGtDVXA2OFJ0SE9FMnNPdTBQTnVqVmtUR2tR?oc=5",
  "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Y0NhNUdYYzNaTEhJZm1yUDBhTkNlemZmZmJnM3RhX0RiRzVUZXVVWjZwd0ZXS0M3OE9QeFFTUWVYank5WFZWeGx6ckViWndSUGxpNkExUlBVRzZsM3hGem1DU003QXNhNGMxamNISXAyRTFELTZ1bG5pVllkM3M?oc=5",
- "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3VUJlSmU3akRRRERyX1NQYlhkeDhpcVROb0VwX0ZpOUMxdWtVb2s1MHBtOWhiMEphbTYzRjlMem9FeG9CVTRXUGFENVU4MThSRTNHTw?oc=5"
+ "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3VUJlSmU3akRRRERyX1NQYlhkeDhpcVROb0VwX0ZpOUMxdWtVb2s1MHBtOWhiMEphbTYzRjlMem9FeG9CVTRXUGFENVU4MThSRTNHTw?oc=5",
+ "https://www.thaicert.or.th/2026/12/06/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-jetbrains-teamcity/",
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXB4NS16LW1BZFhVRUJpckJPNC1IeXhfQXZka3VEZ3pTVXNheWJLNldCTkI1dldlcHhXT0xTdXJZeGFxd1VCblpOQTRwM2VJQkQ2d2JIYV9BcGRZanZYbk55eFBfeUZKRkxYUWZXUktBSUhRWllRZTdQMElNLV81a3VJbzRiX3BtNkotYzdXcG5RSlZMd0tRZHFJQlVYeEJtOC14WENybw?oc=5",
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbUFWZFdKRmhnZldYMjdINzB4bTZZemhURnk0OTA3bmRyNWk1dHhUcGF2SHZBRXg1UU45SmhSVjhsZkRJMmtET1RCcGpUWGlJU3VRMHRoVENaYnp4YWxYVG0yQ0NNMDNtWWVMbjBublJ0aXVRUlE?oc=5",
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYnVMc0xTTXlqWmhNR0ZpWUlaSTRDNGZKM1Rxd3QtRHU4S2FOeXpMVDNUVjFQVWhyMU1uT295OHNUdWl3UVpVSnFQUjJhakd6YWtaRHNrNjZGNE5yeHlXUVgwRk1JSU5jOFV2RjB3?oc=5",
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxONFJ2Zm1HRnI3RDRNN3FncWVERGRZOUs1SHByMmNKMk9LLTEyS005bFA4Qmg3QlRLWlBoMFZtc2kyNmZhYlQ5MktUTFgzdFJVWlJpNVVOQ1VyUm04LVREMWVwVHFLREJNcjliRGoyOEhxellXdkxUZ0FaZXFxckR2ZTRzdkxqVDR3bkhHNnhnUFdFYTRKTVV1MXpLSkRsSS1vckU4TDZnbENCUFBfZDhRTnpJWl9wMzF3WGtGS1NpTGgwMWhNeUJv?oc=5",
+ "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4eDgzQ3I0d2Y1cFdtQ1dtTVp4MkxDUUlRRDNacE85NHVLdnZJVTFTUDNGckMyUTNKNHZlWExDaGJEQy1taGxRMk5R?oc=5"
 ]
