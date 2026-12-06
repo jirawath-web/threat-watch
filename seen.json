@@ -1,15 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95289",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95290",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95291",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95292",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95293",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95294",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95295",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95296",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95297",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95298",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95374",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95375",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95376",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95380",
@@ -2998,5 +2987,16 @@
  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kM3VPZWhURjlNVlZ2STFnVWh1MTNwN1ZuU245YjhaeExWVVpzQ1QzdmU3Nm5SOGVjWHZQdFIzUi1XMmp2SEltTXJFWndDRno3TU9VaXZn?oc=5",
  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sbldNc2ZYRjhTN3Fwbm5TQXRTT0pmd3JiZ1hKZm13NzIza19CS202QzdMMlJsR0pEckhYQWNvZkZiVjFHb0J4dXJHSTc5Y2JVdWYwb3FPSUo1SERUM3FKZ2RsaTg1V1dGV2dlcFZjb1QzWVE?oc=5",
  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2NwZVRGbWFuY25MMXVteHZUaGxvLUF5UzZpTG5lVEJVbTJIRWVQOWUxUTl3X1gwaE9OVzM5RGxYbTFsaXlORjZqd3ZCSTJDX1BxQ2FsOUNPdlFqd3ZiRzM0YmFzTFF5eFJYd1pXSEF6YkFSYWZBZHFtLW5VbTluZ0RQQjczT2s?oc=5",
- "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pdTZLVXVKZXRESW9WODZRZzc3cVdfN1AtWE0tZDZKVnlvRy1xRW9Fb0dTZ28tRlBoNGhvODg4WWJWUXFPZHF5dV9Jd3gxSm95MmZz?oc=5"
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pdTZLVXVKZXRESW9WODZRZzc3cVdfN1AtWE0tZDZKVnlvRy1xRW9Fb0dTZ28tRlBoNGhvODg4WWJWUXFPZHF5dV9Jd3gxSm95MmZz?oc=5",
+ "https://www.blognone.com/node/152330",
+ "https://www.blognone.com/node/152329",
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZkdKZi0tZnI5R2xoR0JHT1lhME16S0FoZjItR3RQamh6SUF0Ml9SaWdET3ZzMXIxbWQzdXhBZ2hweFh0eWlGNHRTVFVZaFVPNHFTMjIxWEl1VDYwR09Wb2RjTER3bDBlbFo2UVRR?oc=5",
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVczcUlDVlphS1A4Ukt3OURoLTNfR0h1RmF0RW9VVHdyd3FicHZIX2FWNndMYVFxa2U2MEFSTmpJWXM1ZzhybGRZRkdWSHdPalRwOVBGcHFTNk9pQ3BDaW1ZdElScTFtcGVJeDVoWEhWMEFXTmNLdDJtYUh6MUVLUm01YUo?oc=5",
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVB1TGtZSTFVRHc5TnBmRjZqaGg3Q1JlUjc5ZUxBdC1YZ2xjNUk4Z1hNdExxUm81TzYwV1ZPaHJUMk9TM05lbTdyZF9aNDZkb0xaRC1CQjEwdkhqcTF4OTBVSmFqUGItYkY4YWdhWWx1WTFFRmZCVlFnT3NWRnlWc1FSWldyc2lVRkx3N2lRZTRKUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUJTRzVUdGlVUHFwclVmRlZEMTVCM1h2WkNEMXRoMHRnZ3FxT3h1VExxTVU3czRzaFRzWDBjNHVtbWFzaUlhd3c5M0tSVEFnTHlvZXF5bFp6VVpfSERuMElBcjVfdGExanliY3hTZ3M1TUxVREpQVWx6N1I0dENWYzZSakllRFFVdW9fRTg5RlJITG1DMXdXRE5rTlpOUdIBngFBVV95cUxNOUJTRzVUdGlVUHFwclVmRlZEMTVCM1h2WkNEMXRoMHRnZ3FxT3h1VExxTVU3czRzaFRzWDBjNHVtbWFzaUlhd3c5M0tSVEFnTHlvZXF5bFp6VVpfSERuMElBcjVfdGExanliY3hTZ3M1TUxVREpQVWx6N1I0dENWYzZSakllRFFVdW9fRTg5RlJITG1DMXdXRE5rTlpOUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzJ6OU1WLTFOd21XUFZmZXZwcnNpaTFWS3dYN1NJWllUNHpjVE1NbndtOXNoNEpzLW5OSFluNVBVU245MXpEdjZUMzliME1QbGVyYWpPWjhlVFZSOU9JOVFGMGFxYThheDlGRnZzSG81Y3pmUkFmRFVULUNqT3JKRGtzNGhCcHFEWHVsRUVCSlJQdjNGMVlpYW00R0J6N2tEMmhMWGg1TnhXTE0?oc=5",
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GOWhvRFNsc2V5WFlZOTRfRE9mOGVlSWFhVTlLSk1BT0kwd1NhYlFnNF9JdmxUQXhsd09OLVpBQ0d0UzM3bDdCT2h0a1U5T0FXVElWT3lDbmluQUpjQ3BDZXF3bmJsek0?oc=5",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2V2RnclplWVByNExfa0w3U0dpdjNUTVE4RXNiUWdBLV9VQ1h5M3ZjUFA1dVJCSnVUZHgyN05WUDZZSFYxMEhpMmZ2a1NFTERsSlVRdFd3?oc=5",
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41WC1PSXM2Nmx5cGs4V2RzR3ZZTjFNRjNWZWp5Z2dVLUZ2N2FHZFZhM2RoSXE2RGNyWVRTZ1NPdURpSlp0THFoVEk4Z0hpQUpPYmpNZ2JZSGVKUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WdGkwTDFJQU0xUFJLNjZnakxiOFZZRmNGUVpFaXQ2R0o3WDViVU84ZzNTM1I0Y1RiM19FcXdNMDUyNzQ2RWdvSlBZZnk?oc=5"
 ]
