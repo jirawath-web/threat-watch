@@ -1,5 +1,23 @@
 [
  {
+  "title": "Laravel ออกเฟรมเวิร์คเพิ่มภาษา Go และ Rust",
+  "link": "https://www.blognone.com/node/152318",
+  "source": "Blognone News",
+  "published": "2026-12-05T23:46:39+00:00",
+  "summary": "Laravel ออกเฟรมเวิร์คเพิ่มภาษา Go และ Rust Body Laravel เว็บเฟรมเวิร์คยอดนิยมของภาษา PHP เปิดตัวเวอร์ชันภาษา Rust และ Go ออกมาติดๆ กันสองวัน โดยทั้งสองเฟรมเวิร์คไม่ได้แปลงจาก Laravel PHP เดิมมาตรงๆ แต่พยายามสร้างเฟรมเวิร",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "9arm เล่าซื้อ Bitcoin ที่ราว 50,000 เพราะมองข่าวลือ AI เจาะรหัสไม่เกี่ยวกับ BTC ตื่นมาเหลือราว 42,000 โดย Bitcoinaddict - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qQllOSmtkWG9Ubm8xRUxSdmtnaWxWUHM3X3I2bzhqRkl3eXJOOFp4N3FNMkhITWc2UHBlNDJubkU2Vjh6eWFTUDg5NC04X3pUd1FTQVl5OVY5WFJZeElOYnhsal9acWdFRnBjeHRqWjZNZw?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-05T23:44:30+00:00",
+  "summary": "9arm เล่าซื้อ Bitcoin ที่ราว 50,000 เพราะมองข่าวลือ AI เจาะรหัสไม่เกี่ยวกับ BTC ตื่นมาเหลือราว 42,000 โดย Bitcoinaddict &nbsp;&nbsp; Investing.com",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "การประชุมคอมพิวเตอร์ควอนตัมชั้นนำ - Unite.AI",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wa2pJUXNabVJieU1rNXY5NXEydjJEc20yRTg4SlY4Y2xMRy14akRJVW9mQXZMUUFucVViWFdIU3B5UVRVUVNlOFBEbGp1aTVicXZ4V2Zja21FelBfajJQSEJpekY?oc=5",
   "source": "Google News: AI regulation",
@@ -77,6 +95,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-05T20:55:57+00:00",
   "summary": "Yo, one of the most pointless apps ever, is back &nbsp;&nbsp; The Verge See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Atlus explains why Persona 4 Revival is coming later on Nintendo Switch 2 - Nintendo Everything",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNVhsSGhQaUNUOW1UQVl0X21iNHJOODAwbi1NeWNxbGIyU0E3TlB3OEZfb19UV0RHU25VNnFMWU0tRnB4NXpCNkVPN0hHeDRJbnNZR0hrblRtQ1dZd2k1ZG9NMEVJZFAzY0hmbmQ1M3BaRVJVN3BEQXd2UGd1dUtNeHgzUWtBOGFjQUpMQzhhV21jOVpqOVJZTkNLZGRvaFRoZ0RhX2NSSnE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-05T20:24:24+00:00",
+  "summary": "Atlus explains why Persona 4 Revival is coming later on Nintendo Switch 2 &nbsp;&nbsp; Nintendo Everything Persona 3 Reload Surpasses 4 Million Copies Sold, Persona 4 Revival Development, Remake Thoughts &nbsp;&nbsp; Per",
   "severity": "info",
   "image": ""
  },
@@ -1769,33 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-04T16:52:50+00:00",
   "summary": "Fortnite Player Count — Live Active Players & Population Stats &nbsp;&nbsp; Fortnite Tracker",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "‘ดาวโจนส์’ ขึ้นกว่า 100 จุด ตลาดยังกังวลหุ้น AI หลังรายงาน OpenAI ฉุดหุ้นเทคโนโลยี - The Bangkok Insight",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yaE81cVk1WGo5dDlXZTBHOTFXd1YzQzhHeHYzMGZtZ1NoT3drSHJjMGpMSVA5WUY5VTNuRXY3b0Y1clhYZ2lYWEI3Y0gwNlROVURVTWxRWTZ1QnA5MjZScXRGQ0hKdy1VNThzYnpqUk1vaW9RQkE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T16:49:57+00:00",
-  "summary": "‘ดาวโจนส์’ ขึ้นกว่า 100 จุด ตลาดยังกังวลหุ้น AI หลังรายงาน OpenAI ฉุดหุ้นเทคโนโลยี &nbsp;&nbsp; The Bangkok Insight",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "OpenAI ประกาศส่วนลด ChatGPT Enterprise สำหรับหน่วยงานในแคลิฟอร์เนีย - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXRHYXA2ZW0wZDQ5Z2hrTzZvcG5qdkJzYjVfZmNjYTBWVmFfOFp5OS1LNTZfMXJtdmxyTVk1TkNrWHpKT1A5bzlOZ19uT2dHM2xwN3dpc3duY2tWV0RuM2xRbC0wdlhCZDlCM0lLNVVnck5sZHNHZkN2Y3MwREYxYnV5ZmR2UjhsemhNTXRHUDJFejdKMUZCMXJ3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T16:47:08+00:00",
-  "summary": "OpenAI ประกาศส่วนลด ChatGPT Enterprise สำหรับหน่วยงานในแคลิฟอร์เนีย &nbsp;&nbsp; Unite.AI",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 396.08 จุด หุ้น Nvidia-หุ้น AI ร่วงฉุดตลาด : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TdTZTak9wTmNXSUFsaFl5eEVQNm9Td0Z0RGR4S1pHd1JPUHRBWGE3eF9JZEZ4UEtUYXc2UTUyUHVIY1JYV1dnXzlybkNnSjNY?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-04T16:36:00+00:00",
-  "summary": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 396.08 จุด หุ้น Nvidia-หุ้น AI ร่วงฉุดตลาด : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
   "severity": "info",
   "image": ""
  }
