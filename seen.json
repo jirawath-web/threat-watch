@@ -1,12 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95333",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95334",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95335",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95336",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95337",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95338",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95339",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95340",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95341",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95342",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95343",
@@ -2998,5 +2990,13 @@
  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZsQ0hLbWUyWlV6MHllaFo5Tk1IQjR6QzhqRi1jTnl6MVFHcmVIN3d6TXNhTGpXcjJSOEUteUZnU1lVU1V0UFFqTEh5R0tiUHV4UkYySldSQTZvd0JGbGhZaWY3a1hWNG5lZzFLeENKY3hmOXAtTmtkZkxvRE02Qno0NW3SAYoBQVVfeXFMUENSUU9kXzM3OGZ3Z3FCQzBJNklQZm9oS180RVpBczVLajZ3SkZyb1VqcUdwREVxSlFzcE9JdGxTWHlHWWUzT2pqLTNhRGJwU0FwdTlLQkQ3dFZPQWhFQlVIRDhTbHlNbk1uNlZwdTlHYlZrU3hsQ2RWcWcxenQ3QWhSMVZ2Z1E3SjZR?oc=5",
  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
- "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Vkt4dkN1X1U1aUpvU3RYcUlNZmN6dTdOdUYyeDNZcXA4eEEtUnZRUGxXUnFnYV9mX2g0VmlRZG5RVTFqVkYzQjdLNkNvcC1va0JlUm1Rc3JFVUhBSk1JWEZ4VVFtNS1paG9vTkJnNDFkSlVO?oc=5"
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Vkt4dkN1X1U1aUpvU3RYcUlNZmN6dTdOdUYyeDNZcXA4eEEtUnZRUGxXUnFnYV9mX2g0VmlRZG5RVTFqVkYzQjdLNkNvcC1va0JlUm1Rc3JFVUhBSk1JWEZ4VVFtNS1paG9vTkJnNDFkSlVO?oc=5",
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZm1saC1PUVI1ckVIdExFZE1aRlpka2ZNang2RW5yeGd6STNuc0JnVkc3dXN4SWM3TFYwY21kY1dPR0Z5MUhDenl6SG40clZSRVZoZ1V4WnUwQ1BNcG5LN1pQeFBoc1ZnZFQ1dnpZSS1QTHhJNWNxdkE0OEEyaUU0bE1aZ3UzQmFJSXpvOXNIeHM1ZGpFd0lZZA?oc=5",
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTdQVWJHdHhVV2dNdEstbFdGS2UzQU5CYVJPQ0Q4Tmc4NXFGaFU2NVJqcldIUUNOZ0hYTjJtZHR5LWRrRV82UzJ3VUwxY3JjR0NoUFJXbzJoRXBUTEhISHJqTl81WkhJal9Sa3d3a0ZiaHh1YVllYm9qY0t4X3YyNGZndjROSDkxX3A2YXhJSFNJZG5DQW9SNkZNZDFtaGE4?oc=5",
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTRhUmJvS2JWbGRrcjI0ci1KREJ4TGNkelpjcEszLV9GOE9mb3ctVm0xYTZ2WEd1RmVRNDR5aTZUX2RrY0ZuTEk4RWVsN3dBdFRHZFQyOWIxdU41Qzg4cGRrZFdldTR0ZVRha2hGUGM5aFFvVXE4cEVUNVFLNU9LWlg1UUVtSjFpcE9hUEZ4bXFyak16SFduaUxiUU9RaXZMVUVvUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTE45eTZCVmFQVUZwVXlGQV9uMGEzcXlmSl9OLWhzMHl1bkNjZXppdkxRdERSRWhEdGNqekNKbUlXUUZDdFQwXzlSM1FwTzNBd3RVczM1cTA4UmxReWo3TFBMcFRCQjNLN3Z4QVhuQzZLM0ptYTl5MWw4UHFvLW4?oc=5",
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1BoV0hzaC1VOTdBWUhCZ1ZTRHB0Y05hUmJJWHFfbzdMNnRaWWtmcnJFcEZIVmFnX2pkWjk1OHRNOHRlbzF1ZWducUtXVmhXT2k2NFdQNXViYV85YkVvUDNRcWxOUlllM3dnRHdER3pWbHhINDVxTWg4bzJyZTdXVGFUZklYY2FWVlFRdjJwX21MTU5HU0gxVlpXRFdmcVVvV1RvaGdUZUZwWG5ENmR4QW1QbEJ5cXJNcVE?oc=5",
+ "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTmtCbGxSQUZpbVdHSlZjOWVfR3VpUEZLTDEwY2gyRXE1bGlwVUM0d3hYZzg0YlVJUWtQZGYwTVYzelJZNVFaRjd0NXVONEx5YXpjZVJB?oc=5",
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EY1I5d1BRUFNicDVoMzE3UEhxYU03LU9EUWhRZHpVOWlBeDNjSXVqZVhBSmZtb05WQVVqSlVkODBqSXJLWHNCRU5WdzAxeC11Z0gxelhMN0RxRXF3OHdHcWhMSDVaY2M2?oc=5"
 ]
