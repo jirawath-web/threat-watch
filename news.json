@@ -1,5 +1,14 @@
 [
  {
+  "title": "Proton Mail รองรับการค้นหาจากเนื้อหาอีเมลแล้ว, index เก็บบนโลคอล",
+  "link": "https://www.blognone.com/node/152321",
+  "source": "Blognone News",
+  "published": "2026-12-06T15:48:00+00:00",
+  "summary": "Proton Mail รองรับการค้นหาจากเนื้อหาอีเมลแล้ว, index เก็บบนโลคอล Body Proton Mail ประกาศระบบค้นหาอีเมลที่สามารถค้นจากรายละเอียดเนื้อหาของอีเมล (content) ได้แล้วสำหรับแอปบนสมาร์ทโฟน จากก่อนหน้านี้จำกัดการค้นที่ระดับผู้ส่ง",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "'ภูมิรัฐศาสตร์-AI' ชี้ชะตาภัยไซเบอร์ปี 70 ไทยเสี่ยงถูกเจาะซัพพลายเชน - bangkokbiznews",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41WC1PSXM2Nmx5cGs4V2RzR3ZZTjFNRjNWZWp5Z2dVLUZ2N2FHZFZhM2RoSXE2RGNyWVRTZ1NPdURpSlp0THFoVEk4Z0hpQUpPYmpNZ2JZSGVKUQ?oc=5",
   "source": "Google News: AI regulation",
@@ -122,6 +131,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-06T12:00:02+00:00",
   "summary": "มหารับประทานงบประมาณ? สนธิชำแหละรัฐบาลสีน้ำเงิน ดับเบิลแป้ก จาก AI Passport ถึงโซลาร์ประชาชน! คุณสนธิ ลิ้มทองกุล เปิดประเด็นผ่านรายการ “คุยทุกเรื่องกับสนธิ” ชำแหละสองโครงการขนาดใหญ่ของรัฐบาลสีน้ำเงิน ตั้งแต่โครงการ TH-AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Seven Games Expected To Join Xbox Game Pass Over The Next Few Days - Pure Xbox",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHl1Z05jUVlJR3lwNGJGREc3cDVEdzNKYWk0TnZMa0VNN3JrQks5UGs1NTZMM3NZc0l0WFIyeHJ3N0dxYmJMeGZJZkFOQVB1TEtWM1hZUFllUXdmanM4aDFBY2VoT05FLVg5TXY2YlZVSHA2V084MzVlVmdCY2RKeUpnVlEwNzNqcjBhWE1WOEhoUXNQWW1GYlNMV3JlbTdCRnlidmYySQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-06T12:00:00+00:00",
+  "summary": "Seven Games Expected To Join Xbox Game Pass Over The Next Few Days &nbsp;&nbsp; Pure Xbox Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More &nbsp;&nbsp; XBO",
   "severity": "info",
   "image": ""
  },
@@ -1089,6 +1107,15 @@
   "image": ""
  },
  {
+  "title": "สิ่งแวดล้อม = ความมั่นคง | สุรชาติ บำรุงสุข - มติชนออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTWtOTUQtZkUzaVJYODcwX1FpQnZTVTlNYzM5aDVzYUNtQ3NIcEpWRURBYW0wVGExdWpWMng5dTg0RmdJcEw0c1NQNW91dDJYakFfcDFENkk5c2Jwemw3LWhHb2FSYW95?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-05T16:00:19+00:00",
+  "summary": "สิ่งแวดล้อม = ความมั่นคง | สุรชาติ บำรุงสุข &nbsp;&nbsp; มติชนออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "แจ้งเตือน ช่องโหว่ระดับ Critical ใน Linux Kernel เสี่ยงถูกโจมตีเพื่อหลบเลี่ยงการป้องกันของ Firewall ผ่านแพ็กเก็ต IPv6",
   "link": "https://www.thaicert.or.th/2026/12/05/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-14/",
   "source": "Cyber News by thaicert.or.th",
@@ -1769,33 +1796,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-05T05:51:36+00:00",
   "summary": "Meta กำลังจะเปิดตัวสมาร์ทโฟนที่มี AI ในตัวหรือไม่? &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-  "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-  "source": "The Hacker News",
-  "published": "2026-12-05T05:51:09+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
- },
- {
-  "title": "Google – Mozilla เร่งปรับระบบเข้ารหัส P-256 รับมือภัยคุกคามจาก AI - สำนักข่าวอินโฟเควสท์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QbkZFc3VrQkdPWm1mcVoyMzB5VkQxUXBBZnZnMmw2cHozRUFRYUY2LW1PUW94TXk1ckRNQl9FTWk3YzY5bHFxSXpsUXhrNXRS?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-05T05:44:06+00:00",
-  "summary": "Google – Mozilla เร่งปรับระบบเข้ารหัส P-256 รับมือภัยคุกคามจาก AI &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "รัฐบาล “อนุทิน” เดินหน้าหนุนเศรษฐกิจฐานราก เปิดรับสมัครโครงการ Digital Village by DBD ปี 2570 ปั้นผู้ประกอบการชุมชนใช้ AI – การตลาดออนไลน์ เพิ่มยอดขาย - ภูมิใจ ไทย",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93eVdaS3FheWNLT3h1OHpEUFpMT25GM25ndkRSWFRXZHgyOEJZYzRSR1ZfcHdtOFFybDQxNklIWGFsU25RZHVqY3JWTQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-05T05:22:32+00:00",
-  "summary": "รัฐบาล “อนุทิน” เดินหน้าหนุนเศรษฐกิจฐานราก เปิดรับสมัครโครงการ Digital Village by DBD ปี 2570 ปั้นผู้ประกอบการชุมชนใช้ AI – การตลาดออนไลน์ เพิ่มยอดขาย &nbsp;&nbsp; ภูมิใจ ไทย",
   "severity": "info",
   "image": ""
  }
