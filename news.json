@@ -1,10 +1,55 @@
 [
  {
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-07T21:23:35+00:00",
+  "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "FlipTexts – ผู้จัดการเงินด้วย AI การติดตามการสมัครสมาชิกและเวิร์กโฟลว์ทางการเงิน - quasa.io",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWTRyYXh3N0VuNVRkQ1hiR2Fya21nUEZPRFBRdG16eTF5TnR2SnRPX3VkcTVJai1UZ2cxOHdudmZEOVNoV20xRUVLN0hDOERpZ3VNcURFcll6c0t1UHp6bFdHekFMa2dLSVoyLW5sRzQxTVZ5aVNWNkYyTUNLeExrcFJielhWTXN2SEU1UWVOeEdVRGpjQkZEY05FUTRZRUVtSXpqVExHTFlrT3pocWZSYUhhaGt6OWlQcmc?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-07T20:04:33+00:00",
+  "summary": "FlipTexts – ผู้จัดการเงินด้วย AI การติดตามการสมัครสมาชิกและเวิร์กโฟลว์ทางการเงิน &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Suno wants to redefine what counts as AI-generated music with new label",
   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
   "source": "TechCrunch AI",
   "published": "2026-12-07T20:00:00+00:00",
   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Encore AI – แพลตฟอร์มปฏิสัมพันธ์กับลูกค้าสำหรับองค์กร เอเจนต์ AI และการโค้ชแบบเรียลไทม์ - quasa.io",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmEwY2VMRmNDcG9FUE9KblJvRHJCTkpmeDB2eVJJVDFhR0hNN1E0NjdUNnFQT19YNU5abmpsalduTnZjWjRtZEtOOTR5QXRvVkZPc2tPS1VkMFRWOG40RkxOZktVam1TUF9TTjlWTHowb0JObHBFRDRMQ0pFWktQMldRM3RocFFZbjQ4Vzlnc0J4Y0prTVZLNE9XQVFuQmc2UGVSN1pGdTJwaTEtWEc1Tk5HUk1uTUxZM0ZGYV9B?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-07T19:59:45+00:00",
+  "summary": "Encore AI – แพลตฟอร์มปฏิสัมพันธ์กับลูกค้าสำหรับองค์กร เอเจนต์ AI และการโค้ชแบบเรียลไทม์ &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdV9sRXdwRl9adnFnT0x0V216TEJwdEZmZ1Uwa2VOdWYxMS1zak1qQnNLYk14R3RnWjE4OU13cWdJZHV0NFZNNWdzcjExSU5iQldFS0xCVEpwcERGbVlOTlJBbFRFVG05VjRoWnNfcVVGWk5vdE1UUWZqQkpwR0x3dHJXS3NNNWxGMV84OWdxUFFDOEw5dy1mN2g5SQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T19:38:00+00:00",
+  "summary": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app &nbsp;&nbsp; 9to5Mac",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "CPALL รับไฮซีซันขายพุ่ง AI เพิ่มประสิทธิภาพธุรกิจ - Thunhoon",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WTDAzaUgtdXdjLVQtcWphVUFZclBkWjZmd3pMZlNNU09YXzNkeDdTTDRBT3VZbFloQ21wMUpnMllQc2JiNXNFMHNISUQ4LUNwZU9V?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-07T19:35:22+00:00",
+  "summary": "CPALL รับไฮซีซันขายพุ่ง AI เพิ่มประสิทธิภาพธุรกิจ &nbsp;&nbsp; Thunhoon",
   "severity": "info",
   "image": ""
  },
@@ -63,6 +108,15 @@
   "image": ""
  },
  {
+  "title": "Apple releases iOS 27.3 RC for iPhone - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tWUZSdEJtdEJybFM1Zl93Z0o1ZkJpcDhhbV9za3BxWlBYeHotU2U3OFBlVGItTlRfa3VYUHExd25NZzVHb2tEMFNQVmxSb3RsY3B1X0NKMDNOQUkzVGxVbUpoUjFUQTFLY1N6RHcySkt0cTVBQU42Zw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T18:20:00+00:00",
+  "summary": "Apple releases iOS 27.3 RC for iPhone &nbsp;&nbsp; 9to5Mac Apple releases macOS 27.3 RC, here’s what’s coming &nbsp;&nbsp; 9to5Mac Apple Seeds iOS 27.3 and iPadOS 27.3 Release Candidates &nbsp;&nbsp; MacRumors Apple Rele",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Chunghwa Telecom: บันทึกรางวัล 46,000 รายการ, AI ยังไม่ได้รับการตรวจสอบ - OrcaRouter",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXVGblYwa0JqT0EyMFVUUEpKdTNuLU84SzNDOF9lRldydnpXUFBDdEpRMDdwSU8wa2tZMWhKWktGQnhnTjRzMzJHamJNTU9Jd1Iyc1lSZ2NjSi1nRXduaTlPcjAzM3NfMU5IekRDOXpJRWUzRXBzWEdjUkNNVGV6SEZqd0FYTm5NZTNPaFF0S3Y?oc=5",
   "source": "Google News: AI regulation",
@@ -72,11 +126,38 @@
   "image": ""
  },
  {
+  "title": "Kodak and Ugreen Are Adding E Ink Screens to Item Trackers - Gizmodo",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tV3NQR1M3NVE4ZHFDS1JkVHVZeUxlbnFjcGE4VVY2VW1qdTRrWXRRdnFMeVRuWXRKS1YyMnlXMGhhT0pPU29GMXNOdzQwdFFsVm1KNk5sTGRBNjI2bzhQbEdwOXV5cFFlajI0MzloRkYzRVkwUWc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T18:10:47+00:00",
+  "summary": "Kodak and Ugreen Are Adding E Ink Screens to Item Trackers &nbsp;&nbsp; Gizmodo SlideTag.org Publishes a 16-Language Setup and Troubleshooting Guide for Dual-Network E Ink Photo Trackers &nbsp;&nbsp; Issuewire Already ou",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google rolling out big Fitbit Edge December 2026 update - 9to5Google",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tOGlEQ2FZeW4zak9OUF9lTFltWFhjWWNrVEFvQThrZzk4dzA0QTg0eWtBQUdxMFFVcXFGODNuZ21oY0lWeE9IUW9ubFBsVFA1TkwwSk5sc29fOEZ6RW5xX0ZBZ1hKWlhFbVZCcjRtOA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T18:10:00+00:00",
+  "summary": "Google rolling out big Fitbit Edge December 2026 update &nbsp;&nbsp; 9to5Google Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more. &nbsp;&nbsp; blog.google The Fitbit Edge will now automatically",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "BlizzCon Skips 2027 As Blizzard Confirms Next Date - Kotaku",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnOF9VdG11Wk4xLWpfWTVZelBMZEVqWUFxMGQ0aGdOMEIxcHVvQXB2ZGx3UmxzOEJrNFF0MnVnSXdXdXJUT20xNEo4ZFNsQmRHZTFSSVhTV1FGRldUdzVjTzZYZ0lGRmtuaHNnYkpGVFNnVWpUR1RZWHVB?oc=5",
   "source": "Google News : IT Technology",
   "published": "2026-12-07T18:00:56+00:00",
   "summary": "BlizzCon Skips 2027 As Blizzard Confirms Next Date &nbsp;&nbsp; Kotaku Celebrating 2026: Thank You for an Incredible Year — Inside Blizzard &nbsp;&nbsp; Blizzard News Xbox’s Blizzard Sets Next BlizzCon Fan Convention for",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Xbox now lets you sign in with a Google or Apple account - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T17:57:56+00:00",
+  "summary": "Xbox now lets you sign in with a Google or Apple account &nbsp;&nbsp; The Verge Faster, Simpler Ways to Sign In with XBOX &nbsp;&nbsp; XBOX Wire Xbox Announces Two New Ways To Create And Sign Into Accounts &nbsp;&nbsp; P",
   "severity": "info",
   "image": ""
  },
@@ -176,6 +257,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-07T17:04:55+00:00",
   "summary": "‘ดาวโจนส์’ ร่วงกว่า 200 จุด รับแรงเทขายหุ้นเทคโนโลยี-AI | The Bangkok Insight &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Reddit is now using age prediction globally - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSl9McXotV2hzZWVGVVozcWFYZVBpTWkyMVhrZ0w4WlhPWVhFY0d6OUVCNVgxUHlUMGYzU2x6ZTJnV0lQbDhzbUM0V0h6RmlWVTF3Q2Etb19wZkxsenlPaW9Dc2ItRUpuUjdSRHJQYms4UENKdEgxTXZTb3pDbVl2TnY1bw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T17:00:00+00:00",
+  "summary": "Reddit is now using age prediction globally &nbsp;&nbsp; The Verge Reddit tightens teens’ access to chat, mature content, and more &nbsp;&nbsp; TechCrunch Expanding Safeguards for Teens on Reddit &nbsp;&nbsp; Reddit Inc ",
   "severity": "info",
   "image": ""
  },
@@ -396,6 +486,24 @@
   "image": ""
  },
  {
+  "title": "Apple is considering an App Store for AI agents: Report - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0l5Y3pVY0J4ckhDb3Ita1czQTNaekQ3aWpmSlJPbFE5RkhQS3JJOHdhdDJTeWdhSWk2VkpQbXV6R2tpWGxrR0lyejM3Qmx4Nk1MSDQyeGdEbkRkZXBzMXhsZ1VPS05JMm9MVXpyU1R6OGhiLUlEeUhyUmNBVnlJb2FJWG5iQVBYX0Z0OVBaY0tuRC1kM3NtN3MwM0tocC1ZclhZdmY0TC03V0ZIN3ptaFZQdTY?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T14:46:29+00:00",
+  "summary": "Apple is considering an App Store for AI agents: Report &nbsp;&nbsp; Yahoo Finance Apple Needs to Reinvent iOS for AI, Not Replace the iPhone &nbsp;&nbsp; Bloomberg.com Apple could build an App Store for AI agents &nbsp;",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXJOZVY0TVROY0xIeEtTcmVhT3hCUHJSUUd0THF1NUNSZzkxcWtaTEplU19jQ2I5Ykpzd2lWdmVjQXp6QVh4S2tSSzNIM1JPM2llQkVuaTlxb2ZiMGFBUnNCcjdHMnhWVmdDanVKOTFsd2xqNk1kZ3JKRElDSG9PWg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T14:40:27+00:00",
+  "summary": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another &nbsp;&nbsp; Polygon.com WoW: Forever Hotfixes - December 4, 2026 — World of Warcraft — Blizzard News &nbsp;&nbsp; Blizzard News WoW: Forev",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "How I helped make a documentary about the history of arcades - Ars Technica",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNuWm9iUVpIaFplT21qQWl2dXJvVUVnUE1fLVhqUnEtX25PcFo1MTQyY3M5djJGWk8tXzh2bU9tZWYzeUc3bXhxdWt6dUlJVFlNUERjQXdZc0IzeDBCa21zRUtaY2J6SXlDX04xVFlnYzBkMlZJbGx0dlFiaTFLclRKLWVHY05Zc3VwQ1JRQXhaUDBsbk82SklNTmM2bllvYnc?oc=5",
   "source": "Google News : IT Technology",
@@ -554,6 +662,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-07T13:43:53+00:00",
   "summary": "YouTube ออกกฎใหม่สำหรับเพลงที่ใช้ AI &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "GUNNIR Launches Arc Pro B65 Super Card With 32 GB Memory, 260W Board Power, And A Blower-Style Cooler - Wccftech",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11bDI5bEhXcmVQaWhwZnRZZXBOLUtTWFcwdHFyTG45QmwxV09QZVpPN0dhWW1OU1dPMi12RXM5ZDVPMUw5NW5FNHltWENOZzhrbXp3UkRqNzM2aW55Mno4SUl6Zk5VcnNhc0U1MtIBckFVX3lxTE8xZDQ1SDAyTzdwbFhjSGJ2WkR6NWtGT3E3YzZqYW9RLVc0RU16N2s5ZEpJSEtteUlGbTc0R0xsTml5WXo2a3pYS1B5WGctRXRBVVo0SWZ5QjhSMWhSUE5WZ0VmYkZuRkVsNHlWbEJENW1kdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T13:37:16+00:00",
+  "summary": "GUNNIR Launches Arc Pro B65 Super Card With 32 GB Memory, 260W Board Power, And A Blower-Style Cooler &nbsp;&nbsp; Wccftech Intel Launches New Intel® Arc™ Pro B65 Super Workstation Graphics Card for Professional and AI W",
   "severity": "info",
   "image": ""
  },
@@ -1680,123 +1797,6 @@
   "published": "2026-12-07T06:16:00+00:00",
   "summary": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available &nbsp;&nbsp; The Hacker News Microsoft Warns of Exploited Exchange Zero-Day &nbsp;&nbsp; SecurityWeek Microsoft warns of Exchang",
   "severity": "critical",
-  "image": ""
- },
- {
-  "title": "F5 เตรียมทุ่ม 700 ล้านดอลลาร์ ซื้อ Zenity ผู้เชี่ยวชาญความมั่นคงปลอดภัยเอเจนต์ AI - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3NQSWppaUU5RTBBaHNRWUFHeWVQdWNlYkF5RnZaamRGOHI1eDljMmdNYnlpQWk0dkwybi04QnNCZ0Z2eXlHUUNSamlKaXlZWmJhcFlObDZkZUdCUWF0V0hjTWtNVmw0S25hb2pVZV9jeEtWOVd1OGtlWjMyZk92OFFNRW50REVCb21SbnpSMXhUQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-07T06:10:03+00:00",
-  "summary": "F5 เตรียมทุ่ม 700 ล้านดอลลาร์ ซื้อ Zenity ผู้เชี่ยวชาญความมั่นคงปลอดภัยเอเจนต์ AI &nbsp;&nbsp; TechTalkThai",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "‘หมอวรงค์’ แฉ ‘TH-AI Passport’ ปม TOR ล็อกสเปกโยงเอกชน จี้ ‘ไชยชนก’ แจงกลางสภา - The Bangkok Insight",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZXVMZUNNekFBV0JuR0pCalFyTW9ZWmU1Y1lXdksyVkxOOGZ3T3Y3OGJzT1N6TEVKWEVpcHRVTHROUDc0NE53RjNyTmhuTzNDX1pBMk5KT3E2bENMeDNVVXVMWE5fS2ZwMGQySWVMbHByTS1LRjN6M19qY3Q?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T06:03:43+00:00",
-  "summary": "‘หมอวรงค์’ แฉ ‘TH-AI Passport’ ปม TOR ล็อกสเปกโยงเอกชน จี้ ‘ไชยชนก’ แจงกลางสภา &nbsp;&nbsp; The Bangkok Insight",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "“หมอวรงค์” ขยี้กล่องดวงใจทศกัณฐ์ ซัดTH-AI Passport ล็อกสเปค เปิดหลักฐาน TOR เอื้อคนใกล้ชิด - thairath.co.th",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3ODBzS21nQ3VFMUNPbktubnVKS3lFYlIwRE5INEt5VEY0ZkRQWWstUGRWNHJWZm95RlZSdEpEWjJkalEwN3A5Z0FYMjZzSDNsTVBGZDNNdjFLaU0?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T06:03:27+00:00",
-  "summary": "“หมอวรงค์” ขยี้กล่องดวงใจทศกัณฐ์ ซัดTH-AI Passport ล็อกสเปค เปิดหลักฐาน TOR เอื้อคนใกล้ชิด &nbsp;&nbsp; thairath.co.th",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic-OpenAI เร่งใช้มาตรฐานเข้ารหัสขั้นสูง รับมือภัยคุกคาม AI แฮกระบบข้อมูลลับ - bangkokbiznews",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJcEhNQ1pSY0ZyY0FOTXg4d1JBTkdjamxTdm9zSG5jOUFKQ0t5TGdOcGFldUdIVklnc2R5Nmx3WXg1S3M3WEFTRERqVjl6MkczTmh0a1RJanhRR3B1aHFJZ2VCT0Q?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T06:00:00+00:00",
-  "summary": "Anthropic-OpenAI เร่งใช้มาตรฐานเข้ารหัสขั้นสูง รับมือภัยคุกคาม AI แฮกระบบข้อมูลลับ &nbsp;&nbsp; bangkokbiznews",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "AI จะเปลี่ยนโรงงานไทยได้แค่ไหน? ฟูจิตสึชี้ Data คือรากฐานสำคัญ ก่อนองค์กรก้าวสู่ยุค AI เต็มรูปแบบ - workpointTODAY",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55bDJTSHpSWDl6MnBJTkRGdEROcEg0c3ZOdEt3X2p3M3I3QlB6U0xwbUpUbG1UdVJQek83aF9VWlhyR0JhaHhtT1JOemhfbFptYUZXaTZBcw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:51:30+00:00",
-  "summary": "AI จะเปลี่ยนโรงงานไทยได้แค่ไหน? ฟูจิตสึชี้ Data คือรากฐานสำคัญ ก่อนองค์กรก้าวสู่ยุค AI เต็มรูปแบบ &nbsp;&nbsp; workpointTODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "'หมอวรงค์' โชว์หลักฐานมัด 'ไชยชนก' ปม TH-AI Passport ล็อกสเปก ลั่นหากไม่รู้สมควรถูกประหาร - Thaipost.net",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3TFpSd2tYOEhGMzdTUmV4aEM1bXRmNHlpSWpyaS1RMVVUU0luUzRURjI2Zzl0U1hHV2FDM2xLQV9Hal9BMk1LbmFsRXRyanZwTWtFN3hyS05DSGM?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:50:24+00:00",
-  "summary": "'หมอวรงค์' โชว์หลักฐานมัด 'ไชยชนก' ปม TH-AI Passport ล็อกสเปก ลั่นหากไม่รู้สมควรถูกประหาร &nbsp;&nbsp; Thaipost.net",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-  "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-  "source": "The Hacker News",
-  "published": "2026-12-07T05:42:14+00:00",
-  "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
- },
- {
-  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned - The Hacker News",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11clRQT05jbEZaWXlnM3hqQTRud2xoOGtlOU1EeENuMFgxSGNRc3JBQkVBQ0tKbkxlZVNNbEotellqOS1JcWhwbWtnTXNwNDNpd1d6Q0NsZDk2RzM0UjZkcERvTmFseFotWDJrbjlpbTFoUjd6XzZXRVg0R2g?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T05:42:00+00:00",
-  "summary": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned &nbsp;&nbsp; The Hacker News",
-  "severity": "critical",
-  "image": ""
- },
- {
-  "title": "ไวรัลสุดหลอน! สาวอวตาร AI “เอ็มมา” ระบบรวน หลังถูกสั่งให้พูดตัว A ซ้ำ 100 ครั้ง - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oVllWNnFJZ1ZERnpQbmFBakVHVXpfb0N5ZVpzdHQ0aUZpRFNtMWxrbkRaejJsLVhrVWZoWEEyYVNwdHZBNUNVMzJTZ1IyZzU1bDY2YnZR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:40:07+00:00",
-  "summary": "ไวรัลสุดหลอน! สาวอวตาร AI “เอ็มมา” ระบบรวน หลังถูกสั่งให้พูดตัว A ซ้ำ 100 ครั้ง &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "‘หมอวรงค์’ ประกาศขยี้ ‘ไชยชนก’ เตรียมเปิดหลักฐานโครงการ TH-AI Passport | The Reporters - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Qb2JwbHBaT1NBT0xRNnFQa2JZLUZULU9NdkhoMVJwMG1MSzV6VEZZV3dFUHg5UmhCQWwwSk5SV0ZnUHhrejFDMDFQRV9RNFVxWnV6Qi1B?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:39:57+00:00",
-  "summary": "‘หมอวรงค์’ ประกาศขยี้ ‘ไชยชนก’ เตรียมเปิดหลักฐานโครงการ TH-AI Passport | The Reporters &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "“Meta” ยกระดับความโปร่งใสขยายกฎติดป้ายกำกับ “ภาพเสมือนจริงจาก AI” - เดลินิวส์",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HeHhpQm9LRTd1Vi1TaVNnVlJHMHlRcHotZ1RKeGQ0OG9UZ2NkNmJodk9pTHBzNkFSN3B6NGNJOHBQYUhCaUZ1bHBJcU1sRFhrMTcw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:36:57+00:00",
-  "summary": "“Meta” ยกระดับความโปร่งใสขยายกฎติดป้ายกำกับ “ภาพเสมือนจริงจาก AI” &nbsp;&nbsp; เดลินิวส์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "“หมอวรงค์” ขยี้ปม TH-AI Passport แฉ TOR ล็อกสเปกสื่อโฆษณา จี้ “นายกฯ” จัดการทุจริต | The Better - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSThHam1MSEtrNE5NWHRiMjBKWk8zSWZmcHBscGpjNE5ycENCRjBsTFRZUWE3Qkk2ZWVSanV4MjczNmJjZ0J0RlpNb3M4SnFLZlVlWHVIVk5RUkZzQ1NFVGlVUndnc1VmSHowLWc0c25TUDRWdUhCQzhiYUo3b1B3c0hzUkIxQm1R?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:29:47+00:00",
-  "summary": "“หมอวรงค์” ขยี้ปม TH-AI Passport แฉ TOR ล็อกสเปกสื่อโฆษณา จี้ “นายกฯ” จัดการทุจริต | The Better &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "\"หมอวรงค์\" แฉโครงการ TH-AI Passport ล็อกสเปกให้พวกพ้อง ลั่นถ้าตนเองมีอำนาจ จะสั่งประหาร \"ไชยชนก\" - CH3Plus.com",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6U04zQmpwNExFcDg0ejc1MEJjYlNqaXgzUmlkc3JncFFqMmxvVm45Z3pMQnpYSE9ubndvUHFndncxWGZrSFhrV0hsa29lQUF1QzEzaVgwOTUwVGVSUEE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T05:27:22+00:00",
-  "summary": "\"หมอวรงค์\" แฉโครงการ TH-AI Passport ล็อกสเปกให้พวกพ้อง ลั่นถ้าตนเองมีอำนาจ จะสั่งประหาร \"ไชยชนก\" &nbsp;&nbsp; CH3Plus.com",
-  "severity": "info",
   "image": ""
  }
 ]
