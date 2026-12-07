@@ -1,15 +1,4 @@
 [
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87496",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87497",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87498",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87499",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87500",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87501",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87502",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87504",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87505",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87506",
- "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87507",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87508",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87509",
  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87510",
@@ -2998,5 +2987,16 @@
  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ycWQ1RHNsNXhkV3c0QXhDMU0yWlN6OGZ5bE1iblpTTU5zSURnYXBUamo0b1JvQzdpaVo2cHlKYXAyRmZ4TUsxN29zOW5XN3gyZEJj?oc=5",
  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VcVNlSHNfZVAtWFRxT0JBcHJoQldOWlgtUEV0X2QtbjQ3ZEc5SGRLMk5hd2Y0cjR6VEl2Mnp4NHhRYnI4WTNHaVdlc3VsSmEzeWxBcHB2VDd6RXZTTFhtaVF3cUNRNU5iN0hpekJB?oc=5",
  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IMjRGVmlzSXlST3piYW16Zk5SS2xveFZMbDFOcTcxcVBvZDVMeEMyMjZoQXUwdU4zRDJXYXpzYUZuRS1iR000YzZfUzVYUHlq?oc=5",
- "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SjFjVGJNQWV0Vi11RnVIeUl3Yzhqc2RnZFV0Tl9GZnRHdUZkUGFIZG1qTzBDelgzbDdhRzhqOVRsaTRfcDZfUjNqT0d5Wmhvclpz?oc=5"
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SjFjVGJNQWV0Vi11RnVIeUl3Yzhqc2RnZFV0Tl9GZnRHdUZkUGFIZG1qTzBDelgzbDdhRzhqOVRsaTRfcDZfUjNqT0d5Wmhvclpz?oc=5",
+ "https://www.blognone.com/node/152337",
+ "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zU0tSbHEwZkhDSWljQWF1UWhRV2VBWnUxdUg4T2tlNXA5OUFhLVN6SGxSQjNWUUpFLTk0dEdfNXFlNUtMaF9ndEozWmxRdEdmaDJid2RaZ19mSGx0aGgxOUJzNThnSEhxN21IeGVISmpialRkeGdvdGNR?oc=5",
+ "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOakZVNEZLOWdnVEJTZ3ZTOTZ2dy1uX09ZRzE1endmYXdTTURHc2pnd2ktVWJ3TzdZLWFvem9UX25MWUhKNXhBcjhCTm84WUlwNVp3a1BzQjBlUUZfamNNcUVVb0NaQXhQV21QcDgxVUNWclhEYzhJakx1czdIQWx0SzlpdEo5MkUzSDRDNEFZV1BOTHJ2YnlNY1IyVDE3dDhrNjVGdUxoMk5RU3RINHJ0NDRZU3JNVDZjUGV5d1J0VmFOUGFNZHlVSm5SZjlUZ0VVaUxnWnFGaFRvOXUwaW04?oc=5",
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUFDYmN0MzRmVFJtUUJkTE1TdjVMaVdtZkx6Q1daX0lOZlg1SUhMbDhHQnMzdXZVSGZBdTVWbTF4YnNvUmN6TklDWGFscVBxQm9rNDJLNkZ0bl9BemlsRXJkejVBeWZ1X1lsS2tmUG1PZGpPbTEtTmZxaUs4VEhwZjlR?oc=5",
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW02RndTQUlqVlhFcWRid3k0WFMydFZZU2drblVWZmk2cWR2TkNIWnYtTW5tNUR5aVF2cU5JeFF2T3JteFFCbi1Ba21IZzZ6MnVpdVN3ZDhuRzhWQTh3cU9zRE1WMGp6Y0xmU0pvSVdFai01YjZ2em5jSk9wUTcxYjd4THhkRGtvcHVsd2NEXzhla2k5ZDhYa3FvdkJzOHpyXzdqWExqV0NYUXBKTEVseDN3bi1ydG8?oc=5",
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wdk9iQ3JWdzJqdGpoalVLX21ZTEdHNFJlTUdsVjl1cEdwZEkyWXJDVlBWNmR6bGs4bU1GMEZyOWQ5RHJDZm9PcXhpQQ?oc=5",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wY1NDZzc0TVNnY0ktc2pIVHAwUlVRcmNPZEtiUlZGUlh3TVZOUUpPY0s3UUFzTVhZcWlKYnFrZkl5RFBXWGVfZ284VVQwdXpZa2NaZ2Jn?oc=5",
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHYWtwSXV4Qi1tVUdHWnNORjR3YTdkekk5WEhGWnBOVm5mRFkzQXBWczNJakxYYmlSTFRVaW5BcXp6RFBEWGhEdkZuMFR6eDBZenlFcFlMZVFKWEU?oc=5",
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGaUdLYVktTGZQSEh4VFlLUHNEdnA4Ym45ZXhWMzhRTEhjT3F4WFhGa1d3MHZqZXMwLWlkenpaa2kzOG5tdkc2UHdqaw?oc=5",
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmtJdXRLWHp4VnVZWkNvSHRxWXF2Tjg4YUZkVjFEMmktSHVhb1N4cnE3bHBiNkxwbWUxRk1QSkRsMXR5SWUxdERmZzBDakszUlprNE9qbWVkMldobzBtWmgzMlV3cWpjVkhLOUhLOWl1cDZYWU9WUXVEemVvSGFQUlJnREdUdGVjQjhNbTFBQmpVejRBSDVMRw?oc=5"
 ]
