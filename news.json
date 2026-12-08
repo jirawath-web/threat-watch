@@ -1,5 +1,68 @@
 [
  {
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-08T17:00:38+00:00",
+  "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-08T17:00:00+00:00",
+  "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ทรู เผยสถิติส่งท้ายปี 2569 “True CyberSafe” บล็อกลิงก์อันตรายทะลุ 4.7 พันล้านครั้ง สกัดสายมิจฉาชีพกว่า 320 ล้านสาย - BiztalkNEWS",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXcwaGk0V040ZnVTU0VQRnVjZkhuNkx5OWZDU0JpTjFrNGhJbmYwcUNBQTFlb0ZMaEE0MnV0aFhZLXhzYlJTbEd0OGFsQ1NFMTBsbGQxeEdJeEg3R3kyanJGYzBFYW5PQlhUWk5XUGphdHVNdTNQRFdBYjhrRDN5SVBCLVRaRU1ieHNQYkEwLXR0MU52VWZpYmJOejBoRU5uei16eHkxTXJfTi1vZHc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-08T16:54:40+00:00",
+  "summary": "ทรู เผยสถิติส่งท้ายปี 2569 “True CyberSafe” บล็อกลิงก์อันตรายทะลุ 4.7 พันล้านครั้ง สกัดสายมิจฉาชีพกว่า 320 ล้านสาย &nbsp;&nbsp; BiztalkNEWS",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "EU เพิ่ม AWS และ Azure เป็นบริการคลาวด์ที่เข้ากฎหมาย DMA มีอำนาจสูงในตลาดยุโรป",
+  "link": "https://www.blognone.com/node/152350",
+  "source": "Blognone News",
+  "published": "2026-12-08T16:42:37+00:00",
+  "summary": "EU เพิ่ม AWS และ Azure เป็นบริการคลาวด์ที่เข้ากฎหมาย DMA มีอำนาจสูงในตลาดยุโรป Body คณะกรรมาธิการแห่งสหภาพยุโรปหรือ European Commission (EC) ประกาศเพิ่มเติมบริการบนอินเทอร์เน็ตที่เข้าเกณฑ์ Gatekeeper ตามเงื่อนไขของกฎหมาย",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ศาสตราจารย์ผู้ได้รับรางวัล VinFuture 2026 กล่าวว่า: การใช้ AI ในทางที่ผิดทำให้สมองมนุษย์เกียจคร้าน - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVBvQXJ4ay1DQ0VGNlBUU2VOaWVxWmhCWGgzcnlrd1FPa0FoM1VvNWhvdG1EbnF0SFhpVDNreFZNT0lHdHd6LUdJSmJQS19MRi1WU3FmclJHbzFkdnVFNlRSbF82V050QnRGZGxZZUVCNENrbUp6TEU2YnFHMDRUOFlHZmRlMlh3dU9xbk1VWjNBQ0stRXpGVkdLbS0zaUg2SkcyMkgyanEwWlpZLUtPSGh3?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T16:41:56+00:00",
+  "summary": "ศาสตราจารย์ผู้ได้รับรางวัล VinFuture 2026 กล่าวว่า: การใช้ AI ในทางที่ผิดทำให้สมองมนุษย์เกียจคร้าน &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Blue Origin รับเงินลงทุนภายนอกเป็นครั้งแรก ระดมทุนได้มากกว่า 1 หมื่นล้านดอลลาร์",
+  "link": "https://www.blognone.com/node/152349",
+  "source": "Blognone News",
+  "published": "2026-12-08T16:14:49+00:00",
+  "summary": "Blue Origin รับเงินลงทุนภายนอกเป็นครั้งแรก ระดมทุนได้มากกว่า 1 หมื่นล้านดอลลาร์ Body Blue Origin บริษัทด้านอวกาศของ Jeff Bezos ประกาศรับเงินลงทุนซีรีส์ A มากกว่า 1 หมื่นล้านดอลลาร์ ทำให้มูลค่ากิจการของบริษัทสูงกว่า 1.4 แ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "“ศุภชัย ใจสมุทร” เปิดภาพ AI กลางสภาฯ ข้อความแซะ “ส่องกูหาพร่องเมิงหรา” | tvpoolonline.com - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KQ3ZFZVhKekxOenhpQXpZTDY1Yjc3eThvWDdBR3NDQnQ3QU5ERy1WbngwUklwM0QxRFgxeEhCTDY5YVBDN1FMM2VWNk8tSkh1Y18xclVn?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T16:14:46+00:00",
+  "summary": "“ศุภชัย ใจสมุทร” เปิดภาพ AI กลางสภาฯ ข้อความแซะ “ส่องกูหาพร่องเมิงหรา” | tvpoolonline.com &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
   "source": "TechCrunch AI",
@@ -14,6 +77,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-08T16:00:00+00:00",
   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Warhammer 40,000: December update – Forces of Chaos - Warhammer Community",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkU4el9lU3lRQW9mcjZITGRBY1NFNGMzcjNybFFaVmhVbkdkdmxPLTJPbVRTVEJ5V1Z4NmZuaHNBN1FLZEEzbF9yR1ZtaF91N3VWa2pXaWhqZ095QnNXN2FobFRXaVFZVnhUeTdCNllPaDVvZHhYRkRwOVJuNHIwVTA0MkZZQ19OS1ZKNnVQd0tWX0MzeE1WMWpVT2VSdVRLcUFHdXpsZzJ1U18z?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T15:57:05+00:00",
+  "summary": "Warhammer 40,000: December update – Forces of Chaos &nbsp;&nbsp; Warhammer Community Warhammer 40,000: December update – Forces of the Imperium &nbsp;&nbsp; Warhammer Community Warhammer 40,000 Updates Core Rules for Dec",
   "severity": "info",
   "image": ""
  },
@@ -126,6 +198,15 @@
   "image": ""
  },
  {
+  "title": "Cyberpunk 2077’s Latest Patch Nerfs Its New Playstyle After It Was Already Struggling - Kotaku",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVk2MUI5S0pYcUprcEtWMFl0U1FFMmVuSG1IU1FfZXhneGZsVFAzb1hOeW9obEtXaDN4aDhPSWtNd3dneEhJUnE3NjNvUE9YOERnRTRQLXRYS1c4MHJadGdyeFUxSkozcTNPOXJLamNFVXdXZ1pHZFVDQndoN19LXzNXbGFZcjV3Q0E?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T14:07:44+00:00",
+  "summary": "Cyberpunk 2077’s Latest Patch Nerfs Its New Playstyle After It Was Already Struggling &nbsp;&nbsp; Kotaku Patch 2.51 hits Cyberpunk 2077 across all platforms! &nbsp;&nbsp; cyberpunk.net Cyberpunk 2077 Patch 2.51 fixes mo",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Warhammer 40,000: December update – Forces of the Imperium - Warhammer Community",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb19VMWNPTEFsaUlEN1hGMGFTRnBVRHppYlVVQ2Zfc2dRdTlGRUxpMlN0RjZDQ3JIVy1HQ3NRQzFSTi1YTHp5dkNqbmhtdkhyQTFwNzZ1eVMzZENrY3psWnlraS1sZW5GMEJ3UnppdkllTzlCZ0JLdWYzRmFkLWp5QUV0ZmwyOTAwZVRMeUlJNWJYc3d5VXBjX2ZWX0dFNUlzeGF0ZVZyYW5PQV9QdXFhV2czQi1Vdw?oc=5",
   "source": "Google News : IT Technology",
@@ -198,6 +279,24 @@
   "image": ""
  },
  {
+  "title": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน | ข่าวหุ้นธุรกิจ - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xa1prNUo4Y0tXSTY3TUNBUU5KTkJzTWllc0FnUzFyTFEwNjVxRDZlMHBjWWFPLXU2Uk5MR1BUUUIxTDc3UlpralZOUndac242YVppWmVR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T13:41:23+00:00",
+  "summary": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน | ข่าวหุ้นธุรกิจ &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Legion Security เปิดให้ใช้งานกำลังคนด้านความปลอดภัยแบบเอเจนติกได้ทั่วไป - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmNELW4yMVowejNHX0tfdGNtcklQSmEzWHMzS3lublF1dTV1MlFlMGQ1QmRQRU1jbkJlOFJhZEhFSUxkOWxDZFZRNk5zRl9TRTItQW5zdWFOejZvcXZlaUpJNF9pSFUyZFlhX3RQVkh4dGRDQjZIWmJ4Wll5OWFhTnhFT3F3MXdiTnpsRGtiWnRIWlFrWGxjdA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-08T13:33:03+00:00",
+  "summary": "Legion Security เปิดให้ใช้งานกำลังคนด้านความปลอดภัยแบบเอเจนติกได้ทั่วไป &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "‘เศรษฐกิจอาเซียน-6’ รวมไทย ส่อโตเหลือ 5% ปี 2027 คาดลงทุน AI ชะลอตัว | สวพ.FM91 - LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwcExtbjRkT2lOQnhUaEI5Qm9ndEtTTDZLbEtPWWRuSGtHeEtzM3dldEc1U2xoTXNBSFVoVDZvMFJtRGhxNnp6ZzE2YXl0QzhpZmhRM2Y2Ry1fZkZIdGNsUHZlWDl2VWRqYWlZR3Fjb21mUVVHbUphNDNraVFEdw?oc=5",
   "source": "Google News: AI regulation",
@@ -212,6 +311,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-08T13:28:42+00:00",
   "summary": "ใช้ AI เชื่อมต่อสัญญาณเตือนไฟไหม้จากบ้านพักอาศัยเข้ากับศูนย์บัญชาการ 114 &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Long Live the Divers! Dune Comes to Helldivers 2 - XBOX Wire",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWVdVRF9UWTB1ekY1VTNlS0RTNXdtd3RqeHNDRzY4RzVlLTNoMVdVejBVcGRBZXVwbmZZLWQwZ09VcGNpdHcxQVlPQ281UjVNM3BkaUZ2eFRlbjk0VldlaVFDSGxGNm1pcDA0VE5pdXIwVmx0T3hKTGRJM1U0WFdUbtIBhgFBVV95cUxPR3ZYSHZpN3RpVWlnM1BwbHFaXzNpM0ItRF9vc0dNUHhNbE56SG5ZbWZpeW9fZWhWcm9MSXpWUnFPbFRBZG1PTE43aVdGR3Vob2Mzck9LM29OQVAybXRzYkFnOUowV2o2SmhuOF94V1dQdVBXWk84bHpiQ2FpQ1hiOVhraUo5dw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T13:16:44+00:00",
+  "summary": "Long Live the Divers! Dune Comes to Helldivers 2 &nbsp;&nbsp; XBOX Wire See more headlines & perspectives on Google News",
   "severity": "info",
   "image": ""
  },
@@ -248,6 +356,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-08T12:45:00+00:00",
   "summary": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes &nbsp;&nbsp; Nintendo Life Patch 2.51 hits Cyberpunk 2077 across all platforms! &nbsp;&nbsp; cyberpunk.net Cyberpunk 2077 patch 2.51 brin",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Reddit expands teen safety protections, restricting chats and mature content - Scripps News",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUNPd01wcnBkVFM2NThWeWtVTlJtM24tX1lzWlVtRGJIX20xU0JoMF9oWFFPY2k0bkVoNEFQeUxpcFUza1JReUtPZGRMdTBkTmRIY1hjLUd3SWNuOEpJOWVtTTljZ0lRWlJSSUFQaWl6Ykp3bVRYa0ZPdTRoOHRXMVk1M282N0IzZUU2ZjhzRjZUYVZhZEp6NUVsSkE1dHV4MjFMZG83X24zS2liZm12OHV4Tzk3ejF0VlExZHlEbGhpbUJveUZzYUpud0pkZw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T12:29:00+00:00",
+  "summary": "Reddit expands teen safety protections, restricting chats and mature content &nbsp;&nbsp; Scripps News Expanding Safeguards for Teens on Reddit &nbsp;&nbsp; Reddit Inc Homepage Reddit rolls out age verification, new rest",
   "severity": "info",
   "image": ""
  },
@@ -446,6 +563,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-08T11:00:00+00:00",
   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting th",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Meta ลดราคาโมเดล AI Muse Ember ลง 30% ดึงดูดผู้ใช้ธุรกิจ - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqNEt0V0hqSktUZU5OSFBjSk12cXBrMXBoSHU3WGNQVTVsblp1NlQxUmRxTGZGRkZRZzhJd3FIN0hWMnpaRDR4a19SMzl3c2Z2U255SWZhUmVpZHRIbjdaQkVHSF9ZdTFr?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T11:00:00+00:00",
+  "summary": "Meta ลดราคาโมเดล AI Muse Ember ลง 30% ดึงดูดผู้ใช้ธุรกิจ &nbsp;&nbsp; Investing.com",
   "severity": "info",
   "image": ""
  },
@@ -1206,6 +1332,15 @@
   "image": ""
  },
  {
+  "title": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOURrdXBNa29ia1ZqVXV4WjVNWV9NcE9WMmpkWTFRMzNSY1BIOVAyNVJZVVJ4TDg5c3JSR2tSb3dqcnNQSV9HWFU0aGlTQ0RuN3ZyTkdaaUpPeUxqdHgtbWxKaU9YUFEwYWNrMGlrLVU2b3VnQmQ1eWNKUlU4aHJFRW44UzAwcVlmMXlwb3ZQZzFnaTl5a0MtdzZhbzJaSzNSREs5S2lDWGFKbENfOWtPaUs5N0s?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T06:05:00+00:00",
+  "summary": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed &nbsp;&nbsp; Nintendo Life New details leaked for Metroid Ravenous &nbsp;&nbsp; Nintendo Everything Metroid Ravenous pre-order bonuses revealed for",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Woolworths เครือค้าปลีกรายใหญ่ในออสเตรเลียต้องปิดระบบออนไลน์ทั้งหมด",
   "link": "https://www.blognone.com/node/152345",
   "source": "Blognone News",
@@ -1220,6 +1355,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-08T05:57:42+00:00",
   "summary": "ปิดตำราการตลาดเดิม! \"Agentic AI\" แบรนด์ไหนไม่รู้จัก เสี่ยงตกขบวน &nbsp;&nbsp; TNN Thailand",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFllbmhuUlNEQUo4VFpWZkRFXzN6bUNNbmlPSWlXWE1WQld3c1BXWWtFVC0tbzh1eF81UUh3N0JpNHRBQmVnaXpQcTBQWFpBdDk5S05XM1ZWWV93SGMtM25ITDdoNzhTUVhsd3RrNmJkQW5keFlQS3dNVWFrNXlvRFFWanlyNTdMNmc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T05:51:17+00:00",
+  "summary": "Back 4 Blood 2 Closed Beta Test appears on SteamDB &nbsp;&nbsp; Gematsu Back 4 Blood 2 Closed Beta Leaks on SteamDB, Suggesting an Announcement At The Game Awards &nbsp;&nbsp; IGN Back 4 Blood 2 Beta Test Found On Steam ",
   "severity": "info",
   "image": ""
  },
@@ -1654,149 +1798,5 @@
   "summary": "ธุรกิจ Wellness อยู่รอดได้ ไม่ใช่เพราะ \"ตามเทรนด์\" แต่คือ \"ความจริงใจ\" ที่ AI แทนไม่ได้ &nbsp;&nbsp; Marketeer Online",
   "severity": "info",
   "image": ""
- },
- {
-  "title": "Elon Musk คอนเฟิร์ม AI เจาะรหัสคริปโทฯ ไม่ได้ Bitcoin ปลอดภัย ไม่ต้องกังวล - Siam Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUFPWDRva2Q3bktKZVFlRWZHVDd6Vm01akVuUk0xdk5BSGpWUDVGMjNVYUlvMXVQN2Z6LUNiT1pscTY4aUpxbnlQbGN1SUkwVjFuX1dtd1BGLUltVC1SV2J2SEt6OE5wQ05ZWjFtR2M4MlA1T0M1N2hONExDVGppQUxHaUJ4QWx3Uk1DVF95WFlPZ2RGX1c2SFZySWpMNGN1SnFGa1hTb3lZbXJkUEptNjdn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T02:29:44+00:00",
-  "summary": "Elon Musk คอนเฟิร์ม AI เจาะรหัสคริปโทฯ ไม่ได้ Bitcoin ปลอดภัย ไม่ต้องกังวล &nbsp;&nbsp; Siam Blockchain",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Blizzard ประกาศจัดงาน BlizzCon รอบหน้าปี 2028, ข้ามปี 2027 ไปเลย",
-  "link": "https://www.blognone.com/node/152342",
-  "source": "Blognone News",
-  "published": "2026-12-08T02:25:25+00:00",
-  "summary": "Blizzard ประกาศจัดงาน BlizzCon รอบหน้าปี 2028, ข้ามปี 2027 ไปเลย Body Blizzard Entertainment ประกาศข่าวว่าจะไม่จัดงานประจำปี BlizzCon ในปี 2027 และข้ามไปจัดอีกรอบในเดือนพฤศจิกายน 2028 โน่นเลย (อีกประมาณ 2 ปีจากตอนนี้) เห",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน PingIDM ถูกใช้โจมตีจริง เสี่ยงถูกยกระดับสิทธิ์และควบคุมระบบบริหารจัดการบัญชีผู้ใช้งาน",
-  "link": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-pingid/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-08T02:20:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน พบ 2 ช่องโหว่ใน PingIDM ถูกใช้โจมตีจริง เสี่ยงถูกยกระดับสิทธิ์และควบคุมระบบบริหารจัดการบัญชีผู้ใช้งาน first appeared on Thailand Comput",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ping-Identity-PingIDM-1-1024x576.png"
- },
- {
-  "title": "ไมโครซอฟท์เปิดให้สร้างโปรไฟล์ Xbox ด้วยบัญชี Google/Apple แล้ว",
-  "link": "https://www.blognone.com/node/152341",
-  "source": "Blognone News",
-  "published": "2026-12-08T02:18:13+00:00",
-  "summary": "ไมโครซอฟท์เปิดให้สร้างโปรไฟล์ Xbox ด้วยบัญชี Google/Apple แล้ว Body ไมโครซอฟท์ปรับเปลี่ยนวิธีสร้างโปรไฟล์ Xbox ใหม่ ไม่จำเป็นต้องใช้บัญชีที่เป็น Microsoft Account เพียงอย่างเดียวอีกต่อไป ผู้เล่นสามารถใช้วิธีล็อกอินด้วยบั",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เปิดตัว Qwen4-Max โมเดล AI ตัวใหม่ที่ไม่เปิดกว้างอีกต่อไป - posttoday",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtOXpWdDRkdVhJa0ZGbEdsWndoX3FEbU41WjNiZzhfLXBfSk1EamhWN3drdC1GN3c0Qnl5dDRYUUs1NWd0X0hkZnRobExnU3kwM3dF?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T02:13:00+00:00",
-  "summary": "เปิดตัว Qwen4-Max โมเดล AI ตัวใหม่ที่ไม่เปิดกว้างอีกต่อไป &nbsp;&nbsp; posttoday",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เมื่อ AI ก้าวหน้า ‘วิจารณญาณมนุษย์’ คือแต้มต่อสำคัญ ยกระดับขีดแข่งขันธุรกิจ . ดีลอยท์ชี้องค์กรไทยต้องเร่งพัฒนาทักษะบุคลากรให้รู้เท่าทัน AI ตั้งคำถามกับผลลัพธ์ และใช้ดุลยพินิจในการตัดสินใจ หลังพบองค์กรไทย 61% เริ่มนำ AI ม",
-  "link": "https://news.google.com/rss/articles/CBMi3AdBVV95cUxPNDUyZ3QwOXFZOGd5bkEzdXBwRE4xdU1Cb0sxVlhwUjY2bVZXNjdJVS1SYkQyM0ZrelM5cGtmRVZsWGxlMVdVaXNOQTFJZkFCNXhzV3U3aVd0bFJvZ0c3VGE1VTZPa0FZOGt2OWwtTU9mQUlTSU9CTW5yYk9JR3dzWkktcnFFUjJramlHZ1JFRmJ0dlVWUUJjRXFGZFFOeUZQY3lNM1g5TEg5M1BVX3NSLU9PRzF5RGREOEJqbjdTeHBmUm05Uk8wVWFVbmNvZEVTY2tJUzdMX1JtR0stWnBmTTU5SWpvSUI1bkdsNllqSThTOFV4QmRZODlhN19vSHhldDk1WXNFc09ZYkZ1c1RpZHlmQmdBbnhiRXBZSGY2dkM2V2NLbVdaQk9VLThTVGNMa2lPcGdwdmVFMDVoZ3JiMjN1Ulk4cHNPQkdKVl9XTDIyX2FiSEZ1MXg0RFhRa3dGeXRQOEhxaWZhVlMxNEVmcDRqcGNnSTliMkptWDR4Ukg1Vl96UzhfUEVOSW9Hc3A0WE00emRHUkc0RmdyRlM1ZUZBZ3pCZTRxaW5NRllxRmhzdE1PdXlhT24wWC0wUVpZR3FzaWJrbWZqMktiSFFGTWx2T2d5ZVlGbEhTOFVMWnByQ1ctUVRNZ09mOC1QNDBlLW5XTUdSNjJfaEh1ZEU4OWFIc29wVmpyeGR6LTBobk5Mbm9Rd1JVbENSejFsa1ZndGoyeVZPR0lXbzRrZldwY3FvNVlzeFJaTWRkLW1CV2RQRDQ0bUlMVnYtVFFCNllqMGZ1NDQ4SVdhSUJCV2tubmE0SmJTVGRUdFJuTjhTNHVEamw1Xzl2aWxWNVZ6SVRyRy1FNG5yeEd5TTNLTlZfY3JxdFI5N1dCbDB6MlN4TGlLVlFDcE1xY2pwSXRxWHZITlB0cG9VeHdhZ1VpbHMwVXU3S005RTJpa1pUT09WWnQzT3paY0RPN1gzUm9QX0FoclVrUGtWTmI0MDdMaURwb1dxWlBPbWRselpNZ0xhTzdHaWZvQkpjUVkyOUZzRFZGdm9ORlh0elJUREJIS2VkYjRDMmFYZl9RRUhTVUxVTFpaaUF2WXpHZV92SGl6eE9QMG1xYTZMOEx2Sjh1bi1LNlNnTzRHU2laalBZcm4zSTZxaUNpRkdUTzNTa2ZMVl9pOTJDdGpzZ1NkSFZEYjNKbE5XLVI4SU1MS081WVdRWE9NSVR2WTduYlVjbUJtZVJvX1NqV0hpWkExMVdQS2o3ZmQyNllaejYzUEdlZXdSeWRqN25pSXpULWs3VmhEelZKWlloTXM2SnBIYUFR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T02:01:21+00:00",
-  "summary": "เมื่อ AI ก้าวหน้า ‘วิจารณญาณมนุษย์’ คือแต้มต่อสำคัญ ยกระดับขีดแข่งขันธุรกิจ . ดีลอยท์ชี้องค์กรไทยต้องเร่งพัฒนาทักษะบุคลากรให้รู้เท่าทัน AI ตั้งคำถามกับผลลัพธ์ และใช้ดุลยพินิจในการตัดสินใจ หลังพบองค์กรไทย 61% เริ่มนำ AI ม",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เมื่อ AI ก้าวหน้า ‘วิจารณญาณมนุษย์’ คือแต้มต่อสำคัญ ยกระดับขีดแข่งขันธุรกิจ . ดีลอยท์ชี้องค์กรไทยต้องเร่งพัฒนาทักษะบุคลากรให้รู้เท่าทัน AI ตั้งคำถามกับผลลัพธ์ และใช้ดุลยพินิจในการตัดสินใจ หลังพบองค์กรไทย 61% เริ่มนำ AI ม",
-  "link": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxPTXoybllJTXFUc3p4OWI3Z1ZCVDlrTkprWmJNeDloWGdvQWJvdFRaVkpFb1ZNMHBNLTVqS25BV2l3ZkhxZ3lUWWpJb3hvQ0ZQTDl5Z2lmV1I5V2szXzVQcHM0VWNSM21MRnpXSkVYd1BMd19RaDJ2YWZMbWlvR2JtaTJ6RV9fVGs1ZnFOWGhicDFfWTBBTzlzRTlYTlludE9aazd5UWR4TUxpMVpBZ3JPTGcyMGl5UzB5VG5PRlNmN2hzWHFVa3A0empYZE00OVRDemYzXzM4dTJBaXBzLThsbng2YlpYaUh6MTNMLXltd1otMHJzTDZ4c1Y5SVVXZ25EVHRWbDVITkN2NDgzUHJKVlJpQlZUM3VFYjJDNFVRUEhieC1TbUs4RTNuZ2ZHbkJhVWhYSkNaZmZIREJ0NW13Y25qaGZYekxRS3RWR1YxeGRwaFV1NDM5YWR3R1RETE9SSzNUSGlfQUZYektzNk82ZEJJdEJsclpLNjJmSnV2ZkZkd09BSi1uUnlmbi1zVTVkc3dJZXpBUVU3TjNWa25aMTdNTnBUbUFFTkFiVV9rLWhyYkhCU3VyWV8tUGRHcmJic1N2NjhnY2FHa3VLT1p0Ty01TVZVdzlIMU9nbXdfMmdMSmdRajBWMUdJLXV0eHhwRVdRWl9tUWliLWZSX0p1aUlheDkzeXZiRDdLc20tYTdqaklWelhSV2hPTU5qTUdxNHhpaGVoNDJqb200Wk5saEYtREd0ZlpNY0lpdkp0MDdtcFpVOTBzal9sV3EwVFhGUWxaVnF4M05XejhFcUZvNHo0Rm5sRC15QUlVVU5PbHpYRS1vbjZvUk9pOFlLaFBQallCeXZEWUgtZ09Gc1I0Nzd6VEgzeFRhaUI5dndnSkRtMXdDdHBTOUIyOXRaOGsxNlR5anlYcXNvWmdtZEhqWURkYjBueU10Nlo1LThZVEtpU19IUG5aaHVzV0E5RE5OeDFHd2ZRR0tuY3oxd3o4clVPeWZfTjcxV0NPQ2Z2cUpQU2NGQUdNSzNhNVp4UmxpOFNIbndIRk1kdGhXZWtzY3JocnNnemdXMXlzWnNMWkdpU2doLXh4aDRoX1FWWUEwNW1iR2dwbG41Slp2RGRWdVA4TE9weHZSdDJNLXEyUHlmVmtGdkpLY0Q4R3BwNFRJZGFBWldEVXFvNmxtZ1hiYnhodE5yY3ZFSERTN2ZHc1VFVFRTaHdQQ2NaRHhYdzhuMXdRMzVOM2NVTDg0VHJrXzZSb3NYZUNsU1pOUTNfRmhuRm9fT3dqM3k3UnZ1eFR3ZHE2MktQT3lQR3FpRXBGWll6cHZnNWM?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T02:01:21+00:00",
-  "summary": "เมื่อ AI ก้าวหน้า ‘วิจารณญาณมนุษย์’ คือแต้มต่อสำคัญ ยกระดับขีดแข่งขันธุรกิจ . ดีลอยท์ชี้องค์กรไทยต้องเร่งพัฒนาทักษะบุคลากรให้รู้เท่าทัน AI ตั้งคำถามกับผลลัพธ์ และใช้ดุลยพินิจในการตัดสินใจ หลังพบองค์กรไทย 61% เริ่มนำ AI ม",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay - Push Square",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnI0U256ekNtYl9wemhCV0xPYTlvNGkxelYzMzNBYjBzdjQ0dmJSUEc0N3NoQ3k4RmdzbEVYZWw2Z2g2LTdybEZTb19HbVhiT05nMDN5RUMyU1oxOWNpVW1WTGdMYjlTdjA0SGVGc3JXTHdNaTBWeVc3ZEg0SWE0WnMzUkprZExEMUJyMWxvZDlaaUhvMzFOVFNIeEhXNFYyZTIxemNfVzh5TFhtMkpPS1AxN29XQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T02:00:00+00:00",
-  "summary": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay &nbsp;&nbsp; Push Square Ananta launches on PS5 January 15, 2027, new gameplay revealed &nbsp;&nbsp; PlayStation.Blog ANANTA’s PS5 pre-orders a",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Woman says she paid for PODS to help her family move, then the driver looked at a Google Maps image and denied her delivery: ‘You never came here’ - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlRNOVJFWTBZUV9tcnAtakdhZWZ1TGQ1bzNjd0dNd1h3bHV6WTJycnNGT1R3R3lGLTdNazRsSllrTGFmTmh5aGRYYlUyTWVNeHhqMHNsMGJ4T0J0RXlibERSaEs2WEZzeVY3czFHV0tzUEhpMzR6aUF6OFRCcDJPNXhwR1E?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T02:00:00+00:00",
-  "summary": "Woman says she paid for PODS to help her family move, then the driver looked at a Google Maps image and denied her delivery: ‘You never came here’ &nbsp;&nbsp; Yahoo PODS Driver Denies Container Delivery After Reviewing ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "“ดาวโจนส์” ปิดลบ 340 จุด เซ่นแรงขายหุ้น AI–Tesla ดิ่งกว่า 10% ก่อนเฟดเคาะดอกเบี้ย - ข่าวหุ้นธุรกิจออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xbV9UY1ZOTEdtZUp1a1pNdldWaGxWckxRdGszdHZBbnFtY1N5WnIzYUFNdU5GM3h4Nm1WdlplUVdHMS1PSDdJMFNrMU1EV3laNlRv?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T01:59:48+00:00",
-  "summary": "“ดาวโจนส์” ปิดลบ 340 จุด เซ่นแรงขายหุ้น AI–Tesla ดิ่งกว่า 10% ก่อนเฟดเคาะดอกเบี้ย &nbsp;&nbsp; ข่าวหุ้นธุรกิจออนไลน์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "+9% ในวันตลาดร่วง: หุ้น Small-Cap ตัวใหม่จาก AI พุ่งแล้ว +11% ในหนึ่งสัปดาห์ - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQXBMRHFpdlUwbmJBYTcyb0VXaWFqNEhxdElJSVhOTkEzbzN2Wlo2NlNKWVEzRkdfN0hHSDl1bzlnSVZQZXlsZ0JQclhteEVQd1l5MG52eDIycHNLQXd1TktKUVkyMzRGWkZGbVJxOA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T01:57:39+00:00",
-  "summary": "+9% ในวันตลาดร่วง: หุ้น Small-Cap ตัวใหม่จาก AI พุ่งแล้ว +11% ในหนึ่งสัปดาห์ &nbsp;&nbsp; Investing.com",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เหล่านักพัฒนา Bitcoin เสนอการอัปเกรดความปลอดภัยใหม่ ท่ามกลางความกังวลด้านวิทยาการรหัสลับที่ส่งผลกระทบต่อตลาด - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHA1TmJUazJsczMzcVF1NjljNzh2eWV5Q0xwQjJaSUowcF9YZjBoZkY2NFdoZUdQdlptOS1JS0xGaUM5amZ2QlBQVFJNVm04MXM5dDVURm10RFFqai16Q0ZhNTlNc0U0RjNUNGVVMXUtZlFmdFk4UkRFbm1oRDZMT3ZIWGFTT2hMdDk5NUhHQmg3cjVvZjh1d3FiRjExSE9BenozbGl0bkRLanBienRleExNRE9OZFRHU2xuV0FR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-08T01:52:01+00:00",
-  "summary": "เหล่านักพัฒนา Bitcoin เสนอการอัปเกรดความปลอดภัยใหม่ ท่ามกลางความกังวลด้านวิทยาการรหัสลับที่ส่งผลกระทบต่อตลาด &nbsp;&nbsp; Moomoo",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Ken Jeong, Former Reddit CEO Donate Thousands to NYC Subway Attack Victim's Family - TMZ",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUG13R2xENTVoVERlOC1MM3FiVXJJc1ViczYzREh0d2NGa0ItU3VYdkxUYTgtUTJLdVBsNnZadk1ibjhQbVltNWlMWHYyeDljS1Y0NEdwcVM2bUI3OHNUajJSeFI4cVNXbnhfNU9ITXNRNHp0a0FxRl91NjJBQXJmMmMwNXMtdVhfQ1h4dTF2MlNZZTA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T01:45:47+00:00",
-  "summary": "Ken Jeong, Former Reddit CEO Donate Thousands to NYC Subway Attack Victim's Family &nbsp;&nbsp; TMZ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The 10 Best Gifts for Gamers Who Already Have Enough Games - IGN",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hQzZuSDB4Sm1fcjZzUENjZEt1TDBudktJcUNiNGRhb19UMDdRbXo4SWZUUWRId2xRVUdJMU1TRDY1SEdxekUzdmpmQ2t3Qms1QnQydU90LW1GYlhqMXlBN3RCTmh1QQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T01:43:00+00:00",
-  "summary": "The 10 Best Gifts for Gamers Who Already Have Enough Games &nbsp;&nbsp; IGN 13 gifts for PC gamers who are impossible to shop for &nbsp;&nbsp; PCWorld The ultimate PC Gamer gift guide: Perfect gift ideas for gamers in 20",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Exclusive: The Snapdragon 8 Elite Gen 7 could be the chip phone makers actually want next year - Notebookcheck",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVHdhM3M3S3lFZ0Z3bTkwdjZ1dW5rekdNM1JsbnY1bFR3SUNkSzFGZTdIV1pkOHhZbi1SbmZEVFRpTk0yYndSU0ZSNHRxdGV1WHRtVXlpWkwydkp1Tkl0bFR1Q3o2elZOb0lJYVhvMjlEYjhXdXlqM1dydUNjZGd1UDlZaGR0bk9fWVYydHFHX0c2SW9YQzFUd1BCVDVhWGxxeGNqRm5QMUtsV0VmMWNzZXhiYTVhZ3NPSFhnSV9tLXo1cXFzdHVXZGlEYnVqZzRzTVRhUA?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T01:41:00+00:00",
-  "summary": "Exclusive: The Snapdragon 8 Elite Gen 7 could be the chip phone makers actually want next year &nbsp;&nbsp; Notebookcheck Galaxy S28 Ultra Reportedly Faces a Major Chipset Downgrade &nbsp;&nbsp; Gadget Review Qualcomm's ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "แจ้งเตือน พบช่องโหว่ใน Zimbra เสี่ยงถูกเข้าถึงอีเมลได้แม้เปลี่ยนรหัสผ่าน โดยยังไม่มีแพตช์แก้ไข",
-  "link": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-zimbra/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-08T01:40:38+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน พบช่องโหว่ใน Zimbra เสี่ยงถูกเข้าถึงอีเมลได้แม้เปลี่ยนรหัสผ่าน โดยยังไม่มีแพตช์แก้ไข first appeared on Thailand Computer Emergency Resp",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Zimbra-Collaboration-Suite-ZCS-1024x576.png"
  }
 ]
