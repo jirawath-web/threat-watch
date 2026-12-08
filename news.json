@@ -1,10 +1,82 @@
 [
  {
+  "title": "นำ AI มาใช้ในการไขปริศนาชีวิตและการรักษาโรคมะเร็งอย่างลึกซึ้งยิ่งขึ้น - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNak81am1DTm5tLTh5NnBkeFZlN0hWUHZPOFZGWmxGTXl6WnIwaWdRemdzOHlqLXkyRHlOMk9VdGVjOEZSSDUyTlpkUWhJdVpNMlVvbUhvUWRrRVlVVXV6LUk2ZHo4ZkhFOUhOSHhHcURLX3dtWlFHdnZXM0FBM0x1TF95Q2h5enpY?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T19:52:47+00:00",
+  "summary": "นำ AI มาใช้ในการไขปริศนาชีวิตและการรักษาโรคมะเร็งอย่างลึกซึ้งยิ่งขึ้น &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-08T19:45:07+00:00",
+  "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "severity": "high",
+  "image": ""
+ },
+ {
+  "title": "TeamViewer เตือนช่องโหว่ Critical CVSS 10.0 เสี่ยงถูกรันโค้ดจากระยะไกล แนะนำอัปเดตโดยด่วน - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVNkdFlaOElkYTRaNTZ1dkdDNG1SQU1FYmkxU0dKTXNlVzJEQ0tLS01oMDNaVlltbGJrQl9rc3BUMkpHMjJwamViZzhXNlhuTk5KS2g3RkRoSHBDb1pOOGdma3V0T3NJX1UxZmpDUkNOMW14LTlMX1J4YmswdWU2eXBxZUkxbHRYeU9pWl9EbXY5NE5tQ25yd21sWE1wd3JT?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-08T19:35:18+00:00",
+  "summary": "TeamViewer เตือนช่องโหว่ Critical CVSS 10.0 เสี่ยงถูกรันโค้ดจากระยะไกล แนะนำอัปเดตโดยด่วน &nbsp;&nbsp; TechTalkThai",
+  "severity": "critical",
+  "image": ""
+ },
+ {
+  "title": "Conveo – แพลตฟอร์มวิจัยด้วย AI การสัมภาษณ์แบบปรับตามคำตอบและการวิเคราะห์ประเด็น - quasa.io",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdMUXFTdkcxUVhtNFJFem5HQnNlUXRPYmJMMnpqTHJ4ZEFRbG9uT3Z2Mmp2bmNFcExJaEphcVhIWklNOE14LU9Ock5YcXJrSWFzQm9DNjIxYnk0c1p5TER0UHhudTJocjdJem5fUlQtREFJMkFTaGt5cjl0VjRDdTBLSFVna19vSjgzQ2RlNEowZXJXWTJoZEp5dndGMHdaVEJ4c295eHhqNm9sOHRjdA?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T19:23:30+00:00",
+  "summary": "Conveo – แพลตฟอร์มวิจัยด้วย AI การสัมภาษณ์แบบปรับตามคำตอบและการวิเคราะห์ประเด็น &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days - BleepingComputer",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T19:03:53+00:00",
+  "summary": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days &nbsp;&nbsp; BleepingComputer Microsoft patches 1,329 Windows bugs – and 2 are being exploited &nbsp;&nbsp; ZDNET December 2026 Patch Tuesday foreca",
+  "severity": "high",
+  "image": ""
+ },
+ {
+  "title": "The Super Hero Team-based PVP Shooter - Marvel Rivals",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVTZORF9PMVhCdXZiTXU3QlhOcXRQMHRNSmJ4MlJITFZRem5KLXV3VHNva2NjaEZhMmlkNGtWRkcwdEFaSGlaZWYxLUFEZTJsR1hyck5DWFJmTFl3eW5MUmhLSlAwQUU?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T18:55:07+00:00",
+  "summary": "The Super Hero Team-based PVP Shooter &nbsp;&nbsp; Marvel Rivals See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Theory Ventures เปิดเผย 12 การคาดการณ์ AI สำหรับปี 2027: Google อาจนำ AI, การใช้จ่ายด้านความปลอดภัยเกินกว่าตัวแทนการเขียนโค้ด | ข่าวคริปโตของ WEEX - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOekF6YWxZbzBlVnd2ZWFXcEw4TzRzaGNKVUVDYTBRLU8tM2VjbkRrNjQzM1Bmb3VTSTJwa2hwZGJITlpDVk1fUDFzeTlIeEJPQUJHRXR5VV9UeXR1ZTU5UjNKekdlbzA5MnpmRnlMM3l1Ri1uRGhMcDZVOWZtT3RFU1g3NGNkalduc3NXQ0tTMkJwaVNaVUNPZmc3dHVoM2VIem9MV1kzbkNpTGVWNnQ1aEFZNnhjVkFaSC00ZHdvVTdOSEZRTnpsNHcxVEJnY05CWGg3SUhGOElfYnNnRkJlY3pHNHpaNWRKeldQcDVkMFVhZE1kWnpuSzlGV091MGhj?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T18:44:26+00:00",
+  "summary": "Theory Ventures เปิดเผย 12 การคาดการณ์ AI สำหรับปี 2027: Google อาจนำ AI, การใช้จ่ายด้านความปลอดภัยเกินกว่าตัวแทนการเขียนโค้ด | ข่าวคริปโตของ WEEX &nbsp;&nbsp; WEEX",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Canva เปิดตัว Cora เอเจนต์ AI คู่หูงานดีไซน์รุ่นใหม่ เร็วขึ้น ลดต้นทุนกว่า 90% - BT beartai",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vaVRwZnlzRXFEWVZPc01Ubl9faDFkZHJzeGRtQy1idjc2SWFyX3NuUk1NbXNjWkxiQkxsU2E5TXNBNnRtOFMzdDczTUc5QQ?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-08T18:22:29+00:00",
   "summary": "Canva เปิดตัว Cora เอเจนต์ AI คู่หูงานดีไซน์รุ่นใหม่ เร็วขึ้น ลดต้นทุนกว่า 90% &nbsp;&nbsp; BT beartai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVlibkMtYTFud2IyZzF0dG8xa0NHU2s1Y2NUcXBGVTBQTGljV28wVnQ5aktJZVhnWUpCTVNIczBlLU56cnE4Zk9IVkRLU3VYcVBUNDFjSEN0M3hLSk94cmZtXzlwUjY1REVyaXZNN0pxT1BRTnJ2SFBIYnFNZG11SXJ4UWppTGFZQ09JRkNRbktydHl0UkdV?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T18:14:38+00:00",
+  "summary": "Xbox brings GTA VI to Samsung’s smart TVs, no console required &nbsp;&nbsp; The Verge Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required &nbsp;&nbsp; XBOX Wire GTA 6 Now Playable Without a Console Vi",
   "severity": "info",
   "image": ""
  },
@@ -23,6 +95,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-08T18:00:00+00:00",
   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028 - Game File | Stephen Totilo",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTmRhZTR5UFR1M0l4anljUnlNZmJOaF9GWXRXNjlYcVo4WUlwUEtrdUNpdUpuRnZaTWlFT25lVE5ydlF0WGlNX0NfUjZLSDNNZEtjOUtUcG8xQmx1cms4S0RnNEdSOWJUZWc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T17:40:52+00:00",
+  "summary": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028 &nbsp;&nbsp; Game File | Stephen Totilo Rumour: Sony Sets Final Deadline for Physical PS5 Game Production &nb",
   "severity": "info",
   "image": ""
  },
@@ -81,6 +162,15 @@
   "image": ""
  },
  {
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkN4dmtaX0J5cV9TSjJYWVlVc2RoUzhJSU1CMHpFalZ4ODhrRWlYa1pHZDJHeHBWYUVmMGVsSko4LW5BSUFCVjljSHhycWs0QlJoeEI2cnRVbGktdjJ4U3JZdGtfMHNjQWs1QVEteVRVREowdEhGc0FnWVhMR1RPZmJXZkltbWNOY2RYTQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T17:00:00+00:00",
+  "summary": "Google’s Nano Banana 3 AI image generator can match your custom style &nbsp;&nbsp; The Verge Nano Banana 3 brings precise creative control to your images &nbsp;&nbsp; blog.google Google unveils Nano Banana 3 image model ",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ทรู เผยสถิติส่งท้ายปี 2569 “True CyberSafe” บล็อกลิงก์อันตรายทะลุ 4.7 พันล้านครั้ง สกัดสายมิจฉาชีพกว่า 320 ล้านสาย - BiztalkNEWS",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXcwaGk0V040ZnVTU0VQRnVjZkhuNkx5OWZDU0JpTjFrNGhJbmYwcUNBQTFlb0ZMaEE0MnV0aFhZLXhzYlJTbEd0OGFsQ1NFMTBsbGQxeEdJeEg3R3kyanJGYzBFYW5PQlhUWk5XUGphdHVNdTNQRFdBYjhrRDN5SVBCLVRaRU1ieHNQYkEwLXR0MU52VWZpYmJOejBoRU5uei16eHkxTXJfTi1vZHc?oc=5",
   "source": "Google News: Security",
@@ -117,6 +207,15 @@
   "image": ""
  },
  {
+  "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+  "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "source": "The Hacker News",
+  "published": "2026-12-08T16:41:03+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tri",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
+ },
+ {
   "title": "Blue Origin รับเงินลงทุนภายนอกเป็นครั้งแรก ระดมทุนได้มากกว่า 1 หมื่นล้านดอลลาร์",
   "link": "https://www.blognone.com/node/152349",
   "source": "Blognone News",
@@ -149,6 +248,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-08T16:00:00+00:00",
   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity - TechCrunch",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkE0MHVuMC1ZVEhyV203ejZBQ0VvVDNuZlRyRzdteURSN2Q1aGlxc1ZZbmlqN3ozOVowS3RnT3lBWTBGSS1uc29DVFl4TTBrRnhlVVdHWWxVRC0wa2JRbWpMb1lJZ0JyYW5wQ0VDMHRXVVhOUjlZVTFYM2wyUW52Y3FZS0YwbUx1Z0wzZlBWYlBROEpFZ2RkeWdlVGJyU3NNVGRKS3hsU2xkR1VMTngyWg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T16:00:00+00:00",
+  "summary": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity &nbsp;&nbsp; TechCrunch Nothing’s Ear Note is a meeting recorder in a nice pair of headphones &nbsp;&nbsp; The Verge Nothing Ear (note) and ",
   "severity": "info",
   "image": ""
  },
@@ -315,6 +423,15 @@
   "image": ""
  },
  {
+  "title": "The PCMag Technical Excellence Awards: 20 Breakthroughs That Defined 2026 - PCMag",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cWdrVEFjOHoyN1FzM1ZMTENuWlpWODQzbS13OWlBOGY2Rk9WdENnQy1oZWZMTDVfRUZhUm5vRzlTUVhlVDdYWmdrd0dhVGJPYnRNT3RiclJCb2R5bDIzc2QyOXF6LWl6THB2Qjk2aUs?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T14:00:32+00:00",
+  "summary": "The PCMag Technical Excellence Awards: 20 Breakthroughs That Defined 2026 &nbsp;&nbsp; PCMag The Verge’s 2026 in review &nbsp;&nbsp; The Verge The Future-Proof 2026 Tech We’ll Still Be Recommending in 2027 &nbsp;&nbsp; P",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
   "source": "TechCrunch AI",
@@ -396,6 +513,15 @@
   "image": ""
  },
  {
+  "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+  "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "source": "The Hacker News",
+  "published": "2026-12-08T13:31:48+00:00",
+  "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ong",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
+ },
+ {
   "title": "ใช้ AI เชื่อมต่อสัญญาณเตือนไฟไหม้จากบ้านพักอาศัยเข้ากับศูนย์บัญชาการ 114 - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajNyOHFjaVh2dzFPb1BNbVRGT1BMT0tpUUozX3RqYXpudGxnSU55VnB6RC16czN1RlROTzdVZG0zRmswelR4Q3Q0alJTc2JIUnRzM2FXQ3V0TUVwdC1QaS1pVmpPQmxpU0VnbHRVR19uZ1lCS3gwVjBNTFNXNkw2N01vZ1F0T3I5OHFETjdyYVBIZms0X2c?oc=5",
   "source": "Google News: AI regulation",
@@ -448,6 +574,15 @@
   "summary": "คนไทยใช้ AI กันเก่งมาก ใช้เยอะจนติด Top 20 โลก ขนาดต้มไข่ยังถาม ChatGPT &nbsp;&nbsp; Brand Inside",
   "severity": "info",
   "image": ""
+ },
+ {
+  "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+  "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+  "source": "The Hacker News",
+  "published": "2026-12-08T12:50:20+00:00",
+  "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
  },
  {
   "title": "GULF ชูพลังงาน-ดิจิทัล เครื่องยนต์ใหม่เศรษฐกิจไทย ดัน AI ลดต้นทุน SME - Thansettakij",
@@ -882,6 +1017,15 @@
   "image": ""
  },
  {
+  "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales - Eurogamer.net",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNVVwUzZhUGVCYm03T0NKd2dWVTFNQmhpUzc1VG80Z0E4TWIwVlJMZlZEaUhYMG5ZMzV6UUcta1FrR1VrdVlCaXNxSnVfNjVqRk1ELU12NVQzVnpJQklQbU9BcHM4MW94T0gzSHkzZzlFalVKbkpBMGpFdW81bWNVdFJ3WHRUZTZpd0ZSNkFFTnlDV2hpa0J6U0JPVnhYTmtRVjVRVHktcTdoZjFVTnNDYkFxZzFlQ2RVcE9QX3hBYlg5dG84OGxndEpEaWFGYThmOU50TnMyRVJPN215VDJyQzZDbldvVDNVS2Zz?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T09:51:30+00:00",
+  "summary": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales &nbsp;&nbsp; Eurogamer.net Onimusha: Way Of The Sword Slices Past Two Million Sales Worl",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ES-ASIATECH-UH และ ES-JPNAE: จังหวะปรับฐานที่เปิดประตูสู่โอกาสการลงทุนในเอเชีย เมื่อเอเชียคือฐานการผลิตของโลก AI และญี่ปุ่นคือเรื่องราวการเติบโตที่ขับเคลื่อนจากภายในประเทศ - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjNVJPTDF2X2wyem5BR1d1M0ZKRENZYVpuQzY5aWZUU2xCdzVBR1RKYjJkMjEtYnRjQVBtdDFJTm96VkVvYnhZQ0pJVTJGMVpYQnMycktR?oc=5",
   "source": "Google News: AI regulation",
@@ -1202,6 +1346,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-08T07:41:27+00:00",
   "summary": "AI ฉลาดแค่ไหน ไม่สำคัญเท่า ‘งานนี้คุ้มจะใช้ AI ระดับไหน’ Satya Nadella ชี้ โมเดล AI ที่มีในวันนี้ เก่งเกินพอแล้วสำหรับงานออฟฟิศส่วนใหญ่ &nbsp;&nbsp; Techsauce",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade - Android Authority",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10RUdiXy1kdDZqT0xERW5tcDZwY2JFUjlKOW5OTC1mam42QU9RN1ZNVkZUajZCbkdybTVCV0sxNFowcURtenpIaGJqS2VmamY2c2xlbTNnT0wtTk5CbjVscWVjQlAxYVkwaGo4dEJTb2JaM054eUFkQ3NPYw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-08T07:38:00+00:00",
+  "summary": "The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade &nbsp;&nbsp; Android Authority Galaxy S27, S27 Plus, S27 Pro, and S27 Ultra just had their biggest upgrade confirmed by the FCC &nbsp;&n",
   "severity": "info",
   "image": ""
  },
@@ -1643,159 +1796,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-08T04:31:23+00:00",
   "summary": "เปิด 7 ประเด็นสอบ Nvidia ปมชิป AI หลุดเข้าจีน หัวหน้าฝ่ายกฎหมายให้การขัด “เจนเซน หวง” &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Asian stocks mixed amid AI jitters, Chinese shares lead gains - tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXU4TlRHdlVRZGo0Z1pfcVRmd0p1RFFiQ2FtejdxS1JaaHZfc0t0eTg4N0NkQUlmbXZHVEdhdUtSR1JXSERlVDdKSXY2MFJ2YXlCeXpsMUZpZkk5SW1NdVZBcWNYVFhKa2dJZVN0OHpvckxQcTRrVUR6OWNHMkhZbXk1anFraFRtWDNZUElleXZpRWJaX3k5TnFZX2EwOXVvNU4wbzMwSllCMW44VlB6OExKZzhzQm43ak9pdlhwNWd3dl9w?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:30:25+00:00",
-  "summary": "Asian stocks mixed amid AI jitters, Chinese shares lead gains &nbsp;&nbsp; tmgm.com",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "จุฬาฯ เปิดอบรม “AI-Powered Project Management” ยกระดับการบริหารโครงการด้วย AI ตั้งแต่เริ่มต้นจนถึงรายงานผล - จุฬาลงกรณ์มหาวิทยาลัย",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDFMcGJSajlBYkJVUjVoVXNUMXBwMmpFbkJBMWl0OWduN2hKcW9BeERSZk9CemFFUUlXd2FoQ2VzSWx3V0RBbjJKdUczcnZoWk5wLVpIb19XZw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:25:37+00:00",
-  "summary": "จุฬาฯ เปิดอบรม “AI-Powered Project Management” ยกระดับการบริหารโครงการด้วย AI ตั้งแต่เริ่มต้นจนถึงรายงานผล &nbsp;&nbsp; จุฬาลงกรณ์มหาวิทยาลัย",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Veeam และ OpenEMR เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-3/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-08T04:22:31+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Veeam และ OpenEMR เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบ first appeared on Thailand Computer Emergency Res",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Veem_OpenEMR-1024x595.png"
- },
- {
-  "title": "ดาวโจนส์ ร่วง 340 จุด หุ้น AI กดดัน – รอเฟด - Hoonsmart",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ocXZvdW9mOUg2c2Ezd251WG56b3BiUUlxZXJtaXFvQWRXYmM3YWlVb3BkVVB4T0k0Y3VRMnNqSDVKTURzMFJ2V0NtRHpUdw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:16:46+00:00",
-  "summary": "ดาวโจนส์ ร่วง 340 จุด หุ้น AI กดดัน – รอเฟด &nbsp;&nbsp; Hoonsmart",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Here's an early look at the YouTube app on Android Auto: Full app, 2160p playback, and PiP - Android Authority",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY21BUEhNNlNwSzdOMkp4aFBxNEw3NGN2X01lcFdCeGZUNG9tOXV1WmJUTkNXdWNDbWl4VU5xQ0Y1NlFRSjFsdlZBeGxwOVVtZnZIOXpiQ0oyMXhoY3FJSmxubC1rTWlTampMRjJJeG5iWnpRejg3SEdFRDIyTGhNbHZ4THpDaG1yVkE?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T04:11:00+00:00",
-  "summary": "Here's an early look at the YouTube app on Android Auto: Full app, 2160p playback, and PiP &nbsp;&nbsp; Android Authority YouTube finally starts rolling out for Android Auto &nbsp;&nbsp; 9to5Google Official YouTube app b",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xiaomi AI Glasses Pro แว่นตาอัจฉริยะรุ่นใหม่ ถ่าย Vlog 4K พร้อม AI ติดตามสายตา เตรียมเปิดตัว 10 ธันวาคมนี้ - DroidSans",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42M3NHZGlIc2t1R2tzT3JjVmUxQWEweDl3Z0pwU3BPNTd6NTBYMDJjaUFBMElZYlpJcVVJR1o1eVoxajFac3JPQlZuZzdheTNUd2VMdzJwMW5RN0tWUnZ2YzVpZXlwVXR4dVlLaw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:10:09+00:00",
-  "summary": "Xiaomi AI Glasses Pro แว่นตาอัจฉริยะรุ่นใหม่ ถ่าย Vlog 4K พร้อม AI ติดตามสายตา เตรียมเปิดตัว 10 ธันวาคมนี้ &nbsp;&nbsp; DroidSans",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUjNwVFpCX1FFNVhEdk9jYV9leFQwZGtuQmxFYjZzYVQ5RTg5OTVZOU9adnc4ay1VODhvdmpETzZVVlk4ZnJ0MlZOR3ZPUjRYbnlvOU5Ga2ZLTEctODVZSjZYME9rQkRSNU5vTzdMWllzUWpYVkVkR2xjZ05rMVRpcVVzZExOM3B5cWktdWd1Tjc0dGVyUHF2U0pfaUg0bTFTSk1CS3lVNnlib01tNW1ucWQ1dEN6Yy0tcXhyX1czOHNGUWtfOFdmSk5SRXJ0eVJ4MEs5WjRNcUZTZF90QkZHWUhaN0hWRGhFaVZfeDVtdGhDdw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-08T04:02:12+00:00",
-  "summary": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans &nbsp;&nbsp; tmgm.com",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ปิดม่าน MEGA AI SKILLS FEST วันเดียว 5 เวที พาคนทำงาน Reset วิธีทำงานด้วย AI ก่อนเข้าปี 2027 . Future Trends ผนึกกำลังร่วมกับ Data Echooo, Digital Tips, การตลาดวันละตอน, Thanakorn Wangpipatwong และพันธมิตรหลากหลายองค์กร ",
-  "link": "https://news.google.com/rss/articles/CBMisgVBVV95cUxORTlRVktFZWVsaE5HWVg1ckRKZkFnNXJZNXJBNVF4WlhMQWdjNWcteDQzT2xJdi0zNmRkVEQ4TEg5cWJfZlFmTUZCaHlpLXg0TEw0bEd2SExaZGlNNE5sYWk0Z0JkOEg4UE12Y01id1VfZ0ZCb1FlRzR5bFZaazIxTjhoVExJQUpFQzhTSVUwa0s1UkJ4MjB3SFBQVjZmeUk2VG9XUjhSQ1lkTC0zaDhtNzNoX2FPejF5WF9rNzJzb291NzFfU1h6MzlaRDNTLUpxOTNjeGdCTXRnR2xhXzRtRUJFUVM4S1l6VmZKNUxUWmp1NlFQX1RxNFM1b2tVVDZQeWo1NTZENDU1UFVuSGUwQlhuRmRFUVI2RW90SXV1T3ZQeElwdEw4NUJ3ZEFKTTVHTXNqQkRUYmJpRnlCUjVjdXAtb1dPZE1KSUljUHlpeFRoV0tRcUR6NVBtcFR3S24zVVB3WU96d3VhRkJkay00RWMxV3NsRnk0c1lTV0ZJaGJ4RTJUXzdkTmN3cDdLZWV2N1pZQWVtZkhkQzJGazJfRzNUZUJMMTJfcGpwd2lkcHRBZWtlcmNTS3RPR21oZXozUnl5ZVlqejU1N04zUVQwdXdmajVKc0hQcXV0ZWdsTGVmU1JTWUQyNGh4NzFXV3BBUFd5NVJTRFZxaEd2bkwwVkxhemtocVliMEdPdjA4NnFSVC1jOFNrakFzUGpLbzBRRm1uR0haci1EXzNpb3FfbHYyMkR3THFpcXA4b25pSlA3Z1BWQ09WdnIzbHFPSUFJMFFDU3FsWXVwdWN0cC16SVc3YnRjZkpiN2Z1cjIwTVl6V3g4M1pUYjFweWVKVi1Gbk1pbVhDeE1QTUtraVVxTklZVmZBWk8zS01vNG5oeGl1a3lEZFlZa2M2Y2J2MjBmRlE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:00:00+00:00",
-  "summary": "ปิดม่าน MEGA AI SKILLS FEST วันเดียว 5 เวที พาคนทำงาน Reset วิธีทำงานด้วย AI ก่อนเข้าปี 2027 . Future Trends ผนึกกำลังร่วมกับ Data Echooo, Digital Tips, การตลาดวันละตอน, Thanakorn Wangpipatwong และพันธมิตรหลากหลายองค์กร ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ปิดม่าน MEGA AI SKILLS FEST วันเดียว 5 เวที พาคนทำงาน Reset วิธีทำงานด้วย AI ก่อนเข้าปี 2027 . Future Trends ผนึกกำลังร่วมกับ Data Echooo, Digital Tips, การตลาดวันละตอน, Thanakorn Wangpipatwong และพันธมิตรหลากหลายองค์กร ",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JZm9kbVdTN3Bna19mRGppVWhlcG9TNEs0dGkyQVgxNjA4SXZWRGdjekZ2bUxiN3VfR3F5dzNHNmtjN1kwenpjbW5YdUVQQ3o5TXBHRU93YnBwb0JaLVVKZEdRTjFOUExSVnlWdkMyQmtNQQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T04:00:00+00:00",
-  "summary": "ปิดม่าน MEGA AI SKILLS FEST วันเดียว 5 เวที พาคนทำงาน Reset วิธีทำงานด้วย AI ก่อนเข้าปี 2027 . Future Trends ผนึกกำลังร่วมกับ Data Echooo, Digital Tips, การตลาดวันละตอน, Thanakorn Wangpipatwong และพันธมิตรหลากหลายองค์กร ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates - 9to5Google",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9COUM4Y2tUTklyQmpQZVRMNlQtWGVxX3BxUVpCRUJjbXhGRndpQS1GSGhuYllPYTYtZ2w4bnVmZVEtRVZtemhrN3A2THVtbFl6UW9rd2JBRWZad2hqbmhnSjBWNTJLY2QzN0R1a3JR?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-08T04:00:00+00:00",
-  "summary": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates &nbsp;&nbsp; 9to5Google Google Officially Says Pixel 6 Will \"No Longer Receive\" Updates &nbsp;&nbsp; Droid Life The Pixel that changed Google phon",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia - RYT9",
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ERVIwaGVFcHRkX0p1NDg4NGk5Q1dNaWxKSGJmb0lWM0JkY2JGV3hUNXgwQ0h6NEVLUW1MZFhUdmtKQkdic1haLWl3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:57:17+00:00",
-  "summary": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia &nbsp;&nbsp; RYT9",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Suno แถลงยอมรับ YouTube ปิดการหารายได้เพลง AI, พยายามแปะ Badge เพลงที่มนุษย์เกี่ยวข้อง",
-  "link": "https://www.blognone.com/node/152344",
-  "source": "Blognone News",
-  "published": "2026-12-08T03:45:58+00:00",
-  "summary": "Suno แถลงยอมรับ YouTube ปิดการหารายได้เพลง AI, พยายามแปะ Badge เพลงที่มนุษย์เกี่ยวข้อง Body Suno ออกแถลงการณ์ตอบโต้ แนวทางของ YouTube ที่เตรียมปิดการหารายได้ของเพลงที่สร้างด้วย AI โดยบอกว่าเคารพการตัดสินใจของ YouTube และ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Xiaomi AI Glasses Pro เตรียมเปิดตัว พร้อมวิดีโอ 4K และระบบ Eye Tracking - iMoD",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CLThXcHRxSl9VSTlZa0E0TWdRVE5pdnpwWGo0NHN2cjg5NWo4b3MySkF5UTdPemRPajVHWUdVQ09UWnd5cFl6RDdHa1FqYkIwSlJmMEhuUG84TURaT0VfYS0tN3VIbENXYlJ5S25BY1BUVmNSeG9Uamt5ekQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:45:48+00:00",
-  "summary": "Xiaomi AI Glasses Pro เตรียมเปิดตัว พร้อมวิดีโอ 4K และระบบ Eye Tracking &nbsp;&nbsp; iMoD",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TSS1yOG5xeFdzczYzRDVnZjB3Zlp5TjlaaWJOMDFFSl9nYmZwTC1TcmhmQzl1TFhBN0FhYUdsMlZBOHdaN3lMeWNTNW15bW92?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:44:45+00:00",
-  "summary": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ดาวโจนส์ปิดลบ 340.18 จุด หุ้นโลกร่วง เทขายหุ้น AI จับตาผลประชุมเฟด - Businesstoday",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMFpPcktaUkQ3bnV4T0NZOFJNZHRFNE1xR1hNblBhZ1hzOHF4bTdOUDNiU2FFV0dFLWlqaWkyTk1TdVhOOWdGX3BkQm1oMG9NSWlEdktHTEhrcTdEY3YzbzVHMA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:44:31+00:00",
-  "summary": "ดาวโจนส์ปิดลบ 340.18 จุด หุ้นโลกร่วง เทขายหุ้น AI จับตาผลประชุมเฟด &nbsp;&nbsp; Businesstoday",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ปัญญาประดิษฐ์ (AI) อาจทำให้งาน 18 ล้านตำแหน่งหายไปภายในปี 2032 - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFREelotZnE0NDkyRVVTNW5EOWRVVGNKbUxyUVF5UVR6cy1CT2FOaFpDSTVSTTFvWUY0X1V0U015ekE0RDhoeUlsY3BtRDdrR0J3WTZDaFRKSHQ5LTF0dG1LWk9fajZya1UzU3NYVElIMExiNGtLYklnZ3lDbDF2RENOMGF5QWFo?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:43:32+00:00",
-  "summary": "ปัญญาประดิษฐ์ (AI) อาจทำให้งาน 18 ล้านตำแหน่งหายไปภายในปี 2032 &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "หนาวทั้งกระทรวง! ไทกรชี้ปมล็อกสเปก TH AI Passport เสี่ยงถูกดำเนินคดีตั้งแต่คนเขียน TOR ยันรัฐมนตรี! นายไทกร พลสุวรรณ วิเคราะห์คำอภิปรายไม่ไว้วางใจของ นพ.วรงค์ เดชกิจวิกรม กรณีโครงการ TH AI Passport ภายใต้การกำกับดูแลของก",
-  "link": "https://news.google.com/rss/articles/CBMi9AZBVV95cUxNTDRRQ1FwdzQzQlVPZVJEMS1HS3NzdDREdkxaQllJMVpHYnMzb0NSTVMwLURfMk1vOGVFbnR0WGJTZGo3N1ZnWmlKUVpaeE41aVliTVZUMXVnVGlGUFpwNnZvYl9RQzFEWmFpWDRQblBJNEl0d0gwNDJpaFQ5R3p6bVFJWkd5S0JnZ3RtN0ctZDhaS2Fkdk9fa3JNdVBTMEdDWGNVLXdWYUV6NjJuaUxpRlZxVWQwWFhjX2FXTkRMU09CZmo3MFQ5aV9TVEFLQjFUakV2TWRtUTFJOUZQUHBrRzdpLTZEbUhabnhfN2Q0N19jLVJKVTVRNEp4RzdxWXQ4LWpGZFJ1Q0M3aXVmZHB1cThpZUx0bDRjZ2FxRElPX3l5Um5kdG5xWXlrOHY1TG04SE1vX0xCM2ZOUVhUS3d0MXVMeEVUTHc4bHg2STJJZGcxZnFYTnhhYWpFWXRETjFWUC02T3pLVU1SdXQyV0NJYUp4ZjlZN05NMU80T3NXQWtocnRCRzRuZ0pZeUc5d0pBWjlHQk9LVm9yODZZN29TX1BUWUdvTEJ0VTdZVDhDS0ZjODNYY1RRc0ZfMF9YX2ttR1FHTnA0ZjBkZlhrckp4bUhRbDNzeFQ0YXJ3V0F3QkQzWk42OWFweVV5R3dFbTRjMzRoTW5VNzdDdUtpVHVrOUhaaTZ2d2xhXzlVeHVZOHBYdVh4ZndoQXd0YTlrZ2NMaDJjczRDdjY5dUtMQzNiUkJocGxBbVpmbHV3UmdyeWNEYmNtX0dtNG9jY1dnTHJUcS1sdlU1eVlIdVZESG1QaGgyaTNzOVMwQjNxelJZZDBqVThIQnBvMnc1eGpiRVNMaTFZVG1oU2twYm9zdlZuVHpPNm45bkFzczdzZXRnUGI4aVVHMWlVWWJyRDlIamt6VHZZVEgweUNvY0NHaHV4UmNsb0QwOWl3cE56RURrOXRiRklrS3hPQlFjNEI5T0Zaa1lkT3BXQlJpUVZsRVU5NS1XcGZRV3lxTFJQT3RCT0JEYzhOX2NjZUlTNjVRNFAyaHdKdHRFVWZLVUtJNVFzMzZkZWZ2R0FoQnhGMGdoc1NidTlBYXZSSzkyMWR3MmhJYW5xVDgzeXdMNlplOWpHQkZXQ2dLNEhYVWRRN3FyT3ltSWZseEtOTGxMZTI1d1UwSEs2bg?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-08T03:30:01+00:00",
-  "summary": "หนาวทั้งกระทรวง! ไทกรชี้ปมล็อกสเปก TH AI Passport เสี่ยงถูกดำเนินคดีตั้งแต่คนเขียน TOR ยันรัฐมนตรี! นายไทกร พลสุวรรณ วิเคราะห์คำอภิปรายไม่ไว้วางใจของ นพ.วรงค์ เดชกิจวิกรม กรณีโครงการ TH AI Passport ภายใต้การกำกับดูแลของก",
   "severity": "info",
   "image": ""
  }
