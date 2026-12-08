@@ -1,5 +1,86 @@
 [
  {
+  "title": "ยกระดับ Passwordless Banking ธนาคารไทย รับมือภัยทุจริตดิจิทัลตามเกณฑ์ ธปท. ด้วย Passkey และ Device Intelligence จาก HiTRUST - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlVlUjdlbGI4UnRCQUNTT1gxNnRyTEFVeTM4WjZpTGxuY2xfa0dmRGV5MlR2bEZnQkRad3U1QnI1QkhsRUNYTHV5RG5STmctVGdSSTYwUUo0anVCMm5EbjQtbkV5TDluRU1iY0xyR2J5Vmh6eDFMTmxuRFNoWWpWeTVEU2lwOVhseksydXNuSW5pZzh3RmpuZnBNRHkzM0JoR1pvZUEwNWpLX1JG?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-08T06:50:07+00:00",
+  "summary": "ยกระดับ Passwordless Banking ธนาคารไทย รับมือภัยทุจริตดิจิทัลตามเกณฑ์ ธปท. ด้วย Passkey และ Device Intelligence จาก HiTRUST &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "KDI ชี้เศรษฐกิจเกาหลีใต้ขยายตัวต่อเนื่อง รับแรงหนุนลงทุน AI เตือนฟื้นตัวไม่ทั่วถึง : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcVV2OFdLamRQa0FWSm91YUlZT0xkOXEtVjk1NW5Sam9oelFGZmhqSGRQSjJwTTVLY2pXZTdiY2trdzlDWG45eWdTRWRLYkJO?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T06:23:27+00:00",
+  "summary": "KDI ชี้เศรษฐกิจเกาหลีใต้ขยายตัวต่อเนื่อง รับแรงหนุนลงทุน AI เตือนฟื้นตัวไม่ทั่วถึง : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "แจ้งเตือน OpenAI และ Anthropic ยืนยันพบจุดอ่อนในระบบการเข้ารหัสที่ใช้งานบนอินเทอร์เน็ต แนะหน่วยงานเร่งเตรียมความพร้อมสู่ Post-Quantum Cryptography (PQC)",
+  "link": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-openai-%e0%b9%81%e0%b8%a5%e0%b8%b0-anthropic-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%9e%e0%b8%9a/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-08T06:20:43+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน OpenAI และ Anthropic ยืนยันพบจุดอ่อนในระบบการเข้ารหัสที่ใช้งานบนอินเทอร์เน็ต แนะหน่วยงานเร่งเตรียมความพร้อมสู่ Post-Quantum Cryptograph",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/PQC-1024x597.png"
+ },
+ {
+  "title": "เปิด 6 เทรนด์การตลาดดิจิทัล 2027 ชู AI Search-Agentic Commerce พลิกเกมช้อปคนไทย - เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9adVBGZmR4YVhhbkpJc0F0ekhkczc5eVhlSVJVU3B2eHNqYi1mbTZIWGFBeHRpcFhZbVdNWmNabmtjc1pELVYySnJNdWpnN3JrUU5Z?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T06:20:00+00:00",
+  "summary": "เปิด 6 เทรนด์การตลาดดิจิทัล 2027 ชู AI Search-Agentic Commerce พลิกเกมช้อปคนไทย &nbsp;&nbsp; เดลินิวส์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ปลัดคลัง แนะประกันภัยไทย ดึง AI ยกระดับธุรกิจ - มิติหุ้น",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb1hHRXZpSTdlWWN2Mk1fclFCRktVRjlWNk5tN0V4aW9SMFJqT0hIZFhqSTlvTHN1LUlvWVdoUU1zT09HcnZMejhEWUo4V2dteDhQWmVR?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T06:18:52+00:00",
+  "summary": "ปลัดคลัง แนะประกันภัยไทย ดึง AI ยกระดับธุรกิจ &nbsp;&nbsp; มิติหุ้น",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "วิธีใช้ MiniMax M4: การตั้งค่า ระดับความพยายาม และค่าใช้จ่ายเอาต์พุต - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01YzRJZFQ0bUlSMm5BX0lORmdOaGJXREFza1pGRTMtV3J5S2lHbFd3NlVQSk44ZV8xVDZib25GSEhyelJfb0c4WGZ3X0JKMVJQdUtrdWVfam5hTy1ibl83N3pHOEFZQQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T06:05:20+00:00",
+  "summary": "วิธีใช้ MiniMax M4: การตั้งค่า ระดับความพยายาม และค่าใช้จ่ายเอาต์พุต &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Woolworths เครือค้าปลีกรายใหญ่ในออสเตรเลียต้องปิดระบบออนไลน์ทั้งหมด",
+  "link": "https://www.blognone.com/node/152345",
+  "source": "Blognone News",
+  "published": "2026-12-08T06:03:50+00:00",
+  "summary": "Woolworths เครือค้าปลีกรายใหญ่ในออสเตรเลียต้องปิดระบบออนไลน์ทั้งหมด Body Woolworths ร้านค้าปลีกรายใหญ่ในออสเตรเลียสั่งปิดบริการออนไลน์และเว็บทั้งหมด หลังจากถูกแฮกซ้ำซ้อนภายในเวลาไม่กี่วัน หลังจากก่อนหน้านี้แฮกเกอร์ประกาศ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ปิดตำราการตลาดเดิม! \"Agentic AI\" แบรนด์ไหนไม่รู้จัก เสี่ยงตกขบวน - TNN Thailand",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02R2JYV0lRWFlRZ190bzIzVkNSN1NTbzVWX1pVTnlsZkxuVTdfemZoZkpFR1ZFWFdPOEdEWmN5R1o3M1ZRSlBYT1VMSmt0akVYelI4dWFydDBobEUwelFn?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T05:57:42+00:00",
+  "summary": "ปิดตำราการตลาดเดิม! \"Agentic AI\" แบรนด์ไหนไม่รู้จัก เสี่ยงตกขบวน &nbsp;&nbsp; TNN Thailand",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "YouTube ประกาศไม่แบ่งเงินค่า Subscription ให้เพลง AI ล้วน หวังคืนรายได้สู่คนทำเพลงตัวจริง - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZUVkNTMtZmV5QjEzeVJBTHNPQnFieTYzOHBIWjNNcEE2aERKZnFIOWk1U3ZsTTZNX0hDUHZLblh5eWg4SFVjTWdMc1c5RS1LcFZXZ0hEWVZVbmd2dXdDdnVjZExId3VIc2NRSFc4cGNZZ1Ry?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T05:48:45+00:00",
+  "summary": "YouTube ประกาศไม่แบ่งเงินค่า Subscription ให้เพลง AI ล้วน หวังคืนรายได้สู่คนทำเพลงตัวจริง &nbsp;&nbsp; thestandard.co",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "\"บิลล์ เกตส์\" ชี้ 3 ขาใหญ่ AI อำนาจล้นมือ! - TNN Thailand",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzNEd0dGRxRFV4bWJlaTg3a1BPT3F2OVNGX2MwTlVKcjc5SUNjZjlPQUhQRjNMT1ZhekJRdS1aUlVnSzd6YkhoTnlCZlk4clB2TXlkNVNXZ2ljUE1ELXc0?oc=5",
   "source": "Google News: AI regulation",
@@ -198,6 +279,15 @@
   "image": ""
  },
  {
+  "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia - RYT9",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ERVIwaGVFcHRkX0p1NDg4NGk5Q1dNaWxKSGJmb0lWM0JkY2JGV3hUNXgwQ0h6NEVLUW1MZFhUdmtKQkdic1haLWl3?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T03:57:17+00:00",
+  "summary": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดเช้าลบ 266.15 จุด วิตกกำไร AI-ปัญหาใน Nvidia &nbsp;&nbsp; RYT9",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Suno แถลงยอมรับ YouTube ปิดการหารายได้เพลง AI, พยายามแปะ Badge เพลงที่มนุษย์เกี่ยวข้อง",
   "link": "https://www.blognone.com/node/152344",
   "source": "Blognone News",
@@ -257,6 +347,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-08T03:18:00+00:00",
   "summary": "ยักษ์ AI จับมือดันมาตรฐานใหม่ ให้ AI Agent ต่างค่ายทำงานร่วมกัน นำร่องด้วย Microsoft - NVIDIA - OpenAI - Notion &nbsp;&nbsp; ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "CEO Anthropic เรียกร้องชะลอ AI หลัง ProPicks ขาย Nvidia ทำกำไร 227% - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90MGZBc2t2bk44dnJpeGhXS1luUHZvdS1qV3ZGVnc4YnFhcmhyUkYzaDI3SDJ5clBHdlB3RDYtdVJGM0lSV01aS1cxVHJXbzdhMVFVcFhyLTRUclVEZi1MYllJVnlraTlyZDVJOUpLZw?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-08T03:03:30+00:00",
+  "summary": "CEO Anthropic เรียกร้องชะลอ AI หลัง ProPicks ขาย Nvidia ทำกำไร 227% &nbsp;&nbsp; Investing.com",
   "severity": "info",
   "image": ""
  },
@@ -581,6 +680,15 @@
   "source": "TechCrunch AI",
   "published": "2026-12-07T23:21:34+00:00",
   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades - IGN",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejJrZ1g0M3paeU5nRHJXWkY5UDdaeDBjY3pUUUhNa2Q5YkZVSVF2aklSVDQtam92TktYUEJGY1VpTENnN1F1YVBHcGR2QWloekUwRXhSMFFDZHVhVXJmSGtDVXpiTDZDX19samZYTDYyaS1ZdC1Sd3lJOFcwOVZueURPRTZxTl96MnpzejhaRVhJN1JsNXp1eTlZT3BtX1Y3akU3QndocF9EN1ZaRVhSUy1qbw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-07T23:18:47+00:00",
+  "summary": "GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades &nbsp;&nbsp; IGN 7 ways Rockstar Games could make GTA 6 even better, even if it is a 10/10 &nbsp;&nbsp; GAMINGbible GTA 6 Can ",
   "severity": "info",
   "image": ""
  },
@@ -1688,114 +1796,6 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-07T13:02:00+00:00",
   "summary": "Visa-processing slowdown under Trump frustrates foreign artists: ‘a chilling effect on international culture’ &nbsp;&nbsp; The Guardian",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material - Kotaku",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1R1RjJ3V0tfUG1TTTZoTXpreFNLV2taVjBKSFBiSktjb2JNc3gzNXdSUTVkdFU0Y2dDZVJwTGF4bDF3Z2ZIeVpQaklOSlMwWjNYZXd5Tk1jSGVLTVRvZGNjamtDVmlKU2hsVEtsazJGUmx4NThEakhjY0xEWlNoSUpTRXpmYV80aHN6ZTdkWEtrZw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T13:00:20+00:00",
-  "summary": "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material &nbsp;&nbsp; Kotaku Steam's Discoverability Crisis: 80% of New Releases are Barely Played &nbsp;&nbsp; 80 Level GTA 6 gave Steam a weake",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-  "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-07T13:00:00+00:00",
-  "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "QIZ Security ระดมทุนได้รวม 36 ล้านดอลลาร์ เพื่อช่วยองค์กรเตรียมพร้อมรับมือการเข้ารหัสลับยุคหลังควอนตัม - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NY3RtNVFKQ3UxcFgybXhFeG5PMW92MjBCU0NIcHBUTnBEUDVJbllvYmVSOHE5Y3R6WEFTQUtuQkpaRWhXeVBoSk1kS0I5c1V3bTFfcjJfdjE3MmowQzU3Q3NlZzE4NDFVVGx3OGFFVVZuZm5PRExDeA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-07T13:00:00+00:00",
-  "summary": "QIZ Security ระดมทุนได้รวม 36 ล้านดอลลาร์ เพื่อช่วยองค์กรเตรียมพร้อมรับมือการเข้ารหัสลับยุคหลังควอนตัม &nbsp;&nbsp; Unite.AI",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "2026 was the make-or-break year for foldable phones - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDE3dGI1bVFiejljMk0tQ3AteWJOZjY0TzRmNk8taVBZc2VqN3RURTFGTWZhdnc1alVMWnJvcER6eF9RbXp3eFhWa2ZBd21OWXRrZE1uYnFELVJ3cXVyZHdpUGRkaEhZcE0zb2dQbTcyTUJhWUYxRjUzazZEenhLb0FJR3QxLXoyckhqQzlLZw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T13:00:00+00:00",
-  "summary": "2026 was the make-or-break year for foldable phones &nbsp;&nbsp; The Verge Where are all of the iPhone Duos? &nbsp;&nbsp; AppleInsider Is the iPhone Duo better than a Pro for music and movies? I spent 6 weeks finding out",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-  "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-  "source": "The Hacker News",
-  "published": "2026-12-07T12:56:26+00:00",
-  "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
- },
- {
-  "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution - The Hacker News",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVEdzd21aanN5MmltbzdsMWloc0hQMGNKUEtJS0RVdnNoaVVWOVlQUWR4SlVpZTNLdk53cWdNbTBLeXZBRUdLRkg0MUxXaWVFdDFhVDhOcUdZX0tMS1JtMl9hNGNodk43V2wzTTlyWmtuODJ5dXdOVWl0UEZIc09ydFRn?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T12:56:00+00:00",
-  "summary": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution &nbsp;&nbsp; The Hacker News TeamViewer urges customers to patch max severity RCE chain &nbsp;&nbsp; BleepingComputer TeamViewer’s worst-",
-  "severity": "critical",
-  "image": ""
- },
- {
-  "title": "This 200-hour RPG will go permanently free-to-play this week with major Diablo vibes - GAMINGbible",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1AwZFVUMGJUWDBwcXVOWTJYOEQwNnBUckRxNlI3VkozQUZVWFZwbF9hakZGTTY4eEsxTEs3V1lIVEo3VGhxSDk2N2c5d0g2Y3J1Ny1lOVhEVmNiOTBnZFdESmRtbnlaQU9xZ1FhRjdUTXpPN3Q4Ml8tNUhjRXVFT3FQeTJuUmFyU3BOSkF0N2dGdw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T12:40:10+00:00",
-  "summary": "This 200-hour RPG will go permanently free-to-play this week with major Diablo vibes &nbsp;&nbsp; GAMINGbible Preivew: Path of Exile 2 Is Bringing Stealth And An RTS Flair To 1.0 &nbsp;&nbsp; MMORPG.com Tencent’s ‘Path o",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ไต้หวันร่วมมือสหรัฐฯ สอบปมลักลอบส่งต่อเซิร์ฟเวอร์ AI ไปจีนผ่านประเทศที่สาม - RYT9",
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbGhlQmpXZjF6elhNR1BRNUFwQ2QtTDZCV3lEWDNzWExSa2RRZE9McFVjOGN5QXV3VVBDcU8zVF9PcVJPTndvdVJR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T12:39:12+00:00",
-  "summary": "ไต้หวันร่วมมือสหรัฐฯ สอบปมลักลอบส่งต่อเซิร์ฟเวอร์ AI ไปจีนผ่านประเทศที่สาม &nbsp;&nbsp; RYT9",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ปลัดดีอี แจงปม TH-AI Passport ยันจัดซื้อจัดจ้างตามกม. ปัดถูกล้วงลูก - RYT9",
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hUkxaSTZUOTFQSUh6bWFPRGxObXRCRC13LVg3U0x0cFVwTTRxT25NNGpXWE1GZlR1NkkxSkxRalREN0drOXo3dnhR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-07T12:39:12+00:00",
-  "summary": "ปลัดดีอี แจงปม TH-AI Passport ยันจัดซื้อจัดจ้างตามกม. ปัดถูกล้วงลูก &nbsp;&nbsp; RYT9",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "GUNNIR launches Arc Pro B65 Super 32GB with blower cooling and 260W board power - VideoCardz.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1JEbkNJMGNUT3FRYVpjZkRBVUVGbGEydlFUWnhydTVtTjlQREZzNTZTMTJhVlhYNXR5VzNQMlFUQXduNTR5cUV0d1BnNWVjaTluVTlsdlE4UmNsOGhqVzczM2drX3JLdTFKSHhkeWgyMkVuZ05hcjY4NElIREpPajYzdXhUemFVRjB2NnpTbWFvak1Uckg1WVdwdkxCVUNTY2xkM195TW9rZXM?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T12:38:47+00:00",
-  "summary": "GUNNIR launches Arc Pro B65 Super 32GB with blower cooling and 260W board power &nbsp;&nbsp; VideoCardz.com Intel Launches New Intel® Arc™ Pro B65 Super Workstation Graphics Card for Professional and AI Workloads &nbsp;&",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "The Elder Scrolls VI: Sentinel Early Playtester Says It’s ‘Going to Be What the Fans Want’ After 1 Hour 40 Minutes of Play - Wccftech",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWW1pdWVOa0pnWDNmclBNeWdFbE1wclpGNjFuOFhrMGhqc0pCSm04aF95U1pNWGRweTZDT1ExeG5ralVHUDZFNDhSNWRvV2M0WUtZeFJ1REtrSHYzMEJFNlA3QXBUYW1GSkF3S3FFQ1pVSlQyVjVpWGlWdXZiS3ZTLW1BYmZ0dmdtQWfSAY8BQVVfeXFMTnFGVlNXNnRBNGJidFowZGU4T1pMYkx1YXpLWmxxOFllVWdsZ2VKdG9MOTR3R3VCclRibk52X0h1ak1ZRkZPbDFDNU1UX3NsaVNPWDNjc1gyckw1T2hUUUpnSkJpTVBMakJEN1N3ODdGei1iakFBNUF0eTNiQmFpNmtiZko4eVp5OWVTcV9DcEU?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T12:37:56+00:00",
-  "summary": "The Elder Scrolls VI: Sentinel Early Playtester Says It’s ‘Going to Be What the Fans Want’ After 1 Hour 40 Minutes of Play &nbsp;&nbsp; Wccftech Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentine",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Why Your Next Set Of Tires Might Have Bluetooth - Engadget",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4c3JrSXEzZkhDdERrdkhEUzl3X2haa2dCV25SRDQzN05mcXNJVm9vXy13bWI3b0FoUTZTS0FyYW9TRDJRdXhfQjFfZUZoZDlCakw0U1RMb0YwZzlIQUNoSi1SQ3Z1NEVvRXhrMlFhQl9sUQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-07T12:30:00+00:00",
-  "summary": "Why Your Next Set Of Tires Might Have Bluetooth &nbsp;&nbsp; Engadget Introducing the Pirelli Cyber Tyre: The Smart Tires That Talk to Us &nbsp;&nbsp; A Girls Guide to Cars",
   "severity": "info",
   "image": ""
  }
