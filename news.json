@@ -1,5 +1,50 @@
 [
  {
+  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+  "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-09T17:50:19+00:00",
+  "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-09T17:47:47+00:00",
+  "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+  "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-09T17:00:00+00:00",
+  "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "PlayStation Plus Game Catalog and Classics Catalog lineup for December 2026 announced - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3VOVTdhQ2JXd2NKSk9xU0p5T18xQ0RFOGstS1ZYbW5kNlltbTV5TkN2aUtQUlBRWHRoZHJ5N0p3YVpmSkVfZ0UyQ2ZPeTFVMnpkeE9PY1MzaVJ3Zzl1dmsyYkY5OGxMZUhqWlZqR1AzbktESVFHbV83Y1g3MGtrbUlJZUl4bmlkbzVRWUlZdjdDSlBZUGpaS0ZicVJGQ3pYRy1wT2d5RjQ2WnVENzNDcVlfaWVZV0xG?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:37:17+00:00",
+  "summary": "PlayStation Plus Game Catalog and Classics Catalog lineup for December 2026 announced &nbsp;&nbsp; Gematsu PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins a",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+  "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-09T16:30:00+00:00",
+  "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the ",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "การวิเคราะห์ข้อมูลด้วย AI: ข้อได้เปรียบในการแข่งขันรูปแบบใหม่สำหรับอุตสาหกรรมค้าปลีก - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1pXX1lJbk9EUWJ2X0NSS19PNGs3SjhyTzZtaFdIdnE5alZ0UDhxWDVsdWNydFZoX2lUNV9FcGFwS3c0M3lsRDZWOXZJbHlCWjFRcG5SWFYzOFNtQTdybUE2SVBjWWEwYUhWdndxcUVGV2pNN3NvR1R3Mi1hSjZfYU93YW84SUZIbGsycnZ2NXBhRmUtVGc?oc=5",
   "source": "Google News: AI regulation",
@@ -9,11 +54,38 @@
   "image": ""
  },
  {
+  "title": "EA Can’t Stop Looting BioWare’s Corpse - Kotaku",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmJwM29wYndoMmFDSi1ZZm03T2U0UktJMnJvdXNObDl3Y3lwaDI3U0dzdDM1allkcXdGSU1EaGNQYXdOQXNVdFpNRjJ6ZFFRRUd2UkI2aEtXb0s2TnhxWTF0dVhacU1KWkNRalA4TEhUYzVqWmllZHA4dGg3Q1dNQ0RfSXVzQVZLaGJqbHpwX1JNMzg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:00:51+00:00",
+  "summary": "EA Can’t Stop Looting BioWare’s Corpse &nbsp;&nbsp; Kotaku",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Microsoft is on a mission to improve PC gaming with Windows - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzlDWW80Y2NYYkpMeUJSRmFNeFowVnNhYzdWS0hwc2dYWXVZczdyM2NTYngxSndzWG8weFdTZmM1OVNfWjBjWWpsNnFudDllWXdHTmVwbTEtM0R1cWhSTmNkZXUtTFlEeENhQXBRUnpwTFlhaWE4d21NTlJQUUxoXzVjUXEzRkpjWHlV?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:00:00+00:00",
+  "summary": "Microsoft is on a mission to improve PC gaming with Windows &nbsp;&nbsp; The Verge Microsoft Promises More Gaming Performance \"From the PCs People Already Own\" in 2027 &nbsp;&nbsp; Digital Foundry Windows PC gaming in 20",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "รัฐบาลออสเตรเลียประชุมร่วมกับบริษัทค้าปลีก หลังห้างใหญ่ Woolworths ถูกโจมตีไซเบอร์ต่อเนื่อง",
   "link": "https://www.blognone.com/node/152360",
   "source": "Blognone News",
   "published": "2026-12-09T15:57:40+00:00",
   "summary": "รัฐบาลออสเตรเลียประชุมร่วมกับบริษัทค้าปลีก หลังห้างใหญ่ Woolworths ถูกโจมตีไซเบอร์ต่อเนื่อง Body รัฐบาลออสเตรเลียจัดประชุมฉุกเฉินร่วมกับบริษัทค้าปลีก หลังจากซูเปอร์มาร์เก็ต Woolworths ถูกโจมตีไซเบอร์จนต้องปิดระบบออนไลน์แ",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Christmas Countdown 9: Khazalite Holds join Warcry - Warhammer Community",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDNVR2Q1ZkM0R2NxQTcxejR0T29kc1J3TklwZmQ5SFVxT3dNTHB5Wld2VUVoOEZsVENpZ29RQmtzLWNnRkRPZnl3SV9OdFA0eFZ6ZDFQNTNtVFVCVzhPX0xDbnF3Ul9oS3dnOHVSTExzSFNNODljcGh5WndNYThXalN0N0ZzVlp2aV9MMHhzMnBFazlQSHdKOG5NZTd0alVQNnZjVHBCRU41bldLVlE4?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T15:57:03+00:00",
+  "summary": "Christmas Countdown 9: Khazalite Holds join Warcry &nbsp;&nbsp; Warhammer Community",
   "severity": "info",
   "image": ""
  },
@@ -54,12 +126,30 @@
   "image": ""
  },
  {
+  "title": "The Best Platform Exclusive Game of 2026 - IGN",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81Q1o0U24wd1c5ZVFaZVAwV2drWGtqd2NPOHpRTzNCZUg3OE1qX0Z6SzZEeFY2QnFiZXVncmRjbTZLOXJFcUNma2JZbnBUQmo5dlVIVTl6Y2hVVGRlbkZoNzh6RjhOOGlDczB0MDZnNzh1cEdHXzRBcw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T15:30:00+00:00",
+  "summary": "The Best Platform Exclusive Game of 2026 &nbsp;&nbsp; IGN",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
   "source": "TechCrunch AI",
   "published": "2026-12-09T15:25:26+00:00",
   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
   "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products - Wccftech",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZ1NBTzRvaXF3empIUkFYTUJOQS00QjNpYnNmQWdPYmlTMTNTc0ljbGx1eGFGdm45Q0V0R2RQcXN0dzRoQmhpMEJobmlhd3diUm9nR0dmTUV6WWVBeEwxSEVHWkZhY0hUYWxIWFZpaENjMUlMQ1h1ZVBja20zVDJuOUZrZjkyYjlmTEJIeGRUcER4TlZySWthNE01MUF2WlM5eVhJck9PRWh0YVZfZjZLcl9fTDJIZDF5dl84ZzJJcDVqclprby1jcWh1enNPazVSVHZkRTdTMUoyREVKZGx0OWpaLURNVEVURXRfSFY4Y2l5VFg5S25WNFhyTUxrVlhWU0VRUXhUUdIBjAJBVV95cUxNN3pscm15OC1yUkRmdkFfS0EzUEp3Y1RvY0lycGltRnZZYktTdzUwdm1ISjNpeU90NGNKQUllcko0Z3dLMmt1dmQ0QjVQMFN0dGlXR3VMQWhZRm1raXh2QTJWVHFFc0FaLUY3SDdCdG9rNDRYY2dFdGdyMHFlV2lQQ3dsSXR2TXNoTDJkZkZDTTdLVDNtbkd3bnFWSVByRk5NaU5qRGpxRWdvR2VTY2h6SVJjeFYzYWY1ankyNEFXa0d6ZFJlVllrX3FTX2lHd0ZMc05hZnA4cVU4dlU1UnFwdW5mR1p0R29QZHBubl9takIzOU5ySXY0R2xhdzFFOGFKZ3lzY1J6a1JYNDhu?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T15:16:00+00:00",
+  "summary": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products &nbsp;&nbsp; Wccftech Windows 11 KB5135566 & KB5131087 cumul",
+  "severity": "high",
   "image": ""
  },
  {
@@ -144,6 +234,24 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
  },
  {
+  "title": "New DokeV gameplay to premiere on December 16 - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkh0N3F3SEpEVzItNUxWV1NDdWc4cGpfOHhpR3l5TVQwbFUtQmItbmpqUnBGQ1c3dWpTSGRnYldreGxfQVBnRVl6RlROUmRWMjBWSVc0WlBHa1JVUFBVNDczekVXeW5Pblg3ZG9rcnJCa3pOaU5oUC11MmpzQmE4Vlg5UQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T14:24:52+00:00",
+  "summary": "New DokeV gameplay to premiere on December 16 &nbsp;&nbsp; Gematsu DokeV’s comeback starts small, with more gameplay due December 16 &nbsp;&nbsp; Digg DokeV: Pearl Abyss shows off some gameplay ahead of a major presentat",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Google Adds API Access To Search Console AI Performance Data & Platform Properties - Search Engine Roundtable",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ME5CNnZJS09Hd3VJNXFHWXQwRldZTXhQZTY3OUFIZl91QTdDRDdxZm1BVlFKeFhNWjBUYzk2Q25fWmpKU05Ec3lCaUplNE1MTnk5YmM5UHNzRVlONHpjeUZqalJkU3FuVmJkOUJWMEs?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T14:05:00+00:00",
+  "summary": "Google Adds API Access To Search Console AI Performance Data & Platform Properties &nbsp;&nbsp; Search Engine Roundtable What Google’s new AI search click data reveals across 52 websites &nbsp;&nbsp; Search Engine Land F",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "‘Marathon’ Sees 10x Playercount Jump With PvE, TDM Symbiosis Launch - Forbes",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjk1WEppc3VHMk5aTDVoN3FsVG90a3BxU3drSGFJd1BXeGEtQWdWVnBSWWVrX0p0UUxSaTVrQVZPMXNDMzUxMk56WDBMNDRYYm9NUExnd01tNm5wMHM0N2ljaUFkTlB2cm9rRnFHTGVoRGtzMUtyX0xKaDRsNUZJUlNNMFNVNlBET0dWdW9NaDdjQW1iXzNIbkJOQ3l4bzViQktGeVRYamZvbXJRUnpYT0FWLWJCdw?oc=5",
   "source": "Google News : IT Technology",
@@ -167,6 +275,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-09T14:00:00+00:00",
   "summary": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too &nbsp;&nbsp; TechCrunch Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw &nbsp;&nbsp; Bloomberg.co",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "It’s not just burn-in. Some OLED TVs can get edge rot, too - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcG1GWXBkREhqTG1RczZ0ajlKc21iRmI3Vk9oc0NPbHRoRFRXUFZwYXJmcXA0Y3V6dm43Q2NUX19wNF9FMl9uTUlURTlhbURuLUNYWkpRa3d2WHFlcUFVM01wOG52WHltTkd1VUs3ZXRoSmphX1FjOE5YNEsxZw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T14:00:00+00:00",
+  "summary": "It’s not just burn-in. Some OLED TVs can get edge rot, too &nbsp;&nbsp; The Verge",
   "severity": "info",
   "image": ""
  },
@@ -288,6 +405,24 @@
   "image": ""
  },
  {
+  "title": "Sony Puts 128GB of Storage into New Japanese PS Portal - Push Square",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZlV6dGFKN1VlZG9tUWhWVVNMMWo0ZzMyRG9LZGFvOWJtS1BxTjA2dEI2b3ZmYWlTN2hRUFZSSndUSENHSWxKaFFZVGR2bm9wdmo3U0xXcVZISXg2aTVFS0FHZjc5ajE3OVFIeV9pUHVMNHkzcUlPSTRldE9zcUxoOE9tbFNWYlBSXzZNZFBsZzcyTTNuS1FvV3BB?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T12:15:00+00:00",
+  "summary": "Sony Puts 128GB of Storage into New Japanese PS Portal &nbsp;&nbsp; Push Square PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more &nbsp;&nbsp; PlayStation.Blog New PlayStati",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "It looks like Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\" - here are the games that use it - Eurogamer.net",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wekV1SDluUUtDVFBqMlFHYzRWcXZ1TTROVjRsMFdnN3JUTER0UURlNHc3ZzB0TmZQRGZPeWVYdVhVUDEyanFjMmdkSks0dThyWFFtR2FUaUVreE9pUnpDbzBxTm1FQVJzZ2RWVWxKbm42TENJS2RxSXhvSm15UQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T12:04:30+00:00",
+  "summary": "It looks like Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\" - here are the games that use it &nbsp;&nbsp; Eurogamer.net Report: Switch 2 Features Nintendo's S",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
   "source": "TechCrunch AI",
@@ -321,6 +456,15 @@
   "published": "2026-12-09T11:56:03+00:00",
   "summary": "ซีพี – อไรซ์–ทรู ผนึก AWS โชว์เคสนวัตกรรม แชมป์ “AI FOR ALL Hackathon 2026” &nbsp;&nbsp; Hoonsmart",
   "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748) - Help Net Security",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmJnUUIwSWd6Um5yMEt2aWVZTU5WeEUwWE53WVdpRmphbXJoV3lnUDNZaWtSdG9VblY4VTB1UHpMNmZTSy1vSUU1cXlOSHlXUjctdElLY3F5RFYzWU9JamNlLVpEUlNnZkYzSDlwdW9SOFhxNHEwdjZ6Ym9RY01XTXozc0VtVE5lLXpRS1dFcTlUMFpXM0ZLTGJnN1o?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T11:55:49+00:00",
+  "summary": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748) &nbsp;&nbsp; Help Net Security Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET &nbsp;&nbsp",
+  "severity": "high",
   "image": ""
  },
  {
@@ -419,6 +563,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-09T11:05:12+00:00",
   "summary": "เงินหนีหุ้น AI ไหลเข้ากลุ่ม ? “เครื่องดื่ม” CBG-ICHI ทะลุไฮรอบ 52 สัปดาห์ OSP-SAPPE วิ่งตาม &nbsp;&nbsp; efin.finance",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Wordle Review No. 2,000 - The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNVGUtZzZyUVdHRDVKUjZNc1NDQjlnNXhoOWZaM05YUGc5LTQ3MTRNaHZVaDRiWUx1djQ3ZDRxQjFaTF9SQ1VkM1pqVDlSZzA4dmJyRnVZYzlMdGlmY0RmZW9PT1FpbEdXTG1TQXU0Z2pEdFNaOVYtWA?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T11:00:03+00:00",
+  "summary": "Wordle Review No. 2,000 &nbsp;&nbsp; The New York Times Today’s Wordle Hints for December 9, 20206 &nbsp;&nbsp; The New York Times Today’s Wordle #1999 Hints, Clues And Answer For Wednesday, December 9 &nbsp;&nbsp; Forbe",
   "severity": "info",
   "image": ""
  },
@@ -1643,159 +1796,6 @@
   "source": "Blognone News",
   "published": "2026-12-09T03:15:13+00:00",
   "summary": "Meta อัปเดต Muse Ember 1.1 ฉลาดกว่า Claude Haiku 5.5, GPT-6 Luna ลดราคาแคชลงครึ่งหนึ่ง Body Meta อัปเดตโมเดลปัญญาประดิษฐ์ Muse Ember ที่เป็นโมเดลรุ่นเล็กราคาประหยัด จากเดิมที่ใกล้เคียงกับ Claude Haiku 5.5 และ GPT-6 Luna ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ADB คงคาดการณ์ศก.เอเชียปีนี้โต 5% รับดีมานด์สินค้า AI โตแกร่ง : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pRkNVRmJGeHpQVnBPU3RseVZPM2FFcDM1bjRzOF9NWkpvOVduZ0tkbHFTdFVyQlZ3UngxZ2k4YVhBeGluT1lzMFFTdkFCNXFX?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:08:00+00:00",
-  "summary": "ADB คงคาดการณ์ศก.เอเชียปีนี้โต 5% รับดีมานด์สินค้า AI โตแกร่ง : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "สแกน 7 โจทย์ใหญ่เศรษฐกิจไทยปี 70 SCB EIC แนะจับตาแรงขับเคลื่อน AI-สงครามการค้ายกระดับ-หนี้ครัวเรือน : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXczI3QVhjUHp4VEdxMmlRZElKTXItbk5qSXI3OHRDeUpxb0lKbTRSRXVwLXAxVUlUblZuTlFldEkybUp0RVQ4SWhOU2duUDNB?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:08:00+00:00",
-  "summary": "สแกน 7 โจทย์ใหญ่เศรษฐกิจไทยปี 70 SCB EIC แนะจับตาแรงขับเคลื่อน AI-สงครามการค้ายกระดับ-หนี้ครัวเรือน : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Human-First Marketing กับบทบาทที่เพิ่มขึ้น ในวันที่ AI เก่งขึ้น ‘ความเป็นมนุษย์’ มีราคาที่แพงขึ้น โดยเฉพาะในวงการการตลาด - Marketing Oops!",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EWnJidG5HZTd0NzRTaDZNam1DLWtXOV9UN3R0S1dXd2VmNkhIWUhmUTBrRDM0WFg3U3kySXpmNVpDWnBxX1I4X3Fsa25LRi1qcFA4OEtLRldHal9IZEVrQmt3S09sb1VlR2ZiaHFn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:02:21+00:00",
-  "summary": "Human-First Marketing กับบทบาทที่เพิ่มขึ้น ในวันที่ AI เก่งขึ้น ‘ความเป็นมนุษย์’ มีราคาที่แพงขึ้น โดยเฉพาะในวงการการตลาด &nbsp;&nbsp; Marketing Oops!",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "6 Digital Marketing Trends 2027 เมื่อข้อมูล และ AI เปลี่ยนเกมการค้นหาและตัดสินใจซื้อของผู้บริโภคไทย - thepeople",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XclUwUDhvNHNuVzY4WGxnTE9SYzBJLXBocXV4N0pfekYzdjd4NEZqVGZqWkhtTjJjZ3JHaWJSMUhoX1NkOHlHYlhBTnpkc3ZlU2QwekxYLVo5c3k0?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:00:00+00:00",
-  "summary": "6 Digital Marketing Trends 2027 เมื่อข้อมูล และ AI เปลี่ยนเกมการค้นหาและตัดสินใจซื้อของผู้บริโภคไทย &nbsp;&nbsp; thepeople",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน TeamViewer อาจทำให้ผู้โจมตีรันคำสั่งระบบโดยไม่ได้รับอนุญาต",
-  "link": "https://www.thaicert.or.th/2026/12/09/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-15/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-09T02:48:42+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน TeamViewer อาจทำให้ผู้โจมตีรันคำสั่งระบบโดยไม่ได้รับอนุญาต first appeared on Thailand Computer Emergency Response",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ช่องโหว่ระดับวิกฤตใน-TeamViewer-1024x597.png"
- },
- {
-  "title": "BCG เผยพนักงานไทย 81% ใช้ AI ประจำ แต่เข้าใจกลยุทธ์องค์กรแค่ 18% - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yaFFHelBrd25qVlpfcVpuYWt4RUFPR29YRERoYUZraDN4YmlUQ0xXcTVkN0V1QXNhQWRsTHVMeUlUZ3lxelZlZUZuMDVkZlRjcnFyeVB2V1I4YlZldmc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:43:00+00:00",
-  "summary": "BCG เผยพนักงานไทย 81% ใช้ AI ประจำ แต่เข้าใจกลยุทธ์องค์กรแค่ 18% &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "KCE เล็งลงทุน 8.5 พันล้าน ขยายกำลังผลิต PCB อยุธยา รับดีมานด์ดาต้าเซ็นเตอร์-AI - ข่าวหุ้นธุรกิจออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuRk1aWlZVT0d0T1lHWFBhSFR6Vl94RGVWOFhLSUs2MGNVdDlhbzF5Y2hvZ0ZVN284U3hiUm4xdENyLW1KLVZESGJYYw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:30:14+00:00",
-  "summary": "KCE เล็งลงทุน 8.5 พันล้าน ขยายกำลังผลิต PCB อยุธยา รับดีมานด์ดาต้าเซ็นเตอร์-AI &nbsp;&nbsp; ข่าวหุ้นธุรกิจออนไลน์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เปิดหุ้นเด่น รับกระแส Cybersecurity หลังภัยไซเบอร์หนักข้อขึ้น - Share2Trade",
-  "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPRWNIRVQwLUk1bGxtZU9ZLWNkOWROZ3FOTG5IeGlMYjllV2o3Q0c5MDZDQmtwM0M5R1RRSXRfbXpQNDdNVXg1TGxYRUFyeEFncTduQlJDQTd3eWoxMmFHcG0yd2NXUmw4T1p6RUkyeW5UTXhQWTh3OEh1a3pYZjBhbHZSMV8zUFdOSHFlbDlsOENaYm9PQkJHNVZ1cmp4eE9wcGU4NGRRdUY2dG0yWk00eHFWZ0YzQzY5RUNqV1hnb0lEMGFYNEtCclFMVk10S3FiUWVKOTZDVEhsTXNKS3AtalV2SkRTOVR6RGlJUHRxaEIwVXdkZHdFVFhJbUliOWU1XzN2OFlTMklxUDBSaHdjaE5fdGdTLUJVNGY3eE5MOEtNN3ZtTktmSG1iRUZydndGaXBPdWd4eTNKVFB4Wk5ZOGNNT1d3NFVBUUROOU12akF4WUIxUERsaGdxLXZ0WVEtZVUwenpPRjJseFM5NkQyM3BaOTQxYlFnVFg4bTlldVBtMWpRVlBnRmN3MVRZX25DVXlBM3lZVGlTZTZfbTJzQ2Joc3lQamZLWnFlVGNIUlZoZWpQVnpzVnZGQkt1eFRnSmtTcDlPbllpSFhzbnZ0QTZZY1g5NmdkNmZqOGhWVnh5d2xCdE0tUzNBcFhKajJpaVp0cTVEaUxXTkRzU2J2SDdLWTBtSDFtcGVfcUwwZTlxTnJpTXhaZmtqTDBZTlQ4VUdiaDR6RXFNa0tvRGFGcDFmVTI0UlhqeGNPMTdJeFJtUnZndkxIUHdOWkVnLVc0YXVKU1EzUUhnYjJGNDRLN0txT1I0SFZ1SDkweVVUNkVzVnZRaXQwclU0LWNnYkVlcnc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-09T02:29:04+00:00",
-  "summary": "เปิดหุ้นเด่น รับกระแส Cybersecurity หลังภัยไซเบอร์หนักข้อขึ้น &nbsp;&nbsp; Share2Trade",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "หุ้นเอเชียเช้านี้ติดลบ AI กดดัน รอผลประชุมเฟด - Hoonsmart",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fNlhqV0szWnhvd1RKc19YQ3VNeVhXN3R1b09naVdQcDJNZUgtSHdmSVFJYzRjaVd6dWdTOHBqLVU0a1Z3RjdWSktxNWpnZw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:22:12+00:00",
-  "summary": "หุ้นเอเชียเช้านี้ติดลบ AI กดดัน รอผลประชุมเฟด &nbsp;&nbsp; Hoonsmart",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Microsoft ชง 5 กฎห้ามเอกชนใช้ AI เจาะรหัส และบังคับทำ KYC คริปโทฯ - Siam Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWI4cXhubGp1eFhoVW5kU2JJd19FU2VDWEdPM3Z4Mk9iR20wTFVJMGNTR2c0eTdsRWtyWWJYdXFja2o3SFg1bkRCekZQS2o4VGM4TjJnSUpudmR3bGlsNEtlaE4xSzJ1NkNfSGNRdURYOWlaM3ROUTV3WDBra1lXQnNwdjhPdWRJWklmNmpJdE16cU9wcmdUMWp3N1EtN2dLOF9uS2lmdVFGNU1JSlFicFY2N0tCYmV5bGc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:17:19+00:00",
-  "summary": "Microsoft ชง 5 กฎห้ามเอกชนใช้ AI เจาะรหัส และบังคับทำ KYC คริปโทฯ &nbsp;&nbsp; Siam Blockchain",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes - Nintendo Life",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0E2OGZDWF9fR2VlRXB4RHFtNUllVFlCa0xHR3NLQ1V0VlM0RjlsVmxrVkZmUVZNcTlYQkhuc0RCaXBjTmUyZnJaeU1FMkJleGhGN3pPb2kwbzFSTkRMTko5Q0NHbDI2dms5ekVkbm5IdTVuMUZieFBwS2NGeEM5ODRBLUxXUWo5S3J6TU9DelZOa3c0em9BaUdmZG9jS1pMZ0FOSW92RE9TTzdXUFJVMm9B?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-09T02:14:35+00:00",
-  "summary": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes &nbsp;&nbsp; Nintendo Life Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations Introduces Galcremie &nbsp;&nbsp; Pokemon.com Show a passion ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day - Krebs on Security",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHdjd0dFdHVZMHB6ek1UVDZBSVIyYUVMbTkwdmZWdXlFTENIaWgwLVBKVjhWMkkxd0txSEJjMnIyazg0MzgzRDJla3dsd3NxOXlOSlVnR2twS0diR3dLUDBNdk1XdktZWEdJc2RBZmdqMmRJcjF1enJDRF9kQmlxMmE5RUNqcVowaGQ0MHV2Y1FLWnc0b2hV?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-09T02:13:59+00:00",
-  "summary": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day &nbsp;&nbsp; Krebs on Security Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them &nbsp;&nbsp; The Hacker News Microsoft’s Dec",
-  "severity": "critical",
-  "image": ""
- },
- {
-  "title": "Anthropic สั่งห้ามใช้ Claude พัฒนาวิธีเจาะระบบเข้ารหัสลับ ป้องกันความเสี่ยงด้านความปลอดภัยไซเบอร์ - สำนักข่าวบริคอินโฟ",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TSHBJc3kxS0lmQUFCLUlZeXQ2MWZxUGFIQVhUTTVROFFXbDNUV0VscldTTFlVNEgycXlqajhibzJhd2k3UzBpQ01EYw?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-09T02:13:53+00:00",
-  "summary": "Anthropic สั่งห้ามใช้ Claude พัฒนาวิธีเจาะระบบเข้ารหัสลับ ป้องกันความเสี่ยงด้านความปลอดภัยไซเบอร์ &nbsp;&nbsp; สำนักข่าวบริคอินโฟ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "คำว่า AI มาจากไหน และแตกต่างจากปัญญาประดิษฐ์ขั้นสูงอย่างไร? - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82LWZNU3RmTjFXUk1IejR0dFo4UzFNTndsTWVfamF1Q1p1NVFXSWJFNGdYZUU2amZEbWVTOXd5T19PQl9WY0VVMTNIa2xnUlFpV3B2UmR6emg3Sno4NEFwdWlDWUQ3V1BheS1KdEk3bUxWUENvcEVxenlSNWpvRmc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:11:59+00:00",
-  "summary": "คำว่า AI มาจากไหน และแตกต่างจากปัญญาประดิษฐ์ขั้นสูงอย่างไร? &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เมื่อ Muse AI เกิดสับสนและกระจายข้อมูลส่วนตัวของผู้ใช้งานเอง - posttoday",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kS25xbGdqLV9CVmtrQkpSNEFXdkoyNlNNWlowLVNZYzcxMC1TSGtVVkVrM1R0dGZfaHNzdklNRjBNYmhzS203bTY4ZzBSRnFoc0dn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:11:00+00:00",
-  "summary": "เมื่อ Muse AI เกิดสับสนและกระจายข้อมูลส่วนตัวของผู้ใช้งานเอง &nbsp;&nbsp; posttoday",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic จ่อห้ามไม่ให้ลูกค้านำโมเดล AI ไปใช้คิดค้นวิธี 'เจาะรหัสความปลอดภัย' - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQlctQ3I5T0N1TGZucmFDU2M2N1k1alZNU3hSS1pjLXlOZnB4S1pJcWhYV1ZLbFBYUzFrcFd3OTBIOE03WHBSYXNkbGpGTGs5Nm4yYjk4bHNzUUZDS2c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:07:00+00:00",
-  "summary": "Anthropic จ่อห้ามไม่ให้ลูกค้านำโมเดล AI ไปใช้คิดค้นวิธี 'เจาะรหัสความปลอดภัย' &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Canva เปิดตัว ‘Cora’ AI ที่เข้าใจการออกแบบ - Techsauce",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95dVB3MUZJTUR1UzJIZzJ6aUYyd0trTlZpSDlUUnlHMWpWY2R5UGx1eTFKckZQcmFuVkRQbEVVVUVoMmpDbmYtek1iMmtoUVZEcmNyeEtzRDRwV1d4aTZodUNxekhWVDZtVjRiUEdfekw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T02:01:39+00:00",
-  "summary": "Canva เปิดตัว ‘Cora’ AI ที่เข้าใจการออกแบบ &nbsp;&nbsp; Techsauce",
   "severity": "info",
   "image": ""
  }
