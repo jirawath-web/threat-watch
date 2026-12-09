@@ -1,5 +1,41 @@
 [
  {
+  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-09T19:00:00+00:00",
+  "summary": "Anthropic is also releasing a curated page of public artifacts.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "FFR เผยแพร่งานวิจัย OmniMind พร้อมแผนแพลตฟอร์ม AI สําหรับ K-12 - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4N0ZjVTBZZG5FOGpMYkJDbWpRLW9Xd05BeW0xLW1RdXhlOVVxZ2M5MDcyN0wzSW9CMmxHMGZrWk1aNXlxNnRkc2lhRVRQbXNWMkdxZDJCbEZjNDJJYTgxUGRLUnpTby04LWpWNUtSRQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-09T18:46:11+00:00",
+  "summary": "FFR เผยแพร่งานวิจัย OmniMind พร้อมแผนแพลตฟอร์ม AI สําหรับ K-12 &nbsp;&nbsp; Investing.com",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Speakology AI – แพลตฟอร์มเรียนภาษา สนทนากับ AI และรับข้อเสนอแนะด้านการพูด - quasa.io",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelZZZzlDaV9NMkZMOTYtbl9sYWlaVDM5SmFrSHBjVVlDcWtrXzJKRnllNHVtcm01RGhQS3ZMSkxweXkzaEZDUkUtNmVCRlJlNTdEaTdkUkNwbW4yMzdWRDJHX1FjZk9WRklLNllVQXlzNXZ4Wl9ncUp5aDBYOWR2Wnl0SnBtczhJY3hZc0pwMHRZOE5leTV1TkRWck1XV0hEQzRHc0FxVjBjQQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-09T18:00:21+00:00",
+  "summary": "Speakology AI – แพลตฟอร์มเรียนภาษา สนทนากับ AI และรับข้อเสนอแนะด้านการพูด &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Aiva – ผู้ช่วยสร้างเพลงด้วย AI พร้อมการแก้ไขแทร็กและส่งออก MIDI - quasa.io",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFJlRnhicE8xRkZ3SlBfYjZDblZYaDdGQ0VZbllxOGpVVUU2N1d1WFh5R2lqd2FGeFJReW1XMDZUQTVyWWprcjAxY3VDbjZQbmI2QWVoZC05WVo2d293R2dHRnlfWnZDNVd0UGgwVVVwbkljT1J1LXFHemVxcU5YQnRBSUFiaThrd0hsdlphRXdGWGdLUF9r?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-09T17:53:47+00:00",
+  "summary": "Aiva – ผู้ช่วยสร้างเพลงด้วย AI พร้อมการแก้ไขแทร็กและส่งออก MIDI &nbsp;&nbsp; quasa.io",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
   "source": "TechCrunch AI",
@@ -9,11 +45,29 @@
   "image": ""
  },
  {
+  "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app - The Verge",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2lqOWt3R3RjRWkzN1RXUkpzQ1RKdlVYSGNnZWpSV1Vxb3JoS3c4THFGOUh4TkxvNjR6OXd6b0t1d0hqS2JqSXhXVWNIZGhwR1M5Y29RR25Jbl8tSWI5eGVNYmZHYUh4YzhFS3A5cFRyVmRTRGF5RjhlNTNWWmJ5dUNYZ1BfRWJr?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T17:48:20+00:00",
+  "summary": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app &nbsp;&nbsp; The Verge Available for XBOX Insiders: Close Out the Year with Custom Dynamic Backgrounds, New Badges, and More &nbsp;&nbsp; XBOX Wire X",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
   "source": "TechCrunch AI",
   "published": "2026-12-09T17:47:47+00:00",
   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Morrowind Xbox achievements revealed as classic RPG gets 1,000 Gamerscore to earn - TrueAchievements",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ic2N0RHdPTWJ0cU9XQWJRdGQ2SW8zV1A5dXpXR1FleTZMOUVBTUdWLVRRMkpPS0o3Nk8tT0FRTmdmMmVhTXd3aFBHbWRyRjhGTC02dXprNHUxQk11Q0N0a3N6UzQxOWtrdWVVTFh0Z1FOWEk?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T17:37:30+00:00",
+  "summary": "Morrowind Xbox achievements revealed as classic RPG gets 1,000 Gamerscore to earn &nbsp;&nbsp; TrueAchievements More Xbox games arrive on PC. &nbsp;&nbsp; The Verge Morrowind’s new Xbox achievements would like you to sur",
   "severity": "info",
   "image": ""
  },
@@ -36,6 +90,15 @@
   "image": ""
  },
  {
+  "title": "วิทยุเครื่องนี้ไม่ได้หมุนหาคลื่น แต่หมุนหาปีที่คิดถึง ถอด กลยุทธ์ RADIO TIME MACHINE ผสาน AI กับความคุ้นเคยเพื่อเชื่อมคนต่างวัย - การตลาดวันละตอน",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkVmMTlkTXZCemE1Nl9GYkhBMWs4R2Z1bDd0Q2hBRHQxa0JxVXh0clNIbG9yalFOcGlyRmpuMWpkWkNKMzYyQjFDUGVpWXdHb05KU09rbnMxazY4WnUyTGRULXZZbEhteS1EWXFKOVp3dnNxWEZyWU4zT2NVZ3hvanV3YVg4eUFibHJnNXVpTVZ1cHBsWXBUeFE2bEw3LVU0OVhfb3FZRFo?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-09T16:53:02+00:00",
+  "summary": "วิทยุเครื่องนี้ไม่ได้หมุนหาคลื่น แต่หมุนหาปีที่คิดถึง ถอด กลยุทธ์ RADIO TIME MACHINE ผสาน AI กับความคุ้นเคยเพื่อเชื่อมคนต่างวัย &nbsp;&nbsp; การตลาดวันละตอน",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "PlayStation Plus Game Catalog and Classics Catalog lineup for December 2026 announced - Gematsu",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3VOVTdhQ2JXd2NKSk9xU0p5T18xQ0RFOGstS1ZYbW5kNlltbTV5TkN2aUtQUlBRWHRoZHJ5N0p3YVpmSkVfZ0UyQ2ZPeTFVMnpkeE9PY1MzaVJ3Zzl1dmsyYkY5OGxMZUhqWlZqR1AzbktESVFHbV83Y1g3MGtrbUlJZUl4bmlkbzVRWUlZdjdDSlBZUGpaS0ZicVJGQ3pYRy1wT2d5RjQ2WnVENzNDcVlfaWVZV0xG?oc=5",
   "source": "Google News : IT Technology",
@@ -54,11 +117,38 @@
   "image": ""
  },
  {
+  "title": "9 PS Plus Extra, Premium Games for December 2026 Announced - Push Square",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON2ZyVTBKcVQyMmtxOGo5S2tlNGFPSUhrVmRkRUdtaWZRSEZwMGNhMmtFelFFeFNaR0dSaG52Vk50eEZDUGgwQ1J6SkNheUpWRDFKRnJoNUhPWkRZQzh1aUZ1VEJFd2lHc3luWk42dm5sLTJlLWpvRVNvakxNZUM4RnRKeEliemgtdlRfeEZZWWxYWTlpdUlkakhEUjA5UQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:30:00+00:00",
+  "summary": "9 PS Plus Extra, Premium Games for December 2026 Announced &nbsp;&nbsp; Push Square PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more &nbsp;&nbsp; Pl",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "การวิเคราะห์ข้อมูลด้วย AI: ข้อได้เปรียบในการแข่งขันรูปแบบใหม่สำหรับอุตสาหกรรมค้าปลีก - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1pXX1lJbk9EUWJ2X0NSS19PNGs3SjhyTzZtaFdIdnE5alZ0UDhxWDVsdWNydFZoX2lUNV9FcGFwS3c0M3lsRDZWOXZJbHlCWjFRcG5SWFYzOFNtQTdybUE2SVBjWWEwYUhWdndxcUVGV2pNN3NvR1R3Mi1hSjZfYU93YW84SUZIbGsycnZ2NXBhRmUtVGc?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-09T16:24:59+00:00",
   "summary": "การวิเคราะห์ข้อมูลด้วย AI: ข้อได้เปรียบในการแข่งขันรูปแบบใหม่สำหรับอุตสาหกรรมค้าปลีก &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUVEalpWQ19DM0pZcENHa3VuZThrOHl4NkQ1ODJCRVZoeVBNSVZYdVA5LVJ1b1dWdnJDQXE2Y2ZlR1V5dU82WW9wR2FsWm4wa25kNUJVQ05yVEpGaS1UWkpNUVJ6R0RTWWk3QUY2MDVDWUNqXzVBdGxpQmZ6NnVSdENhU0xDdEZabWYwMDBqaU9WWlR1akkyWkNpblBmUQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:22:00+00:00",
+  "summary": "Apple reveals this year’s most downloaded apps for iPhone and iPad &nbsp;&nbsp; 9to5Mac See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "A Wasteland Full of Cats is Out Now! - Bethesda.net",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhQmNVeUlpMUk4TWZQYlE3ckZLOHI2TjBmMlNYUWRDaGpUN0xXblloN3BGejVNUnFURFZDRy1DSnpmcnU0TVVZdG9JQ0lZZUVMLVo0dUdPaFRyVUN1Z20tZmNDeFRQWVRUTUprWk0xZFY5aTZrMFZTeQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T16:10:50+00:00",
+  "summary": "A Wasteland Full of Cats is Out Now! &nbsp;&nbsp; Bethesda.net Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout &nbsp;&nbsp; PC Gamer Fallout has a cat",
   "severity": "info",
   "image": ""
  },
@@ -171,6 +261,15 @@
   "image": ""
  },
  {
+  "title": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeGxpYXZMMDlMclctYXZhTXRoQ2NnQUZTVWpuVHB3dXpNMGEtWFM2Q3ZqYmRKYlJKUm5QNmNzdFNUeFlrRUY0aHFTb1c1bXI1U281cWw5dHZUS1RTaDVlQ1I4STJIaExWS0x4X1lQazN6c1FqNE9ESkMwZ1NSeThxcHNOaFl2ejd6dDd2R3Azd3pKNFh1Xzk4aG5Oenp5Zw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T15:10:26+00:00",
+  "summary": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently &nbsp;&nbsp; IGN",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "“ศุภชัย–เจฟ จอห์นสัน” ประสานวิสัยทัศน์ AI for Everyone ชี้อนาคตประเทศต้องสร้างทั้งโครงสร้างพื้นฐาน-โอกาสเข้าถึงเทคโนโลยี - bangkokbiznews",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcUs0b0RwN2JpV24zU2xad0VOMERmLXJ4T2JyblR3R0Vsd1FvWGxmQTVibU4tWS0zWmNmbEl1aWMxT3M4ZjFvZTJsR1JXbm80bDVtR1dLTEFiQQ?oc=5",
   "source": "Google News: AI regulation",
@@ -221,6 +320,15 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-09T14:36:41+00:00",
   "summary": "เอเจนต์ AI สำหรับธุรกิจของ Google สามารถใช้โม &nbsp;&nbsp; Moomoo",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Listen To The ‘GTA 6’ Creepy Radio Message And New Unsolved Mystery - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXV0S21JcHliclYzTUxpRFlhbWVwOTJyM1lhZ1JhLWE1NDJrdDVfbW90WWo0U09HdVJucWpGLU9GT21rSHFYUVpnb3RRNFI2TV95eVJ0X1FvOXJrbmRWODRXODRQWlFLXzg4aHJUVlNHcUFlZTZGVWlXNkVSWnVoeTFRWU0zSlJkZkpqNk1FT1gwRXhrbXQ0LXdCS0k5V0w1T29uZkFOeGxOVjJVdVNoUlVZWEhhVEU?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T14:30:32+00:00",
+  "summary": "Listen To The ‘GTA 6’ Creepy Radio Message And New Unsolved Mystery &nbsp;&nbsp; Forbes The Rhythm Of The Night Radio Song In GTA 6 Might Be Hiding More Secrets &nbsp;&nbsp; GameSpot GTA 6 is a horror game now that its s",
   "severity": "info",
   "image": ""
  },
@@ -297,6 +405,15 @@
   "image": ""
  },
  {
+  "title": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits - GameSpot",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlR3cEhLSzhSYWhKY0FxeUw5RVFsTTFTanotdko5ajg5Z29tX2I4d1ZpbDBaLUxHeVZNYkhuZjY4ZTZZZk5pTTZhSWgyVEpYUWpFWWFCRkFyd3hhM19KemRPX3FTNXJyNjlYM3JCcnR3QTI1dHNpYzREVWg0ZnF6OTZSNW9EMjktUlMzVHEzZ1Jlb1JyRVdnd1VsdXBrdzdFZW1tcUFVcXFfaW5R?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T13:25:05+00:00",
+  "summary": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits &nbsp;&nbsp; GameSpot Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week &nbsp;&nbsp; PlayStation.Blog PlaySta",
+  "severity": "info",
+  "image": ""
+ },
+ {
   "title": "Vevo ยุติการดำเนินงาน หลังเป็นตัวกลางเผยแพร่มิวสิควิดีโอออนไลน์มานาน 17 ปี",
   "link": "https://www.blognone.com/node/152358",
   "source": "Blognone News",
@@ -338,6 +455,15 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-09T13:00:22+00:00",
   "summary": "I Went To A 'Parents Should Know Before You Buy GTA 6' Talk This Weekend &nbsp;&nbsp; Kotaku GTA fever &nbsp;&nbsp; Dawn National Opinion: Parents can say no to Grand Theft Auto 6 &nbsp;&nbsp; Chattanooga Times Free Pres",
+  "severity": "info",
+  "image": ""
+ },
+ {
+  "title": "Xbox's new achievement rules cap short games at 250G and introduce \"silent achievements\" - TrueAchievements",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHdFLVJyY004U1FYQlFnWm1qMUJYZDZPeWJ6NkdnM0xGcVM3M2JUYUhXQzc4SGxjR0dsLUdYVWdDMEJVM2UzYkFjSjNGUEdPQVRkYTJiUExLS25vQVF3MUZnWEVBT0N2ajlsOHRXM3lOODVrMXlsV1BXUlAzREF2bUNKTXZQUUlsUHhkRFRBc3RFUFl4WGNmaU1Xb0Z2OVRudXM3MnBB?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-09T12:58:42+00:00",
+  "summary": "Xbox's new achievement rules cap short games at 250G and introduce \"silent achievements\" &nbsp;&nbsp; TrueAchievements Microsoft Is Killing Your Favorite Way to Inflate Your Gamerscore &nbsp;&nbsp; ExtremeTech Two More B",
   "severity": "info",
   "image": ""
  },
@@ -1672,131 +1798,5 @@
   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting ",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
- },
- {
-  "title": "Official GTA 6 PC release possible after unusual Steam activity from Rockstar - Notebookcheck",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnhtdzd3QU9HX182Z2V4N1p0azEyQjNWZnF1WC1rUUh5akpjNllyN1EzdGJQenNRcXptMmZGM01Qa2c5Ul9PTDl1SVdRWXBybk9BZzBfMVBidkhKX2ZkS3AwOUZoNTVGYVBMbWpkRVRINWpBVDlVczhvZEJjTjZfQktFQ25Ka1RFcGg3UTBLMER1MG5SNXZHOVhzTFdQLXNRMllpSW0zeC1fMmIzdmVkemtHOUVQUU1vYkRaTXBPWQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-09T04:51:00+00:00",
-  "summary": "Official GTA 6 PC release possible after unusual Steam activity from Rockstar &nbsp;&nbsp; Notebookcheck GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports &nbsp;&nbsp; PCMag 'GTA 6' illegal PC po",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "App Store พบปัญหาใช้งานไม่ได้ตั้งแต่ช่วงเช้า - Apple ยังแก้ไขปัญหาอยู่",
-  "link": "https://www.blognone.com/node/152354",
-  "source": "Blognone News",
-  "published": "2026-12-09T04:40:28+00:00",
-  "summary": "App Store พบปัญหาใช้งานไม่ได้ตั้งแต่ช่วงเช้า - Apple ยังแก้ไขปัญหาอยู่ Body แอปเปิลยืนยันปัญหาบริการ App Store ไม่สามารถใช้งานได้ ตั้งแต่เวลา 7:37น. ตามเวลาในไทย โดยบอกว่าผู้ใช้งานบางส่วนอาจเจอปัญหา แอปเปิลกำลังตรวจสอบแก",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "เดลล์ เทคโนโลยีส์ เผยคาดการณ์ปี 2027 ชี้การกำกับดูแล AI เอเจนต์ และโทเคโนมิกส์ เป็นตัวกำหนดทิศทาง AI องค์กรยุคถัดไป - ThaiPR.NET",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IUkhGRnoxNU9IbkhQY1NQQW5fSi1lOUFsQ2dXRk5qWUFvTW4tUExOTjA1Sk01QXl2S2JnRk5acGQzd0twZE1BZg?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:29:00+00:00",
-  "summary": "เดลล์ เทคโนโลยีส์ เผยคาดการณ์ปี 2027 ชี้การกำกับดูแล AI เอเจนต์ และโทเคโนมิกส์ เป็นตัวกำหนดทิศทาง AI องค์กรยุคถัดไป &nbsp;&nbsp; ThaiPR.NET",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "หนี้โลกพุ่ง 372 ล้านล้านดอลลาร์ ทำสถิติใหม่ รัฐบาล–ธุรกิจ AI เปิดศึกแย่งเงินทุน - Businesstoday",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQeFNlM3ZFaVRYZFBpeFI2REZyRVFjdG8xVkI1U0NPNVM3V1JZcjF6eWxqTzFrWWVvV29pUmpGY3VoMDZZb1NsQlBkVkdCdWxTS2hESWlIUW5fWXlBcXBTVkFDLTBRUzg?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:13:46+00:00",
-  "summary": "หนี้โลกพุ่ง 372 ล้านล้านดอลลาร์ ทำสถิติใหม่ รัฐบาล–ธุรกิจ AI เปิดศึกแย่งเงินทุน &nbsp;&nbsp; Businesstoday",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ซีอีโอ StarkWare ทำนายว่าบริษัท AI แนวหน้าจะเจาะยึด Private Key Bitcoin ของ Satoshi ได้ก่อนควอนตัม - Siam Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFRPTy1FcHk0bkoybTBBSGNhMEdVWnlVZzJ6TVAzeExVNlY3NVRoWm9ORFplajJ3OEJRZ3lYc09hSF9JNDM4UzBlZ0Z2NGpjTnFTZ05WcEV1ODNlak1XUDFPTmNEY29PWnd4eWpZeW9iY1pPeHRkcEs1SHJsUmVCWkJqNjFvU3o3b1c2WjQzc1hxRUhYelJhTlJ3a0JTYnNHSDg1ZzZmZVpLUUhLOUlvaXJkTm1fNUMzRzNsTA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:12:27+00:00",
-  "summary": "ซีอีโอ StarkWare ทำนายว่าบริษัท AI แนวหน้าจะเจาะยึด Private Key Bitcoin ของ Satoshi ได้ก่อนควอนตัม &nbsp;&nbsp; Siam Blockchain",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "อายิโนะโมะโต๊ะ ต่อยอดแคมเปญ “กินอร่อย ใจก็ดีขึ้น” ปีที่ 3 ชูคอนเซปต์ “คำดี ๆ ก็ฮีลทั้งใจ” เติมพลังใจในยุค AI - Marketeer Online",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMaHZPd1RiSFR5VUxQWW5NcEVvR04yRDdkMzlocHRXa1BjcEt5SUdCT3hYUUxxRWRxWm9NMVFDSUx6dVp4VU9hRVVURk8zOHBMR2EzQg?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:11:11+00:00",
-  "summary": "อายิโนะโมะโต๊ะ ต่อยอดแคมเปญ “กินอร่อย ใจก็ดีขึ้น” ปีที่ 3 ชูคอนเซปต์ “คำดี ๆ ก็ฮีลทั้งใจ” เติมพลังใจในยุค AI &nbsp;&nbsp; Marketeer Online",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "สนับสนุนให้ธุรกิจต่างๆ ลงทุนในห้องปฏิบัติการปัญญาประดิษฐ์ (AI) - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRndrOFVGMjNqMF95WG9GTjN0YzNUd1dMd0RnbUlOWi1YQk4wX3VoUU1IbkRSZklQaWx0Z2YyRkxGbEdXVUtyRkF2ZFRPTE1ZZkU1czktYUJlVEhnNjc5WWRzZlhDY3JtWjRzN0tZQXVLcmUtVDQxV3FqUUktdjhTZ0RINTRuQ1N4bEpVVk9jbw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:09:22+00:00",
-  "summary": "สนับสนุนให้ธุรกิจต่างๆ ลงทุนในห้องปฏิบัติการปัญญาประดิษฐ์ (AI) &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Microsoft เตือน AI เริ่มหลุดการควบคุมของมนุษย์ เสนอแผน 5 ข้อคุมโมเดลปัญญาประดิษฐ์ - thairath.co.th",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5S1RkNlhKSl9LTDNRNGpLbTM3QTdVRDhKS2RMT1lJTTduMi1qZFNnckJ0RUo2b1dTVkxsMVpIc1dfQ1F0MFJWc09DdnF5Z0ZxUUdCSWJYTFhwbHRZZUE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T04:07:25+00:00",
-  "summary": "Microsoft เตือน AI เริ่มหลุดการควบคุมของมนุษย์ เสนอแผน 5 ข้อคุมโมเดลปัญญาประดิษฐ์ &nbsp;&nbsp; thairath.co.th",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "สหรัฐฯ นำเข้าต.ค. ทุบสถิติ รับดีมานด์ลงทุน AI-ดันยอดขาดดุลการค้าพุ่ง 15% แตะ 1.2 แสนล้านดอลล์ - efin.finance",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VM1h2cDFKYnRRM0V5cExkNmN5b2lyUVdQRVRoeXVWSVBNUEc4NExRNEJuRnVXRTU0eW9vejFDVl9sZl9KYkZJRHhuVmtqYUFuekJmNGNJdGhpR25wYjl1VFhR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:59:26+00:00",
-  "summary": "สหรัฐฯ นำเข้าต.ค. ทุบสถิติ รับดีมานด์ลงทุน AI-ดันยอดขาดดุลการค้าพุ่ง 15% แตะ 1.2 แสนล้านดอลล์ &nbsp;&nbsp; efin.finance",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Anthropic ห้ามใช้ Claude หาวิธีใหม่เจาะระบบเข้ารหัส ครอบคลุมถึงแบบทนควอนตัม มีผลกับลูกค้าทุกราย โดย Bitcoinaddict - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HREstM25uMjFIZmVDWVkweXdaTmdXbW4tNGVRZU1IX1pkRkRKXzZIdGJlY3lzTTExTzUwSmZaMWQzRXBSRjFYNWtUeFZLczZOak1vSEk0TVUwVlBydGQxUHQzUFZKQmx0QzQ4MWdzU2lYZw?oc=5",
-  "source": "Google News: Anthropic",
-  "published": "2026-12-09T03:58:42+00:00",
-  "summary": "Anthropic ห้ามใช้ Claude หาวิธีใหม่เจาะระบบเข้ารหัส ครอบคลุมถึงแบบทนควอนตัม มีผลกับลูกค้าทุกราย โดย Bitcoinaddict &nbsp;&nbsp; Investing.com",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Perplexity สร้างระบบค้นหา AI ที่ปลอดภัยด้วย Codex และ Daybreak - OpenAI",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZyTHpBLWdiQnc2cEgxeW42TkY4bC1MVHdQUjdubFdJMm9CMW9reFJKTVVfWUdTWFBaeEFuR0lnbTBQUHJ4VGw5eW9tMjU4XzNVeXJvOWlYY0hyR2ZUd0Z3aTZYQWNHUWNhNVBfWjVrbWhVaXpwNXFaeG5WZzZrQzZIc1g3QU14S20xdVlXZHE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:29:32+00:00",
-  "summary": "Perplexity สร้างระบบค้นหา AI ที่ปลอดภัยด้วย Codex และ Daybreak &nbsp;&nbsp; OpenAI",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Google เปิดตัว Nano Banana 3 อัปเกรด AI สร้างภาพระดับ 8K เจาะมืออาชีพ - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVm5RaG93RDNKRXpRbmcybHpOTVFwSFlSdzZ3d2dJU1N3SnUweVZsWnlyYkVCbmp5Vm1QVHFENU95NkdySjVLXzllT0JKR1NaQy0zcll2eHlzdVMzQ3c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:29:00+00:00",
-  "summary": "Google เปิดตัว Nano Banana 3 อัปเกรด AI สร้างภาพระดับ 8K เจาะมืออาชีพ &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "Wisesight ชู 2027 ยุคแห่ง \"Market Intelligence\" พร้อมเปิด 6 เทรนด์การตลาดดิจิทัล - Brand Buffet",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmtFMVYwQlFGWEFVYTJOcFFsLUl3NnRCVHJKbzctZHZoN1lZdzF0MWt2aUo1MXJGODdUOUpsOXNUd2FqMERFbzhDUkp5a2N3cVRhMEpQcGtycVpCaTl0YXpyY1hDb0NmNHk4b1htR2g3X2JtN1llbkk5WURnMWZqTHhmT1FQMTBYNnZaeFhvM3BCOXJXU1IxS2djNkZaam11bWhuNFVFSmp0REE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:23:53+00:00",
-  "summary": "Wisesight ชู 2027 ยุคแห่ง \"Market Intelligence\" พร้อมเปิด 6 เทรนด์การตลาดดิจิทัล &nbsp;&nbsp; Brand Buffet",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "นับถอยหลังหายนะปี 2027 บิ๊กไมโครซอฟท์ เตือน โลกคุม AI ไม่อยู่แล้ว เสี่ยงโดนโจมตีทางไซเบอร์ครั้งใหญ่ - แนวหน้า",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GY2xfR3h2WFlTNUx0ZVAxQVp6b1lXaDBfYnA5dmFHZlZSRlRfRnFUVHgtVFE3SzNHV0lkRExaZWM2T3owR1drbnpHS3YwdDh0VWtQTlZUcw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-09T03:17:32+00:00",
-  "summary": "นับถอยหลังหายนะปี 2027 บิ๊กไมโครซอฟท์ เตือน โลกคุม AI ไม่อยู่แล้ว เสี่ยงโดนโจมตีทางไซเบอร์ครั้งใหญ่ &nbsp;&nbsp; แนวหน้า",
-  "severity": "info",
-  "image": ""
  }
 ]
