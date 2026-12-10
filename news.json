@@ -1,5 +1,85 @@
 [
  {
+  "title": "เนสท์เล่ บริษัทอาหารและเครื่องดื่มรายใหญ่ ยืนยันว่าเกิดการรั่วไหลข้อมูล หลังจากที่กลุ่มแฮกเกอร์เรียกร้องให้จ่าย $80M ในรูปแบบคริปโต - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQV92aUIzV2pjNVNXX0VqNmF3Y29xeUI5VDM4bHZuY1pSMVV4U2czZ2RMeDJBY3BlajhoSnppYVByaHZrT0xYRHpub1dKdFA3bko1UlNJRzQ4ZUlwLXJNWndsUWZhZGFELW9zal9FSGRjTENna1lXZGdralpQZDYwLXVMSWRORWJsSnZqZzFpWS1DYkVmQ3otSGtXMjlqOExjbUd5Zm1mRjBpZXpUdm1NU01jVF83Z3V5LXZPZUFzNHR1WGs0cmxibVlJUXRoTkNKX3FONGhkNHZBWnI5NUNXcURwTkt6NmxRY3d4NnpOVG5UQTVLS2lBUTdoeWpFSElCM0VmUEwyNExRRDluR3JOUEVHbUVIVl9R?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-10T21:41:31+00:00",
+  "summary": "เนสท์เล่ บริษัทอาหารและเครื่องดื่มรายใหญ่ ยืนยันว่าเกิดการรั่วไหลข้อมูล หลังจากที่กลุ่มแฮกเกอร์เรียกร้องให้จ่าย $80M ในรูปแบบคริปโต &nbsp;&nbsp; Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-10T21:20:03+00:00",
+  "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Google engineer resigns over ‘reckless pace of AI development’",
+  "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-10T21:14:59+00:00",
+  "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries - Ars Technica",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T21:02:53+00:00",
+  "summary": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries &nbsp;&nbsp; Ars Technica Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET &nbsp;&nbsp; Huntress NemesIIS a",
+  "severity": "critical",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini Transcribe 1 กับ GPT Transcribe: ขีดจำกัด 25 MB - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhOS15T1pZRkUtQ2xLMHNWUVotMVlpZTZCUVk5cFVoTTlOazNsYzB0aDNreHkxNW9keWpMUDlTYjlmSjRTeUZDWXpfZVRJVlc2WWJyenJ3ZjhYQmhnV2dIZDhORHZyVmY3UlN5eER6bndkSHBFbThfLUVNNA?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T20:56:26+00:00",
+  "summary": "Gemini Transcribe 1 กับ GPT Transcribe: ขีดจำกัด 25 MB &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini Transcribe 1 เทียบกับ Gemini 3.5 Transcribe: มีอะไรเปลี่ยนแปลงไปบ้าง - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3dvWlo1U1QwaElpbXowbXZKd1hvUnhNNC16czM5eUhEb1U4M1M2OWxqS1lkc0VkSlBiTllyN0tnZXh6QzNrc1dfZkI3SkpqMXVJZVVLWkJUWWVfQ3kzQkF0dS1YQ0JRSWkyTGdjUFY1LUdLbzR4czV3clVXU3I3Slhqal8?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T20:55:48+00:00",
+  "summary": "Gemini Transcribe 1 เทียบกับ Gemini 3.5 Transcribe: มีอะไรเปลี่ยนแปลงไปบ้าง &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVF93anJSVmo3NTJKemdZeUtYMFNaMkJRbHB5UTk3RDNmREVuQjY2VWVwRE01NU1uWHlsVHY0WmRuQ190dGk2SmY5cGJlamNKU1NWdGNDNHJRQV9jSGdOa3FWOVE4aUxuNlY0bmJpV2RyazBlNjZWV1YzaXp5b0N4ZjFCRThQLTh2RFpXalJ3ZlJIcUtEeGFjQXRmaUFpVTMzc2NaV0dUeDZtNmo5bDNTNTNZS0E0Tkxxem1TcmdR?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T20:00:00+00:00",
+  "summary": "Popular AI Agent Instinct Expands from iMessage to Android and Own App &nbsp;&nbsp; Bloomberg Instinct brings its AI agent to Google Messages with RCS support &nbsp;&nbsp; TechCrunch Google Messages adds Instinct as anot",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2 - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmNhcDFyaFJPdEtVSUFzaXZEWGlmcWJNcU84VkZFdVgyUi1CMUh3VWFpQnlTUXlSS0ZlNnB4MnU4YzJFcmU0Nk1SU2V2LVQ4RnZDeWF4UThjUzl4LV9Od3ZDZ3YwMEhPbU5TcjcwQXFpTnBBU1FtWTVUQ0l2WVVOeE4zNGVKQWpQUFhPWHlyNE5oYngtRmZPaDhXZ0lfVzE2b0hPNS1IQUVoVF9wSEJHRg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T20:00:00+00:00",
+  "summary": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2 &nbsp;&nbsp; Nintendo Life BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More &nbsp;&nbsp;",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions - Push Square",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnRMNVhjT2VTaUhLQ3V0ZFNBSWlDWll4WUN3NXBxRl91N0VfMUN6NFROT2NvVU5ocDRLajBpNmtDdWFlS1FOTl9HVDVRU1ItZ1Q5VjJnSGs4dk5BVmxXZEwtSWJqTWVfNF9ITFQySDBod1VuRDFZdlZFVGdYM1pmbktFWDA1eldsdVBQTUZSbjNCWnVYTXpJajhxaTFLVTNLcjNUVjVsZ3h2WGhQd3c?oc=5",
   "source": "Google News : IT Technology",
@@ -27,6 +107,16 @@
   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini in Chrome can now automatically apply saved AI skills - TechCrunch",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0JQS1BnN0lrTkpzMFpSUjY0ZmlhdnR6MFUtTjlJZG5GaVJZQW9Cekt1RGhrSHdyUXN4NXlEVmQzaG0wU2tyZTdiMG45VFdVZ2t3QnE0OFU1Q0lVS0ttWlRkM01kQWJpUktfWUdlZ3NjRXJFX3I4Wi1oSmhObkF2VHNxQUZMTlBKdE1GbUIyaTd2ZU41czg4RUhxVQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T18:49:39+00:00",
+  "summary": "Gemini in Chrome can now automatically apply saved AI skills &nbsp;&nbsp; TechCrunch Get more done in Chrome with 3 updates to skills &nbsp;&nbsp; blog.google Google Adds Chat-Based Skill Building to Gemini in Chrome &nb",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -106,6 +196,16 @@
   "imgTried": true
  },
  {
+  "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time - Polygon.com",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T16:26:21+00:00",
+  "summary": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time &nbsp;&nbsp; Polygon.com The Epic Games Holiday Sale buyer’s guide: grab great deals, free games, and Epic Extras! &nbsp;&nbsp; Epic Games Get t",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
   "source": "The Hacker News",
@@ -152,6 +252,16 @@
   "summary": "นิตยสาร TIME ให้ Dario Amodei ซีอีโอ Anthropic เป็นบุคคลแห่งปี 2026 Body นิตยสาร TIME ประกาศ ให้ Dario Amodei ซีอีโอและผู้ร่วมก่อตั้ง Anthropic เป็นบุคคลแห่งปี 2026 (Person of the Year) โดยให้เหตุผลถึงบทบาทของเขาในช่วงที",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/time_dario.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Lenovo เปิดตัว IdeaPad Vibe, Idea Tab One และ IdeaCentre AIO i พร้อมดีไซน์ใหม่และ AI - GQThailand",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHprNFhjV1JtLWxKZUVja1hHd28xWGc2LW83V1VJZnk4TWQ0MFF5bWM4UUM0NlNOYUNHaThCUWFhVkp4LThxWUNRRVQ2M3ZrNHA0SjJhdW9IT3dNOThFX1hXOWRjWHNXZlZzcWJ1WG81R1BVUmNpWFJCU285eXc3MV96TFA1SVU?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T15:27:49+00:00",
+  "summary": "Lenovo เปิดตัว IdeaPad Vibe, Idea Tab One และ IdeaCentre AIO i พร้อมดีไซน์ใหม่และ AI &nbsp;&nbsp; GQThailand",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -210,6 +320,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T14:37:30+00:00",
   "summary": "‘แนน’ แจงปมทุจริต TH-AI Passport ยันโปร่งใสตามระเบียบ | The Reporters &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott - Kotaku",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTdTbXVZcEVlSTM1SzlkVE1fS2ZzUGxNSDV4SlFCYlJQYlQwYkx2WG03SmFOTTVncldNWkdhS2dpU2hLSUlDdS1xYlgzenpKaThvdmJZNTRmeXM4UFdMNF9JODJOaTlMbndaSFJFZHZWSHJ4d2VuVzlJX1VvZEcxUXdfNzR1bE9HcnBwS3AwQ3hwZmgtSThkeFRZaDVId1E?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T14:31:00+00:00",
+  "summary": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott &nbsp;&nbsp; Kotaku House House confirms it pulled Untitled Goose Game from Xbox &nbsp;&nbsp; The Verge Untitled Goose Game Becomes The Lates",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -394,6 +514,16 @@
   "imgTried": true
  },
  {
+  "title": "New Professor Layton Game Has Already Cleared Half A Million Sales - Nintendo Life",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMDRjbFpjRmVjZWhIMzVQWXdCdTIzb3RyVVU0cWV0ZjRtY1dYeUxIdUI5WV9lVjNRdXdMZXNIM1IzX21mQ3pfZUxKZ3QyTWpETjd1RG5udFh1cV80bVZnY19vQUtTazBjVENxdVY3OW45SGQzWmtrbTRwaTNKVEx5UnFISmdNRWd4Y1JEVkMxemlCbzJ2SEpVcGh5SkpmaGE0azFJUU4tRGIxYmtH?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T13:30:00+00:00",
+  "summary": "New Professor Layton Game Has Already Cleared Half A Million Sales &nbsp;&nbsp; Nintendo Life Professor Layton and the New World of Steam sales top 500,000 &nbsp;&nbsp; Gematsu Professor Layton And The New World Of Steam",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "'ไชยชนก' ลั่นTH-AI Passport คุ้มค่า 1ปีสางเว็บพนัน-สแกมฯ เย้ยไม่ล่อเยาวชนติดคุก - bangkokbiznews",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13NkFrVkZPZmhBcWFBaEktZFpKMnVFcWVDUGNTeGEyQWVJb2VjM1RvaGpqSXdIZVVjX3hQNVBRSldpdHI1YUFMQTZiTXNlTmRlSXhKLVRJeFN5bnc?oc=5",
   "source": "Google News: AI regulation",
@@ -569,6 +699,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T12:47:48+00:00",
   "summary": "ADB เพิ่มคาดการณ์ศก.สิงคโปร์ปีนี้เป็น 6% จาก 5% คาดดีมานด์ AI หนุนการเติบโต &nbsp;&nbsp; RYT9",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Crypto Shot: AI จะทำลาย BITCOIN? ภัยจริง หรือ แค่ความกลัว - RYT9",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56X1VtcFZnVERwUWpQM0FqM3lSa1FCMG9ydmk5bmVUY05VaWFwRUQyckFHQWVJTG9SSjJ5VEZZSU9fb0p0MC1TYzV3?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T12:47:48+00:00",
+  "summary": "Crypto Shot: AI จะทำลาย BITCOIN? ภัยจริง หรือ แค่ความกลัว &nbsp;&nbsp; RYT9",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -928,6 +1068,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T11:00:00+00:00",
   "summary": "Melius ปรับเป้าราคา Broadcom ขึ้นเป็น $420 จากความต้องการ AI &nbsp;&nbsp; Investing.com",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027 - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGFYcTlCNzVYZnoxU2ZiQTRiemlHclRMRENhOXRHc2dkNWdlN25GNU5HT0RfOHN0aG41cDZ6Rzl6TTJHU3JlNEVWMS1pUkpERWhUUm1nM1NvZENNN1hfR21EdzNqV3hhekk5UG5YamhmTmZUUXJwRG1aUl9nNEl5LXhVQnZISVowRmhKc0ZpQmIyRGdWSmhsMVVTa29oTkdNZHdjbVBsRWVZOXh0RUV4VmNaOUREMmVOQzUw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T11:00:00+00:00",
+  "summary": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027 &nbsp;&nbsp; Bloomberg Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. &nbsp;&nbsp; Ars Technica Amazon hints at a po",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1317,6 +1467,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T09:01:25+00:00",
   "summary": "“แนน บุณย์ธิดา” แจงยิบปม TH AI Passport โต้ล็อกสเปกสื่อนอกบ้าน ยันยอดใช้งานจริงทะลุ 1.6 ล้านคน &nbsp;&nbsp; สยามรัฐ",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "+119%, +76%: หุ้น Small-Cap ที่ AI คัดเลือกพุ่งแรงหลังผลประกอบการเกินคาด - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxNzBaMTJ0ZTB4S29teXptdVFaNFByck15YmhwUnM3MWlIUXJRalprU0FkRWF4ME4tSl91azdHWXl2QlBoSEdUcVFmVU41WnFQQ25ubmpBUUNGWWVtaHlrRXp6U29iVTBSNWxSaUtacw?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T09:00:00+00:00",
+  "summary": "+119%, +76%: หุ้น Small-Cap ที่ AI คัดเลือกพุ่งแรงหลังผลประกอบการเกินคาด &nbsp;&nbsp; Investing.com",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1822,166 +1982,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T05:18:43+00:00",
   "summary": "รวม Prompt AI สร้างภาพวันหวยออก 7 สไตล์ พร้อมแคปชั่นโดนใจ &nbsp;&nbsp; TrueID",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"หมอวรงค์\" จี้ \"ไชยชนก\" แจงปมโครงการ TH-AI พาสปอร์ต ด้วยตนเอง - อมรินทร์ทีวี ช่อง 34",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBcGxKSzloQl9SbWkxZ1ExR0tzWUFIUmY5dmNRbldrbl9LY0Y0dHNVQzNyRzFaOG1sVmJlQndjcWlRdG56YUVmbUlfajdTSHFzQ3ViOFF2Zw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:17:00+00:00",
-  "summary": "\"หมอวรงค์\" จี้ \"ไชยชนก\" แจงปมโครงการ TH-AI พาสปอร์ต ด้วยตนเอง &nbsp;&nbsp; อมรินทร์ทีวี ช่อง 34",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"หมอวรงค์\" ยื่นป.ป.ช.พรุ่งนี้คลิปเสียง TH-AI Passport ล็อกสเปก ท้า \"อนุทิน\" จัดการคนใกล้ตัวอย่าดีแต่พูด - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjSFlLTk54eUVvLUpLS1pyV3pVWmVzc1RId2Jra3F4SVRqa1NXdGtjYks3U0EwZWxQUHlyZE1rNEc1Y1JjdUlxUHBFeEZ2VUg0cGJNRUFoeXI2a3Z6MF94LQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:17:00+00:00",
-  "summary": "\"หมอวรงค์\" ยื่นป.ป.ช.พรุ่งนี้คลิปเสียง TH-AI Passport ล็อกสเปก ท้า \"อนุทิน\" จัดการคนใกล้ตัวอย่าดีแต่พูด &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"ไมโครซอฟท์\" เตือน AI เริ่มหลุดควบคุม เร่งสกัดก่อนเกิดหายนะ - TrueID",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZVVQN2hERmtreXJ6dUFXZjY3bURwR0dDMXFmSE1uT1RzLXhkTTJXbmp6cWQ4MmhobVJwdXVfWEpkcEMxSFVLYzNqRnkwcFQyQzIwM0Z3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:17:00+00:00",
-  "summary": "\"ไมโครซอฟท์\" เตือน AI เริ่มหลุดควบคุม เร่งสกัดก่อนเกิดหายนะ &nbsp;&nbsp; TrueID",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "AWS เปิดวิสัยทัศน์ AI อนาคต ชมไทยแจกสิทธิ์ใช้ฟรี ชี้ดาต้าเซ็นเตอร์ใหม่ถูกลง-กินไฟน้อย-เก่งขึ้น - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YSE1Fc1hYWDFDckN5UFptZUlQaFl5Tjc1alU3R3lwS0xXOFNLX05CQ1I1ZmxsblZXNkM3cHpCcnRWQmZoUFBGVm9pLVhCNDJWUHk1VXk2NUI0OUFjZXRRVw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:13:00+00:00",
-  "summary": "AWS เปิดวิสัยทัศน์ AI อนาคต ชมไทยแจกสิทธิ์ใช้ฟรี ชี้ดาต้าเซ็นเตอร์ใหม่ถูกลง-กินไฟน้อย-เก่งขึ้น &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "จี้ 'ไชยชนก' แจงปม TH-AI Passport ขู่ซ้ำรอยจำนำข้าวแน่ - ไทยโพสต์",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HLVludWF2bFlqY0JudWc1WUZ1ZExreDFLMm9aUklpOFRDME9SNV9MNmNkUmxFNUhHSnV6aTN3UDl1LV93Q2NhVW81dnJ5MzRRT0Z1UTI4am1QbDg?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:07:53+00:00",
-  "summary": "จี้ 'ไชยชนก' แจงปม TH-AI Passport ขู่ซ้ำรอยจำนำข้าวแน่ &nbsp;&nbsp; ไทยโพสต์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "'รักชนก' โชว์เอกสารแฉพิรุธ ล็อกสเปก TH-AI Passport ทุกบริษัทร่วมประมูลเป็นคนกลุ่มเดียวกัน - ไทยโพสต์",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KbTJMRHNBV081VUVvUzFlbVhoQUpsYXhGbDBlOXF0Q3NHS2JJWkxYYjE4bXIweHBIdzA3OXlwc1VKd01qTjZVWlNkTVZVYW1ELVdLRw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T05:04:25+00:00",
-  "summary": "'รักชนก' โชว์เอกสารแฉพิรุธ ล็อกสเปก TH-AI Passport ทุกบริษัทร่วมประมูลเป็นคนกลุ่มเดียวกัน &nbsp;&nbsp; ไทยโพสต์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 - Gematsu",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0JWS1lETE5tZnVYZk1xU1NQV0JRQ29NTWhxa1kyRXNoTE5YMFNqUVhzOHV3ckRuMWJKcXVQb29tSUxzaDRyUnNLbWVlNVdRMjlqbDQ0UEhYdkdjdkV4T2E1eW5SY0l1dE1nZkNsQThzQjNwX2JycTNHOHZWNGVqY1Z4Zk54S2VLc2Z6eVdicWNBVjRvaVZVcEVSUWFua2lhbTBVUjNJelBqUkpzenNaaVdOd2FYUl9xU0xZ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-10T05:02:23+00:00",
-  "summary": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 &nbsp;&nbsp; Gematsu Marvel Rivals Season 12, KOTOR Remake, and The Simpsons: Hit & Run Listings Surface Ahead of The Game Awards 20",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUw3SUEybEJXUnlmRlQzd0JmUHpPbVRZTVZxTk1YWjZtSU9Hc3ZVVmlkQ3RmOUw4YUNSMkhPUlhlcjl2NFJHQlh5VWNzX3FqejJOdjZ2d2sxdkJFdXNfQ0ZrV3hqOVJCWFBPR1NYd2FLNXM3VHhZeHB6b1N0WUxaYk9sOHFKREhITEZLazJkeXJZZXM?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-10T05:01:07+00:00",
-  "summary": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands &nbsp;&nbsp; The New York Times",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHpiZ3kwMHc4eW9ReGFHcEprcnRKeUVBTnJLMjZaRzFZSDNHMUl2NTFzRmlDa2tTWXlSUUhyU2ViZ3M2RkRWTUVHX2RGYUloRVN1UnlhcmFucGNuaUFhdVoxNUFaN0dDUlVOc0JpdFFpY3hIZlFvUzZUeDRtWV85aHZNQnM3Q3VvVTdZQU9hSXd0c3B3Q0NubUl2TGxrcXNSN1cw?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-10T05:00:00+00:00",
-  "summary": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out &nbsp;&nbsp; The Verge Baseus Security S2 Outdoor Camera 4K review: A security camera with a superpower &nbsp;&nbsp; Digital Camera Wor",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"นายอาร์ม\" เปิดใจปมดราม่า TH-AI Passport ย้ำระบบใช้งานได้จริง วอนแยกแยะการเมืองกับเทคโนโลยี - แนวหน้า",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56OW45ZjdrOXFUSUpHalh2ai1OMVAtNWpvNUJCNzM4X1JCMUtWOVZHSVRuend5azF4dWRfRTJvN0wzeU9GbUdKNXpwSExvUHY5ZDdzZFBVMA?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:59:27+00:00",
-  "summary": "\"นายอาร์ม\" เปิดใจปมดราม่า TH-AI Passport ย้ำระบบใช้งานได้จริง วอนแยกแยะการเมืองกับเทคโนโลยี &nbsp;&nbsp; แนวหน้า",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Microsoft เตือน AI Agent หลบตรวจสอบ คิดภาษาเอง เร่งคุมด้วยกฎหมาย - posttoday",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VeG41eVVkallFVjV2QU14Ukoyc3VwSm9BOUJYRGVhZUZYTHVveFFfTlpiQmcxTnZLWWY0WTk1R1NhX2RhZW9UaS1xdnZoN3liTGp3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:41:00+00:00",
-  "summary": "Microsoft เตือน AI Agent หลบตรวจสอบ คิดภาษาเอง เร่งคุมด้วยกฎหมาย &nbsp;&nbsp; posttoday",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "“โสภณ” ท้าใช้ AI วัดความเป็นกลาง ย้ำประชาชนตัดสินซักฟอกเอง ชี้เน้นเนื้อหาไม่ใช่โวหาร | THE ROOM 44 CHANNEL - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rbmJIcU9GamFVTEUxakp3RG5BVVlzZ3JwWEFqcWJReG1BWi1hWEVpVER2YjdBMU42NU9ZbXh6SmtOM2MtTlY3eDRyZzNQOTlGT09PTnBn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:40:22+00:00",
-  "summary": "“โสภณ” ท้าใช้ AI วัดความเป็นกลาง ย้ำประชาชนตัดสินซักฟอกเอง ชี้เน้นเนื้อหาไม่ใช่โวหาร | THE ROOM 44 CHANNEL &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "แอปพลิเคชัน AI ช่วยแก้ปัญหาการจัดการจราจรใน \"ดินแดนแห่งพันดอกไม้\" (ประเทศจีน) - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzVsZEdiM0FyT2FMUllOakFybTF6R0VXYVJDY0hUYUZsV0c4SzZ6ZDVTeFhMbHJ0dzhqR2xONGlZQjJhSTMtTk54ZkItZFRCR1FXZVNLM1R3VjJaWkRZcFRjb0Z1QldkZEVGaEFPMFh5V0l0SDNxWk80REcwdmxUT1piZlhSOEx4b0hHUkNkRWlfZ29ZSkE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:36:08+00:00",
-  "summary": "แอปพลิเคชัน AI ช่วยแก้ปัญหาการจัดการจราจรใน \"ดินแดนแห่งพันดอกไม้\" (ประเทศจีน) &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ไอซ์ จัดหนัก ไชยชนก กางเอกสารแฉ ประมูล TH-AI Passport พิรุธเพียบ-เอื้อพวกพ้อง ท้า นายกฯ กล้าลากคนคอร์รัปชันทั้งระบบติดคุกไหม - แนวหน้า",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hb0lXVHpkaV83dUFYOUhzNVk1dkJIdzQ5bmpYc1pDcGU4cTJPUTZ1a0MxUm52NXRTMC1OTDA1WDg5c0t6bVY3SW9Kb2U4S1FXdmo0SlpISQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:33:39+00:00",
-  "summary": "ไอซ์ จัดหนัก ไชยชนก กางเอกสารแฉ ประมูล TH-AI Passport พิรุธเพียบ-เอื้อพวกพ้อง ท้า นายกฯ กล้าลากคนคอร์รัปชันทั้งระบบติดคุกไหม &nbsp;&nbsp; แนวหน้า",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "เปิด 5 ธุรกิจรุ่ง–5 ธุรกิจร่วง รับกำลังซื้อเปราะบาง ชูสุขภาพ- AI-ความคุ้มค่า - thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxM21MODdzN1BuMFN2RHdCcEdyb1llS05mZ0NkdU85Z28ybll1MFRIaWFCU3MzRExOOVZFUGk5WE5nOUt2VW1ReUJmMUZod2xYQmhQaUZn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:33:00+00:00",
-  "summary": "เปิด 5 ธุรกิจรุ่ง–5 ธุรกิจร่วง รับกำลังซื้อเปราะบาง ชูสุขภาพ- AI-ความคุ้มค่า &nbsp;&nbsp; thansettakij",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "โลกใกล้ยุค ‘เอกฐาน’ AI พัฒนาเร็ว จนคาดการณ์ไม่ได้ | Highlights กรุงเทพธุรกิจ INSIGHT . โลกกำลังเข้าใกล้จุดเปลี่ยนครั้งสำคัญของอารยธรรมมนุษย์ เมื่อ “แซม อัลท์แมน” ซีอีโอ OpenAI มองว่าความก้าวหน้าของ AI กำลังพามนุษยชาติเข้",
-  "link": "https://news.google.com/rss/articles/CBMinAZBVV95cUxQdXBycG05TWhsbDBSYzRaQU9NMFlEMjRIdGVXTmNMMl83WHZTMmcwQmdFN3pOSUN0R0g5T0owQ1RVaUxZWVUySy1ULTQxZmNNSG1HR3plVHJZMWs4RFB1OW1wRF9sZTZLdEE3Q0tNSzZtSWlmVFMySU9QNTBNY0NJd2pqQUlrcWZtX00yYVhIZWxqSk9DY2ZZZVR1UHZpRldobjU1dHpnbXBkRmV6RU8zRGhnS3FfUWthR295QnNyRlRrMU9IUUstbFdLc1ZqVk1RRVlxQzJabkxVWDJua3IwR0RyZFJjS21WSXBBLWNiMi1pOTZOM0J6M2FuSEFDVER2MDFxNFh0STcxbEFxdWtQekYxc2dieV9Ra1ZLRHhQUVBvMGl6cDZWX1REZ1JUb1haME5hcDBkZHRTdFdKVnhpOGlDV0p5emNrempzSmJrSWtlWkdTczNQUlVQSjRnRzh2cmpQdVp6M2RUek1ROVFFd29OQkE3VDZ0aXdET0VaVXZLVVZTNTlRN2xkQ043QXFwUXRMWHVETzJ5OEdwWi1lRXpEenFpclZ0NFpsUUpvOEJmZHY0NVIxVkhOM3JCUnlXdXpVWm12NC1xbG5BM0xtRGZLU1dIVWg5SWFyZ1V2Z0RsSmtwRjNCWUFJZGk2dDdaT2FDbkwyRmg2Y2lBSHBsRVlnNlRTOEw1LVZSdGIxMEdQQlFzNWVCbG04amt4NlBmZS1DaWFQRnowNTdUdGk5V2phUFB4emNycXlrSk1BaEJMQWlPcTJibGZkWUlZa2RlbmRIQ054NV82MzBEa29nbW5abWRqV0xHRTJsUUs0b1k3MHpSaTFZaHBJTmh1Z1RmdVFyNUlrU0d3Tm1wNDIzRy1kQ19SUVlYU04wZ0lxTjlvWjhSbWVLY1Z3cUhJTTlIT1pIcC1TUzM5VXFHUFFaenFsUWEyZVIxbWhtSkQ1UFBqZU5wTjFfZnBFQlJkemxzejB2LVpscXV3STU5WWNlVzVkeVhyTFNmRURQcWxhOUM5X0pqeV9tbUJ6cWJ1SUpuQndqOWZFOG5MMmp1?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:31:08+00:00",
-  "summary": "โลกใกล้ยุค ‘เอกฐาน’ AI พัฒนาเร็ว จนคาดการณ์ไม่ได้ | Highlights กรุงเทพธุรกิจ INSIGHT . โลกกำลังเข้าใกล้จุดเปลี่ยนครั้งสำคัญของอารยธรรมมนุษย์ เมื่อ “แซม อัลท์แมน” ซีอีโอ OpenAI มองว่าความก้าวหน้าของ AI กำลังพามนุษยชาติเข้",
   "severity": "info",
   "image": "",
   "imgTried": true
