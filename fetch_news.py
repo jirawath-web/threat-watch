@@ -4,6 +4,8 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from html import unescape
+from urllib.parse import urljoin
 
 import feedparser
 import requests
@@ -64,6 +66,36 @@ def image(entry):
     return next((u for u in urls if u.startswith("https://")), "")
 
 
+UA = "Mozilla/5.0 (compatible; ThreatWatchBot/1.0)"
+MAX_PAGE_FETCH = 25  # จำนวนหน้าบทความสูงสุดที่เปิดหารูปต่อรอบ (ไม่ให้ยิงเว็บต้นทางถี่เกินไป)
+META_IMG = re.compile(
+    r"<meta[^>]+(?:property|name)=[\"'](?:og:image(?::secure_url)?|twitter:image)[\"'][^>]*>", re.I
+)
+CONTENT = re.compile(r"content=[\"']([^\"']+)[\"']", re.I)
+
+
+def og_image(html, base):
+    for tag in META_IMG.findall(html):
+        m = CONTENT.search(tag)
+        if m:
+            url = urljoin(base, unescape(m.group(1)))
+            if url.startswith("https://"):
+                return url
+    return ""
+
+
+def page_image(url):
+    """เปิดหน้าบทความ (อ่านไม่เกิน 300 KB) แล้วหา og:image / twitter:image"""
+    try:
+        with requests.get(url, headers={"User-Agent": UA}, timeout=10, stream=True) as r:
+            if r.status_code != 200:
+                return ""
+            html = r.raw.read(300_000, decode_content=True).decode("utf-8", "ignore")
+    except requests.RequestException:
+        return ""
+    return og_image(html, url)
+
+
 def notify(item):
     if not (TOKEN and CHAT_ID):
         return
@@ -110,6 +142,19 @@ for feed in cfg.get("feeds", []):
         seen_list.append(link)
         if not first_run and any(k in (title + " " + summary).lower() for k in keywords):
             notify(item)
+
+# ข่าวที่ฟีดไม่มีรูป: เปิดหน้าบทความหา og:image (ข่าวใหม่ก่อน, จำกัดจำนวนต่อรอบ, ลองข่าวละครั้งเดียว)
+pending = sorted(
+    (i for i in news.values() if not i.get("image") and not i.get("imgTried")),
+    key=lambda i: i["published"],
+    reverse=True,
+)[:MAX_PAGE_FETCH]
+found = 0
+for item in pending:
+    item["image"] = page_image(item["link"])
+    item["imgTried"] = True
+    found += bool(item["image"])
+print(f"รูปประกอบ: ค้นหา {len(pending)} หน้า พบ {found} รูป")
 
 items = sorted(news.values(), key=lambda i: i["published"], reverse=True)[:MAX_ITEMS]
 write(NEWS_FILE, items)
