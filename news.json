@@ -1,5 +1,51 @@
 [
  {
+  "title": "Gemini in Chrome can now automatically apply saved AI skills",
+  "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-10T18:49:39+00:00",
+  "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+  "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+  "source": "The Hacker News",
+  "published": "2026-12-10T18:44:25+00:00",
+  "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg"
+ },
+ {
+  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+  "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "source": "The Hacker News",
+  "published": "2026-12-10T18:18:28+00:00",
+  "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg"
+ },
+ {
+  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+  "source": "The Hacker News",
+  "published": "2026-12-10T18:07:02+00:00",
+  "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png"
+ },
+ {
+  "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+  "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+  "source": "The Hacker News",
+  "published": "2026-12-10T17:43:18+00:00",
+  "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg"
+ },
+ {
   "title": "PixelWerks เปิดตัว PW1 วีลแชร์ไฟฟ้า AI ปีนบันไดได้ ออกแบบโดย BMW - TNN Thailand",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83cFlSenpxbHFhOUFjYjFlOE1oTVQ1STBjeWh3b2dWQ055Z2ZFNEFHT2o0d0dETzRwYnd1UkEzT01VM2hZMVQ4dHk4Ym1zS3drU0E?oc=5",
   "source": "Google News: AI regulation",
@@ -36,6 +82,16 @@
   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
+  "title": "The 10 Best JRPGs of 2026 Worth Playing - Crunchyroll",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yb3NZSkFzTUcxRFJ1YS1UTnA0bTFnOHJOdDBabm5ZT2hINnRWd0FUOGZYc2lVLVZMXzh0QW8xaW91LVVFWVB5aVJkbldTR21CMVlkdFVzdmNVeDRUekZLNy1NRkE0RVRtWXExZ2VvS3Z2U2l5UGNn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T16:00:00+00:00",
+  "summary": "The 10 Best JRPGs of 2026 Worth Playing &nbsp;&nbsp; Crunchyroll See more headlines & perspectives on Google News",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -139,6 +195,16 @@
   "imgTried": true
  },
  {
+  "title": "Sony’s new black PlayStation Portal in Japan now has 128 GB of storage, but it’s not clear what it’s for yet - Video Games Chronicle",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFpoLWs3d1lDSVBIbGVlYUZZUTJGYVBGUU11dVhvQ19lb0VfWkkxdnhMY055ZFNOaEhrOEIzb3lvUEtoRnp2UnNUdFRmbU1kZWNNd1QySlJZeDdsZ3plcDVIbEkteUNuUWpUVl8tOXVBZkpveW4ya3BxNUVDNXhweVBIU2lNdWpIelhjdnhudjJXQzJRSHpUNkM4dEpMUk9wMWw0T1lMNnVwV1lfeHl3cmxmbzRVblVnNThmY21KSE1GTHowSHBDTFJNNGJ3RjlXSjZlaHIxc3U2UQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T14:02:04+00:00",
+  "summary": "Sony’s new black PlayStation Portal in Japan now has 128 GB of storage, but it’s not clear what it’s for yet &nbsp;&nbsp; Video Games Chronicle PlayStation Portal update brings cloud streaming for child accounts, redesig",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "“ไชยชนก” ลุกแจงครั้งแรก ถาม TH-AI Passport ไม่คุ้มตรงไหน หรือเพราะผมทำเลยไม่คุ้ม - ช่อง3",
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xSE9QaWJJWUtWS1JNenplQjNoY2ZhWTk4R2I2aTNFSks2ZEpDa0M4S3JaNzJPWEZSWGJlYXlwUHVXWUJyYUE4cktCYk52VGNZUUsybUctSVN1c1JIWXc?oc=5",
   "source": "Google News: AI regulation",
@@ -174,6 +240,16 @@
   "published": "2026-12-10T14:00:00+00:00",
   "summary": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts &nbsp;&nbsp; The Hacker News Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET &nbsp;&nbsp; Huntress Microso",
   "severity": "critical",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet - Engadget",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00V2FTcGFmSnJ3SFVHQXdDeUpGd3JqZjB0aExSQ2hRU3B1UEM0SEtaX0dnMG9aMEZnMmt2YjJ1X2J0bjVSWWFaNkphSkw1NXdrQmxZbGkwazJDbVJaOXdldHgyWHA3bzBib1ZOSWpMUFpCZjFVMkE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T14:00:00+00:00",
+  "summary": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet &nbsp;&nbsp; Engadget Google’s AI glasses are here to challenge Meta. Are they worth it? &nbsp;&nbsp; CNN Google’s New Smart Glasses Are Worthy Rival to M",
+  "severity": "info",
   "image": "",
   "imgTried": true
  },
@@ -288,6 +364,16 @@
   "imgTried": true
  },
  {
+  "title": "Stage Tour review — A fun game missing that Guitar Hero star power - TrueAchievements",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ySFptcUNtdTRMRTZXU3g0U243cXFWTnBzc3NJYjE0Tlg4Wm9ZT0ZRY3VaUUtxRk1LRUJ5cFFhMXh5MGlHVkNOaU9jUFJCb29zWlVMazI0RjZqQUhDQmxXSEl3RThCQQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T13:26:26+00:00",
+  "summary": "Stage Tour review — A fun game missing that Guitar Hero star power &nbsp;&nbsp; TrueAchievements Stage Tour Shipping Update: 12/9/26 &nbsp;&nbsp; Stage Tour Stage Tour Review: A Worthwhile Comeback Show &nbsp;&nbsp; Game",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Pokémon GO December 2026 Community Day PvE Tier List - Pokémon GO Hub",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV3dHeTRMNzR5eVlqX0djN01CNW9JYzRYYUg2LWxtMFktQ1ZHZE16MHVDYlBVWHFwRUh3UWlZRDU2OXhadkdDX2VJalhWSHVSc2U5SGZCeGhfVGRvai1sUUdVa1dMeHNKZXZJMTF6b1U3aHU4X2NuZUFjdS1iT3YtWXNhRQ?oc=5",
   "source": "Google News : IT Technology",
@@ -340,6 +426,16 @@
  {
   "title": "ภัยไซเบอร์ยุคหลัง AI เมื่อแฮ็กเกอร์สั่ง “หยุด” ธุรกิจโลก . เทคโนโลยี AI กลายเป็นตัวเร่งให้การโจมตีทางไซเบอร์รวดเร็ว และซับซ้อนขึ้น นำไปสู่ภัยฉ้อโกง และเครือข่ายหลอกลวงที่สร้างความเสียหายต่อระบบเศรษฐกิจไทยมหาศาล . โดยเมื่",
   "link": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOX2d2VG0tclF3WVBEUHlZOTN1MUsyd256ZjBGRzI4cFVaRmtZNFBTM1BWaTRxMlI0MXYxQVdUd21WRUxjbXIyMDVBbjItVlRFWTR6ZHNUU2pGRjctMnZPcXV0NlVvWVZUUHRHZm5laU5NSmNaV24tdmVyTXkxN01xU25TUWhmNmNORDVyWVJUeE9EU1JOYmQxTWJaXzVWZ3pVWTAzeGlINzhoTnJYdzJGMnMxTEJIQzNzMHcwbi1BRV9SNUtWZ3dwNXRIYkdaN3VSRXZFM1FZa3l6Ym8yNnBpNmhQLTBWdTJIc0EtY2d5VVY0T0FrWTRCbGhKOVZFMDVlRExaUkdqbGV1aXVORFUyTnpQN2JnSWE4dnZBWExHenVzcFdmaGNWN3RvWTI1YUhQYnlCR0ZMTmJxemQxTFdzZ2M2RE5BTGdKYXp5U0R5SVg1d2wxRUpUMEF0TkI4WXBfZEZsWE9FSS11b19LcFQ4VjUtN3c5UzYxenVkZmFwVXJpNDJaNHdyc2lXWEFJSG1pQ2prbGtjRmFNV3V2elZyZmpXS3Y5ZkFCRXVOUm5DNU9vUFNVNDZ2Rkh4WTA0RjZvUEpUQ3hvalI1UEJqdDlUZFk3NFhZMGhWSzlFSmg4SHhxMVBPbEgxR0M2QVk1MXRrZ1VBMkRuNjhyYXRfRDBiRGtMOGg3cU5vc2ppaDA2VkQwUl9IZG9mZzlBOGV2M2x6WmhjU3dKdkswRk5PSXQtaTBaNWZlYkN3LW5iSEd5NDhmQlJnZ0VFTFRrZk5XRHFqN0pUd21xS3hGUVpmbkZjem1VTnZxb29CSlhjRzdVNUF6Z0xPaDdQcXZWRjRHSEgxNlpZdzJlcjZpdnpLLUw0Z2VqcFZLLXozMFpyWE80eEpuUWxmTGV2WklrSmlva3YyTVphbnBQNUJjUVpicE01Y0FnRTJPNjBfYk1jZEs1dkFNcHhMN2Q3UzViRlJkdkpnRkM3WkZGLTdBQ1AyQzlnaU1PVjAtTGl4TlZFWU0yZ1NGRVhrRlNjYnlIdEJ3N2NzMnNHRDNtRVFDajFRRnp5OUpxWUpFQXRkSHlPbHdvUXJ4M0tNakFWUTNqMU1kTEVkQjhRRjR6ZEI5ZmR2LXhpbExzOU5CUEpOZnA0X2dOSFl4bHdPV3lVRGNiNVZmT2d1azhuMlJ1VkZoTEJDQXg3dzQwamtweUh4VzRpMFh5U2NzdHBXUFNqenQ4Z3BYUVBFRW8xY1dQNDZWMVpDX1gyM2JZTExhbWNLdUU5eGlKc3MzcldvNXI4?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T13:00:07+00:00",
+  "summary": "ภัยไซเบอร์ยุคหลัง AI เมื่อแฮ็กเกอร์สั่ง “หยุด” ธุรกิจโลก . เทคโนโลยี AI กลายเป็นตัวเร่งให้การโจมตีทางไซเบอร์รวดเร็ว และซับซ้อนขึ้น นำไปสู่ภัยฉ้อโกง และเครือข่ายหลอกลวงที่สร้างความเสียหายต่อระบบเศรษฐกิจไทยมหาศาล . โดยเมื่",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ภัยไซเบอร์ยุคหลัง AI เมื่อแฮ็กเกอร์สั่ง “หยุด” ธุรกิจโลก . เทคโนโลยี AI กลายเป็นตัวเร่งให้การโจมตีทางไซเบอร์รวดเร็ว และซับซ้อนขึ้น นำไปสู่ภัยฉ้อโกง และเครือข่ายหลอกลวงที่สร้างความเสียหายต่อระบบเศรษฐกิจไทยมหาศาล . โดยเมื่",
+  "link": "https://news.google.com/rss/articles/CBMivAdBVV95cUxPdTRZLVRKRFNmdTVGS0Raak41RGlpMlJvcjk4aF84REVRamtOTVBtZEYtR2RfQUlmb3lWVWk4ZXFleEZ3RldVb3dIblFkbGNFU1pLa3ozRFJyRVlwLVRncDFZNWNXYTRnVTVtb2FRMWgxbk5rYS1lZWJQU2tySzJkZmFHZ19qNGFBOXl5enMxbWswRW1nbGdYWnZUakR2VV9aeU1oVjhJRTJNaldDdHpEXzlaYVJrak9rcEpEMzluS2FNcVFxTkgzb1VqeFk4ZWxXS0laSUtQMXBCcV9xWEF4Zkc0RGxSZUpGcWFjNllKQ0VPc2VrSmE4ZHZzNC0zdGxXcUhTMlVwV2pBU1hwQlgxeTVJdWtkdzBQOW5BR1BsS1dzelh0RnJoOUc5enVtbWs2Z3FUOElkeUV2RkZBUEFTdngxbE9iX3pSNUNMU0R5Q3NsVjBqZFlidmFjZWk5b2tVMVg4NXVKaDB6OTVFY3gzZncyd3FFaXFJSTYxOTBZRXRxZGplMDFhWUphWDZjNEc0aTI1Q0xPWXlUUlVmN3czVjNqNFV3ZXgtSlREdE9kd3d6N1RZdFlsa25BaDBWSDhsWUJmYkdFMGFEZjZVemZSRnpjYWdudHItbm0ybGh3ZkRVcmJfaGNoeUFvQ2hOZDF4SnZfZ2RwU2EyMDV5NFItc0poMEV5ZHA0SW16RlotSlRCaFJaS0RDR2k0NDg0VWZOSmlHX0ZZck1sTzR2ZXh6d0UyeVJDSW9xNkJnYlNrakJIQmk4MjhTMnhTaTB3b0tpRlJUOE9MTWdfdTBQYTFfeUs5OXVYVjFKTU9QRzdSMnI0LXh2eWtIV3RoT3oyaFlUbFcxc1kyZk85YlRCY1JES2lDY0NzZ0pZRW5xLXc4b0swSm9STGpmQmowakh6Zy01cWxMajR0OVQ4YW9xdmN2Rm1aVTdSX2s0SjlLNEVvdFpyRUkzY040ZE44R2dBOGYybFVhNXByTjdZeGVVZDJkaDFrazBMZWM1WTl5bFZjU2s2N0Q4bFBSSHJpaE51QjRiYTBidUx3M0NrSFQ5cGxLRjR4TG9EY0lFM2hza0h1ZkdxdzlCTjBqV1h5LW9rd2pwUmhsczI3Mk5USVpGQlhaSTdSdVhyeDFnWkJDa0FlelppOEx3MG5iLUhjMW5nQ3Qta1VCT3NKRzMxZDZrcHppYk5GTXdwekliVXMwRlhxeUlJcjJYMGFpRnEyaGlkZjAyakZTU2gxOWhhYlRTVFBqd0ZHT3E3Zm9jcFJqWA?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-10T13:00:07+00:00",
   "summary": "ภัยไซเบอร์ยุคหลัง AI เมื่อแฮ็กเกอร์สั่ง “หยุด” ธุรกิจโลก . เทคโนโลยี AI กลายเป็นตัวเร่งให้การโจมตีทางไซเบอร์รวดเร็ว และซับซ้อนขึ้น นำไปสู่ภัยฉ้อโกง และเครือข่ายหลอกลวงที่สร้างความเสียหายต่อระบบเศรษฐกิจไทยมหาศาล . โดยเมื่",
@@ -473,6 +569,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T12:31:14+00:00",
   "summary": "AI Ready ASEAN ขยายโอกาสการเรียนรู้ด้าน AI สู่ประชาชนกว่า 11 ล้านคนทั่วอาเซียน &nbsp;&nbsp; แนวหน้า",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist - The Guardian",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEczb0RxYXdCVmhiZjEyanh5VFV4NWlWUDI0a1EtaVRVak1EY09zWVc4VDk4V2N5dkFsNmxpaWdoOVlkVmgyUExIVlZPTGxtMGV4anJqTTBRX0l3c3J4c25pNm9rbzV2a3I4ZlU3NVRib2ttbHJjWmFNcG5iRFROX0VjOUw0aGpEMzB3eUhUTnZNdXE1bnlicjBMZVNqMlFCY2pSRm9jTmMxM0lJbzhHVkU3TjJzcmxISVhBV2I0bXU2MUxpYWQ0NjdR?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T12:24:00+00:00",
+  "summary": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist &nbsp;&nbsp; The Guardian See more headlines & perspectives on Google News",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -836,6 +942,16 @@
   "imgTried": true
  },
  {
+  "title": "KOTOR remake footage leaks online with Xbox Game Pass confirmation - Windows Central",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWJydVlaaGZpa1VSOU5DblFFMmZyZVRuOWc4RTRKbGZ1RDVFMm1MZDZaRlFIeTk3aURLcWk1ZG4zVFFTdnB3Rl9YYXF2U3FoN0FPWUZURlBJX0dhdlpMY1hKTFlFY1RXLVNjSVNSMUVLQVU3YzFzWUlfS3EyV0UwNl82bEUyZjBtZy1rcUlYaGUtMXJTU01zNlh6UThTaC1KOERLaFUyamMtdw?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T10:24:52+00:00",
+  "summary": "KOTOR remake footage leaks online with Xbox Game Pass confirmation &nbsp;&nbsp; Windows Central Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices &nbsp;&nbsp; PC Gamer Star Wars: Knights of",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "\"การดี\" ผิดหวัง ดีอี แจงปม AI Passport รมต.ตอบไม่ตรงคำถาม จ่อร้อง ป.ป.ช.ตรวจสอบ รมต. 157 - ข่าวสด",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sbDVVSUluLVJRR2E2QmwyNi03YjJEQnNWUk5RNmVudlFteG05VTVGeWFDTmllYk1HbDVGSm5WZzN3ODhJXzdQMUlYVG5LYWNtYnUyNTN0TGJldF92?oc=5",
   "source": "Google News: AI regulation",
@@ -1146,6 +1262,16 @@
   "imgTried": true
  },
  {
+  "title": "ไร้ตัวเลขผี! “รมช.แนน” กางยอด TH-AI Passport ใช้งานจริงทะลุ 1.6 ล้านคน ย้ำต้องสแกนบัตรผ่าน ThaiD ทุกคน | The Better - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ORWlQVEVwRVpUN3dDTi1ZakYzcXhIRHhBUWFMOWJzbktUekVTV21BWmE2eGZvdUNRSDBjT2dVOUJFSkxnNl9wY2dGdmV6RkcxODJDQUJ3?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T08:45:42+00:00",
+  "summary": "ไร้ตัวเลขผี! “รมช.แนน” กางยอด TH-AI Passport ใช้งานจริงทะลุ 1.6 ล้านคน ย้ำต้องสแกนบัตรผ่าน ThaiD ทุกคน | The Better &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "จาก Cloud สู่ Hybrid AI เปิด 5 เทรนด์ AI จากเวที HP Amplify 2026 เมื่อคอมพิวเตอร์จะมีบทบาทมากกว่าเดิม - Techsauce",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YaDhvX096N09jUThuSXkzUTlrQ2liQWZvN1dvSDdCdXNoUHl1bVc2ZFFnck1MUjlhZTkyckhoUUJOeGh6d3NZTnlhd2h4ZGxLTC1Ka2t6cFMwOFR4d2JQT0xLTDBUVXBBVXdBOFNSbUJwQQ?oc=5",
   "source": "Google News: AI regulation",
@@ -1214,6 +1340,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+  "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+  "source": "Google Project Zero",
+  "published": "2026-12-10T08:00:00+00:00",
+  "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a l",
+  "severity": "info",
+  "image": "https://projectzero.google/images/2026-12-10-ubiquitous-binary-zip-image1.png"
  },
  {
   "title": "TSMC โกยรายได้ พ.ย. โต 63.5% รับกระแส AI บูม ตอกย้ำดีมานด์ชิปแกร่ง | การเงินธนาคาร - LINE TODAY",
@@ -1361,6 +1496,16 @@
   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 ",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg"
+ },
+ {
+  "title": "'รักชนก' ซักฟอก 'TH-AI Passport' ไม่ไว้วางใจ 'ไชยชนก' ซัด หาเงิน-ฟาสต์แทร็กลูกเทพ-ฟันกำไร - สำนักข่าวอิศรา",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nZGpiaE5Dc0o0Q0hkVm5ia2dVaWNkTmZ6NXVKay1oeHpNbG84R3V6VDFZRzRpOVYxOUlWNTRHM2pVdm0zQXp5TTVoVnpybWtaUnJWLW9uYTAwcEw5OGhUSktXaEozblZ4QkhnSFdjT0x0aVVyQWJJTDJsZw?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T06:25:13+00:00",
+  "summary": "'รักชนก' ซักฟอก 'TH-AI Passport' ไม่ไว้วางใจ 'ไชยชนก' ซัด หาเงิน-ฟาสต์แทร็กลูกเทพ-ฟันกำไร &nbsp;&nbsp; สำนักข่าวอิศรา",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
@@ -1772,6 +1917,16 @@
   "imgTried": true
  },
  {
+  "title": "I Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop - Lifehacker",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdU1qTEZuUFlYTzA5UGd3aUFsZTZNZHU2YXJyVnN5cHhJanhWQ2t6VzJSWkZ4RzlDOF9WM3dBeEhCZ2dPakh2N3JtMFYzM1pLaXJRWkt0MGptNWJIdVoyTXEzV2g?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T04:30:00+00:00",
+  "summary": "I Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop &nbsp;&nbsp; Lifehacker Announcing Nano Banana 3 &nbsp;&nbsp; Google Cloud Google unveils Nano Banana 3 image model supporting transp",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "องค์กรควรวางกลยุทธ์ AI ให้ชัด เพราะพนักงานไทย 81% ใช้ AI เป็นประจำ แต่ความเข้าใจทิศทางขององค์กรยังอยู่ในระดับต่ำแค่ 18% - Forbes Thailand",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LOWc4SkJYcVNrZ3dpNEZFQ0E1a0NTSXVfNERsdzRGRlA2UHRTM3dHSUZSSXJxekM2YmJCSmlxWTFjYmlVMTQ0ZTJXTXN2VURrVXZteXhvSDQ1Wm5GUk5nUE83NWVleloyRkNCUUJqOUEyTVdMbWk4UnF3?oc=5",
   "source": "Google News: AI regulation",
@@ -1827,166 +1982,6 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T04:06:48+00:00",
   "summary": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย &nbsp;&nbsp; thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Nothing เปิดตัวหูฟัง Ear (note) และ Essential ระบบนิเวศ AI เพื่อการทำงาน - Hypebeast",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJfa1dZQWlpMV9pNThqNEx0NThoUk9jWGZhcnhJbnVVRkU4U08zR0VWZDF5MFJ5XzJMS2F2UzdlMy1yLXUzZnd2U09yZDRmOGdVRG5vc01MRVUzem91SUpreXc2X21hUUY4eGRrdE5KblBLTzZ3czNUdi1xc1VZcHg4Vzh3eXY2Z1dRcEx6R0NSRzNMMkV0dW50Q3ZnVjduLUdpbDNYWWMwcXJIbHYwdw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:05:29+00:00",
-  "summary": "Nothing เปิดตัวหูฟัง Ear (note) และ Essential ระบบนิเวศ AI เพื่อการทำงาน &nbsp;&nbsp; Hypebeast",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคป",
-  "link": "https://news.google.com/rss/articles/CBMi0AZBVV95cUxQQ2E0Z2ktc054UVRjU1J4Q28zWEVnSFdRcVNzWVg2cFZONFZVb1ZJRjFwQzRhQ2ZKWVVDTm5XTjZucTZWS1BOSGpqTm5oXzVZOEtGWTA3WkZTUUtpdWtDbG9jYThqUWtjNS1oN1hER0c5TXpNRTRyM0VLVmgtZVVHWklfcFoyY2FzRjF6MlVYZFFtVFRfUE1veU9OUnlaME5nS0lrYnZWTzBpMmFWS182QXA1eFpGUFNhTEZKQ0dhU1Z3NkpxSGZKUjBtcjBCdFctQldyYnpDT3FwQmNvcWcwUGpnS280Q0dqcHdFZWFvMU9QSjFiRWxfbTVPZmZVN3NHVGQ0WG0wR2lmM3Z4SVhjTWxLb19GRjF5Q2pxZERHWjFKUlR1bEgzRjhxbmZzZkRfU1Q2ZnJ6MXMyYXZwUnRBc0V2QTZNM3NwQlh5QmVCYmtpVlFTenBHZFp6WkdCZGVyMnJ5dDVfU1FmMVNDS2RJWjhDZTVxLXRSdjE0YXViV2pKZFk2WDdpLW9TM3g3TlRZeUItNkxMTG1OQUVRUm9jQlh2bGlvNU5DWE5yQklFZnZVWGVQajlCRV9QS09MVFJmTEdXSTZNVWRLbW14Q2xYNHo5Q2lmVHp0ZTIwcjhzUVVjSGktam9sUUJWYWR2T2Znbk1LWkFiUUZ1YmNKYzZESVV1VjRPYjk4U1dJTkF4dU80SWxzLUhTOE5FaU9mRjJFdUFLNkt2MUt3OXB0bEhiaEFEZmdydVR4enM4N2syc2NkemNEa0dpZVIzSm9kcnhZOUdFbl9tLUp2Z3JWQ3RWVU8wc0lBenFibWZWMWlKODhGelhnSU1XTUliSjJGYXpWeWJISWhPQUcxdFpCeURXLVFhTVE3YUM4TDFlTHN1RnpUampqQUVkMTJFb2dpVmItUnU1dDcxdUZLTXB6bWpVaXNvWjZpUEJxamJiUl90aUVfUS1YZFIwODVUMlFRRHZZck9FQmJ3Qmt0c2pPaUkyaUJuc3RURzlJOVNyMnZ1WG9nVVRiTzdHd0Rpd2FjRmd6bjREYWVYdm9qRXVzWGc1b3g0dVFnSzRnSXFDdWFYay1tX1UxbWFHRnl0QkZWTWctVmxpYTkwSXhNM29RbnZSVw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:05:09+00:00",
-  "summary": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคป",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคป",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nR3dtaHV1TTlvN3JLcnlHZFNzeFFSVEpuWkZRN2RNdEMtbXF1SS1mWGFBd0Fqa2p5azNzbmhlSS1nNDJvVWg2aElncGVTTFdoR1FSeUU4U3ZQZVhDZUNyeW44UUFkS0F5MFA4WWFyUTE?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:05:09+00:00",
-  "summary": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคป",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "“ไอซ์ รักชนก” เปิดหลักฐานฮั้วประมูล TH-AI Passport 1,600 ล้าน แฉข้อเสนอเชิงเทคนิคคู่แข่งใช้คอมพิวเตอร์ชื่อเดียวกัน ขยายผลเครือข่ายรับงานรัฐหมื่นล้าน - Workpoint TV",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qdW5KRHRwNXlXcExwZEJ3QWExdnFVVXZfV1BlU29jMl9KM0t3MmFQbXRTWVN6T3RpNlNrclRmaFVpb1JVVHhXaEZ6TW9waExGMHlhdmVVRWNnUWM?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:04:14+00:00",
-  "summary": "“ไอซ์ รักชนก” เปิดหลักฐานฮั้วประมูล TH-AI Passport 1,600 ล้าน แฉข้อเสนอเชิงเทคนิคคู่แข่งใช้คอมพิวเตอร์ชื่อเดียวกัน ขยายผลเครือข่ายรับงานรัฐหมื่นล้าน &nbsp;&nbsp; Workpoint TV",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "รักชนก ชำแหละ TH-AI Passport ล็อกสเปกเอื้อเอกชน ท้า ‘อนุทิน’ ส่ง ‘ไชยชนก’ เข้าคุก - ข่าวสด",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2aElvQmVCRFlyOUFMLTlNQV9sellOcHhacDJ0Vk1xZkp4LVJ4NmJHclRZR0NYaENUTl9leTd4SThSZl92N0xMMjgxNXZEWmFyWU5XdHVFeXItNEZk?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:04:00+00:00",
-  "summary": "รักชนก ชำแหละ TH-AI Passport ล็อกสเปกเอื้อเอกชน ท้า ‘อนุทิน’ ส่ง ‘ไชยชนก’ เข้าคุก &nbsp;&nbsp; ข่าวสด",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "รักชนก แฉ TH-AI Passport ซัดอาณาจักรน้ำเงิน กินรวบพันล้าน ท้า อนุทิน กล้าส่ง ไชยชนก เข้าคุกหรือไม่ - Matichon Online",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LMmVWZlRQdDVTZlhocmkweUk0bkVIT1Rmd19lSlhqYlZBNEJLYXllbzVadlNWTTlCNTdSbUJRc0tuN0hKeThkaENLRlRRaG05cHBsTHBPTndnYjBR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:00:18+00:00",
-  "summary": "รักชนก แฉ TH-AI Passport ซัดอาณาจักรน้ำเงิน กินรวบพันล้าน ท้า อนุทิน กล้าส่ง ไชยชนก เข้าคุกหรือไม่ &nbsp;&nbsp; Matichon Online",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "รักชนก ซักฟอก ไชยชนก เปิดปมลายเซ็น TH-AI Passport จี้ตอบงบ 1,600 ล้าน “ไม่เกี่ยวกี่โมง?” - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wV29weE9JNzZpTGFhNDVWZV80OS1ySnY1bGdXM3RvalJibWRsOXc2X010TGs3aUhHa05GalljRlBmUkZGTjluVkFvc1NkTjJRMFdaQ3JxLWo3NGNEd1ZzUlE5Nmo?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:00:00+00:00",
-  "summary": "รักชนก ซักฟอก ไชยชนก เปิดปมลายเซ็น TH-AI Passport จี้ตอบงบ 1,600 ล้าน “ไม่เกี่ยวกี่โมง?” &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "หมอวรงค์ ขยี้ต่อ TH-AI Passport จ่อส่งหลักฐานเพิ่มให้ ป.ป.ช. บี้‘อนุทิน’ จัดการ‘ไชยชนก’ | Khaosod - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVRW5VaTJxS0duVklwaFhfQ2EyNFprQ1FDTTg3dGpjLWJFeTdtakRvQnBpQzhKMjNpMENqTGQ3UlhrSkw1bDFKVkNBX05LSUVRVVhNdzN3?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T04:00:00+00:00",
-  "summary": "หมอวรงค์ ขยี้ต่อ TH-AI Passport จ่อส่งหลักฐานเพิ่มให้ ป.ป.ช. บี้‘อนุทิน’ จัดการ‘ไชยชนก’ | Khaosod &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "The Reporters - Facebook",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15bWVDdVR1ajUwcWRoa0d1TlFUZTFLWjBEcFlEZjlmWmFaZExsTzhmZHgzbU91WE5FZkxyLXBLNFdHWnQtdTd3NnR1RDB6bC1aS1VCY1VJZ0RUb1JyUGF6dGZLMkpDbFk2VXkzMVowYkVMQQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:53:39+00:00",
-  "summary": "The Reporters &nbsp;&nbsp; Facebook",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Microsoft จี้สหรัฐฯ ออกกฎหมายคุมโมเดล AI ขั้นสูง เสนอ 5 แนวทางรับมือภัย AI เตือนอันตรายเทียบเท่างานวิจัยนิวเคลียร์ - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02VlVuN1JCNEI1MFFQQTIxNEQyOG1yTDdxb3lTaUd3bXl3R0FmYlJBd012VEZWejAyUW5Rc1E5eVdpcnZlemRNc3p3S3lqazRnNFZzaWN5NFM3cEdEb3J4WTZwaGJLOWZVU2c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:52:23+00:00",
-  "summary": "Microsoft จี้สหรัฐฯ ออกกฎหมายคุมโมเดล AI ขั้นสูง เสนอ 5 แนวทางรับมือภัย AI เตือนอันตรายเทียบเท่างานวิจัยนิวเคลียร์ &nbsp;&nbsp; thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "รักชนกเปิดความผิดปกติ TH-AI Passport ‘คู่แข่ง’ ทำเอกสารจากคอมพิวเตอร์ชื่อเดียวกัน หน้าจอแพลตฟอร์มทำไว้ก่อนเปิดประมูล 3 เดือน - The Momentum",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpUWVuSkwtSE5IOXNGZXNEdG44VnN3cWxIblVfcTh5Y25RSUNNeWo0ZFJHbE83bDlwNk5sUkEyeVAyTndzdGlBWTJCenRVSnBhVXFFV1BPWlg1UHhjZExmMWJTcjRtZw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:50:27+00:00",
-  "summary": "รักชนกเปิดความผิดปกติ TH-AI Passport ‘คู่แข่ง’ ทำเอกสารจากคอมพิวเตอร์ชื่อเดียวกัน หน้าจอแพลตฟอร์มทำไว้ก่อนเปิดประมูล 3 เดือน &nbsp;&nbsp; The Momentum",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "โฆษกรัฐบาล โต้ซักฟอก TH-AI Passport 1,600 ล้าน แค่มโน ย้อน 'ไอซ์' ไม่ตรวจสอบคนนั่งข้างหลัง - ไทยโพสต์",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zbjZyUi00TmxLeVdPcnAwb28xSFdpMlMtOGMzRm1ScWIwUnJRRFVwdnN6TFkyZng2bkVfNmF3UzRmNmx0T3NPVnhwSlFPNGpVMkdFb2RlTWk?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:47:58+00:00",
-  "summary": "โฆษกรัฐบาล โต้ซักฟอก TH-AI Passport 1,600 ล้าน แค่มโน ย้อน 'ไอซ์' ไม่ตรวจสอบคนนั่งข้างหลัง &nbsp;&nbsp; ไทยโพสต์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "‘ไอซ์’ สับแหลกโครงการ TH-AI Passport ‘เอไอลูกเทพ’ ล็อกมง-ล็อกสเปก - เดลินิวส์",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PZXVJRkhJazNhdlJ4cjlBVGxPUExfeUdJeWZzVHBJYzNlbm5UYzZod0xiaTdmUFFrQ1JxekFMcTFxMlliZGFVZ2xQTEdOM1VFY2o4?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:43:00+00:00",
-  "summary": "‘ไอซ์’ สับแหลกโครงการ TH-AI Passport ‘เอไอลูกเทพ’ ล็อกมง-ล็อกสเปก &nbsp;&nbsp; เดลินิวส์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"ไอซ์\" เปิดเอกสารประมูล TH-AI Passport พบ 3 บริษัทใช้ข้อความ-ไอคอนตรงกันเป๊ะ นักพัฒนา-คนทำเทคนิคพวกกัน ซัดกินรวบ รุกคืบเงินการศึกษา - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CaHVNZU1kYmVEQ01aOFppd2YwZ3VvdkpzSGhYczVlRHQyN2VWZUdiSmFZODJSZnFPZm5USTczRGU0bG9iZk1YVWNDWjAzcG9xMHYxQ3pzNHVNXzNFLTNnMQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:40:00+00:00",
-  "summary": "\"ไอซ์\" เปิดเอกสารประมูล TH-AI Passport พบ 3 บริษัทใช้ข้อความ-ไอคอนตรงกันเป๊ะ นักพัฒนา-คนทำเทคนิคพวกกัน ซัดกินรวบ รุกคืบเงินการศึกษา &nbsp;&nbsp; ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "“ไอซ์ รักชนก” ซักฟอก “ไชยชนก” ปม TH-AI Passport ชี้ล็อกสเปก เอื้อเอกชน ท้า “อนุทิน” เอาเข้าคุก - www.thairath.co.th",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4emFDZGRuVDVySmJURG04XzdFbm9TY0M5RnY1aVF4bTE1eHRvSWlfU3FFcGFDRWNxY0c1ZFJxWl9QR3c1a0c0MTBtUVZadHNWRjJ2amdtdGJMWXc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:39:15+00:00",
-  "summary": "“ไอซ์ รักชนก” ซักฟอก “ไชยชนก” ปม TH-AI Passport ชี้ล็อกสเปก เอื้อเอกชน ท้า “อนุทิน” เอาเข้าคุก &nbsp;&nbsp; www.thairath.co.th",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "\"รักชนก\" ชำแหละงบ TH-AI passport 1,621 ล้าน ซัด \"ไชยชนก\" ฉ้อฉล ส่อล็อกสเปก - Thai PBS",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UTQ3R2xYejNUa1M1QWJwVE9WVm53OWJQblBfZV9aR2RyZVJ5U3ZhRTB2ZFRabHR4OXdsc05sVnI1VGdkQ3dOVDZXMW1tSk01Ym56bXVsRTM?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:38:02+00:00",
-  "summary": "\"รักชนก\" ชำแหละงบ TH-AI passport 1,621 ล้าน ซัด \"ไชยชนก\" ฉ้อฉล ส่อล็อกสเปก &nbsp;&nbsp; Thai PBS",
   "severity": "info",
   "image": "",
   "imgTried": true
