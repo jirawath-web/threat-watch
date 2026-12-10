@@ -1,5 +1,34 @@
 [
  {
+  "title": "PixelWerks เปิดตัว PW1 วีลแชร์ไฟฟ้า AI ปีนบันไดได้ ออกแบบโดย BMW - TNN Thailand",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83cFlSenpxbHFhOUFjYjFlOE1oTVQ1STBjeWh3b2dWQ055Z2ZFNEFHT2o0d0dETzRwYnd1UkEzT01VM2hZMVQ4dHk4Ym1zS3drU0E?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T17:28:43+00:00",
+  "summary": "PixelWerks เปิดตัว PW1 วีลแชร์ไฟฟ้า AI ปีนบันไดได้ ออกแบบโดย BMW &nbsp;&nbsp; TNN Thailand",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Instinct brings its AI agent to Google Messages with RCS support",
+  "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-10T16:39:55+00:00",
+  "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+  "imgTried": true
+ },
+ {
+  "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+  "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+  "source": "The Hacker News",
+  "published": "2026-12-10T16:23:21+00:00",
+  "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg"
+ },
+ {
   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
   "source": "TechCrunch AI",
@@ -209,6 +238,16 @@
   "imgTried": true
  },
  {
+  "title": "Final Fantasy Resonance update announced, patch notes - Nintendo Everything",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY2xoQ0FnNjVEbF9uWEZtY0VDbWJaR1lqaVFfY0w2OE12OW9fd3dwVzlnX0RMenhlSlZ5elFSSEpfNGtZaEpoZGp6NDN5MzE4RnZuQzI2MnJQTWtsZzk2d05obFlDblk4MktxcURxR0VfaVdnN1BfcjZHdnJoMDZBdG9PaUZuYzU2RTBhZg?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T13:37:50+00:00",
+  "summary": "Final Fantasy Resonance update announced, patch notes &nbsp;&nbsp; Nintendo Everything Final Fantasy Resonance Update Lands On Switch Soon, Here Are The Full Patch Notes &nbsp;&nbsp; Nintendo Life Final Fantasy Resonance",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "\"ไชยชนก\" แจง TH-AI Passport ปรับสัญญาใช้จริงจ่ายจริง โต้ปมกวาดงบกองทุน ลั่นพร้อมให้ตรวจสอบประมูล : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzRFprZDRuTm9MOGJfeGxFZENZd09razh5RHNHLXhIbUI2cDhNZXUya3h4YmtYWWtaZFVIZEgtNUYzMmpGYVZ5dWZrdlpMQ25X?oc=5",
   "source": "Google News: AI regulation",
@@ -249,6 +288,16 @@
   "imgTried": true
  },
  {
+  "title": "Pokémon GO December 2026 Community Day PvE Tier List - Pokémon GO Hub",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV3dHeTRMNzR5eVlqX0djN01CNW9JYzRYYUg2LWxtMFktQ1ZHZE16MHVDYlBVWHFwRUh3UWlZRDU2OXhadkdDX2VJalhWSHVSc2U5SGZCeGhfVGRvai1sUUdVa1dMeHNKZXZJMTF6b1U3aHU4X2NuZUFjdS1iT3YtWXNhRQ?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T13:25:08+00:00",
+  "summary": "Pokémon GO December 2026 Community Day PvE Tier List &nbsp;&nbsp; Pokémon GO Hub Rewind the Clock During the Pokémon GO December Community Day 2026 &nbsp;&nbsp; Pokemon.com 8 Legendary Bosses Take Over Pokémon GO’s Five-",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "เปิดข้อมูล-งบ TH-AI Passport พร้อมให้สอบการประมูล ยันไม่แทรกแซงปิดเว็บพนัน - ประชาชาติธุรกิจ",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMVlRXVU9zcDc1VTVrajVnMG9mMmdtUGdMNkNpSWZWV2ZyYlZlT2duYzllWGt2OUVISnh5WjFkbVo5c1NMNTBpMWZYLVp4YUM5WXRqT1U4MGdFeFBf?oc=5",
   "source": "Google News: AI regulation",
@@ -264,6 +313,16 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-10T13:07:30+00:00",
   "summary": "The ‘GTA 6 Online’ Release Date Is Further Than You Think, Report Says &nbsp;&nbsp; Forbes Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later &nbsp;&nbsp; Kotaku Everything We Kno",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Supply chain report claims there will be four iPhone Pro models next year - 9to5Mac",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUVqNktWRzk1U3ZicHg3VmNjTXhTcEhtRVl4T1hWd19BYkVwZ3dpMTY0UXRqNks4ODRwTU9aZDVNaE1xNnVwSjRlLTh0ZmEyMEZPTnE0UTVZR0FkUUoxOTdZcHVQZU0td29vdFlPNUlNaFFiV1o5S3UyekZCRG1tcWxVR0tYYm5HaVZNVHl2akk3OWNMMkU4Q1l4a1paa282UlBwaHVBTHI?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T13:06:00+00:00",
+  "summary": "Supply chain report claims there will be four iPhone Pro models next year &nbsp;&nbsp; 9to5Mac Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027 &nbsp;&nbsp; MacRumors Next year’s iPhone Pro adding titanium",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -449,6 +508,16 @@
   "imgTried": true
  },
  {
+  "title": "CONTROL Resonant version 1.5 update now available, adds Photo Mode, narrative-focused Story Mode, and more - Gematsu",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHBwRm85cWVkdDZLUmJZYUw3LVBBX2ViQzE5M2lVaDEzeGUxWVZJUmg1VjEwNHRmTS1PbTVZMHZlS0VUcVk5LS1wSWJtWjBoa2tkamt3RUszSktEZW9NenJkOGRKejNUU1hJVW9zd3hnd1FsV09xWGozYXVwTWVuZGJZaTlvak0wXzBfRnFqRVpfa1QtdFlQcmFLMEZWdGg1S0hlaXRfQmYwWDd3YXF1WnA4SktCcGRsSGNlbURGMTNzN1RiTzBwRlJUM0hDeWw1?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T12:05:37+00:00",
+  "summary": "CONTROL Resonant version 1.5 update now available, adds Photo Mode, narrative-focused Story Mode, and more &nbsp;&nbsp; Gematsu Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free &nbsp;&nbsp; Polygo",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "นักเรียนจากหลายโรงเรียนกำลังนำ AI มาประยุกต์ใช้ในโครงการสตาร์ทอัพของตน - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3lMcTJlbFFVd09tSEIwUWNzZ3owQm5YcFNuSTYzQURpVjM0ckVoWldpOFN5bVRoSGxKM2t4RHpGRk1xMTMwblIzeWtvdUxaazREZUNPWGlPakY5SHZkUGdBak9ZY0FUbDdwamFSOXNPR1NnbVUtekhyVmV5Y0tQaHp1eFpMOFNT?oc=5",
   "source": "Google News: AI regulation",
@@ -479,6 +548,16 @@
   "imgTried": true
  },
  {
+  "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching - CISA (.gov)",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjdKSEFWTlJIQ2M1cE9zb21QdUhLQWxaV3gyc19rVHhGZ3BubHRUaTVKUXBXbzdkUEpuNVo2WFdvbnZjdWRtT002SmRGWWk2MHA2YTV4VThNMnFKQ3U1MU1JdFdNUWhFWEJrSExJcHAwaVJ6S21GQ01jeVZ6R1JqQmpKcjB4MElLV2pQQnNYaDVzS0xvSlgzQUEycUdrTWJjc01rXzdKUW5kNTVYT2JzZ0U1Mm1KNHhkLXY5TWpNOGphWWpibkxWaXVyMG9UdEhOSUE?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T12:00:00+00:00",
+  "summary": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching &nbsp;&nbsp; CISA (.gov) Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET &nbsp;&nbsp; Huntress NemesI",
+  "severity": "critical",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "แจงปม TH-AI Passport ยันไม่ล็อกสเปกจอดิจิทัล ไม่ปกปิดเอกสาร ไม่ดูงานต่างประเทศ - The Bangkok Insight",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yQ1dYd28xb1hIWWpMUmdJWVAzaHFtZzYxQXJ3UUxGN3N3dE55ay0wTDJ6X0dOemw5dDBIcGplWmdiWkRGa2hUZ3BHeUNPQWd2cW11YmJtMElBNkQwYWcwbzZVSmVyaXpaZEdKVlN1RWlCUlpJLUh2NEgxY20?oc=5",
   "source": "Google News: AI regulation",
@@ -504,6 +583,16 @@
   "source": "Google News : IT Technology",
   "published": "2026-12-10T11:55:00+00:00",
   "summary": "Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027 &nbsp;&nbsp; MacRumors Next year’s iPhone Pro adding titanium with two benefits, per leak &nbsp;&nbsp; 9to5Mac Apple iPhone 20: All We Know About the Radica",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026 - IGN",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcUh4aUd4SXZYTW9KQmZpdlpKMldDZDZrWWFTRkxpQk5oOUFXMkpEdVR3dFFoZURNYkNIRGpQQjdhdUJEX3l4UjlVcHcta2dUaVcwTGd1Q2xjUHhvM1AxWkpiUDJYUGJ4VEVDb2pacE5IeGo1Y1VlZms1Zzh0N084WTJhNEFvV2l1MFNXVzBsUWNTZ3QxZmFjTE5LOWFDMTNZcnJZekdyeEV3aElPSFBibG5CY1Zwb0JHYXdSSGJuTzB4TmVuR0thMWhKTjR0YkJ4X0VCUkV4MGhCTGp2V1NyMDhn?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T11:53:17+00:00",
+  "summary": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026 &nbsp;&nbsp; IGN The Simpsons Hit & Run Remake Trailer Leaked Ahead of The Game Awards &nbsp;&n",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -608,11 +697,31 @@
   "imgTried": true
  },
  {
+  "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all - Eurogamer.net",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDRJTmx0MVZJc3pTQzUzaEctSUlEdGdkcE5NUFVyUE5idDFpQ3U5Y0x2ZXl4a0NJREFYTHJvWDh0ZTctMEFET1EwbTUzUzBTZVRPRWU1bnZoYTBWZ3h4b05XSFpZdV9hWTNGN1dQNHI2TFNaNlJYNE80Vk00TWl1RVJMZEFBMFJCbHBtZkFUdWtTNzhCYmc?oc=5",
+  "source": "Google News : IT Technology",
+  "published": "2026-12-10T11:04:20+00:00",
+  "summary": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all &nbsp;&nbsp; Eurogamer.net KOTOR remake footage leaks online with Xbox Game Pass confirmation &nbsp;&nbsp; Windows Central Sta",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Crypto Shot: AI จะทำลาย BITCOIN? ภัยจริง หรือ แค่ความกลัว : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MZEVNY29ZaU14Q1REdGg0SlYxNndQejBGSTcwX0EwMmZQc3Z2YXJEalZpQzd0aFF5d3R6U1k4cnhwX2RDNl9pc3d1dlBsWFFX?oc=5",
   "source": "Google News: AI regulation",
   "published": "2026-12-10T11:03:49+00:00",
   "summary": "Crypto Shot: AI จะทำลาย BITCOIN? ภัยจริง หรือ แค่ความกลัว : อินโฟเควสท์ &nbsp;&nbsp; สำนักข่าวอินโฟเควสท์",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ตอบไม่ตรงคำถามทุกข้อ \"การดี\" ผิดหวัง \"แนน\" แจงโครงการ TH AI Passport - Thai PBS",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5WkVFRXJaSXhCLWVGaUFqQmRSdGo4ckNaZlg3dDR2Y2JIdzYtSmtLTmhsd0dEQlh5UXI3UGlpZG1NcTduZnY3alA4X2hmdjhMcFluTUV4ZDQ?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T11:01:20+00:00",
+  "summary": "ตอบไม่ตรงคำถามทุกข้อ \"การดี\" ผิดหวัง \"แนน\" แจงโครงการ TH AI Passport &nbsp;&nbsp; Thai PBS",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -633,6 +742,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T11:00:00+00:00",
   "summary": "Learning Focus: จับตาการศึกษา เจาะลึกการเรียนรู้ - AI ในห้องเรียนไทย พร้อมแค่ไหน? EP.2 สร้างคนสู้วิกฤต AI แย่งงาน &nbsp;&nbsp; Thai PBS",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Melius ปรับเป้าราคา Broadcom ขึ้นเป็น $420 จากความต้องการ AI - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdHZOc2taNHpiNWJtM3BRS3BUNi1FTVZaZ1Z6YTVqMnZPY2tqU0NKNmNiZ0trSVNUOC0wLUM2MGtaTTZPQWhLZzE5VmsxUnZBSHJsNkNiVVdXQ09RWnV6QmZlcHZsVFEzQ2RycmpaRTY5d2M?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T11:00:00+00:00",
+  "summary": "Melius ปรับเป้าราคา Broadcom ขึ้นเป็น $420 จากความต้องการ AI &nbsp;&nbsp; Investing.com",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1122,6 +1241,16 @@
   "source": "Google News: AI regulation",
   "published": "2026-12-10T07:41:56+00:00",
   "summary": "สหรัฐฯโดนอีกแล้ว AI ล้วงข้อมูลระบบประกันการว่างงานประเทศ ผวาลามกระทบกรมสรรพากร &nbsp;&nbsp; แนวหน้า",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "\"ปลัดดีอี\" ชี้แจงปม TH-AI Passport หลัง \"รักชนก\" อภิปราย | ไลฟ์วันนี้ | 10 ธ.ค.69 - Thai PBS",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54X2s3TlNFNUNhTG0yalNSYUp2c2htRkllX1JCTHlWQ0w1Z2hSTVZYdFBZVjhJb19lMGRTMnVZVW1Bei1keGtuUElFbkJmY0RlTmNDYXRrc24?oc=5",
+  "source": "Google News: AI regulation",
+  "published": "2026-12-10T07:27:22+00:00",
+  "summary": "\"ปลัดดีอี\" ชี้แจงปม TH-AI Passport หลัง \"รักชนก\" อภิปราย | ไลฟ์วันนี้ | 10 ธ.ค.69 &nbsp;&nbsp; Thai PBS",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1619,7 +1748,8 @@
   "published": "2026-12-10T04:31:08+00:00",
   "summary": "โลกใกล้ยุค ‘เอกฐาน’ AI พัฒนาเร็ว จนคาดการณ์ไม่ได้ | Highlights กรุงเทพธุรกิจ INSIGHT . โลกกำลังเข้าใกล้จุดเปลี่ยนครั้งสำคัญของอารยธรรมมนุษย์ เมื่อ “แซม อัลท์แมน” ซีอีโอ OpenAI มองว่าความก้าวหน้าของ AI กำลังพามนุษยชาติเข้",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "กรุงเทพธุรกิจ. . โลกใกล้ยุค ‘เอกฐาน’ AI พัฒนาเร็ว จนคาดการณ์ไม่ได้ | Highlights กรุงเทพธุรกิจ INSIGHT . โลกกำลังเข้าใกล้จุดเปลี่ยนครั้งสำคัญของอารยธรรมมนุษย์ เมื่อ “แซม อัลท์แมน” ซีอีโอ OpenAI มองว่าความก้าวหน้าของ AI กำ",
@@ -1668,7 +1798,8 @@
   "published": "2026-12-10T04:18:57+00:00",
   "summary": "‘แนน’ แจง TH AI ปัดเอื้อ ‘แพลนบี’ สื่อนอกบ้าน 9 แสน ราคามาตรฐาน &nbsp;&nbsp; สำนักข่าวอิศรา",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "ปีแห่งต้นทุนคอมพิวเตอร์พุ่ง แบรนด์ควรลดสเปกหรือขึ้นราคา ส่องแผนตั้งรับของ Lenovo ประเทศไทย เมื่อ AI + PC เป็นปัจจัยที่ 6 ที่เลี่ยงไม่ได้ - Techsauce",
@@ -1727,7 +1858,8 @@
   "published": "2026-12-10T04:05:09+00:00",
   "summary": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคป",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "“ไอซ์ รักชนก” เปิดหลักฐานฮั้วประมูล TH-AI Passport 1,600 ล้าน แฉข้อเสนอเชิงเทคนิคคู่แข่งใช้คอมพิวเตอร์ชื่อเดียวกัน ขยายผลเครือข่ายรับงานรัฐหมื่นล้าน - Workpoint TV",
@@ -1736,7 +1868,8 @@
   "published": "2026-12-10T04:04:14+00:00",
   "summary": "“ไอซ์ รักชนก” เปิดหลักฐานฮั้วประมูล TH-AI Passport 1,600 ล้าน แฉข้อเสนอเชิงเทคนิคคู่แข่งใช้คอมพิวเตอร์ชื่อเดียวกัน ขยายผลเครือข่ายรับงานรัฐหมื่นล้าน &nbsp;&nbsp; Workpoint TV",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "รักชนก ชำแหละ TH-AI Passport ล็อกสเปกเอื้อเอกชน ท้า ‘อนุทิน’ ส่ง ‘ไชยชนก’ เข้าคุก - ข่าวสด",
@@ -1775,7 +1908,8 @@
   "published": "2026-12-10T04:00:00+00:00",
   "summary": "หมอวรงค์ ขยี้ต่อ TH-AI Passport จ่อส่งหลักฐานเพิ่มให้ ป.ป.ช. บี้‘อนุทิน’ จัดการ‘ไชยชนก’ | Khaosod &nbsp;&nbsp; LINE TODAY",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "The Reporters - Facebook",
@@ -1784,7 +1918,8 @@
   "published": "2026-12-10T03:53:39+00:00",
   "summary": "The Reporters &nbsp;&nbsp; Facebook",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Microsoft จี้สหรัฐฯ ออกกฎหมายคุมโมเดล AI ขั้นสูง เสนอ 5 แนวทางรับมือภัย AI เตือนอันตรายเทียบเท่างานวิจัยนิวเคลียร์ - thestandard.co",
@@ -1833,7 +1968,8 @@
   "published": "2026-12-10T03:40:00+00:00",
   "summary": "\"ไอซ์\" เปิดเอกสารประมูล TH-AI Passport พบ 3 บริษัทใช้ข้อความ-ไอคอนตรงกันเป๊ะ นักพัฒนา-คนทำเทคนิคพวกกัน ซัดกินรวบ รุกคืบเงินการศึกษา &nbsp;&nbsp; ผู้จัดการออนไลน์",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "“ไอซ์ รักชนก” ซักฟอก “ไชยชนก” ปม TH-AI Passport ชี้ล็อกสเปก เอื้อเอกชน ท้า “อนุทิน” เอาเข้าคุก - www.thairath.co.th",
@@ -1842,7 +1978,8 @@
   "published": "2026-12-10T03:39:15+00:00",
   "summary": "“ไอซ์ รักชนก” ซักฟอก “ไชยชนก” ปม TH-AI Passport ชี้ล็อกสเปก เอื้อเอกชน ท้า “อนุทิน” เอาเข้าคุก &nbsp;&nbsp; www.thairath.co.th",
   "severity": "info",
-  "image": ""
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "\"รักชนก\" ชำแหละงบ TH-AI passport 1,621 ล้าน ซัด \"ไชยชนก\" ฉ้อฉล ส่อล็อกสเปก - Thai PBS",
@@ -1851,130 +1988,7 @@
   "published": "2026-12-10T03:38:02+00:00",
   "summary": "\"รักชนก\" ชำแหละงบ TH-AI passport 1,621 ล้าน ซัด \"ไชยชนก\" ฉ้อฉล ส่อล็อกสเปก &nbsp;&nbsp; Thai PBS",
   "severity": "info",
-  "image": ""
- },
- {
-  "title": "Nvidia เบรกส่งชิป AI อาเซียน ไม่กระทบลงทุน Data Center ไทย ‘กนอ.’ เผย - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YM05hYUJDMlJQcHloOHl1cy13VXdxel91N1R4dXk1QWRVcUtzMXNCUDJaSEFSY3FjWnFSaXNEUWpfOFpNS3c4SUVzQUtFN3R5SkJNZ3RpWEtpZXM5eWljbDlfa0NPYlFLdHQ0Tw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:36:11+00:00",
-  "summary": "Nvidia เบรกส่งชิป AI อาเซียน ไม่กระทบลงทุน Data Center ไทย ‘กนอ.’ เผย &nbsp;&nbsp; thestandard.co",
-  "severity": "info",
   "image": "",
   "imgTried": true
- },
- {
-  "title": "9arm เผยเป็นคนเสนอ TH-AI Passport ให้ใช้วันละ 10 ล้านโทเคน ยืนยันรัฐจ่ายเท่าเดิม 24 บาทต่อสิทธิ์ต่อเดือน - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeVlBTFVkWWs3V0FvS3ZoZEpkMy1MOXZ6azNZYnpxdUNINTJFajgtdm5uN01PWVNFTlduY2ZXSE5qdWRZQ3B1TURQUXZOZjV1c1FmeGxTdHdrVUVUNk9xSFRVX1RjZVVOZ3FZ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:36:11+00:00",
-  "summary": "9arm เผยเป็นคนเสนอ TH-AI Passport ให้ใช้วันละ 10 ล้านโทเคน ยืนยันรัฐจ่ายเท่าเดิม 24 บาทต่อสิทธิ์ต่อเดือน &nbsp;&nbsp; thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "กนอ. ยัน ‘Nvidia’ ระงับขายชิป AI ไม่กระทบลงทุน ‘Data Center’ ไทย - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbGgwZkpqbWxqMTFRLWZoR2d4ckk0dHhWQk9vbTRlOTZHYU5EUkFQM0U1bWJUSzRHZnFHdmdYbi0xRkkxa01hTE1sMml2RHpHbUo5YlJR?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:33:00+00:00",
-  "summary": "กนอ. ยัน ‘Nvidia’ ระงับขายชิป AI ไม่กระทบลงทุน ‘Data Center’ ไทย &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ไอซ์ งัดหลักฐานแฉ ไชยชนก เอื้อพวกพ้องรับงาน TH-AI Passport ท้า อนุทิน กล้าลากคอเข้าคุกหรือไม่ !? - แนวหน้า",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0ZzNXS3BIYXhpYUgzMlFmc083eU51THhSdVc0UTRCLTQwNExjT1RKRzh3cUlUMTNCdDN1bjZZeUxaekYtc2t0bkNpUUMxQTZ4Ml96NGc0SQ?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:28:31+00:00",
-  "summary": "ไอซ์ งัดหลักฐานแฉ ไชยชนก เอื้อพวกพ้องรับงาน TH-AI Passport ท้า อนุทิน กล้าลากคอเข้าคุกหรือไม่ !? &nbsp;&nbsp; แนวหน้า",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Google เปิดตัวโมเดลที่ขับเคลื่อนด้วย AI สำหรับการแก้ไขภาพแบบสมจริงโดยใช้เลเยอร์ - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkFwNDM4N3FsSWpMSUVibU03VnJNTW5qU1ZWWmo5cVdiRXJnNGdLeTJrckRPb1FaN2Y5a3ViZjJiT2JOMkxmdmYxUnQyOUxaelRrMm03RGIxUm1qdnRVczdFWkpyQml4bGNEVzlhd0lSZFB0WHVKalNrbjdmajVMcWVqdVB6aU0xX3JBYW4yWUU?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:24:49+00:00",
-  "summary": "Google เปิดตัวโมเดลที่ขับเคลื่อนด้วย AI สำหรับการแก้ไขภาพแบบสมจริงโดยใช้เลเยอร์ &nbsp;&nbsp; Vietnam.vn",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "ม.รังสิต ลงนาม MOA 3 พันธมิตร ลุย 5 ภารกิจวิจัย AI ปั้นคนสู่ตลาด - bangkokbiznews",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12WHh6bXhxVV9HNmFUMThuYU5CMmNKY1hwTHByYVhacG9xb3BvUU5zWWJMc2xLTEVFUUx3Tl8yWmdvN2FNWFFzSDRBNGI4UUNDMkJZbjJ1bEpDTENINmtJaGlMTmNaNUlwbVJ2OXpLaXY?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:24:00+00:00",
-  "summary": "ม.รังสิต ลงนาม MOA 3 พันธมิตร ลุย 5 ภารกิจวิจัย AI ปั้นคนสู่ตลาด &nbsp;&nbsp; bangkokbiznews",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "กูเกิลเปิดให้ใช้โมเดล Gemini กับ Agent เขียนโค้ดค่ายอื่น, ต้องสมัคร AI Ultra",
-  "link": "https://www.blognone.com/node/152368",
-  "source": "Blognone News",
-  "published": "2026-12-10T03:13:33+00:00",
-  "summary": "กูเกิลเปิดให้ใช้โมเดล Gemini กับ Agent เขียนโค้ดค่ายอื่น, ต้องสมัคร AI Ultra Body กูเกิลเปิดให้ใช้งานโมเดลตระกูล Gemini 4 กับงานเขียนโค้ดผ่าน agent ยี่ห้ออื่นเป็นครั้งแรก (จากเดิมต้องใช้ Antigravity ของตัวเอง) เบื้องต้นร",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "สหรัฐฯ จ่อคุมส่งออกชิป AI ไปจีน บรรจุ 3 กฎหมายเข้าร่างงบกลาโหมปี 70 สกัดเทคโนโลยี - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tRk43VUZUa2I2WEVmRjBBZG91c2VoRks3bmt4NjhvcmxPYjdaOWU1TC1jUnBGRzBsRWtxS1JvaWEwYjc1d09BMXlNZjF3SERBQlh4eUxn?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:10:31+00:00",
-  "summary": "สหรัฐฯ จ่อคุมส่งออกชิป AI ไปจีน บรรจุ 3 กฎหมายเข้าร่างงบกลาโหมปี 70 สกัดเทคโนโลยี &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "PARLIAMENT: ‘โสภณ’ ยืนยันคุมประชุมเป็นกลาง ท้าคนกังขาให้ AI สร้างเครื่องมือวัด โยน ประชาชนตัดสินศึกซักฟอก รับปากสื่อช่วยดูหลังสภาฯ ห้ามถ่ายทอดสดห้องประชุม แจงมองได้สองทางส่องอิริยาบถ สส. เจ้าตัวต้องรับผิดชอบหากกิริยาไม่เ",
-  "link": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxPU0ZSZU9mbVh1THN2UVg2SDZIUUV2NWdhZ0dESnBUcGpxbF9URWdsOFVkUFVSVGc2QnY5U09WREt2bk1PM0xRTUN4elpPQ0N2ZGdJVzdvLTB0cU8xcXlsYWs0dURSbXNYRTJmbF9falBYOU9FUUpPMHBNNl9yeXJmQzdESFE1SzB1QjIzdVFVQnc0dVNXbXo3T0R6enBoLS1qWVE0TkY5UnRBb1V4YnFyM2Rjdk5MdE1ZTjQ4TlA2SFlTajNzVVZIeWh2TkljLXhla1p0c3BoSjlFX00yak1HUVFGMlQxVWZvZzlmRDNQLWV3eU9QU0RBU1k1ZVRscHVGSk9YMGtrRk1hRlg0dEFMeGZGbEs2WEJqU29XTjNvZ2xkQjFLUHBqNXd5X0pjUW9FeWRQQ1Z6RFNOOGlMYWNBRlZtbjNaQlBvNjV1X2pxeUdQRkFJNXFFeUpQWVl1SWVac3ZyODNBcV9SOXJ2ZDRaUzR6Q3hWcmlwRTEyb0NUZ0wtSEdLcW4zb3NnMEYtaDJGQXJsREZ3VnFJbmM1eHl2dmJqYWJHTV9tNXh4cVh1bTc4NVVZS2UxQVI5U1MwMzhmTDR2SjAycjZIV2lreFBKY1EyMWtfaTNqbXFKOGYwZjNHUWRONnRMQnoxaVdVQ3dOaEVjUWtRVmRoLTRQd0M4UWpGUTNLTUJBZnRLWUNfeWhSdkpZelBzQS0yMzVTbExmdjhzV0xUYk0zc1JJNHk4ZGM3Ti1HcmhWak9WSkVuT2JyTk9DM0xELVhvam5aOWc5SkluNHR6cGRJeDhhUy1uem9zWUZIa0g2eEJ0WmRrVHRjUmpualR5UkV6aFZJNmFXYmR5bXZIalpOV2lSZHRnRXIzU0Y2RnpJdjlkYlVseXVFUU9ZQ3EyMWh2QW4xdGg4V0pBUl9USm5adVVqTDVZa3k1elNXTTNLTHRseFpteXZwVHpWcEF6MEpESk9nSExTQ1lEVkFkMGQ3UkpRRFlkM2VOMzZsNmJmbUFFejVaOXk1bE5ueEs2QWg2RUpGakFZdC1vYVEwd1BwNnpiTjZSM1dYSXM3a29ra2RubVg3QXZWNHdKeVdmaTBoSHRqVU95YkdkZWRTQ2thT2N1OXg5RUFKODVKRDNYcWtpTm5HUXNMSm5vV3c?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:07:35+00:00",
-  "summary": "PARLIAMENT: ‘โสภณ’ ยืนยันคุมประชุมเป็นกลาง ท้าคนกังขาให้ AI สร้างเครื่องมือวัด โยน ประชาชนตัดสินศึกซักฟอก รับปากสื่อช่วยดูหลังสภาฯ ห้ามถ่ายทอดสดห้องประชุม แจงมองได้สองทางส่องอิริยาบถ สส. เจ้าตัวต้องรับผิดชอบหากกิริยาไม่เ",
-  "severity": "info",
-  "image": ""
- },
- {
-  "title": "คนไทยใช้ AI ทำงานประหยัดเวลา 8.1 ชั่วโมง/สัปดาห์ แต่ส่วนใหญ่ไม่รู้ว่าเวลาที่ได้คืนมาจะเอาไปทำอะไร - www.thairath.co.th",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDh5NWxMVm5CcGEzRm0ta2IyTVZULTJ2Q3hyR293N3lTOG9vOGNZMFVpblBHSnlISE5zblZDdG5lVk9ZMUdmdkFKLXRZeGN5M3B4SG85WlR6aWhzaVhlUVpTZVcweXBadUlLWkw1WW1HdzF0ZkYtelpycDlVRV9EU1phTDNSZw?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T03:00:00+00:00",
-  "summary": "คนไทยใช้ AI ทำงานประหยัดเวลา 8.1 ชั่วโมง/สัปดาห์ แต่ส่วนใหญ่ไม่รู้ว่าเวลาที่ได้คืนมาจะเอาไปทำอะไร &nbsp;&nbsp; www.thairath.co.th",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Adobe รายงานผลประกอบการ รายได้โต 11% ยังคงทำสถิติสูงสุดใหม่ต่อเนื่อง",
-  "link": "https://www.blognone.com/node/152367",
-  "source": "Blognone News",
-  "published": "2026-12-10T02:59:04+00:00",
-  "summary": "Adobe รายงานผลประกอบการ รายได้โต 11% ยังคงทำสถิติสูงสุดใหม่ต่อเนื่อง Body Adobe รายงานผลประกอบการของไตรมาสที่ 4 ตามปีการเงินบริษัท 2026 สิ้นสุดวันที่ 27 พฤศจิกายน รายได้รวมยังคงทำสถิติสูงสุดใหม่เพิ่มขึ้น 11% จากช่วงเดียว",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/adobe_img_7837.jpeg",
-  "imgTried": true
- },
- {
-  "title": "CP–AWS ชี้ AI เปลี่ยนอนาคตไทย เปิดเกมชิงศูนย์กลางเทคโนโลยีอาเซียน ดัน 8,302 คนสร้างนวัตกรรมจริง - spacebar.th",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDlCb0tqYm5KakZBZnUwTWVTdFg4MGtNQmo1UDhuR2FXTnRzRVQtM1VqZEZVVzRnekdpSzRDTzhxMG53RnNwY1hRb01DQUJFRzNqYWt0VWlSV3FUZ2hvLWlpM3dxRkVSVnNpbmc5aDlvOTNSRDZLVGRtYzlUcm5VUENiSUY3R1htNHc?oc=5",
-  "source": "Google News: AI regulation",
-  "published": "2026-12-10T02:51:00+00:00",
-  "summary": "CP–AWS ชี้ AI เปลี่ยนอนาคตไทย เปิดเกมชิงศูนย์กลางเทคโนโลยีอาเซียน ดัน 8,302 คนสร้างนวัตกรรมจริง &nbsp;&nbsp; spacebar.th",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5",
-  "source": "Google News : IT Technology",
-  "published": "2026-12-10T02:40:53+00:00",
-  "summary": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P &nbsp;&nbsp; SemiAnalysis",
-  "severity": "info",
-  "image": ""
  }
 ]
