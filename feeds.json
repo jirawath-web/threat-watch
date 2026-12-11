@@ -1,7 +1,13 @@
 {
   "feeds": [
-    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
-    { "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
     {
       "name": "Blognone News",
       "url": "https://www.blognone.com/atom.xml"
@@ -31,25 +37,19 @@
       "url": "https://it24hrs.com/feed/"
     },
     {
-      "name": "Google News : IT Technology",
-      "url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen"
-    },
-    {
       "name": "IT News by BT",
       "url": "https://www.beartai.com/feed/"
     },
     {
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-    },
-    {
-      "name": "Google News: Anthropic",
-      "url": "https://news.google.com/rss/search?q=Anthropic+Claude&hl=th&gl=TH&ceid=TH%3Ath"
-    },
-    {
-      "name": "Google News: AI regulation",
-      "url": "https://news.google.com/rss/search?q=AI&hl=th&gl=TH&ceid=TH%3Ath"
     }
   ],
-  "keywords": ["zero-day", "actively exploited", "critical", "ransomware", "thailand"]
+  "keywords": [
+    "zero-day",
+    "actively exploited",
+    "critical",
+    "ransomware",
+    "thailand"
+  ]
 }
