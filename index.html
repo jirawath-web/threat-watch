@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ข่าวภัยไซเบอร์</title>
+<meta name="claude:search" content="แอปรวบรวมข่าวภัยคุกคามทางไซเบอร์จากฟีด RSS แสดงเป็นการ์ดข่าวพร้อมรูปและระดับความรุนแรง มีเมนูล่าง ค้นหา กรองแหล่งข่าว บันทึกข่าว และตั้งค่าฟีด ใช้ได้ทั้งมือถือและคอมพิวเตอร์ คล้ายตัวอ่านข่าว RSS หรือแดชบอร์ดข่าวความปลอดภัย (cyber security news, threat intelligence feed reader)">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1d4f91">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef2f6;--surface:#fff;--ink:#14202e;--mute:#5a6a7e;--line:#d5dde6;--accent:#1d4f91;--crit:#b42318;--high:#b54708;--med:#1d5fa8;--info:#5a6a7e;--bar:#fff}
@@ -171,6 +177,9 @@ $("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();shown
 $("#sources").addEventListener("change",e=>{const s=e.target.dataset.src;e.target.checked?off.delete(s):off.add(s);shown=PAGE;render()});
 document.addEventListener("error",e=>{const t=e.target;if(t.classList&&t.classList.contains("th")&&t.tagName==="IMG"){const d=document.createElement("div");d.className="th ph";d.setAttribute("aria-hidden","true");d.style.background=t.dataset.bg;d.textContent=t.dataset.ph;t.replaceWith(d)}},true);
 applyTheme();load();
+</script>
+<script>
+if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}
 </script>
 </body>
 </html>
