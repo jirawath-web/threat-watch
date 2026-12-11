@@ -1,5 +1,54 @@
 [
  {
+  "title": "Unpatched critical orjson Python library flaws allow code execution",
+  "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T17:48:35+00:00",
+  "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitra",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "FL Studio tells users 'please update' to fix code execution flaw",
+  "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T17:30:58+00:00",
+  "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ธนาคารกลางนิวซีแลนด์ปิดเว็บแก้ช่องโหว่ เตือนประชาชนให้เปิดบัญชีหลายๆ ธนาคาร",
+  "link": "https://www.blognone.com/node/152386",
+  "source": "Blognone News",
+  "published": "2026-12-11T17:16:21+00:00",
+  "summary": "ธนาคารกลางนิวซีแลนด์ปิดเว็บแก้ช่องโหว่ เตือนประชาชนให้เปิดบัญชีหลายๆ ธนาคาร Body ธนาคารกลางนิวซีแลนด์ (Reserve Bank of New Zealand – RBNZ) ปิดเว็บไซต์หลัก https://www.rbnz.govt.nz/ และให้ทุกคนเข้าเว็บ https://backup.rbnz",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-12-at-00.16.57.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+  "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T17:09:20+00:00",
+  "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/chaos-ransomware-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "source": "The Hacker News",
+  "published": "2026-12-11T16:41:37+00:00",
+  "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg"
+ },
+ {
   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
   "source": "TechCrunch AI",
@@ -287,6 +336,16 @@
   "published": "2026-12-11T02:47:43+00:00",
   "summary": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า &nbsp;&nbsp; มติชนออนไลน์",
   "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNGNkbC1jU0RwMktoLXlMZzRUc2NKRUtaa0xsSWYxeHVhMnFERkdBZTFGSE4xN1JoTVduX2ZrdGZHOG9JdnRncHIzTDJkeGp4ZGsyM0R4OEhHU2FuY193NXFERHFaVlVpdDFUMGlqUHo1SHptcE4zdnRXT3I5V3ZFZ1BMOGlrR2VocEMzNTBub0hjZHBoTVlGdDJmY01nYWZyXzFmNWVITjladWM?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-10T23:19:47+00:00",
+  "summary": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง &nbsp;&nbsp; TechTalkThai",
+  "severity": "critical",
   "image": "",
   "imgTried": true
  },
