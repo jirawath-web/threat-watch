@@ -1,5 +1,54 @@
 [
  {
+  "title": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1RObWlzMmhONWFUOFZhdW5vOTRINkp0Sm9ScVJsS1djbUZTdDc3c1VjcDRHRVNCMUlXY3hvUE9NaXZsUThoXzdjX2tGeDJwcUxEbDFRdGZfcVJvZ1ZCM2ttdWdrdGUtRDlQTHZuODJ2VGhFU3VvUEhSODUyZWVCeTNpaVlJQ0U4M3VJR1NSeDB0bWRwdm9hdVgwTmQ1UGtfdHNpd3JlenZON3dWUlBzNGFkbGRWMFhyNEE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-11T09:45:26+00:00",
+  "summary": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T09:34:17+00:00",
+  "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/F5-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ไทย ซีคอม จับมือ AVTEL เสริมระบบรักษาความปลอดภัย Data Center ในไทย - Thansettakij",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZHliemdBUlozQkRUTFppX2dvYXRMUkJkZ2FJU0NRSWhhUEJZUC1KaksxQ2lVdDZHeWVZallVSm85dl8xRGtUSGU5Q242eVprZnVfWHhpTUMwZw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-11T09:09:00+00:00",
+  "summary": "ไทย ซีคอม จับมือ AVTEL เสริมระบบรักษาความปลอดภัย Data Center ในไทย &nbsp;&nbsp; Thansettakij",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft confirms Windows Hello issues after December updates",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T08:23:15+00:00",
+  "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+  "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+  "source": "The Hacker News",
+  "published": "2026-12-11T08:13:21+00:00",
+  "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg"
+ },
+ {
   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
   "source": "TechCrunch AI",
@@ -64,6 +113,16 @@
   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), ",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg"
+ },
+ {
+  "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า - มติชนออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGQ0tQOHJtZUk3UFVBdGptZmJCeGllRE1BUTRNaUo0TndRWjZtb3dqQlNQT2hySTRZWVNNdVhIb2NkcTNqWTJydWdZcDNjaXBTcFk5LTN6Tk1JTFBLVW1nMktCSXBuVDJfTnc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-11T02:47:43+00:00",
+  "summary": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า &nbsp;&nbsp; มติชนออนไลน์",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
