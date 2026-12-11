@@ -1,5 +1,35 @@
 [
  {
+  "title": "GPT-6 Cyber เทียบกับ Claude Opus 5 Security: ราคาและเกต - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yYUo0Q3hOUFIwU3lNODQwd2dLZ0E4NENnN09ncWw4RW41Z19SbTZCUnl4Yl9iMEFhRjJfbC1WemZqRk5lTzJYSGVuT3Nka2tzZW9BMmRUTU1TaklkZldFTEdMZ2h4b003V3JNTWxfeV92Sl9kaUFTcmVCOA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-11T19:34:29+00:00",
+  "summary": "GPT-6 Cyber เทียบกับ Claude Opus 5 Security: ราคาและเกต &nbsp;&nbsp; OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+  "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T19:28:28+00:00",
+  "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Czech government shuts down IT systems to contain cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+  "source": "BleepingComputer",
+  "published": "2026-12-11T18:20:25+00:00",
+  "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/czech.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Unpatched critical orjson Python library flaws allow code execution",
   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
   "source": "BleepingComputer",
