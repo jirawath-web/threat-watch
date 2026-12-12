@@ -1,5 +1,33 @@
 [
  {
+  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+  "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "source": "The Hacker News",
+  "published": "2026-12-12T10:53:27+00:00",
+  "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+ },
+ {
+  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "source": "The Hacker News",
+  "published": "2026-12-12T10:10:06+00:00",
+  "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
+ },
+ {
+  "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
+  "link": "https://www.blognone.com/node/152398",
+  "source": "Blognone News",
+  "published": "2026-12-12T09:55:50+00:00",
+  "summary": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine Body LINE MAN Wongnai ประกาศเข้าซื้อกิจการ Health at Work บริการ Telemedicine หรือการให้บริการการแพทย์ทางไกล ซึ่งการซื้อกิจการนี้เพื่อนำไปสู่การเปิ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/01-line-man-wongnai-health-at-work-telemed-line-man-health.jpg",
+  "imgTried": true
+ },
+ {
   "title": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา",
   "link": "https://www.blognone.com/node/152397",
   "source": "Blognone News",
@@ -18,6 +46,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+  "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "source": "The Hacker News",
+  "published": "2026-12-12T09:44:28+00:00",
+  "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
  },
  {
   "title": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ",
