@@ -13,7 +13,8 @@ import requests
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 NEWS_FILE, SEEN_FILE = "news.json", "seen.json"
-MAX_ITEMS = 200
+MAX_ITEMS = 300
+PER_SOURCE = 30  # เก็บต่อแหล่งไม่เกินนี้ กันฟีดที่โพสต์ถี่ดันแหล่งอื่นหลุดจากรายการ
 
 
 def read(path, default):
@@ -123,7 +124,10 @@ if names:
     news = {k: v for k, v in news.items() if v.get("source") in names}
 
 for feed in cfg.get("feeds", []):
-    for e in feedparser.parse(feed["url"]).entries:
+    name = feed.get("name") or feed["url"]
+    parsed = feedparser.parse(feed["url"])
+    new = 0
+    for e in parsed.entries:
         link = e.get("link")
         if not link or link in seen:
             continue
@@ -140,8 +144,12 @@ for feed in cfg.get("feeds", []):
         news[link] = item
         seen.add(link)
         seen_list.append(link)
+        new += 1
         if not first_run and any(k in (title + " " + summary).lower() for k in keywords):
             notify(item)
+    status = getattr(parsed, "status", "-")
+    warn = " (อ่านฟีดไม่สำเร็จ?)" if parsed.bozo and not parsed.entries else ""
+    print(f"{name}: ฟีดมี {len(parsed.entries)} รายการ, ใหม่ {new}, HTTP {status}{warn}")
 
 # ข่าวที่ฟีดไม่มีรูป: เปิดหน้าบทความหา og:image (ข่าวใหม่ก่อน, จำกัดจำนวนต่อรอบ, ลองข่าวละครั้งเดียว)
 pending = sorted(
@@ -156,6 +164,12 @@ for item in pending:
     found += bool(item["image"])
 print(f"รูปประกอบ: ค้นหา {len(pending)} หน้า พบ {found} รูป")
 
-items = sorted(news.values(), key=lambda i: i["published"], reverse=True)[:MAX_ITEMS]
+items, per_source = [], {}
+for i in sorted(news.values(), key=lambda i: i["published"], reverse=True):
+    n = per_source.get(i["source"], 0)
+    if n < PER_SOURCE:
+        items.append(i)
+        per_source[i["source"]] = n + 1
+items = items[:MAX_ITEMS]
 write(NEWS_FILE, items)
 write(SEEN_FILE, seen_list[-3000:])
