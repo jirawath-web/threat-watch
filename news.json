@@ -1,5 +1,25 @@
 [
  {
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-12T18:00:00+00:00",
+  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+  "imgTried": true
+ },
+ {
+  "title": "EVE Online data breach exposes players' real-world identities",
+  "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+  "source": "BleepingComputer",
+  "published": "2026-12-12T17:50:56+00:00",
+  "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg",
+  "imgTried": true
+ },
+ {
   "title": "OpenAI reportedly sees major revenue slowdown",
   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
   "source": "TechCrunch AI",
