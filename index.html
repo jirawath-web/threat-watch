@@ -57,11 +57,36 @@ body.open #scrim{opacity:1;pointer-events:auto}body.open #drawer{transform:none}
 input[type=text],input[type=search]{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 @media (prefers-reduced-motion:reduce){#scrim,#drawer{transition:none}}
+.sidenav{display:none}
+@media (pointer:coarse){.chip{min-height:44px}}
+@media (min-width:768px){
+.wrap{max-width:980px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.list .item{margin-bottom:0}
+.th{width:96px;height:96px}
+}
+@media (min-width:1024px){
+#app{padding-left:280px}
+#drawer{transform:none;width:280px;z-index:5}
+#scrim{display:none}
+#menu,#close{display:none}
+nav{display:none}
+.sidenav{display:flex;flex-direction:column;gap:4px;margin:6px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sidenav button{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border:0;background:none;border-radius:10px;text-align:left;font-size:.95rem;color:var(--mute)}
+.sidenav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sidenav button:hover{background:var(--bg)}
+.sidenav button[aria-current="page"]{background:var(--bg);color:var(--accent);font-weight:600}
+#drawer>strong{display:none}
+}
+@media (min-width:1280px){.th{width:128px;height:128px}}
+@media (hover:hover) and (pointer:fine){.item{transition:transform .12s,box-shadow .12s}.item:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.14)}}
+@media (prefers-reduced-motion:reduce){.item{transition:none}.item:hover{transform:none}}
 </style>
 </head>
 <body>
 <div id="scrim"></div>
 <aside id="drawer" aria-label="เมนู">
+  <div class="sidenav" role="navigation" aria-label="เมนูหลัก"><button data-tab="latest"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10"/></svg>ล่าสุด</button><button data-tab="urgent"><svg viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17.5v.01"/></svg>ด่วน</button><button data-tab="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>บันทึก</button><button data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>ตั้งค่า</button></div>
   <strong>ตัวกรองข่าว</strong>
   <h3>ค้นหาคำสำคัญ</h3>
   <input type="search" id="q" placeholder="เช่น ransomware, Cisco">
@@ -123,8 +148,7 @@ function list(){let a=items.filter(i=>!off.has(i.source));
  if(tab==="saved")a=a.filter(i=>saved.includes(i.link));return a}
 function render(){
  $("#title").textContent=TITLES[tab];
- document.querySelectorAll("nav button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.tab===tab)||0);
- document.querySelectorAll("nav button").forEach(b=>b.dataset.tab===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ document.querySelectorAll("[data-tab]").forEach(b=>b.dataset.tab===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
  const cnt={};items.forEach(i=>{cnt[i.source]=(cnt[i.source]||0)+1});
  const names=(live?[...new Set([...(repoFeeds||[]),...cfg.feeds.map(f=>f.name),...Object.keys(cnt)])]:Object.keys(cnt)).filter(s=>!removed.has(s));
  $("#sources").innerHTML=names.map(s=>`<label><input type="checkbox" data-src="${esc(s)}" ${off.has(s)?"":"checked"}>${esc(s)} <span class="meta">(${cnt[s]||0})</span></label>`).join("");
@@ -135,7 +159,7 @@ function render(){
  <div class="item"><h2>ธีม</h2><div class="row">${["auto","light","dark"].map(t=>`<button class="chip" data-theme="${t}" aria-pressed="${cfg.theme===t}">${{auto:"อัตโนมัติ",light:"สว่าง",dark:"มืด"}[t]}</button>`).join("")}</div></div>
  <div class="item"><h2>รูปแบบไฟล์ news.json</h2><p>รายการของ title, link, source, published, summary และ severity (critical, high, medium, info; ไม่ใส่ก็ได้ ระบบจะเดาจากคำในหัวข้อ)</p></div>`}
  else{if(!live)h+=`<div class="notice">กำลังแสดงข้อมูลตัวอย่าง ยังไม่ได้เชื่อมต่อไฟล์ข่าวจริง ไปที่ตั้งค่าเพื่อใส่ที่อยู่ news.json</div>`;
-  const a=list();h+=a.length?a.slice(0,shown).map(card).join("")+(a.length>shown?`<div class="act" style="justify-content:center"><button class="chip" id="more">โหลดเพิ่ม (เหลืออีก ${a.length-shown} ข่าว)</button></div>`:""):`<div class="empty">${tab==="saved"?"ยังไม่มีข่าวที่บันทึก กดปุ่มบันทึกที่ข่าวที่ต้องการอ่านภายหลัง":"ไม่พบข่าวที่ตรงกับตัวกรอง"}</div>`}
+  const a=list();h+=a.length?'<div class="list">'+a.slice(0,shown).map(card).join("")+'</div>'+(a.length>shown?`<div class="act" style="justify-content:center"><button class="chip" id="more">โหลดเพิ่ม (เหลืออีก ${a.length-shown} ข่าว)</button></div>`:""):`<div class="empty">${tab==="saved"?"ยังไม่มีข่าวที่บันทึก กดปุ่มบันทึกที่ข่าวที่ต้องการอ่านภายหลัง":"ไม่พบข่าวที่ตรงกับตัวกรอง"}</div>`}
  $("#view").innerHTML=h}
 function setMsg(t){const m=$("#ghmsg");if(m)m.textContent=t}
 function ghcfg(){gh={repo:$("#ghrepo").value.trim(),path:$("#ghpath").value.trim()||"feeds.json",token:$("#ghtoken").value.trim()};sv("tw-gh",gh);return /^[\w.-]+\/[\w.-]+$/.test(gh.repo)&&gh.token}
