@@ -1,5 +1,15 @@
 [
  {
+  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+  "source": "BleepingComputer",
+  "published": "2026-12-12T14:10:19+00:00",
+  "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
+  "imgTried": true
+ },
+ {
   "title": "เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์",
   "link": "https://www.blognone.com/node/152399",
   "source": "Blognone News",
@@ -874,6 +884,16 @@
   "source": "Google News: Security",
   "published": "2026-10-10T08:25:03+00:00",
   "summary": "Radware ชี้ภัยไซเบอร์ยุค AI รุนแรงขึ้น Web DDoS พุ่ง 110.6% พร้อมเปิดศูนย์ Cloud Security ในไทย [ADVERTORIAL] &nbsp;&nbsp; thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ภัยไซเบอร์ระบาดหนัก เว็บแอปถูกโจมตีพุ่ง แรดแวร์ตั้ง Cloud Security ในไทย - Thansettakij",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxSFAzR1RHRTd6UEtHRUgtMnZET2dIYmpuTWN3TTVXeHdFZTdscFBuS2pLMS1ndmhhMW94bDJvTDNpeFdQYkloajVJaUMyVVJSeTcxcldQR1RHdw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-10-08T07:00:00+00:00",
+  "summary": "ภัยไซเบอร์ระบาดหนัก เว็บแอปถูกโจมตีพุ่ง แรดแวร์ตั้ง Cloud Security ในไทย &nbsp;&nbsp; Thansettakij",
   "severity": "info",
   "image": "",
   "imgTried": true
