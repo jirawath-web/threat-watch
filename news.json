@@ -1,5 +1,65 @@
 [
  {
+  "title": "HCP Terraform ปิดระบบหลังถูกแฮกเข้าวันที่ 3, ผู้ก่อตั้งต้องแถลงว่าไม่เกี่ยวกับบริษัทแล้ว",
+  "link": "https://www.blognone.com/node/152391",
+  "source": "Blognone News",
+  "published": "2026-12-12T03:55:32+00:00",
+  "summary": "HCP Terraform ปิดระบบหลังถูกแฮกเข้าวันที่ 3, ผู้ก่อตั้งต้องแถลงว่าไม่เกี่ยวกับบริษัทแล้ว Body บริการ HCP Terraform หรือ Terraform Cloud ของ HashiCorp ปิดบริการเข้าวันที่ 3 หลังจากรายงานว่าถูกแฮกตั้งแต่วันที่ 5 ธันวาคมที่",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-10-at-18.46.09_0.png",
+  "imgTried": true
+ },
+ {
+  "title": "Spotify ปลดพนักงานออก 5%, ปิดสำนักงานในบางประเทศ",
+  "link": "https://www.blognone.com/node/152392",
+  "source": "Blognone News",
+  "published": "2026-12-12T03:45:21+00:00",
+  "summary": "Spotify ปลดพนักงานออก 5%, ปิดสำนักงานในบางประเทศ Body Spotify ประกาศปลดพนักงานออก 5% หรือคิดเป็นราว 400 คน และมีแผนจะปลดอีก 250 คนในปีหน้า 2027 เหตุผลของการปลดพนักงานเป็นผลมาจากการปรับโครงสร้างองค์กรให้คล่องตัวขึ้น ให้บร",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/spotify.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Capcom ประกาศทำเกมว่าความ Ace Attorney: Next Chapter ภาคใหม่",
+  "link": "https://www.blognone.com/node/152390",
+  "source": "Blognone News",
+  "published": "2026-12-12T03:11:13+00:00",
+  "summary": "Capcom ประกาศทำเกมว่าความ Ace Attorney: Next Chapter ภาคใหม่ Body Capcom ประกาศทำเกมทนายว่าความในชั้นศาล Ace Attorney ภาคใหม่ในชื่อ Ace Attorney: Next Chapter (นับเป็นภาคเจ็ด) หลังห่างหายไปนานถึง 10 ปีเต็ม (ภาคหลักภาคสุด",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ace-attorney.webp",
+  "imgTried": true
+ },
+ {
+  "title": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021",
+  "link": "https://www.blognone.com/node/152389",
+  "source": "Blognone News",
+  "published": "2026-12-12T02:52:54+00:00",
+  "summary": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021 Body Hazelight Studios สตูดิโอเกมจากสวีเดน เจ้าของ เกม It Takes Two ที่ชนะรางวัลเกมยอดเยี่ยมแห่งปี 2021 เปิดตัวเกมภาคใหม่ชื่อ It Takes Another Two ท",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+  "link": "https://www.blognone.com/node/152387",
+  "source": "Blognone News",
+  "published": "2026-12-12T02:41:58+00:00",
+  "summary": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม Body OpenAI อัปเดตโมเดลปัญญาประดิษฐ์ขั้นสูง GPT-6.3 Astra เป็นเวลาไม่ถึงหนึ่งเดือนจาก เวอร์ชัน 6.2 ก่อนหน้านี้ โดย OpenAI บอกว",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Exodus เกมไซไฟอวกาศของอดีตทีม BioWare ประกาศวันขาย 7 เม.ย. 27, เปิดเดโมแล้ว",
+  "link": "https://www.blognone.com/node/152388",
+  "source": "Blognone News",
+  "published": "2026-12-12T02:39:28+00:00",
+  "summary": "Exodus เกมไซไฟอวกาศของอดีตทีม BioWare ประกาศวันขาย 7 เม.ย. 27, เปิดเดโมแล้ว Body Archetype Entertainment เปิดตัวเทรลเลอร์ใหม่ของเกม Exodus พร้อมประกาศวันวางขาย 7 เมษายน 2027 และเปิดให้เล่นเดโมแล้ววันนี้ ท่ามกลางข่าว สตูด",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/exodus.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
   "source": "TechCrunch AI",
@@ -643,6 +703,26 @@
   "image": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg"
  },
  {
+  "title": "ทันหุ้นออนไลน์. . 📊 \" SICT ผ่าแผนย้ายเข้า SET ยกระดับ Data Security \" - ดร. บดินทร์ เกษมเศรษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท ซิลิคอน คราฟท์ เทคโนโลยี จำกัด (มหาชน) หรือ SICT จัดเต็มทุกกลยุทธ์ วิเคราะห์เจาะลึกสไตล์ทันหุ้",
+  "link": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxNeWZUMVZwbFhSR0s2eHJMbS0zNVY0N3lieDVONF93TlFMZ0gzbHQ0VFRaZ2V3ZWc3SWhzM2cyMEhNd0pGcWdiUHVTZ2RUOUdWM05VMHp0MEQ4TXc4T0FqaEZYUUJMZFRtQ2lYS2tjQWtQaGlIeFFqTHgzNE9MdmFlblhacDVIWVprb1BLSFJka09iUEpmeXVHdUZ4RzBibHVJZ1pSTzljQjFVZlNBVVpNV1lvUE5oNnFsWV9RZkE3dnRRODI0RU9Td1VNcTQ1eF9rUnE1T0NoNWpncWZaYWx5RHlLMzBmUjJhZkNubF9CWWZPWWd4TGNIOEh4VGpXN3lVUmpiQkRzclhqaVJKQlV4cGZ4bFFWOFh4ZWx5cFVnaDl1NTVLMTdVdjVQMmhUa1hSSGthZmNZNUg2RlNibi1TOU1CaWg0RG9kMmdEbTU0UUNzZUFTZEg0MmJDMklEd0RMVS1WNzR1cjUxU3ItNEoxWnluN1pDd3pvalRsOVppLVF3ZHFod0ZRWnJ6SHBWWFRpNDlLemRYRU9LVEFsNERhWmo1MnBOR2FGQzZHR08wamVGNHFjSEo0ZWxrZm9Hb0R6d0tRSGlyaTJuS3g0WnRhWjRHNUtzU2FVQ0xVR2NrQS1mU0hDSGF5TlJrbXplNlBkYlYzS0dPbGQxSklQaW9LYUJyUFlmYlJtTWoxbUlwRzZPS0VhVFM0d00zWE1qTmF2cVpUQ2tWUHB0VEFYVFdBZUZ4Z1V6LTRYMXFjSTNTcWxaZXV1SDhKaFc1b2pqdTJONUVZVmtldkFNQ0JsZzlsMEpxS1kxWWpuczNnTU5OSU1BbW9VejJ6MmlkQ1FpVTNCeUVMRmhCaFd6cjZRdVVVN25IbE43WHpiOHZpS1FCQmlvY0pkQ0JvSVRLOWZJMVV3RjRyUkxKUXUtcXZDZlFUT21XNVNtODhjaVgteHlDeEprbUotODI1eDhnU0E1RVFYUXVSZEJuZzJkNW1EaW8yVEk0U19TRnpiY2c?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-10-28T07:00:00+00:00",
+  "summary": "ทันหุ้นออนไลน์. . 📊 \" SICT ผ่าแผนย้ายเข้า SET ยกระดับ Data Security \" - ดร. บดินทร์ เกษมเศรษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท ซิลิคอน คราฟท์ เทคโนโลยี จำกัด (มหาชน) หรือ SICT จัดเต็มทุกกลยุทธ์ วิเคราะห์เจาะลึกสไตล์ทันหุ้",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "AutoZone | ARS: Annual Report to Security Holders - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3djaS1VVGZOWXh4S0RUSEszMy01T2UyZXdPcVFNSkcwUXYwSDVxNXRYYkdJWXk2OXd4Q09fTDF4bFlZM1BDVG5SMmtZc2tnSVBjY1lXMWJNOS1zWFJOTndfbHFueE93Wi05RmNpYUdKOGlhT1NSTV9PSkpHNWhTZFUxMmo3MnlhTUE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-10-27T07:00:00+00:00",
+  "summary": "AutoZone | ARS: Annual Report to Security Holders &nbsp;&nbsp; Moomoo",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Bakkt | 25-NSE: Notification filed by national security exchange to report the removal from listing and registration of matured, redeemed or retired securities (and amendment thereto) - moomoo - Moomoo",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUFQWGVrcXFpYjlyak5yeEZtX2NtOXowNVRuck9BWXMtMW05a08zRHZ3UGhiV0I3dEZBMDA4NUFQNHhqUHI5OHdjdHlyVm1vc0d4ZkQ4LXlVOHlycUpibUFQSGthVW9pdTlDTDJQNnpJV2pyT0RyVF9jd2VlMU4wTDZlMGNGcGlac090STBiMV9lSE10eDM3ZnNDMDhVbkluVmxoMFJIZ2pYU25BR1RZYkpwRllZTGwwSFo0?oc=5",
   "source": "Google News: Security",
@@ -658,6 +738,16 @@
   "source": "Google News: Security",
   "published": "2026-10-15T07:00:00+00:00",
   "summary": "JARTON คว้างานระบบความปลอดภัย IMF–World Bank เร่งเครื่อง AI–Cyber Security ดันรายได้พันล้านปี 73 | Khaosod &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Radware ชี้ภัยไซเบอร์ยุค AI รุนแรงขึ้น Web DDoS พุ่ง 110.6% พร้อมเปิดศูนย์ Cloud Security ในไทย [ADVERTORIAL] - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSjl3ZHBlTzlZN1ZCaEN0bG9Mbk1BQm5ZVENyREtDTU5zaFNfbGlYYWpPZUNBYzFhMHk2cGlGVU1qbXZXOVpubXBSS2kxT1hEdllnOW5R?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-10-10T08:25:03+00:00",
+  "summary": "Radware ชี้ภัยไซเบอร์ยุค AI รุนแรงขึ้น Web DDoS พุ่ง 110.6% พร้อมเปิดศูนย์ Cloud Security ในไทย [ADVERTORIAL] &nbsp;&nbsp; thestandard.co",
   "severity": "info",
   "image": "",
   "imgTried": true
