@@ -1,5 +1,34 @@
 [
  {
+  "title": "เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์",
+  "link": "https://www.blognone.com/node/152399",
+  "source": "Blognone News",
+  "published": "2026-12-12T13:12:16+00:00",
+  "summary": "เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์ Body FromSoftware และ Bandai Namco เปิดตัว Armored Core Prisoner's Vigil ภาคใหม่ของเกมสงครามหุ่นยนต์ Armored Core ที่นับเป็นภาคเจ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/armored.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Cloudflare เตรียมปิดบริการ 1.1.1.1 ในเบลเยียม บอกเป็นผลจากคำสั่งศาล และอาจสร้างผลกระทบในวงกว้างได้",
+  "link": "https://www.blognone.com/node/152395",
+  "source": "Blognone News",
+  "published": "2026-12-12T12:47:00+00:00",
+  "summary": "Cloudflare เตรียมปิดบริการ 1.1.1.1 ในเบลเยียม บอกเป็นผลจากคำสั่งศาล และอาจสร้างผลกระทบในวงกว้างได้ Body Cloudflare ประกาศว่าบริษัทจะยุติการให้บริการ 1.1.1.1 ที่เป็น DNS สาธารณะ ในประเทศเบลเยียม ตั้งแต่วันที่ 2 มกราคม 202",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/_image.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+  "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "source": "The Hacker News",
+  "published": "2026-12-12T11:48:35+00:00",
+  "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
+ },
+ {
   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "source": "The Hacker News",
@@ -855,6 +884,16 @@
   "source": "Google News: Security",
   "published": "2026-09-25T07:00:00+00:00",
   "summary": "เปิดฉาก ‘ยุคอสูรกาย’? ขณะที่ระเบียบโลกเก่ายังไม่สิ้นสุดลง และระเบียบโลกใหม่ยังไม่เกิดขึ้น ทั่วโลกกำลังเผชิญกับความวุ่นวายและภัยคุกคามที่คาดเดาไม่ได้ รายการ THE WORLD DIALOGUE EP.36 จะพาไปสนทนากับ ดร.เบเนดิกต์ แฟรงเคอ รอง",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "📍สำนักงานตำรวจแห่งชาติผนึกกำลังหน่วยงานด้านความมั่นคงจากทั่วโลก ในเวที The 2026 Conference of Global Public Security Cooperation Forum . วันนี้ (14 กันยายน 2569) พล.ต.ต.จตุรภัทร์ ภิรมย์แก้ว ผู้บังคับการกองการต่างประเทศ ใ",
+  "link": "https://news.google.com/rss/articles/CBMi5AdBVV95cUxOVzNsRUtGai1XVkptUGpKMkFCSkVuSk4zb2ZZR3FQa1RrdkNvTWplV0c0eVBHMV8xcUVGaWtvWTZoc3RmR3Y2S3pPLWtkR0hoUFJmWTNqajhXT2xxbDBMdUlqaENXcEdqaDdWU2xSVHk2aU9qVnB6Z2RxbDdwVVdfaFB1dVcyZDNZT0VXRzdRSmFvOUJIMDNBVGpYenJoaDk3YnVadTZVdGlfN0dfb291R3dReEJNdGhITVJTMUJRSVVMZ0ZLLWJBTEdkMGRNY2dtemhRUmlEdEF4QTBaejRWSm1JNnVad2Q5ZGxtbW8yQ01HQVZjU1UwWWhvMkJ4amk2TkptQWVXdnJPaFFyWVo1YzBzREdJcFkzYzdjbUYzRlpCaUdZdkt2amFyc2c5SjVHd2p4aVZqRGk5LThKblludndNcy10UGJxT2tjZWJwMVJKalRXN1liczNPamkxd08yMDZWZ0c3eGhCWjZ2aGNyQVFXYUR5aHdjMzE3Q3Q0ZkpPQkVjMHRHV2p3S0YyUnR5WGpXNHRiWkpBUkFfS1N5cW9WdGZwMFREcHFucFBQTzBiUGlVd1VSU2hnRVgxdWlubXl5d0N4dWVQSThTa3c5QU1Uc3RhNnpBT3NZb2tnbmpfd3VjaDNPTlFXbGI5WVA5bU5LUzdTVUY1U01WakxHVVlsVVhiMGdjaEg4cktvTGJDeDRuSzdCZVVIa3hqaWc3Skg5VjlrdlJaeFpuUjh1dmg0NmtpWHJOMTlBUnptNVhPMEVLOW9CWFBKOThwd29yZFhVenE5cGZrYl9CTGNTSjRlaTItb0NTTHBrRXNDNlJFSVp6R2VsRnpEcDU5VmVDNW5sbDhya3UySC1rVlBjdWg3LThMcU9XaC1TSHFMX0FQNWExRnN3cWJZMXd5UGhaZU5hRThtSGJzcjdwdm9LbEJHNnRwTlBVeUlsNzVwTTI1ZHhNaWxQVXNva0VDSHk3bmFuN2J2WUxIV1FOdEpYdFQyZk5GdmN4YUxpekhWUkxmVk0tZVpNYlp6Qlc0a0k0eW5Uel9wY0pDU3l1S1FvaWdiLTl6YVhqUGtubEtrVVhFOGRqOWhqVllyaWp4dklaZk1xcUc4X1RmdmNGNFVWajhDQnlkQllxS0J0SFl5OTg2RDZhMFVlSnk5X1FjS3NpZWJEcTRvSnJ5UlJCSzNXR0NoVmtrN0ZSVkszd3p3dU9KMElwSG1NQlVWOXJtOGRUck16TGV6TFkwS0s2cnJiLWIwcnFRQkltMm5UdWplMERLeGpkeGw2Mi1Ud216WkJXaWJ2QzNUQmZKTlNWQnBjbHBBT04?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-09-14T07:00:00+00:00",
+  "summary": "📍สำนักงานตำรวจแห่งชาติผนึกกำลังหน่วยงานด้านความมั่นคงจากทั่วโลก ในเวที The 2026 Conference of Global Public Security Cooperation Forum . วันนี้ (14 กันยายน 2569) พล.ต.ต.จตุรภัทร์ ภิรมย์แก้ว ผู้บังคับการกองการต่างประเทศ ใ",
   "severity": "info",
   "image": "",
   "imgTried": true
