@@ -1,5 +1,25 @@
 [
  {
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-12T17:27:55+00:00",
+  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "NT เดินหน้ายุทธศาสตร์ AI Governance ผนึก สกมช. สกัดภัยไซเบอร์ระดับโครงข่าย ปั้นคนรุ่นใหม่รับยุคควอนตัม - BiztalkNEWS",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUxKUnZsR2JJend3VnRBWU4wOHJJWUUyX241cEF4SzlnaWtVUm5HNTFoc0ptRDY1RkhwTXVoN1pla19NRjdVU2QzbGowRnRmT1Y0U1U1VUdFSnpZaWlKU0tNeWJCVE5WLUVOQnp1cFphUWdRblVrTElOcHVhMmxPNUwyVVA0YlM5UW83R21FQ1lza3Iy?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-12T16:35:04+00:00",
+  "summary": "NT เดินหน้ายุทธศาสตร์ AI Governance ผนึก สกมช. สกัดภัยไซเบอร์ระดับโครงข่าย ปั้นคนรุ่นใหม่รับยุคควอนตัม &nbsp;&nbsp; BiztalkNEWS",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
   "source": "BleepingComputer",
