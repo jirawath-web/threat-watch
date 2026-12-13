@@ -1,5 +1,15 @@
 [
  {
+  "title": "Claude users’ biggest request is AI safety",
+  "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-13T19:33:17+00:00",
+  "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "imgTried": true
+ },
+ {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
   "source": "TechCrunch AI",
