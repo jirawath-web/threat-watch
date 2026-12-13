@@ -1,5 +1,25 @@
 [
  {
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "source": "BleepingComputer",
+  "published": "2026-12-13T15:26:13+00:00",
+  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-13T15:00:00+00:00",
+  "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+  "imgTried": true
+ },
+ {
   "title": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
   "link": "https://www.blognone.com/node/152407",
   "source": "Blognone News",
