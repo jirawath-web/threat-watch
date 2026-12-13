@@ -1,5 +1,25 @@
 [
  {
+  "title": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin",
+  "link": "https://www.blognone.com/node/152406",
+  "source": "Blognone News",
+  "published": "2026-12-13T10:08:24+00:00",
+  "summary": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin Body Sebastian Mallaby นักเขียนผู้เขียนหนังสื่อเรื่อง The Infinity Machine เล่าประวัติของ Demis Hassabis ผู้ก่อตั้ง DeepMind ออกมาให้สัม",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/infinity-machine.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1",
+  "link": "https://www.blognone.com/node/152405",
+  "source": "Blognone News",
+  "published": "2026-12-13T09:55:03+00:00",
+  "summary": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1 Body กูเกิลออกโมเดลสำหรับถอดข้อความจากเสียงตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1 ที่สร้างจากโมเดล AI ส่วนกา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini_transcribe_bundle-blog-header.width-1300.jpg",
+  "imgTried": true
+ },
+ {
   "title": "นักวิเคราะห์เตือนว่าภัยคุกคามจากควอนตัมเป็นจริง ไม่ใช่การปฏิบัติการทางจิตวิทยาของบิตคอยน์ - Bitcoin News",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQU90LWlrRTlaWnJkc21nc2FDQTVpRGNUVjRjQU15dHdiUUsyYUpDRERXMndtQ211Z1VmS0Fyem8tM3c0NEZKYkRXTEpGTEF4VGJzMU56RjZENHM1SWx6SldZSTdLTjdCZHNSNkFhcG1HRkhNU0JhY0RrRDBZTlZRVHVsNHVtQ29XekJxdk9JeW5GSVphdUsyNGdYam5TV1lyZ1Qxa1FEb3Fka0ktVVc0d2JHUkE1YUxMYVlzWVB4VE9URFdZY2cxdkhiX0lGM3VyQ05tT2EybFJiTURpOHJMb1VTQ25JSTg?oc=5",
   "source": "Google News: Security",
