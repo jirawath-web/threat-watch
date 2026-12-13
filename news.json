@@ -1,5 +1,44 @@
 [
  {
+  "title": "นักวิเคราะห์เตือนว่าภัยคุกคามจากควอนตัมเป็นจริง ไม่ใช่การปฏิบัติการทางจิตวิทยาของบิตคอยน์ - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQU90LWlrRTlaWnJkc21nc2FDQTVpRGNUVjRjQU15dHdiUUsyYUpDRERXMndtQ211Z1VmS0Fyem8tM3c0NEZKYkRXTEpGTEF4VGJzMU56RjZENHM1SWx6SldZSTdLTjdCZHNSNkFhcG1HRkhNU0JhY0RrRDBZTlZRVHVsNHVtQ29XekJxdk9JeW5GSVphdUsyNGdYam5TV1lyZ1Qxa1FEb3Fka0ktVVc0d2JHUkE1YUxMYVlzWVB4VE9URFdZY2cxdkhiX0lGM3VyQ05tT2EybFJiTURpOHJMb1VTQ25JSTg?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-13T09:09:30+00:00",
+  "summary": "นักวิเคราะห์เตือนว่าภัยคุกคามจากควอนตัมเป็นจริง ไม่ใช่การปฏิบัติการทางจิตวิทยาของบิตคอยน์ &nbsp;&nbsp; Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI เผยข้อมูล \"1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่?\"",
+  "link": "https://www.blognone.com/node/152403",
+  "source": "Blognone News",
+  "published": "2026-12-13T08:25:08+00:00",
+  "summary": "OpenAI เผยข้อมูล \"1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่?\" Body เชื่อว่าทุกคนน่าจะเคยเห็นเนื้อหาที่ส่งต่อกันช่วงหลายปีมานี้ ว่าการใช้งาน AI เป็นการบริโภคทรัพยากรที่สูงมากไม่ว่าจะเป็นน้ำหรือไฟฟ้าในเพียงหนึ่งคิวรี่ ก็",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/how-much-water-does-chatgpt-use-typical-median-onsite-water-use-0.002-milliliters-per-chatgpt-query.png"
+ },
+ {
+  "title": "BlackRock และ Fidelity ร่วมตั้งกลุ่มปกป้อง Bitcoin จากภัย AI และควอนตัม เตรียมทุ่ม $15 ล้านด้านความปลอดภัย - Siam Blockchain",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkxUOHlYNXZYdW9lQVh6aHpPSVdjVEhTMVo4OUZHWnRGTFotQXdXc0JlRTZZSnIxd1UxOXJULXkyOFRyQnlJRDE1Sng0T1BKMGVVUi1hZ0c5SUhSYm16emVtaE1hZ1dwcC0yb293MHBiMXVBOFcyd24yUWNTNmJTeV9GN0l5elBaNU5iVWswR0hrX0xRak9RM04wV2U?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-13T08:19:29+00:00",
+  "summary": "BlackRock และ Fidelity ร่วมตั้งกลุ่มปกป้อง Bitcoin จากภัย AI และควอนตัม เตรียมทุ่ม $15 ล้านด้านความปลอดภัย &nbsp;&nbsp; Siam Blockchain",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "อินเดียออกคำสั่งให้แอปแชท ต้องผูกกับซิมโทรศัพท์ ตลอดเวลาที่ใช้งาน",
+  "link": "https://www.blognone.com/node/152402",
+  "source": "Blognone News",
+  "published": "2026-12-13T07:59:03+00:00",
+  "summary": "อินเดียออกคำสั่งให้แอปแชท ต้องผูกกับซิมโทรศัพท์ ตลอดเวลาที่ใช้งาน Body รัฐบาลอินเดียออกคำสั่งให้แอปรับส่งข้อความ ต้องเพิ่มกระบวนการตรวจสอบและผูกบัญชีเข้ากับซิมโทรศัพท์ มีผลกับบัญชีที่สมัครใหม่ตั้งแต่ 1 มกราคม 2027 เป็นต้",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/omkgbjf2h-c.png",
+  "imgTried": true
+ },
+ {
   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
   "source": "The Hacker News",
@@ -1102,16 +1141,6 @@
   "source": "Google News: Security",
   "published": "2026-08-18T07:00:00+00:00",
   "summary": "นายกสภาจุฬาฯ ปาฐกถาพิเศษ “ความมั่นคงท่ามกลางความไม่แน่นอนของโลก” &nbsp;&nbsp; จุฬาลงกรณ์มหาวิทยาลัย",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Jefferies ยังคงคำแนะนำ \"ซื้อ\" สำหรับหุ้น Kratos Defense & Security Solutions (KTOS.US) และคงราคาเป้าหมายที่ 80 ดอลลาร์ - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXo4YUVrWS0xdnM2VFV2bVVmTHRiMzNTNzFwU0IxSHViT3lvY0R6SE53UGwwWlpZbnotWm56SXRvVGhET3hDY1JHN2NVYklMcmxWeEw4SldkM2thU0tDRWwwTDVDUkJDU2dLS1pDbXVWVlpiUUkzYk5zeUVPd3FYR05BdGl3QmVUNVhCMm1pdzZxWlk4azQ1YllxUlBxWGpMalhEcllaZURVQWc3WVhMTk1XQ0QzUUNLUDdvTmxn?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-08-10T07:00:00+00:00",
-  "summary": "Jefferies ยังคงคำแนะนำ \"ซื้อ\" สำหรับหุ้น Kratos Defense & Security Solutions (KTOS.US) และคงราคาเป้าหมายที่ 80 ดอลลาร์ &nbsp;&nbsp; Moomoo",
   "severity": "info",
   "image": "",
   "imgTried": true
