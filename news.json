@@ -1,5 +1,15 @@
 [
  {
+  "title": "Azure Storage ล่มหลายภูมิภาคทั่วโลก พบปัญหาเกิดจากการอัปเดตซอฟต์แวร์",
+  "link": "https://www.blognone.com/node/152408",
+  "source": "Blognone News",
+  "published": "2026-12-14T01:19:23+00:00",
+  "summary": "Azure Storage ล่มหลายภูมิภาคทั่วโลก พบปัญหาเกิดจากการอัปเดตซอฟต์แวร์ Body ไมโครซอฟท์แจ้งปัญหาบริการ Azure Storage และบริการอื่นๆ ที่เกี่ยวข้องล่มต่อเนื่องกันกระจายหลายภูมิภาคทั่วโลก ส่งผลต่อบริการจำนวนมาก เช่น Azure SQL ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-14-at-08.19.16.png",
+  "imgTried": true
+ },
+ {
   "title": "Cyber Security ต้นทุน(ใหม่)ที่มิอาจเลี่ยงได้.! - ข่าวหุ้นธุรกิจออนไลน์",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KNXh5YXlDb1lVVHpCS2ZBd2dpZXhveDJ6Q0h5bHJRYjNBU3pTT0VkNkR5MG9aZlhtZG02TWt3bTRabDNCVjlSQk9RRjhsUQ?oc=5",
   "source": "Google News: Security",
