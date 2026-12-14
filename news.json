@@ -1,5 +1,35 @@
 [
  {
+  "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzBLOXplc3JtZlVlSE80MnFpdDNKdDU0dkJwbUtiQTFrbndqUG03cnltZWdVWDNTcXpFcm02bUxBTWU4bk5tcDdVeW1SXzdQbXZQaTRkYjlnSjVRUDB1cVZvQmkzR2kxRGF5R0JmU3VGSVNJUy05MDRPQzdqekg4UW44RW5jWWVkUGdqMjFVWTEtaEZPS2I4NFkyM04?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T21:11:10+00:00",
+  "summary": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Official Windows Mailbird installer compromised to push malware",
+  "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T20:59:49+00:00",
+  "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+  "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-14T20:41:52+00:00",
+  "summary": "Perplexity's pivot to enterprise AI is working.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+  "imgTried": true
+ },
+ {
   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
   "source": "TechCrunch AI",
@@ -1462,16 +1492,6 @@
   "imgTried": true
  },
  {
-  "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T17:14:11+00:00",
-  "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/06/19/Fortinet.jpg",
-  "imgTried": true
- },
- {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZN0ZQSkl5U3ZyZzlMdjZSVk5xR0wza2xHY1poSFgzSUtqaVpuVWZ0VmNrMXlVa0pWUXRhb19yZkNORFFpd3BLN0hRd1hnVDZSYWJhODhzUEVtOGRleElsdFhiTUx4dTY2X1loang4RHpFTGwxRTl5RC1R?oc=5",
   "source": "Google News: Security",
@@ -1583,16 +1603,6 @@
   "source": "Google News: Security",
   "published": "2026-10-28T07:00:00+00:00",
   "summary": "ทันหุ้นออนไลน์. . 📊 \" SICT ผ่าแผนย้ายเข้า SET ยกระดับ Data Security \" - ดร. บดินทร์ เกษมเศรษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท ซิลิคอน คราฟท์ เทคโนโลยี จำกัด (มหาชน) หรือ SICT จัดเต็มทุกกลยุทธ์ วิเคราะห์เจาะลึกสไตล์ทันหุ้",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "AutoZone | ARS: Annual Report to Security Holders - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3djaS1VVGZOWXh4S0RUSEszMy01T2UyZXdPcVFNSkcwUXYwSDVxNXRYYkdJWXk2OXd4Q09fTDF4bFlZM1BDVG5SMmtZc2tnSVBjY1lXMWJNOS1zWFJOTndfbHFueE93Wi05RmNpYUdKOGlhT1NSTV9PSkpHNWhTZFUxMmo3MnlhTUE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-27T07:00:00+00:00",
-  "summary": "AutoZone | ARS: Annual Report to Security Holders &nbsp;&nbsp; Moomoo",
   "severity": "info",
   "image": "",
   "imgTried": true
