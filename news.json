@@ -1,5 +1,73 @@
 [
  {
+  "title": "Etherscan ยืนยันว่ามีการบุกรุกเซิร์ฟเวอร์ผ่านช่องโหว่ของ Microsoft - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDgzUEpUTEVRYlZhRnJvbTZLU0VSR0k0elphY2xOUnFaZTJsc3lFMlpJd3pOM1hHcUxHOVBzR3lQbXFhLVNTdDBFM2FtMnJVa3Y3QVBzSGZTbHNaVmE3RGZxaHBSMjhkZ1hKRVFJV0NvSzNyT0dkT3BjcE8wZ2VjQ0ViNzl2QldpSENhSXNDOVg0TFNXWThWN0xyS09FeEhyOWUzWEV4Y2s4TnN4VXBN?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T13:01:45+00:00",
+  "summary": "Etherscan ยืนยันว่ามีการบุกรุกเซิร์ฟเวอร์ผ่านช่องโหว่ของ Microsoft &nbsp;&nbsp; Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T12:53:26+00:00",
+  "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/18/Windows_Server-wave.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Tomorrowland Thailand 2026 ดูย้อนหลังที่ไหน? เซ็ตเต็มจากทุกเวทีเตรียมทยอยลง 16 ธันวาคมนี้",
+  "link": "https://it24hrs.com/2026/tomorrowland-thailand-2026-replay/",
+  "source": "IT 24HRS",
+  "published": "2026-12-14T12:50:13+00:00",
+  "summary": "Tomorrowland Thailand 2026 ดูย้อนหลังได้ที่ไหน? เซ็ตการ [&#8230;] The post Tomorrowland Thailand 2026 ดูย้อนหลังที่ไหน? เซ็ตเต็มจากทุกเวทีเตรียมทยอยลง 16 ธันวาคมนี้ appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/tomorrowland-thailand-2026-replay-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft says December security updates may fail on some PCs",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T11:46:23+00:00",
+  "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows-Update-error.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+  "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T11:40:03+00:00",
+  "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg"
+ },
+ {
+  "title": "5 วีรกรรม AI สร้างปัญหา ที่ไม่ช่วยงาน แต่กลับสร้างเรื่องให้บริษัท",
+  "link": "https://it24hrs.com/2026/ai-trouble-problems/",
+  "source": "IT 24HRS",
+  "published": "2026-12-14T11:14:08+00:00",
+  "summary": "AI สร้างปัญหาได้ใหญ่กว่าที่คุณคิด? ถึงเป็นบริษัทยักษ์ให [&#8230;] The post 5 วีรกรรม AI สร้างปัญหา ที่ไม่ช่วยงาน แต่กลับสร้างเรื่องให้บริษัท appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-trouble-problems.png",
+  "imgTried": true
+ },
+ {
+  "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+  "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T10:59:08+00:00",
+  "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential a",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
+ },
+ {
   "title": "Deloitte discloses data breach affecting employee payroll info",
   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
   "source": "BleepingComputer",
@@ -93,6 +161,16 @@
   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย - The Bangkok Insight",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HN3ptMEhCMHVhSW9OSDl6Yl9WVG9pM2FrVEk4QWFnRzQ2SjU4TlRLRzNDWGFMY05BZEJjOXREbTBmb2tYRUROSE5TTk1pZTNyMHAxSXZBWlJoSXotV2xOajNVMWtlbFRhOHNiQnRhRTFmcEFY?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T08:11:31+00:00",
+  "summary": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย &nbsp;&nbsp; The Bangkok Insight",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1327,26 +1405,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T08:40:20+00:00",
-  "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-  "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T08:01:11+00:00",
-  "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe ",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! พบการเผยแพร่ข้อมูลช่องโหว่ใน Linux Kernel กว่า 2,300 รายการภายใน 2 สัปดาห์ พร้อมพบช่องโหว่ที่มีอยู่ในระบบมานานกว่า 9 ปี ควรเร่งอัปเดตทันที",
   "link": "https://www.thaicert.or.th/2026/12/10/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b9%81%e0%b8%9e%e0%b8%a3%e0%b9%88%e0%b8%82/",
   "source": "Cyber News by thaicert.or.th",
@@ -1468,26 +1526,6 @@
   "source": "Google News: Security",
   "published": "2026-10-15T07:00:00+00:00",
   "summary": "JARTON คว้างานระบบความปลอดภัย IMF–World Bank เร่งเครื่อง AI–Cyber Security ดันรายได้พันล้านปี 73 | Khaosod &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Radware ชี้ภัยไซเบอร์ยุค AI รุนแรงขึ้น Web DDoS พุ่ง 110.6% พร้อมเปิดศูนย์ Cloud Security ในไทย [ADVERTORIAL] - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSjl3ZHBlTzlZN1ZCaEN0bG9Mbk1BQm5ZVENyREtDTU5zaFNfbGlYYWpPZUNBYzFhMHk2cGlGVU1qbXZXOVpubXBSS2kxT1hEdllnOW5R?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-10T08:25:03+00:00",
-  "summary": "Radware ชี้ภัยไซเบอร์ยุค AI รุนแรงขึ้น Web DDoS พุ่ง 110.6% พร้อมเปิดศูนย์ Cloud Security ในไทย [ADVERTORIAL] &nbsp;&nbsp; thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ภัยไซเบอร์ระบาดหนัก เว็บแอปถูกโจมตีพุ่ง แรดแวร์ตั้ง Cloud Security ในไทย - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxSFAzR1RHRTd6UEtHRUgtMnZET2dIYmpuTWN3TTVXeHdFZTdscFBuS2pLMS1ndmhhMW94bDJvTDNpeFdQYkloajVJaUMyVVJSeTcxcldQR1RHdw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-08T07:00:00+00:00",
-  "summary": "ภัยไซเบอร์ระบาดหนัก เว็บแอปถูกโจมตีพุ่ง แรดแวร์ตั้ง Cloud Security ในไทย &nbsp;&nbsp; Thansettakij",
   "severity": "info",
   "image": "",
   "imgTried": true
