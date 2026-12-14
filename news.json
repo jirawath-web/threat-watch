@@ -1,5 +1,35 @@
 [
  {
+  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+  "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-14T19:38:11+00:00",
+  "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+  "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-14T19:32:28+00:00",
+  "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T19:32:22+00:00",
+  "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Python.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
   "source": "The Hacker News",
@@ -1439,16 +1469,6 @@
   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/06/19/Fortinet.jpg",
-  "imgTried": true
- },
- {
-  "title": "Nestlé confirms cyberattack impacting customer, partner data",
-  "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T14:04:41+00:00",
-  "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/nestle.jpg",
   "imgTried": true
  },
  {
