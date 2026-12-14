@@ -1,5 +1,63 @@
 [
  {
+  "title": "Deloitte discloses data breach affecting employee payroll info",
+  "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T10:40:07+00:00",
+  "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/deloitte__headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hermes Agent ออกเวอร์ชัน 1.0 ปรับปรุงแคช Prompt ลดการเรียก API ลง 15%",
+  "link": "https://www.blognone.com/node/152414",
+  "source": "Blognone News",
+  "published": "2026-12-14T10:06:48+00:00",
+  "summary": "Hermes Agent ออกเวอร์ชัน 1.0 ปรับปรุงแคช Prompt ลดการเรียก API ลง 15% Body สัปดาห์ที่แล้ว Hermes Agent หนึ่งใน AI agent ยอดนิยมแห่งยุคสมัย ออกเวอร์ชัน 1.0 ถือเป็นก้าวสำคัญของ Hermes Agent ของใหม่ใน Hermes Agent 1.0 มีดัง",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/hermes.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+  "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T10:03:00+00:00",
+  "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Ser",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg"
+ },
+ {
+  "title": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYU9tN1hTS19qLWRac3ZNVXgtNS1UcndoODlBRXJROWxaRWZiU3RrM2JrajFGdjFTZVpkQXQ5SXk0UmVZdTFFNWtMM19CcWlQYW5LU212SDNreDVVdmdsUGx2Rnd0Q3lFaTdEZThoZUZIVFM2a0x4UFVsOHBEaUlvb3pTNFZELXk5RTdTcnBUbEQ2Ui1PdlNfRXZRdlBocXJ6cEprN3BfRTQzVWl0WWlkRVJHanNENTY1dVN3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T10:02:06+00:00",
+  "summary": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ &nbsp;&nbsp; Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+  "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T09:28:23+00:00",
+  "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app pr",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg"
+ },
+ {
+  "title": "ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? 10 สิ่งที่ควรหลีกเลี่ยงก่อนต่อเน็ตฟรี",
+  "link": "https://it24hrs.com/2026/public-wifi-safety-tips/",
+  "source": "IT 24HRS",
+  "published": "2026-12-14T09:25:18+00:00",
+  "summary": "ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? แม้ Wi-Fi สาธารณะตา [&#8230;] The post ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? 10 สิ่งที่ควรหลีกเลี่ยงก่อนต่อเน็ตฟรี appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/public-wifi-safety-tips-b.jpeg",
+  "imgTried": true
+ },
+ {
   "title": "แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ",
   "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-microsoft-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89/",
   "source": "Cyber News by thaicert.or.th",
@@ -876,16 +934,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg"
  },
  {
-  "title": "Star Wars: Knights of the Old Republic Remake เปิดตัวเทรลเลอร์แรก ยังไม่ประกาศวันขาย",
-  "link": "https://www.blognone.com/node/152382",
-  "source": "Blognone News",
-  "published": "2026-12-11T11:58:06+00:00",
-  "summary": "Star Wars: Knights of the Old Republic Remake เปิดตัวเทรลเลอร์แรก ยังไม่ประกาศวันขาย Body ในที่สุดโครงการเกม Star Wars: Knights of the Old Republic Remake ที่ เปิดตัวครั้งแรกในปี 2021 แต่ ระหว่างทางมีปัญหามากมาย ถึงขั้นต",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/kotor-remake.webp",
-  "imgTried": true
- },
- {
   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "source": "BleepingComputer",
@@ -1299,16 +1347,6 @@
   "imgTried": true
  },
  {
-  "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T07:35:31+00:00",
-  "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-  "severity": "critical",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! พบการเผยแพร่ข้อมูลช่องโหว่ใน Linux Kernel กว่า 2,300 รายการภายใน 2 สัปดาห์ พร้อมพบช่องโหว่ที่มีอยู่ในระบบมานานกว่า 9 ปี ควรเร่งอัปเดตทันที",
   "link": "https://www.thaicert.or.th/2026/12/10/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b9%81%e0%b8%9e%e0%b8%a3%e0%b9%88%e0%b8%82/",
   "source": "Cyber News by thaicert.or.th",
@@ -1450,16 +1488,6 @@
   "source": "Google News: Security",
   "published": "2026-10-08T07:00:00+00:00",
   "summary": "ภัยไซเบอร์ระบาดหนัก เว็บแอปถูกโจมตีพุ่ง แรดแวร์ตั้ง Cloud Security ในไทย &nbsp;&nbsp; Thansettakij",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "KTC คว้า Visa Security Award 3 ปีซ้อน ชู “Proactive Fraud Management” เกราะรับมือภัยการเงินยุค Social Engineering - มิติหุ้น",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2YkNWZ3VxdnFQTUluLXpRS0pCUmJJRzF6eGJ3TWZnSS1iM3EtUjh5WnJQNlR6RVpwamh6Mmp2NWktSkRmSVNIOG9WTXhUMGgwdzdlVXdB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-09-28T07:00:00+00:00",
-  "summary": "KTC คว้า Visa Security Award 3 ปีซ้อน ชู “Proactive Fraud Management” เกราะรับมือภัยการเงินยุค Social Engineering &nbsp;&nbsp; มิติหุ้น",
   "severity": "info",
   "image": "",
   "imgTried": true
