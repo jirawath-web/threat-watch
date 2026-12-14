@@ -1,5 +1,63 @@
 [
  {
+  "title": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
+  "link": "https://www.blognone.com/node/152416",
+  "source": "Blognone News",
+  "published": "2026-12-14T15:08:03+00:00",
+  "summary": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ Body DeepSeek ออกอัปเดตย่อย DeepSeek-V4.1-Flash เป็นรุ่น 1214 (ตามวันที่ออก วันที่ 14 เดือนธันวาคม) โดยแสดงผลทดสอบบางชุดเพิ่มขึ้นอย่างก้าวกระโดด แม้จะยั",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/hzf9ekia0aaowrk.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Backup is now a security control: Building the 2027 MSP stack",
+  "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T15:01:11+00:00",
+  "summary": "[...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2023/10/27/hackers-in-a-datacenter.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ",
+  "link": "https://www.blognone.com/node/152415",
+  "source": "Blognone News",
+  "published": "2026-12-14T14:55:14+00:00",
+  "summary": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ Body Dario Amodei ซีอีโอ Anthropic ให้สัมภาษณ์กับรายการข่าว 60 Minutes พูดในหลายประเด็นเกี่ยวกับควา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_3718.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+  "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T14:04:56+00:00",
+  "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+  "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T13:16:33+00:00",
+  "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative ne",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
+ },
+ {
+  "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+  "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T13:16:08+00:00",
+  "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
+ },
+ {
   "title": "Etherscan ยืนยันว่ามีการบุกรุกเซิร์ฟเวอร์ผ่านช่องโหว่ของ Microsoft - Bitcoin News",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDgzUEpUTEVRYlZhRnJvbTZLU0VSR0k0elphY2xOUnFaZTJsc3lFMlpJd3pOM1hHcUxHOVBzR3lQbXFhLVNTdDBFM2FtMnJVa3Y3QVBzSGZTbHNaVmE3RGZxaHBSMjhkZ1hKRVFJV0NvSzNyT0dkT3BjcE8wZ2VjQ0ViNzl2QldpSENhSXNDOVg0TFNXWThWN0xyS09FeEhyOWUzWEV4Y2s4TnN4VXBN?oc=5",
   "source": "Google News: Security",
@@ -955,16 +1013,6 @@
   "imgTried": true
  },
  {
-  "title": "เปิดตัว Injustice 3 เกมต่อสู้ฮีโร่จักรวาล DC ทิ้งช่วงจากภาค 2 นาน 10 ปี",
-  "link": "https://www.blognone.com/node/152385",
-  "source": "Blognone News",
-  "published": "2026-12-11T14:48:08+00:00",
-  "summary": "เปิดตัว Injustice 3 เกมต่อสู้ฮีโร่จักรวาล DC ทิ้งช่วงจากภาค 2 นาน 10 ปี Body Injustice แฟรนไชส์เกมต่อสู้ของฮีโร่ค่าย DC กลับมาอีกครั้ง หลังออก Injustice 2 ในปี 2017 โดยเกมภาคใหม่ Injustice 3 มีกำหนดวางขายปี 2027 ผ่านไปคร",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/injustice-3.webp",
-  "imgTried": true
- },
- {
   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
   "source": "The Hacker News",
@@ -991,16 +1039,6 @@
   "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg"
- },
- {
-  "title": "เปิดตัว BioShock Memento Mori ภาคใหม่ และ BioShock 1 Remake",
-  "link": "https://www.blognone.com/node/152383",
-  "source": "Blognone News",
-  "published": "2026-12-11T12:38:08+00:00",
-  "summary": "เปิดตัว BioShock Memento Mori ภาคใหม่ และ BioShock 1 Remake Body 2K Games เปิดตัวเกม BioShock พร้อมกันถึง 2 เกม คือ BioShock Memento Mori ที่เป็นเกมภาคใหม่ และ BioShock 1 Remake BioShock Memento Mori (ก่อนหน้านี้แฟนๆ เรี",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/bioshock.jpg",
-  "imgTried": true
  },
  {
   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
@@ -1382,26 +1420,6 @@
   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2023/03/24/ChatGPT_headpic.jpg",
-  "imgTried": true
- },
- {
-  "title": "Microsoft fixes printing issues triggered by security updates",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T10:52:26+00:00",
-  "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T09:44:22+00:00",
-  "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-  "severity": "critical",
-  "image": "",
   "imgTried": true
  },
  {
