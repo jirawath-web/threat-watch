@@ -1,5 +1,98 @@
 [
  {
+  "title": "แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ",
+  "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-microsoft-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T09:10:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ first appeared ",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-IIS-final-1024x595.png"
+ },
+ {
+  "title": "แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต",
+  "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-turntag-%e0%b8%a1%e0%b8%b8%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T08:58:24+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต first appeared on Thailand C",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Turntag-1024x579.jpg"
+ },
+ {
+  "title": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย | The Bangkok Insight - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUdKY0FhU1c3YUhDZUZzWkpFNVJlREhGV1hPWVp6MHBDbjM3UC13b2ZNZ0NhUkJTTWFxcFVPWi0xQXhxX1FSV1cwNFZwdmo5TTNISXlwazN4MW5nRHdEanRWcEdyT3NETUF4V1dTSDczNUtCNng5c0piSGRvTjZySg?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T08:49:56+00:00",
+  "summary": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย | The Bangkok Insight &nbsp;&nbsp; LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T08:44:29+00:00",
+  "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ",
+  "link": "https://www.thaicert.or.th/2026/12/14/cisa-%e0%b9%80%e0%b8%9e%e0%b8%b4%e0%b9%88%e0%b8%a1%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b9%83%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%b2%e0%b8%a3/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T08:03:00+00:00",
+  "summary": "684/69 (IT) ประจำวันจันทร์ที่ 14 ธันวาคม 2569 CISA เพิ่ [&#8230;] The post CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1024x768.jpg"
+ },
+ {
+  "title": "กระทรวงมหาดไทยสาธารณรัฐเช็กสั่งปิดระบบสารสนเทศชั่วคราว หลังเผชิญการโจมตีทางไซเบอร์อย่างรุนแรง กระทบบริการภาครัฐหลายแห่ง",
+  "link": "https://www.thaicert.or.th/2026/12/14/%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%97%e0%b8%a3%e0%b8%a7%e0%b8%87%e0%b8%a1%e0%b8%ab%e0%b8%b2%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2%e0%b8%aa%e0%b8%b2%e0%b8%98%e0%b8%b2%e0%b8%a3%e0%b8%93%e0%b8%a3%e0%b8%b1/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T08:02:00+00:00",
+  "summary": "683/69 (IT) ประจำวันจันทร์ที่ 14 ธันวาคม 2569 เมื่อวันท [&#8230;] The post กระทรวงมหาดไทยสาธารณรัฐเช็กสั่งปิดระบบสารสนเทศชั่วคราว หลังเผชิญการโจมตีทางไซเบอร์อย่างรุนแรง กระทบบริการภาครัฐหลายแห่ง first appeared on Thailan",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-1024x768.jpg"
+ },
+ {
+  "title": "กลุ่มแฮกเกอร์ StormBamboo ใช้เหตุการณ์อุทกภัยเนปาล-ทิเบต เป็นแคมเปญฟิชเพื่อหลอกติดตั้งมัลแวร์ Sliver",
+  "link": "https://www.thaicert.or.th/2026/12/14/%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c-stormbamboo-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T08:01:00+00:00",
+  "summary": "682/69 (IT) ประจำวันจันทร์ที่ 14 ธันวาคม 2569 นักวิจัยด [&#8230;] The post กลุ่มแฮกเกอร์ StormBamboo ใช้เหตุการณ์อุทกภัยเนปาล-ทิเบต เป็นแคมเปญฟิชเพื่อหลอกติดตั้งมัลแวร์ Sliver first appeared on Thailand Computer Emergenc",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1024x768.jpg"
+ },
+ {
+  "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+  "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T07:57:25+00:00",
+  "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Clau",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg"
+ },
+ {
+  "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+  "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T07:48:35+00:00",
+  "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg"
+ },
+ {
+  "title": "Android Auto โฉมใหม่เปิดทดสอบแบบ Beta แล้ว ใช้ธีม Material 3 Expressive",
+  "link": "https://www.blognone.com/node/152412",
+  "source": "Blognone News",
+  "published": "2026-12-14T07:13:39+00:00",
+  "summary": "Android Auto โฉมใหม่เปิดทดสอบแบบ Beta แล้ว ใช้ธีม Material 3 Expressive Body กูเกิลเริ่มเปิดทดสอบ Android Auto โฉมใหม่ที่เปิดตัวในงาน Google I/O 2026 ช่วงเดือนพฤษภาคม ให้ผู้ใช้ทั่วไปที่เข้าร่วม Android Android Beta Progr",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/android-auto.webp",
+  "imgTried": true
+ },
+ {
   "title": "แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว",
   "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%83%e0%b8%8a%e0%b9%89/",
   "source": "Cyber News by thaicert.or.th",
@@ -241,6 +334,15 @@
   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing cam",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg"
+ },
+ {
+  "title": "แจ้งเตือนช่องโหว่ใน Cisco Secure Email Gateway ถูกใช้โจมตีจริงผ่านอีเมลอันตราย หน่วยงานที่ใช้งานควรเร่งอัปเดต Anti-Spam Engine ทันที",
+  "link": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-cisco-secure-email-gateway/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-13T06:06:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือนช่องโหว่ใน Cisco Secure Email Gateway ถูกใช้โจมตีจริงผ่านอีเมลอันตราย หน่วยงานที่ใช้งานควรเร่งอัปเดต Anti-Spam Engine ทันที first appear",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ระบบ-Anti-Spam-Engine-1024x576.png"
  },
  {
   "title": "Seagate ระบุยอดผลิตของปี 2027 ถูกจองหมดแล้ว เตรียมขึ้นราคา",
@@ -784,16 +886,6 @@
   "imgTried": true
  },
  {
-  "title": "The Witcher 4 ประกาศขายปี 2028, ได้ Lady Gaga มารับบทตัวร้าย",
-  "link": "https://www.blognone.com/node/152381",
-  "source": "Blognone News",
-  "published": "2026-12-11T11:46:21+00:00",
-  "summary": "The Witcher 4 ประกาศขายปี 2028, ได้ Lady Gaga มารับบทตัวร้าย Body CD Projekt Red เปิดตัวเทรลเลอร์เนื้อเรื่องของเกม The Witcher IV ที่หลายคนรอคอย พร้อมประกาศวันวางขายเป็นปี 2028 ยังไม่ระบุเดือน The Witcher IV เปลี่ยนตัวเอ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ciri.jpg",
-  "imgTried": true
- },
- {
   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "source": "BleepingComputer",
@@ -1273,6 +1365,16 @@
   "imgTried": true
  },
  {
+  "title": "PLANET ส่งสัญญาณฟื้นตัว Q3/69 ขาดทุนลด-กระแสเงินสดพลิกบวก เดินหน้ารุก Cloud-Cyber Security-Data Center - Share2Trade",
+  "link": "https://news.google.com/rss/articles/CBMijgZBVV95cUxNYlEzcEZnb2FyMEwtWWhNTWUxdnN1enRPYjZEOXlQbWxqdjN0SGhySVp4VXA0ZzY3QzF5Z25Zb1B5ZEtPNGpCUkNjMERkVVBaWmpmb1pCcG5wQUhrNkJLNmtmME1SUzd6MGtFYXppeHI2R3NEYkl1eVRabWtZZFhEZDQxYjFzUVczalhjcHQxalZiVE1uOVN4Zi1CeGFjQ2ZxZkVNOWtPUFViNUZfUHpSRXMyQ2ZTMk5uMXNQMUtUZ3MzYjBObDBjcDduNjlncjdHY3VCRDRucFJiaEZzcmFFYi1qV0s1QV93YUo2alNfZ3A0aktNUEdwMEdVcVlLLWl6eDUxRUJjdmh2OGg5aF95ZWJYTUN5OUk1SXdrTFpBdzhqVlFWOWZOQzVBMEUzcWstVm9YNkowU1BnU3lrRTZVVDZPUnBjWDJHQ21zM2xpQUdUT3pYR3RXaU5hcVAtWlIyMVFlSWVrSEdFS09TemFDTE9nNzJvYUMtbTB5NEJoUHJxcXNjb3lWenJfQXl4aUtvOTN4M1I3MjhUUHRjcnVPMXFGeElyc2RVd2k2Um53OVpSbEFiRG5aUU1hWGF4cmlPbmRRZ185NlBUbFlkalozclN4RHhrMGNiY1lqbUJiVHJNV0VMcFpuX3pZRnRfMDZ2bUQ2VTB1V1FtWDZUc29zUVg0UmVERThwTk96Q2g4YmZjaENzNUhfMVZSVmZKaUJFVHZXd051NWllbEloSzFJV1N5aUlKMkFNNWs1VW9FdTBmcFRwclR6NDBJUndFaHVyWVNuTm9NZmJXSDVSeFROWnVrZ3YtRF9KMUtGbDVwa0hsMzYyZmptSE8ycGE5NjJEV0k5V1BfTkVMbmJySm5fU3JfMV9lQl9aWDlYZFlhTmMtaEpNUnkzc2VMQ2wyMndMRWR5ZVZYc3FSaVBPSnlrX1E5N0Y2QVZFNndvUU9pOVYzX2hSWGMtTHZJM0ZIVVo5TklpcDVXcE9fanFMd1BLZmxfdTV4TXRaWlB5S1p2ZGV2UlJ1dmFBcnAzNEpCUQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-11-26T08:00:00+00:00",
+  "summary": "PLANET ส่งสัญญาณฟื้นตัว Q3/69 ขาดทุนลด-กระแสเงินสดพลิกบวก เดินหน้ารุก Cloud-Cyber Security-Data Center &nbsp;&nbsp; Share2Trade",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Palo Alto Networks จ่อปิดดีลซื้อ Clutch Security สตาร์ตอัปความปลอดภัย AI Agent มูลค่า 500 ล้านดอลลาร์ - TechTalkThai",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzhqdzZ0dlVsNXIwUjd0VWRDTXZOcTMxVEdEQUVFdUVLT2gwSEdMSndCLVdJMTlRZGc2NU1oa1ByYWc0OGh6WFk0TDlDU1RIOVR0UGRfeVVXQXd6V3dpLUptalEwbDR4RTBWM0YwMGxpNzJZbkV2MVdROGltRlBqVUJR?oc=5",
   "source": "Google News: Security",
@@ -1353,31 +1455,11 @@
   "imgTried": true
  },
  {
-  "title": "เปิดฉาก ‘ยุคอสูรกาย’? ขณะที่ระเบียบโลกเก่ายังไม่สิ้นสุดลง และระเบียบโลกใหม่ยังไม่เกิดขึ้น ทั่วโลกกำลังเผชิญกับความวุ่นวายและภัยคุกคามที่คาดเดาไม่ได้ รายการ THE WORLD DIALOGUE EP.36 จะพาไปสนทนากับ ดร.เบเนดิกต์ แฟรงเคอ รอง",
-  "link": "https://news.google.com/rss/articles/CBMikAhBVV95cUxNQ3dYMlFsN0xNRm9uLUM4V2d4NmllRkNTMnZMQkpFSUl5VzhSMWxEOG5RVDJ0VHFlUTNEc201VXRNOUhpTzNJckJVeWtIUWtBOXdMMS1ZU0RwU2xLM0JqMTFwbmJJWVJTOUw5RUYtYWloZFpnbWFTdEhkSXFZbHhpcmFJVHdkRUl3QnVpc1pNSzRzS0hMLU5aMmlkazVhR3Fib2hPcktkNGhXTm9OU0hvb3UzTU1OX1NuODFfZ00wNnVFQUdlb1lwQmNNQ2ZrWXczbXBaaTRBTm9vb2FPQi1MVkNOZlBScGRYSDN5VFlOTEYwZjNzS1llcHgwSjEwaC11TE5QQXFhUUMzZFNmSHpVUjJMSG9xUWtpUV9NU0xlWEpuYnA3bzA3SVRlWDFNMUxLbjN1Q0duMW1kOG8zUjhCcDBMcHdpNUYyVVp3QUlKcy01cTJuR2p0Z3lQYVdORmlJYjduUWpEd3ZBRC10eTdlRHR2TTB5cUc1cEZTTy1MUkFzbWU4aVlJSXdGWUwzZHpwVTRDWTljWUdOenBUZFdFRzlKbGRlbFAxWlY2VXhwNnBTUGJacEllZzRCWnQ0aVJkR201cEExLTBsVkJXa0NjTXNacWloeDdrNXBlQTByVGhtQmY4R3BvYzZ1aXlpRzJ3YUp1SVJ3a2tHSGdFV3plQTdXRTM0eGlMTG9RNzZ6Q3NiT2Fud0d4Q0Y0cUVSLUc5NGwwTTIzNHdjWElPby1XdWNVdl9Ca3BpbmlTajRmblFHdG9Ncmt3bzlJOGNNV3VvUEl3QzZickxzOU1TQnNSS1VrRzZuWV9sZ2o4QXQyS0hjQXdXUmw0d1VHbmVJbjZrSmZiQjBYbHBrOGRtR3ZZR2JWdGZZMWFsMlQwa25rRGx5czk0RkhIXzB3RDlLbFRrM3N6Sl9oOHdJNUVwUEppYUlodmJ4czVESEVIQ240dmhoOUh3eVRLdWQ0WUU4RDgxYUJpT2g4eFJpR2FJVi0xeFhaNkNMbDQxQ0t0aXdzQldoU1ZpMENDempibTg5Y2hfVGl1NFY4bnhIMmo3ZVJWdnVQWWUyZVZWelF0dDh2eG83MERGMTdIeUxRTU9Sc1dHUFlfamFTQmFacWxjRkthRUVoSkJTVDZNVzZTVngwd3hyUGpjWnBRcUNDVXU5OE45MUFyNWhaakZkOXFZOF9xOWdsTE9RZFZOQjYzdnQyeEFGTXdZWWVrbkhzNWdraVZVdW9RUVpiZnVTYk1QRnVXN3lWaFlNZWVCRjhldXc4RmotZW5KRVg3Q204c1ItUGxxdVY5QS1oSWJBNENNX1JmMjZ3OHdVUEVIRVVwSnVGejlNVjl0YjZPUDV6dUV6VzhlZmFuOGs5M2pRdDVPV2pZSQ?oc=5",
+  "title": "KTC คว้า Visa Security Award 3 ปีซ้อน ชู “Proactive Fraud Management” เกราะรับมือภัยการเงินยุค Social Engineering - มิติหุ้น",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2YkNWZ3VxdnFQTUluLXpRS0pCUmJJRzF6eGJ3TWZnSS1iM3EtUjh5WnJQNlR6RVpwamh6Mmp2NWktSkRmSVNIOG9WTXhUMGgwdzdlVXdB?oc=5",
   "source": "Google News: Security",
-  "published": "2026-09-25T07:00:00+00:00",
-  "summary": "เปิดฉาก ‘ยุคอสูรกาย’? ขณะที่ระเบียบโลกเก่ายังไม่สิ้นสุดลง และระเบียบโลกใหม่ยังไม่เกิดขึ้น ทั่วโลกกำลังเผชิญกับความวุ่นวายและภัยคุกคามที่คาดเดาไม่ได้ รายการ THE WORLD DIALOGUE EP.36 จะพาไปสนทนากับ ดร.เบเนดิกต์ แฟรงเคอ รอง",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "📍สำนักงานตำรวจแห่งชาติผนึกกำลังหน่วยงานด้านความมั่นคงจากทั่วโลก ในเวที The 2026 Conference of Global Public Security Cooperation Forum . วันนี้ (14 กันยายน 2569) พล.ต.ต.จตุรภัทร์ ภิรมย์แก้ว ผู้บังคับการกองการต่างประเทศ ใ",
-  "link": "https://news.google.com/rss/articles/CBMi5AdBVV95cUxOVzNsRUtGai1XVkptUGpKMkFCSkVuSk4zb2ZZR3FQa1RrdkNvTWplV0c0eVBHMV8xcUVGaWtvWTZoc3RmR3Y2S3pPLWtkR0hoUFJmWTNqajhXT2xxbDBMdUlqaENXcEdqaDdWU2xSVHk2aU9qVnB6Z2RxbDdwVVdfaFB1dVcyZDNZT0VXRzdRSmFvOUJIMDNBVGpYenJoaDk3YnVadTZVdGlfN0dfb291R3dReEJNdGhITVJTMUJRSVVMZ0ZLLWJBTEdkMGRNY2dtemhRUmlEdEF4QTBaejRWSm1JNnVad2Q5ZGxtbW8yQ01HQVZjU1UwWWhvMkJ4amk2TkptQWVXdnJPaFFyWVo1YzBzREdJcFkzYzdjbUYzRlpCaUdZdkt2amFyc2c5SjVHd2p4aVZqRGk5LThKblludndNcy10UGJxT2tjZWJwMVJKalRXN1liczNPamkxd08yMDZWZ0c3eGhCWjZ2aGNyQVFXYUR5aHdjMzE3Q3Q0ZkpPQkVjMHRHV2p3S0YyUnR5WGpXNHRiWkpBUkFfS1N5cW9WdGZwMFREcHFucFBQTzBiUGlVd1VSU2hnRVgxdWlubXl5d0N4dWVQSThTa3c5QU1Uc3RhNnpBT3NZb2tnbmpfd3VjaDNPTlFXbGI5WVA5bU5LUzdTVUY1U01WakxHVVlsVVhiMGdjaEg4cktvTGJDeDRuSzdCZVVIa3hqaWc3Skg5VjlrdlJaeFpuUjh1dmg0NmtpWHJOMTlBUnptNVhPMEVLOW9CWFBKOThwd29yZFhVenE5cGZrYl9CTGNTSjRlaTItb0NTTHBrRXNDNlJFSVp6R2VsRnpEcDU5VmVDNW5sbDhya3UySC1rVlBjdWg3LThMcU9XaC1TSHFMX0FQNWExRnN3cWJZMXd5UGhaZU5hRThtSGJzcjdwdm9LbEJHNnRwTlBVeUlsNzVwTTI1ZHhNaWxQVXNva0VDSHk3bmFuN2J2WUxIV1FOdEpYdFQyZk5GdmN4YUxpekhWUkxmVk0tZVpNYlp6Qlc0a0k0eW5Uel9wY0pDU3l1S1FvaWdiLTl6YVhqUGtubEtrVVhFOGRqOWhqVllyaWp4dklaZk1xcUc4X1RmdmNGNFVWajhDQnlkQllxS0J0SFl5OTg2RDZhMFVlSnk5X1FjS3NpZWJEcTRvSnJ5UlJCSzNXR0NoVmtrN0ZSVkszd3p3dU9KMElwSG1NQlVWOXJtOGRUck16TGV6TFkwS0s2cnJiLWIwcnFRQkltMm5UdWplMERLeGpkeGw2Mi1Ud216WkJXaWJ2QzNUQmZKTlNWQnBjbHBBT04?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-09-14T07:00:00+00:00",
-  "summary": "📍สำนักงานตำรวจแห่งชาติผนึกกำลังหน่วยงานด้านความมั่นคงจากทั่วโลก ในเวที The 2026 Conference of Global Public Security Cooperation Forum . วันนี้ (14 กันยายน 2569) พล.ต.ต.จตุรภัทร์ ภิรมย์แก้ว ผู้บังคับการกองการต่างประเทศ ใ",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "สีหศักดิ์เสริมสร้างความร่วมมือกับมาเลเซียเพื่อความมั่นคงและการพัฒนาชายแดน 6-7 กันยายน 2569 กรุงกัวลาลัมเปอร์ มาเลเซีย DPM/FM Strengthened Cooperation with Malaysia on Border Security and Development 6-7 September 2026 Ku",
-  "link": "https://news.google.com/rss/articles/CBMi9AdBVV95cUxOeTV5RUNHMEdkUmhELWVmRjd6NUFqS3M1U0xLaVE2S0R6S1p4NHRUWmRsX3QzM09qbW1BdWNOWkVjeXJIekZIMlVFUkNpQzMweTdYVjQzWndWNUs4OVhHLVlLVTJrSEN4SlR0bGR0M0lWVmZDVzZPd3phdkIzV1NNZW1jQXZtV1BBNUk5X2JZR0xxRWZncTFKdWNpRzJQcmJjMjFITlFxSHpoS2VtR1ppNlpBUUVoZW5wWnhYT0dQNUw1QWNUMUVqSFhXUllCZEZKb21lVE93MnNQZ0NXT3FJdzNXd1cxWlRuMVNRQkJ1NjdnVW4xREh1WnFWY1VmV1RiZnBDbVJ3d0pobXA4MWs1TGZpcTFzd3Btb0FUM3g5aHo5eUp5eEpyWFRjRFFtNlFCRENFeU1yTGtIS0Z3b2IyT1paSkdQVVhCUXUwb2taWFNrV2lpVlZuMEVjcmtZbWZTaWRhel8zaV96ZDNia1loTk1uX2VpRWttVmV5dXU1M0VLdUQ0dzY3MnJkMTZ5SkVfSVlKS3FUamtwWnVib2FpTFA0NjVBemdkSjFDUEN2aG04UVhTSDJCZGstZ0FlZnZOYThaamZGLVFBcWNhWGFzb2RtVVJmYUp1eEhPalJjd2pyRUdyTzhRUlU4SlR2N0tqa2JjSkJ2Qnl2OUlvVG5tQ1RHZGZXcXFzYUpCd2czaVJXallHM1RYRnh0T0VrVWZlVU9CMzNsNGhoa0RKeWp4NUtkRXlOYl9NTHlwdE52MkhJeTdPNmt2a1E5MkdfWmJZSXFBQTh1VE9vbXM3djJvU2k1ZXh3M25EbU5yd2NjcEZuY0Raa0VNTDIzVGJkNjh2VHBhcHRndjB0Slh4aEUtelYxS3VrZERjaEdwZmZBN0JrZWdKMVEyVS1jTzhQY21ucS1jNTdnRmdXMG1aSEo4c2NIR0xXeXEtaElsQktkdjVTRU0wNkI3eGJtRUxPb0J2ek4xNlBWTUJ2ZFNQYnBBSUIzWV85NnplWElYdTRxanQyR3RtT3lrNFIyVG9iLTFKLW43UTF0YVBXUmlOWkhPSzFadHlua1VwR2Z4aUNzaHpyY045QjQtU1paZVdUTzIwaXY5MGQ2ajNvLXJQeUpMTkUyb1BGWUNmTXUxWWp2Vl9HOGswSkR5bFFYSGhfbUoyczRTd0RrNHFCWFhFQUxUUzJTNzBQUFlzQ1BFSzlhX2hSWWRNd2IzNlV0cm1PcFo5TURNbmdlaVRlNVh6UFZTLV9qZDF5NUdzTVRoSHRJN2dORjVZZWRjbF9mSks0S1ZCN0FVeWZIX2tmZEFSZ1BPM25yZXlJSlp6SERlcU1Mc2wzYU9J?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-09-07T07:00:00+00:00",
-  "summary": "สีหศักดิ์เสริมสร้างความร่วมมือกับมาเลเซียเพื่อความมั่นคงและการพัฒนาชายแดน 6-7 กันยายน 2569 กรุงกัวลาลัมเปอร์ มาเลเซีย DPM/FM Strengthened Cooperation with Malaysia on Border Security and Development 6-7 September 2026 Ku",
+  "published": "2026-09-28T07:00:00+00:00",
+  "summary": "KTC คว้า Visa Security Award 3 ปีซ้อน ชู “Proactive Fraud Management” เกราะรับมือภัยการเงินยุค Social Engineering &nbsp;&nbsp; มิติหุ้น",
   "severity": "info",
   "image": "",
   "imgTried": true
