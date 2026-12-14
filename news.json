@@ -1,5 +1,25 @@
 [
  {
+  "title": "OpenAI เปิดตัว Skydive ผู้ช่วย AI สั่งให้ทำงานต่าง ๆ ในคอมพิวเตอร์ด้วยเสียง ตอบสนองรวดเร็วระดับเรียลไทม์",
+  "link": "https://www.blognone.com/node/152417",
+  "source": "Blognone News",
+  "published": "2026-12-14T22:27:48+00:00",
+  "summary": "OpenAI เปิดตัว Skydive ผู้ช่วย AI สั่งให้ทำงานต่าง ๆ ในคอมพิวเตอร์ด้วยเสียง ตอบสนองรวดเร็วระดับเรียลไทม์ Body OpenAI เปิดตัว Skydive อินเทอร์เฟซสำหรับใช้งานคอมพิวเตอร์แบบใหม่ ที่เพียงพูดสิ่งต้องการให้คอมพิวเตอร์ทำ AI ก็จ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/meet-skydive-open-graph.png",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T21:56:54+00:00",
+  "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 - TechTalkThai",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzBLOXplc3JtZlVlSE80MnFpdDNKdDU0dkJwbUtiQTFrbndqUG03cnltZWdVWDNTcXpFcm02bUxBTWU4bk5tcDdVeW1SXzdQbXZQaTRkYjlnSjVRUDB1cVZvQmkzR2kxRGF5R0JmU3VGSVNJUy05MDRPQzdqekg4UW44RW5jWWVkUGdqMjFVWTEtaEZPS2I4NFkyM04?oc=5",
   "source": "Google News: Security",
@@ -76,6 +96,16 @@
   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+  "imgTried": true
+ },
+ {
+  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+  "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-14T17:00:00+00:00",
+  "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
   "imgTried": true
  },
  {
@@ -1061,16 +1091,6 @@
   "imgTried": true
  },
  {
-  "title": "ธนาคารกลางนิวซีแลนด์ปิดเว็บแก้ช่องโหว่ เตือนประชาชนให้เปิดบัญชีหลายๆ ธนาคาร",
-  "link": "https://www.blognone.com/node/152386",
-  "source": "Blognone News",
-  "published": "2026-12-11T17:16:21+00:00",
-  "summary": "ธนาคารกลางนิวซีแลนด์ปิดเว็บแก้ช่องโหว่ เตือนประชาชนให้เปิดบัญชีหลายๆ ธนาคาร Body ธนาคารกลางนิวซีแลนด์ (Reserve Bank of New Zealand – RBNZ) ปิดเว็บไซต์หลัก https://www.rbnz.govt.nz/ และให้ทุกคนเข้าเว็บ https://backup.rbnz",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-12-at-00.16.57.jpg",
-  "imgTried": true
- },
- {
   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
   "source": "BleepingComputer",
@@ -1480,16 +1500,6 @@
   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg"
- },
- {
-  "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-  "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T17:28:06+00:00",
-  "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/09/threat-hunting-with-wazuh.jpg",
-  "imgTried": true
  },
  {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
