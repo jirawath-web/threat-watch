@@ -1,15 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3WlZUN0FtVTBEWXBMUVBBcEh3ODFFdmZ0QnpzdF9tVUJ0NlNrY1pyYlM3OWtBdHFJdVZHeWkwOEFaRmw1VHQ5b2lFaEE2S3FURWNVdzFsN3ZrUHVvd1J3cU9iaDdQVXc?oc=5",
- "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU3BjOFVNQU5HRzg1WnRDSklxeUVwbU1Jd1ljRWg5ejhneWdIMkw1clZmZWNGaFNWV3Y0a0VfdUhFVGZKT01uVVpfYTd2MC1NQ2dHQ0JSVmU0cXVyWGJhZTJuZG1GcG9XN1VYLWJWcENRcFQwM291UnBVM3N1cFJQVGVwYUNVVnBv?oc=5",
- "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBORl85eDV4dWFWWm1WVEFrSTlRSk1hX2ZETTJuWENoZEl4NzBlWEJ3ZzlNTFBiTnR2NkRJVDlQSDlldw?oc=5",
- "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwQjRnbVNZazFwczBRTmRUckFJM0JiM19QU04tVlJHVWFlVTZObldCTEtJQVd1WlZkV1lCbjR2aU12NGhzeG9xQnM0UzJpejl0aHV6MDV5dy1Xdw?oc=5",
- "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13bWVHNVZuWEhyWTlCaUI1eHpXLVExQzUtN3BZZXVEbElpVjJqMFRNSkRMT2VRd056RnNWcURhVTdoMVFXeWtIMUFpWDBIWUJ3?oc=5",
- "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4ydF9vay1kTUFOSTVCT2ZGZ0NVaDR6YkxkY2czazdCVEhVS3lhX3JFMkpOSkxpbHhxMlNFX1dXUGs2TWI4Y0Nab0Q4RQ?oc=5",
- "https://news.google.com/rss/articles/CBMingVBVV95cUxOT2tybmRIRDE0dHFWVzFUZW1IMHlXUnVLVjFLdkNrTGFscE1YS3ZXZGhCbVBpR0w1M1NNMWg0V0tRNkg4NUxsM2QwVVo5a0lPM19wUmQ0Snh0d05yTU9pR0c0ZVRIeGdFOGE4ajVkTi13U0VIWGw4bzdqbXl4RzBlS1RJM25nazdRZl9ZNTB1YUd4dXdYN25pQWZCNjhoY3YydWZlWFJILTZZMlpSVVFNMTJKblkxNi1jR0VNaURKTkRZTTdCZ2ZfaExzMlpkblJyTUFvQmhsSUQ1LWxiSEIzdFpNSnlWVTR1Z0hValdVMkJHUjlmaHdMQzlMbUNCRzh3OXU0UFJTb3A0Nks1QndRWm5GeDNmZEZVZndIMjdtTjZxVU8zdS1GdEw5Vm44bEdwNFJCcHZFZURkdFJrRmg5VExLck9kZHJxWjRadk9KUzBzRlVHMVRfS1hoVjJUVU5XRDFtNEtGeThsaDFTSG8tQkNENjhLdWJtVWRmR0d3aC0wYm1YN0VrQlIzLXRNRHpkQnV5VTlpZFVhbDRiQUI3RTF6ZE55dXdBTHlIdGdHcnFuOTJvZHhsZ0x3ZWkwQ2l4dmFuaWl6VURhaFZnTW44OWFscFcwWFhNTnVkeDI4ZXAxWUNFOGVaUDhCTkdTelBJa3VFWVprUjVsQ0F0Z2p6cVBZemdqaHhvVmM0dEpBQ2VFVHhDUkF4UzJmODhmSHNqbkswZVlyYlItbUZsMTRRdVZMU0w1TDBQd05tOUUtcTd6T3N2U0EwU2hiTlFCNHlYb1l5amxKUU1xQTRnQmhVMGZoaUlQc1VPVU1WSzJBcXphWTRxWmMxMWw1LUtVS2dkZ1R5RmlfbHNNczVQUHR0TzM4aFRoU3NBY20tTVF3?oc=5",
- "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wOGZGNFlINk9wenhOdlhSN1d6XzRPN0U3LUVwNnhSQWZTYVRjWVpPaXZERzhvZmxGRGVsN3B2NDZkRnhNZlVQWnFJZ2U2R1EzNFRwMl95Uy0wdw?oc=5",
- "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnFPRm1xR1pNTE1SVjFWRUZFYmRNZVFSdWZ2VXU4NDhUWGxsWDNpN3hwRFpPS0tKdnI3V3RaY1NZdWF4T1pYS2gxMVA0WW93cHZkNjVNYmpLX1lTM0tBT0RNYVFFYUZHdGI1YjNRM2ticU4yb2ZLamc5dW8zaXMwZFJFdw?oc=5",
- "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00N1pKZzltTU9Fbjd5WUY2WDdlZGROUmhqSXlQRk41ajFzcmdab1RZd1RZVmVvb0gyRzczVmdRTndiZmZObjRTVjhVVXdCS3NqMlZGT29LYmU3ZHhlQXV2Rw?oc=5",
- "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmNvRk85WFFtbUx0NWVmcFJHTGtCTFBLR3Ezd3J2aUxiaVh4NE9QejFDNFBnYW9aQjFNRGg3V1pNOTFZWnQ0ZDE2emZpUTY5c0pVZU91NUhabVVzUjA4cUZxbTZvV3c2SlV4YmRhUlZZQkFjRzFTZ1RBZ3NVc0NmeEpybkRHdms?oc=5",
  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUpTdWZxSDg5U184NGxjWFY1TE5MUUVPanFPd0I3OVBNNFlJUzJ3aUpGelhZaE9iTS15a0dKZDJSTDJlTzFTZjE4ME1HendfUXN3NEkxYUFnWFZleWRmUTlGM3JxN050V1lVM1lCU2FOVnd1b2g2d21ESDdUWEtFUA?oc=5",
  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtNWJBblhEQV81TWpIeS1wdzVxdGszeF9UMjlMczJrNXo0TTdCUDhzUzU2aHg0OU9nc3YwMDBhZWVZOHhxSnd5NlVTNkMyQ281eUJoSA?oc=5",
  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM0w1SGVkUE1mUTMtRDBVamFwWlpGVm55U21yRlhVanZER2ROdmF4VTh3dDAtQUl5dHZ5bG5wZGdqUVFTZVAtTjZjWmJ3U2VKcXptc2ZZdUdLSi1fMi1MM3JKSlZxTE94c2wwd1RLZmY5SVN4bHhJ?oc=5",
@@ -2998,5 +2987,16 @@
  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
  "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KNXh5YXlDb1lVVHpCS2ZBd2dpZXhveDJ6Q0h5bHJRYjNBU3pTT0VkNkR5MG9aZlhtZG02TWt3bTRabDNCVjlSQk9RRjhsUQ?oc=5",
- "https://www.blognone.com/node/152408"
+ "https://www.blognone.com/node/152408",
+ "https://www.blognone.com/node/152410",
+ "https://www.blognone.com/node/152409",
+ "https://www.thaicert.or.th/2026/12/14/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%a2%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%94/",
+ "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%ab%e0%b8%a5%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab-2/",
+ "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-4/",
+ "https://www.thaicert.or.th/2026/12/11/apache-http-server-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-http-2-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
+ "https://www.thaicert.or.th/2026/12/11/%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-turntag-%e0%b8%a1%e0%b8%b8%e0%b9%88%e0%b8%87%e0%b9%80%e0%b8%9b%e0%b9%89%e0%b8%b2%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95/",
+ "https://www.thaicert.or.th/2026/12/11/palo-alto-networks-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%9a%e0%b8%99-pan-os-c/",
+ "https://www.thaicert.or.th/2026/12/10/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b9%81%e0%b8%9e%e0%b8%a3%e0%b9%88%e0%b8%82/",
+ "https://www.thaicert.or.th/2026/12/09/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-microsoft-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b8%84%e0%b8%a7%e0%b8%b2/",
+ "https://www.thaicert.or.th/2026/12/09/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-outlook-on-the-w/"
 ]
