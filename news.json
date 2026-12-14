@@ -1,5 +1,14 @@
 [
  {
+  "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+  "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T17:01:55+00:00",
+  "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg"
+ },
+ {
   "title": "Google’s new Gemini agent takes on Muse and Instinct",
   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
   "source": "TechCrunch AI",
@@ -10,6 +19,15 @@
   "imgTried": true
  },
  {
+  "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+  "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T16:52:05+00:00",
+  "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
+ },
+ {
   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
   "source": "BleepingComputer",
@@ -18,6 +36,15 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/akira.jpg",
   "imgTried": true
+ },
+ {
+  "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+  "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+  "source": "The Hacker News",
+  "published": "2026-12-14T15:37:39+00:00",
+  "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistan",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
  },
  {
   "title": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
@@ -417,6 +444,16 @@
  {
   "title": "There’s more to the AI viking slop that’s circulating the internet",
   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-13T16:00:00+00:00",
+  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "There’s more to the AI viking slop that’s circulating on the internet",
+  "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
   "source": "TechCrunch AI",
   "published": "2026-12-13T16:00:00+00:00",
   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
@@ -1299,6 +1336,16 @@
   "imgTried": true
  },
  {
+  "title": "BOK Financial | ARS: Annual Report to Security Holders - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFFaZ1JuVm5FbzA3Z0tXTXdGVTBMVThRRDlUVG52endFZEZGOHpPbnktVlNxTmVydkxTYVV0T1RkVWVzTS1PUzNCOHM0T2RtWS13YVBQWmZLWjF4VlNNaWV2VERIckVrYkthekNFZGpoOFlfNDJDVkh3bGxkN0Y3NzBHRF9SZzZXSzgtWVZrdVQxekxzMVhkLVVCazAxeU4x?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-10T22:38:00+00:00",
+  "summary": "BOK Financial | ARS: Annual Report to Security Holders &nbsp;&nbsp; Moomoo",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
   "source": "BleepingComputer",
@@ -1395,15 +1442,6 @@
   "imgTried": true
  },
  {
-  "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-  "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T16:23:21+00:00",
-  "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg"
- },
- {
   "title": "Nestlé confirms cyberattack impacting customer, partner data",
   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
   "source": "BleepingComputer",
@@ -1412,15 +1450,6 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/nestle.jpg",
   "imgTried": true
- },
- {
-  "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-  "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T14:00:57+00:00",
-  "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png"
  },
  {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
@@ -1465,6 +1494,16 @@
   "source": "Google News: Security",
   "published": "2026-12-08T07:28:07+00:00",
   "summary": "NT cyfence กับภารกิจ Cybersecurity ในงานประชุม IMF-World Bank 2026 &nbsp;&nbsp; The Momentum",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "สกมช. ยกระดับความมั่นคงปลอดภัยไซเบอร์ให้หน่วยงานไทย จากข้อมูลภัยคุกคาม สู่เกราะป้องกันเชิงรุกภายใต้ความร่วมมือกับไมโครซอฟท์ในโครงการ Government Security Program - Source Asia - Microsoft Source",
+  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTnJLSTByNEVHU3hfcUZSMFpmUDU0VXVMS0dJbDFuSDdjR2tvQTd2SnRxQ3JLUDdXUno1RVNVOFJuSFhCbnVVaExVbDU4NnlJX3ZGTUluSTdOOGg5bExEbU9BbTVsUzdrRlViUGdYS0RYNFlZcW1mZ051TnZ4VGNkZHBQU0xmVFhIblc0aGRPX0NPSGR5cEdVZEh5cmFERDgyMVZ1cjNpN1ZkU3h2RElyU1RmWVNrUkJXbFFadm5YUGVhTmR2Y1N5TVhDT3JwcGNSQVR1dVBwd3pJNHhxQ0hkLTJ6d0ZyQU1TRzVJV3VVS1lScHRTYm1uT0Q2YktMcmxLaHo2MGUwVHRZVnUtZHRkSFR6Z1o4UGh2Rlpjd0tKaw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-03T10:20:00+00:00",
+  "summary": "สกมช. ยกระดับความมั่นคงปลอดภัยไซเบอร์ให้หน่วยงานไทย จากข้อมูลภัยคุกคาม สู่เกราะป้องกันเชิงรุกภายใต้ความร่วมมือกับไมโครซอฟท์ในโครงการ Government Security Program - Source Asia &nbsp;&nbsp; Microsoft Source",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1534,26 +1573,6 @@
   "source": "Google News: Security",
   "published": "2026-10-27T07:00:00+00:00",
   "summary": "AutoZone | ARS: Annual Report to Security Holders &nbsp;&nbsp; Moomoo",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Bakkt | 25-NSE: Notification filed by national security exchange to report the removal from listing and registration of matured, redeemed or retired securities (and amendment thereto) - moomoo - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUFQWGVrcXFpYjlyak5yeEZtX2NtOXowNVRuck9BWXMtMW05a08zRHZ3UGhiV0I3dEZBMDA4NUFQNHhqUHI5OHdjdHlyVm1vc0d4ZkQ4LXlVOHlycUpibUFQSGthVW9pdTlDTDJQNnpJV2pyT0RyVF9jd2VlMU4wTDZlMGNGcGlac090STBiMV9lSE10eDM3ZnNDMDhVbkluVmxoMFJIZ2pYU25BR1RZYkpwRllZTGwwSFo0?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-15T07:00:00+00:00",
-  "summary": "Bakkt | 25-NSE: Notification filed by national security exchange to report the removal from listing and registration of matured, redeemed or retired securities (and amendment thereto) - moomoo &nbsp;&nbsp; Moomoo",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "JARTON คว้างานระบบความปลอดภัย IMF–World Bank เร่งเครื่อง AI–Cyber Security ดันรายได้พันล้านปี 73 | Khaosod - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14dFRqNjZOQkpycWZ3YWtMek9kY25HMm9jZ0liMUtTNGtvWnVrQlhhVHNaNHFKMzZpMHB0TW5KX3EzaF9rdkF1YmVGWllnLVJpN1FrVmxB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-15T07:00:00+00:00",
-  "summary": "JARTON คว้างานระบบความปลอดภัย IMF–World Bank เร่งเครื่อง AI–Cyber Security ดันรายได้พันล้านปี 73 | Khaosod &nbsp;&nbsp; LINE TODAY",
   "severity": "info",
   "image": "",
   "imgTried": true
