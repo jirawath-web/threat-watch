@@ -1,5 +1,44 @@
 [
  {
+  "title": "แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว",
+  "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%83%e0%b8%8a%e0%b9%89/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-14T06:32:14+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว f",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/NemesIIS-1024x576.png"
+ },
+ {
+  "title": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง แนะไทยใช้จุดแข็งเป็นฐานวัตถุดิบ ผลิตสินค้าป้อนตลาด - ผู้จัดการออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MXBfRk13Q1VnUXpCdGhHX1dCUzVHOWZEdjFQd2lWQVZ5bEpWMUNkSDh5d3Uxd1loOW1qTnBUMXJZZDhZaUx0N3FHR0l1bzgtaC1DVUNPZTVRTnFOM2N4Tg?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T05:51:00+00:00",
+  "summary": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง แนะไทยใช้จุดแข็งเป็นฐานวัตถุดิบ ผลิตสินค้าป้อนตลาด &nbsp;&nbsp; ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เปิดตัว GPT-6.3 Astra วิเคราะห์วิดีโอพร้อมเสียง เขียนโค้ดและออกแบบเว็บดีขึ้น",
+  "link": "https://it24hrs.com/2026/openai-gpt-6-3-astra/",
+  "source": "IT 24HRS",
+  "published": "2026-12-14T05:30:54+00:00",
+  "summary": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่เมื่อ 1 [&#8230;] The post เปิดตัว GPT-6.3 Astra วิเคราะห์วิดีโอพร้อมเสียง เขียนโค้ดและออกแบบเว็บดีขึ้น appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Facebook, Instagram, Messenger ล่มทั่วโลก",
+  "link": "https://www.blognone.com/node/152411",
+  "source": "Blognone News",
+  "published": "2026-12-14T05:03:28+00:00",
+  "summary": "Facebook, Instagram, Messenger ล่มทั่วโลก Body ผู้ใช้งานบริการออนไลน์ของ Meta ทั้ง Facebook, Instagram, Messenger ไปจนถึง WhatsApp, Threads และ Muse ตอนนี้พบปัญหาไม่สามารถใช้งาน ข้อมูลจาก Downdetector ยืนยันปัญหาว่าเริ่ม",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_4883.jpeg",
+  "imgTried": true
+ },
+ {
   "title": "สายการบิน ANA ถูกแฮก ปิดระบบสมาชิก และ ANA Cargo ชั่วคราว",
   "link": "https://www.blognone.com/node/152410",
   "source": "Blognone News",
@@ -755,16 +794,6 @@
   "imgTried": true
  },
  {
-  "title": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด",
-  "link": "https://www.blognone.com/node/152380",
-  "source": "Blognone News",
-  "published": "2026-12-11T11:33:41+00:00",
-  "summary": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด Body ผลประกาศรางวัล The Game Awards 2026 เป็นไปตามความคาดหมายทุกประการ เมื่อ GTA 6 สามารถกวาดรางวัลได้ ครบทั้ง 8 สาขาที่มีชื่อเข้าชิง เรียกว่าแทบไม่ต้อ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/tga26.webp",
-  "imgTried": true
- },
- {
   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "source": "BleepingComputer",
@@ -832,6 +861,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน! พบความพยายามโจมตี Ivanti ITSM หลังเปิดเผยช่องโหว่ระดับ Critical เสี่ยงถูกเข้าควบคุมระบบ",
+  "link": "https://www.thaicert.or.th/2026/12/11/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%9e%e0%b8%a2%e0%b8%b2%e0%b8%a2%e0%b8%b2%e0%b8%a1%e0%b9%82/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-11T08:40:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! พบความพยายามโจมตี Ivanti ITSM หลังเปิดเผยช่องโหว่ระดับ Critical เสี่ยงถูกเข้าควบคุมระบบ first appeared on Thailand Computer Emergency ",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-ITSM-1024x576.png"
  },
  {
   "title": "Microsoft confirms Windows Hello issues after December updates",
@@ -954,6 +992,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน! HashiCorp ถูกโจมตีระบบ CI/CD เสี่ยงข้อมูลรับรองรั่วไหลและกระทบกระบวนการพัฒนาและเผยแพร่ซอฟต์แวร",
+  "link": "https://www.thaicert.or.th/2026/12/11/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-hashicorp-%e0%b8%96%e0%b8%b9%e0%b8%81%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%a3%e0%b8%b0%e0%b8%9a/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-11T02:39:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! HashiCorp ถูกโจมตีระบบ CI/CD เสี่ยงข้อมูลรับรองรั่วไหลและกระทบกระบวนการพัฒนาและเผยแพร่ซอฟต์แวร first appeared on Thailand Computer Eme",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/HashiCorp-ถูกโจมตี-CI_CD-1024x595.jpg"
  },
  {
   "title": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง - TechTalkThai",
@@ -1331,16 +1378,6 @@
   "source": "Google News: Security",
   "published": "2026-09-07T07:00:00+00:00",
   "summary": "สีหศักดิ์เสริมสร้างความร่วมมือกับมาเลเซียเพื่อความมั่นคงและการพัฒนาชายแดน 6-7 กันยายน 2569 กรุงกัวลาลัมเปอร์ มาเลเซีย DPM/FM Strengthened Cooperation with Malaysia on Border Security and Development 6-7 September 2026 Ku",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ทบ. ร่วมกับธนาคารทหารไทยธนชาต จำกัด (มหาชน) จัดสัมมนา \"Innovative AI for Sustainable Financial Security : นวัตกรรม AI เพื่อเสริมสร้างความมั่นคงทางการเงินอย่างยั่งยืน” วันนี้ (25 ส.ค. 69) เวลา 13.00 น. ณ หอประชุมกิตติขจร ",
-  "link": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxNdUx5aHdCRnVhSTZNWjluTm1uS0hWVTRrR2dBR0t3cHgtd1VwZVBWSzBOb0o5OWswRkExekJqdXNSVDVKaEs2V3Z3VU9XLTBuTE9BVm5VNHNUeTNZaWtsU0I5bGMwQTFxaDllZ0w0Z3FkR2FiLVotZGJjX2c4SWEweVYwcE9aQlotb2ZjeGJBbTZydjZ1NVJ0ek94eG5Kc0dkS1BqbDlmSjVkUXhmZEJGWWtTM3Q3dVdScTB6ZzVZVHRSQ3ZkT0VXdjJfQm9mMGtmaGIwNndPdnkxRlJVMUI2TTdfMGRjbVlVNmp6LTRwenlGU25SZ1h2dmNCdlVjR1hySzlGZTVGdjBvOERiM25JcjZmYnhSYVl4OUhaOUpkTmM3cWRQaHVjWkVPOVU1ei1WblA5ektVUmswWk1iY2VhckNOZ1ZkUjk5eWxuVFRJbzVMQWFMcjctZU1JWHhCMkt5d2FwNTRoM0Q0Zl85NkhtelMwbEdlcE1zTnZsdlNHWDZFbldtdDU1ZUEzNHhYaHo0ZnI5QkdVSTdlbHdNcjlDQzNxN1Y3WW9oMzk2ai1lVTk2d3Z5czRHUWZ2dW9JczRCZWliWC0yLXE0VUNscGpjelFKejhrVEVtYTk1UzJINWhqRi10eXhhbE5sMXpuclBBSDRCWlZrRmc1SVRxcTdsdnRNSHRKQ0VnaU1Wc1pMNW11LU1vc0hMUjFoQ0NoV2ZhdzRIbUpyZnJBT2M3VzdLOXowQklQYzgtUHdnYnZFeTB5cGJ0VEdac3ZnSmhLaDk3SmI3eUphLXVLOEZoTGJfc3NsbEE3SUFXWjlmd2RNM0hJTUFZeldHZ2pyWFJxcjBfYjVRTXJtZHVUNnQ0WlF6UldtbW9ENTZGM3hRNXl4WUVLWXROVWdhb3c2N214VVJSc2s4YjFzQzZLSjd0TEpBamRHcENxRVdSQWJYNmlhLVdVT0ZR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-08-25T07:00:00+00:00",
-  "summary": "ทบ. ร่วมกับธนาคารทหารไทยธนชาต จำกัด (มหาชน) จัดสัมมนา \"Innovative AI for Sustainable Financial Security : นวัตกรรม AI เพื่อเสริมสร้างความมั่นคงทางการเงินอย่างยั่งยืน” วันนี้ (25 ส.ค. 69) เวลา 13.00 น. ณ หอประชุมกิตติขจร ",
   "severity": "info",
   "image": "",
   "imgTried": true
