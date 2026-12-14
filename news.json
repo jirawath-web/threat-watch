@@ -1,5 +1,25 @@
 [
  {
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-14T17:00:00+00:00",
+  "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+  "imgTried": true
+ },
+ {
+  "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+  "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+  "source": "BleepingComputer",
+  "published": "2026-12-14T16:36:17+00:00",
+  "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/akira.jpg",
+  "imgTried": true
+ },
+ {
   "title": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
   "link": "https://www.blognone.com/node/152416",
   "source": "Blognone News",
@@ -1410,16 +1430,6 @@
   "summary": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว &nbsp;&nbsp; Unite.AI",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-  "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T12:15:11+00:00",
-  "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2023/03/24/ChatGPT_headpic.jpg",
   "imgTried": true
  },
  {
