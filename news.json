@@ -1,5 +1,45 @@
 [
  {
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T21:34:10+00:00",
+  "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T20:53:52+00:00",
+  "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T20:49:47+00:00",
+  "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+  "imgTried": true
+ },
+ {
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T20:28:45+00:00",
+  "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+  "imgTried": true
+ },
+ {
   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
   "source": "BleepingComputer",
@@ -55,6 +95,16 @@
   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ความเสี่ยงด้านความปลอดภัยของ AI ที่แท้จริงอยู่ที่พฤติกรรมของเอเจนต์ ไม่ใช่ Shadow AI - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIbVZwM05QYjVXcENldWE2ZnBvNWhGYkplN3JwcWNNdm9GZzBIRDZtX3I4MUE3T3NCNHVqUWlLZ1FGODlZQ2JxX0E2WEtqM2JRaC1JQ3NYM1pTT2VQYk5pUl9MdjNMU0syQ0M4?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-15T15:43:34+00:00",
+  "summary": "ความเสี่ยงด้านความปลอดภัยของ AI ที่แท้จริงอยู่ที่พฤติกรรมของเอเจนต์ ไม่ใช่ Shadow AI &nbsp;&nbsp; Unite.AI",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1484,16 +1534,6 @@
   "imgTried": true
  },
  {
-  "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-  "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T15:01:11+00:00",
-  "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critic",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/09/cell-towers-cape.jpg",
-  "imgTried": true
- },
- {
   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
   "source": "The Hacker News",
@@ -1765,16 +1805,6 @@
   "source": "Google News: Security",
   "published": "2026-12-02T08:00:00+00:00",
   "summary": "BitGo เปิดบริการตรวจสอบความปลอดภัยด้วย AI ให้ลูกค้า &nbsp;&nbsp; FinanceFeeds",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand - Energy News Center",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2RwRmNmT0M5dkV0U2kxb0dra2VJLXZzYjlPaFdUS3k2bnFOUU1hZmtnOW94ME9zMmhEaXMwWUFuU2VremFUTHhLWllmU09oSXlnNGpuTzhNQUF3MU9sSDdLLXdsMUdrTVpSVTFaazBiRGNYUUNZTlZEVnBGRVpBUlZnRFdrdG1Fbl90MDFhMms0SG50VTVrVmdTbmVyN1hDRE0zX2NXRy1RRDhWTEtvU1NOV2dTM2lpNlB3VXpmbjFDVGxKY2RGR2c3bG5RZGNaUHBiS01HRklUZDhSVUtwaFFkMkYwRHc0cXB0VS1PWWVRQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-30T08:00:00+00:00",
-  "summary": "PTTEP ready to advance natural gas exploration in Blocks L1/66 and L3/66to strengthen energy security in northeastern Thailand &nbsp;&nbsp; Energy News Center",
   "severity": "info",
   "image": "",
   "imgTried": true
