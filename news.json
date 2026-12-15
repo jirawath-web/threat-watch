@@ -1,5 +1,65 @@
 [
  {
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T16:18:25+00:00",
+  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T16:00:30+00:00",
+  "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T15:11:14+00:00",
+  "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan",
+  "link": "https://www.blognone.com/node/152422",
+  "source": "Blognone News",
+  "published": "2026-12-15T15:08:00+00:00",
+  "summary": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan Body ก่อนหน้านี้ Spotify ประกาศว่าจะมี บริการกันโควต้า ซื้อบัตรเข้าชมคอนเสิร์ตของศิลปิน ให้กับคนที่เป็นแฟนตัวจริง โดยวัดจาก",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/spotify_ff.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T15:01:11+00:00",
+  "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/posts/2026/12/14/Keys-can",
+  "imgTried": true
+ },
+ {
+  "title": "Vitalik Buterin เสนอให้ Ethereum ใช้มาตรฐานความปลอดภัย 160 บิต - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJBTnZWWFV1cXpzbUt5U3ZibGJjWGJ6TElTbUFhRmZYTTZfWTJRdGdXWERlODdhbXhtTEwyU3JncmNWTnJ4OE8wRDFSbGV2S3Y5bU1ueUs0YmtaRm81TlA0NG5jUnlWTGp4NjV1RGJIVkJlcXl1NjdPajdvMVpiMDVEMnhfaDl3eVVlWmJPWQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-15T14:30:00+00:00",
+  "summary": "Vitalik Buterin เสนอให้ Ethereum ใช้มาตรฐานความปลอดภัย 160 บิต &nbsp;&nbsp; CoinMarketCap",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "source": "The Hacker News",
@@ -7,6 +67,16 @@
   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg"
+ },
+ {
+  "title": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM",
+  "link": "https://www.blognone.com/node/152427",
+  "source": "Blognone News",
+  "published": "2026-12-15T14:12:44+00:00",
+  "summary": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM Body ทีมพัฒนาภาษา Go เล่าปัญหาของโลกยุค LLM เขียนโค้ด ว่าเจอปัญหาเหมือนกับโครงการโอเพนซอร์สอื่นๆ คือ การส่งโค้ดเข้ามาเยอะขึ้นมากกว่าเดิม 2 ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gopher5logo.jpg",
+  "imgTried": true
  },
  {
   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -1198,26 +1268,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
  },
  {
-  "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
-  "link": "https://www.blognone.com/node/152398",
-  "source": "Blognone News",
-  "published": "2026-12-12T09:55:50+00:00",
-  "summary": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine Body LINE MAN Wongnai ประกาศเข้าซื้อกิจการ Health at Work บริการ Telemedicine หรือการให้บริการการแพทย์ทางไกล ซึ่งการซื้อกิจการนี้เพื่อนำไปสู่การเปิ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/01-line-man-wongnai-health-at-work-telemed-line-man-health.jpg",
-  "imgTried": true
- },
- {
-  "title": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา",
-  "link": "https://www.blognone.com/node/152397",
-  "source": "Blognone News",
-  "published": "2026-12-12T09:47:06+00:00",
-  "summary": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา Body YouTube ประกาศเพิ่มหน้าแยกบนเว็บไซต์ที่เป็นชุมชนสำหรับการอ่านหนังสือโดยเฉพาะ youtube.com/books ซึ่งตอนนี้มีเฉพาะในสหรัฐอเมริกา และยังไม่ใช",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/yt_book.jpg",
-  "imgTried": true
- },
- {
   "title": "AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น และองค์กรต้องป้องกันเอเจนต์อย่างไรในมุม HP - Techsauce",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXRmeUhObVlZOVlyY1lfcHdZX3dCbDVoS0VmLUw3MXBKc0lxdW85NDB4US1xMm1NaHF1aGwwZ1cycmktWmRSQk9kSllrZmUxMGZYdm5zYUxJcEY0djZjZlZXTS1jc045TFRJX1prQmpqRHRfSjNwZnFwTmtrWUhxR2JXLXFoZw?oc=5",
   "source": "Google News: Security",
@@ -1483,16 +1533,6 @@
   "imgTried": true
  },
  {
-  "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T09:34:17+00:00",
-  "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/F5-headpic.jpg",
-  "imgTried": true
- },
- {
   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
   "source": "The Hacker News",
@@ -1519,16 +1559,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! พบความพยายามโจมตี Ivanti ITSM หลังเปิดเผยช่องโหว่ระดับ Critical เสี่ยงถูกเข้าควบคุมระบบ first appeared on Thailand Computer Emergency ",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-ITSM-1024x576.png"
- },
- {
-  "title": "Microsoft confirms Windows Hello issues after December updates",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T08:23:15+00:00",
-  "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg",
-  "imgTried": true
  },
  {
   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -1593,16 +1623,6 @@
   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product ",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png"
- },
- {
-  "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T07:04:46+00:00",
-  "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/USCYBERCOM-headpic.jpg",
-  "imgTried": true
  },
  {
   "title": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลัง JAL ออกกฎใหม่เริ่มปี 2570",
@@ -1745,16 +1765,6 @@
   "source": "Google News: Security",
   "published": "2026-11-26T08:00:00+00:00",
   "summary": "PLANET ส่งสัญญาณฟื้นตัว Q3/69 ขาดทุนลด-กระแสเงินสดพลิกบวก เดินหน้ารุก Cloud-Cyber Security-Data Center &nbsp;&nbsp; Share2Trade",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Palo Alto Networks จ่อปิดดีลซื้อ Clutch Security สตาร์ตอัปความปลอดภัย AI Agent มูลค่า 500 ล้านดอลลาร์ - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzhqdzZ0dlVsNXIwUjd0VWRDTXZOcTMxVEdEQUVFdUVLT2gwSEdMSndCLVdJMTlRZGc2NU1oa1ByYWc0OGh6WFk0TDlDU1RIOVR0UGRfeVVXQXd6V3dpLUptalEwbDR4RTBWM0YwMGxpNzJZbkV2MVdROGltRlBqVUJR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-09T04:15:13+00:00",
-  "summary": "Palo Alto Networks จ่อปิดดีลซื้อ Clutch Security สตาร์ตอัปความปลอดภัย AI Agent มูลค่า 500 ล้านดอลลาร์ &nbsp;&nbsp; TechTalkThai",
   "severity": "info",
   "image": "",
   "imgTried": true

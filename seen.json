@@ -1,11 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMivgRBVV95cUxPR3h6REZsU3Fsc01wdmtVS2FmNGVnU2NKUE9KZXQzVW1fbGlsd3RabWtHTjNHMVJnVFNTc3lfcFFTbjFYMDkyN3pmcm9YUGFQbWFlWWZDa2QyQ0JtRzIxbm5MbVprZFlFUGhzOTZOZFRRMjFmSkhfRWVXNV9Yel8xRnJONmt6a3czekpBa3VaRHd1ZXQ1ZmxlV194ZGNPTE12a3RlT3NXTm1sbXZOVktfXy1uNDlMZmI4YUVEMkFLOU5qVFl6Wm04Rmg0eTJ3aGxqTERiZ2xCbjN4dU1JWFlUTmhaN0dOZjFxVjlwYmxlZnFyaURSZjN1NFNDZHN6X0FsWlE0b3lFOWw2bnFxZnQybTR2eTNnZVh4QkNZYkR2a1BZWGJGWjh5MkUxeTYtTUQ2akJIYWRmbjNSQWRQRmhNY2hkejl0Mkd3YkVpb2pNTktJcEhQWFQwTFVVbnU5M1kwOWVxa1pLaEtMdzc3azRvTktQZDNhajZwYmozcnFObDhmR09NMzRMWm1FSjVra1JjSkRra1NZTjlhVHdEb3drWHlTU1pkaW5NVUsyeEdod2FzRVo0Y0o3aXNNUGRTYnZOQnZIellnTGp4NW5rNGZ3MUZnWTUtcGoyX3Jqd1RaVzhwRDk5NVJQeFpyRWRTZTFtMTE2R3M3UjdDeXNLVGM5bEdhc3FEZHd6TklXQzlRbW9tWjU3bHVHUXRFUDJ2LTA0SWQxeG9UWmpUQzBOSktCTUQxaDhrOTcwVEgtM0RB?oc=5",
- "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHBmZjJqV2I1Mi13eDhKRjd3UjNFR0Q2UXlTekUtTGM3TUtLeTlwbnhucGRTZ3dtR2FJNEdmc0JwVElHdV8tTkdNZElLUFVfd0dYWlpfWldWMlhHbUtxYTFiVk9hUmF2YTBrZzNXV1A3MDlmRDhTMHFTUm5zY3ZDUTZaTjE5RG9MVl9BXzYzSnlJa1BNUGJlbGlMNHdiN01mU3dWUV82MW5xdUlhYjNSSDNDYThoUXEyZzRNTDQxNWgxUWtWYXVxVjhMVi0wTjdrWmVF?oc=5",
- "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
- "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
- "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
- "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmtfUHk0TndKbjJ5d1k3UzJ6dWpRRkZ0U0V3Z0UyVk1icThiMS1wZ0s1Qk90Ykk4dG5kbXVWZ3ZLTFRMdVZrTWUxTXhDMGxBVG01SF8zUGM5MTktU1Q4RmVRLW5yVjVRR1QzNkZVNDM0NWRhQXdSNlhEM242MmFUR3dyUGVabHNoQlpmMmF2WnRRT3BjMWNldXd3YTVLU2lpMFlSTA?oc=5",
- "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcm5Vb2ktYkhkb0dDSG1YNE5ycDQyMHhOVk11OHdEMzQyTUNVTTN5U1JkU0pkM2VJdFVZWTg1bk5qT0pCTUZZeWhEdkpwd1ctTmF5Z24xT0s0c2h1dzJkZnZGcUEtRW9ic0tCMkx6dXJYSVQtdHZRQlRhbHNhczQ?oc=5",
  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckVPZktzX0Z5VWZna09GU3BtelEzclZ4U0VvbWszUDFfQ3dBc2xfek45bDBOc0VZU3V4R2lvbUxEY2Jad1VESkVLUVpNcWluSXd6a1kyZ2tFdzYwLTZhWkNoUklsNW9iZVdEYU9zZWRPMllvVkhIZHZ4cTJDT3c1V0lLSkVaOUNVWFBGY1g2dlRJS1lrUDczRnFwd01BMllFbDNUbG5YT3o1UTB3YmdzWEFxcw?oc=5",
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmNZYURHXzVMMUYzTGM0NWFkeDZXMDZnRG85OEx5bXo0VjVOa2JOb19Cbkl2Q3BIT01Wa3RxX3ZnWFliQW9aOVpvTmJ3cjFFWk02dXdWSEw4WnQ0V0VtZzJacU1LdjJleHdRYklxX0tjS0prUGpLLTlnWUZURy0xSFl2akdCQmpTTTY4?oc=5",
  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3dwTVBodTdXVDdhU0ZaNTU4Uy1RX3FtczE5TkdvYUVvcmxFSHBiMEtYdWMwR3JMQ0tuRTluT1lFZ09IRnduZFJhVU5hdHlnN3ZmajBhQ0p2RlVVWVFRWmVJV0szdlZvVnU3blItd2VrV0Rnblg3ZWZaa2JIWkhodS01c0huT0JycUdrZTkzcWg5YnpTbzNFdWZCRElxQy1JSWw1VjFqSV9xUnBnVDZGeERrNFA?oc=5",
@@ -2998,5 +2991,12 @@
  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UkQ1NnktdGlyazNhR090MC1Xcl96NkJBaWZYSVdrT1JDb1hYbnpUVmg1b014SmQ2a2VBR0RZMVpzMGpoUHk4U2VsMmdxRzA3TW5r?oc=5",
  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uSE5GdDBfSnhiX3NHUk91S29QbUpUZkJSUVNSMERoNTdOS0xWNWNQMTh0YXR0dmtqSldvaklwSXhadVhBQVBSeFVRYmQwckZn?oc=5",
- "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+ "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+ "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+ "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+ "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+ "https://www.blognone.com/node/152422",
+ "https://www.blognone.com/node/152427",
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJBTnZWWFV1cXpzbUt5U3ZibGJjWGJ6TElTbUFhRmZYTTZfWTJRdGdXWERlODdhbXhtTEwyU3JncmNWTnJ4OE8wRDFSbGV2S3Y5bU1ueUs0YmtaRm81TlA0NG5jUnlWTGp4NjV1RGJIVkJlcXl1NjdPajdvMVpiMDVEMnhfaDl3eVVlWmJPWQ?oc=5",
+ "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
 ]
