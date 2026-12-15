@@ -1,5 +1,25 @@
 [
  {
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T20:00:03+00:00",
+  "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "AI agents are running into a busywork problem",
+  "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T19:48:51+00:00",
+  "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
   "source": "The Hacker News",
@@ -1509,16 +1529,6 @@
   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg"
- },
- {
-  "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-  "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T10:58:58+00:00",
-  "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-  "imgTried": true
  },
  {
   "title": "Metthier รุกตลาดภูเก็ต เจาะกลุ่มธุรกิจโรงแรมและท่องเที่ยว ชู Smart Facility Management และระบบ Security ยกระดับการบริหารจัดการอาคารด้วยเทคโนโลยีครบวงจร - Marketing Oops!",
