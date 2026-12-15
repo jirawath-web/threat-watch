@@ -1,5 +1,44 @@
 [
  {
+  "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+  "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T00:46:47+00:00",
+  "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
+  "link": "https://www.blognone.com/node/152419",
+  "source": "Blognone News",
+  "published": "2026-12-15T00:19:39+00:00",
+  "summary": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก Body แอปเปิลอัปเดตซอฟต์แวร์หมายเลข 27.3 ให้กับระบบปฏิบัติการของอุปกรณ์ต่าง ๆ วันนี้ โดยเน้นเพิ่มความสามารถของ Siri AI และปรับปรุงแ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/apple-iphone-duo-face-recognition_big.jpg.large_.jpg"
+ },
+ {
+  "title": "Windows 11 ประกาศหยุดซัพพอร์ต BIOS เหลือแต่ UEFI เริ่มมีผล ม.ค. 2027",
+  "link": "https://www.blognone.com/node/152420",
+  "source": "Blognone News",
+  "published": "2026-12-15T00:16:38+00:00",
+  "summary": "Windows 11 ประกาศหยุดซัพพอร์ต BIOS เหลือแต่ UEFI เริ่มมีผล ม.ค. 2027 Body ไมโครซอฟท์ประกาศเตรียมหยุดซัพพอร์ตการบูตด้วย BIOS แบบเก่า (รวมถึง VM ที่เป็น Hyper-V Gen 1 ด้วย) และจะรองรับเฉพาะเฟิร์มแวร์แบบ UEFI เพียงอย่างเดีย",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/award_bios_first_screen.png",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini Agent เรียกใช้งานผ่านแอป Gemini ได้แล้ว เพิ่มความสามารถมากขึ้น ไทยได้ใช้ต้นปีหน้า",
+  "link": "https://www.blognone.com/node/152418",
+  "source": "Blognone News",
+  "published": "2026-12-14T23:42:02+00:00",
+  "summary": "Gemini Agent เรียกใช้งานผ่านแอป Gemini ได้แล้ว เพิ่มความสามารถมากขึ้น ไทยได้ใช้ต้นปีหน้า Body กูเกิลขยายบริการผู้ช่วย Gemini agent ที่ เปิดตัว เมื่อสัปดาห์ที่แล้วผ่านบริการต่าง ๆ ของกูเกิล มาสู่แอป Gemini แล้ว อยู่ในแท็บ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
+  "imgTried": true
+ },
+ {
   "title": "OpenAI เปิดตัว Skydive ผู้ช่วย AI สั่งให้ทำงานต่าง ๆ ในคอมพิวเตอร์ด้วยเสียง ตอบสนองรวดเร็วระดับเรียลไทม์",
   "link": "https://www.blognone.com/node/152417",
   "source": "Blognone News",
@@ -958,36 +997,6 @@
   "summary": "Capcom ประกาศทำเกมว่าความ Ace Attorney: Next Chapter ภาคใหม่ Body Capcom ประกาศทำเกมทนายว่าความในชั้นศาล Ace Attorney ภาคใหม่ในชื่อ Ace Attorney: Next Chapter (นับเป็นภาคเจ็ด) หลังห่างหายไปนานถึง 10 ปีเต็ม (ภาคหลักภาคสุด",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ace-attorney.webp",
-  "imgTried": true
- },
- {
-  "title": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021",
-  "link": "https://www.blognone.com/node/152389",
-  "source": "Blognone News",
-  "published": "2026-12-12T02:52:54+00:00",
-  "summary": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021 Body Hazelight Studios สตูดิโอเกมจากสวีเดน เจ้าของ เกม It Takes Two ที่ชนะรางวัลเกมยอดเยี่ยมแห่งปี 2021 เปิดตัวเกมภาคใหม่ชื่อ It Takes Another Two ท",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
-  "link": "https://www.blognone.com/node/152387",
-  "source": "Blognone News",
-  "published": "2026-12-12T02:41:58+00:00",
-  "summary": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม Body OpenAI อัปเดตโมเดลปัญญาประดิษฐ์ขั้นสูง GPT-6.3 Astra เป็นเวลาไม่ถึงหนึ่งเดือนจาก เวอร์ชัน 6.2 ก่อนหน้านี้ โดย OpenAI บอกว",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault.jpg",
-  "imgTried": true
- },
- {
-  "title": "Exodus เกมไซไฟอวกาศของอดีตทีม BioWare ประกาศวันขาย 7 เม.ย. 27, เปิดเดโมแล้ว",
-  "link": "https://www.blognone.com/node/152388",
-  "source": "Blognone News",
-  "published": "2026-12-12T02:39:28+00:00",
-  "summary": "Exodus เกมไซไฟอวกาศของอดีตทีม BioWare ประกาศวันขาย 7 เม.ย. 27, เปิดเดโมแล้ว Body Archetype Entertainment เปิดตัวเทรลเลอร์ใหม่ของเกม Exodus พร้อมประกาศวันวางขาย 7 เมษายน 2027 และเปิดให้เล่นเดโมแล้ววันนี้ ท่ามกลางข่าว สตูด",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/exodus.jpg",
   "imgTried": true
  },
  {
