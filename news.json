@@ -1,5 +1,54 @@
 [
  {
+  "title": "Woolworths reports $180 million sales loss after cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T11:14:19+00:00",
+  "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
+  "link": "https://www.blognone.com/node/152426",
+  "source": "Blognone News",
+  "published": "2026-12-15T10:48:57+00:00",
+  "summary": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146% Body Oracle รายงานผลประกอบการของไตรมาสที่ 2 ตามปีการเงินบริษัท 2027 สิ้นสุดเดือนพฤศจิกายน รายได้รวมเพิ่มขึ้น 38% เมื่อเทียบกับไตรมาสเดียวกันในปีก่อนเป",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_4992.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้",
+  "link": "https://it24hrs.com/2026/paotang-train-fare-17-45-registration/",
+  "source": "IT 24HRS",
+  "published": "2026-12-15T10:22:12+00:00",
+  "summary": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง โดยรัฐบาล [&#8230;] The post วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้ appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/paotang-train-fare-17-45-registration-a.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T09:54:27+00:00",
+  "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows11.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+  "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T09:27:30+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg"
+ },
+ {
   "title": "แจ้งเตือน! GitHub ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล หลังถูกโจมตีผ่าน Software Supply Chain และถูกขโมยข้อมูลจาก Repository ภายในประมาณ 4,300 แห่ง",
   "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-github-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5/",
   "source": "Cyber News by thaicert.or.th",
@@ -27,6 +76,15 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
   "imgTried": true
+ },
+ {
+  "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+  "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T08:46:42+00:00",
+  "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official ad",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg"
  },
  {
   "title": "พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง",
@@ -1093,16 +1151,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
  },
  {
-  "title": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ",
-  "link": "https://www.blognone.com/node/152396",
-  "source": "Blognone News",
-  "published": "2026-12-12T09:08:47+00:00",
-  "summary": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ Body สตูดิโอ Crystal Dynamics ผู้สร้างเกมตระกูล Tomb Raider เปิดตัวเกม The Lord of the Rings: Legolas เกมแอคชั่นผจญภัยมุมมองบุคคลที่ 3 ให",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/lotr-legolas.webp",
-  "imgTried": true
- },
- {
   "title": "แอป Edits แจกคลาวด์ฟรี 10 GB สำหรับโปรเจกต์ตัดต่อ ลดการใช้พื้นที่บนมือถือ",
   "link": "https://it24hrs.com/2026/instagram-edits-cloud-free-10gb/",
   "source": "IT 24HRS",
@@ -1528,16 +1576,6 @@
   "imgTried": true
  },
  {
-  "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-  "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T23:15:51+00:00",
-  "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg",
-  "imgTried": true
- },
- {
   "title": "BOK Financial | ARS: Annual Report to Security Holders - Moomoo",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFFaZ1JuVm5FbzA3Z0tXTXdGVTBMVThRRDlUVG52endFZEZGOHpPbnktVlNxTmVydkxTYVV0T1RkVWVzTS1PUzNCOHM0T2RtWS13YVBQWmZLWjF4VlNNaWV2VERIckVrYkthekNFZGpoOFlfNDJDVkh3bGxkN0Y3NzBHRF9SZzZXSzgtWVZrdVQxekxzMVhkLVVCazAxeU4x?oc=5",
   "source": "Google News: Security",
@@ -1545,16 +1583,6 @@
   "summary": "BOK Financial | ARS: Annual Report to Security Holders &nbsp;&nbsp; Moomoo",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T22:37:40+00:00",
-  "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
   "imgTried": true
  },
  {
@@ -1574,24 +1602,6 @@
   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg"
- },
- {
-  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-  "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T18:07:02+00:00",
-  "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png"
- },
- {
-  "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-  "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T17:43:18+00:00",
-  "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg"
  },
  {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
@@ -1660,6 +1670,16 @@
   "image": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg"
  },
  {
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUXpMbWNYNWZVdmRpV09sWVU0d0xBR0Ryc3NRRjNiX1lsS1N0ZFlRU3RZcUdBbFRfclozZnRoaU5VY0JjMDd3TWZFVFJKWnhCeExtZUZEUUx2QS13SVVuNlk4bWQ4a3dsc3c?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-03T00:35:55+00:00",
+  "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows &nbsp;&nbsp; OpenAI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "BitGo เปิดบริการตรวจสอบความปลอดภัยด้วย AI ให้ลูกค้า - FinanceFeeds",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVjlqbTAxSjNabG9sNGphRHhaY2Nid2FVOXpmTTU3SG9leEFnUVBtNnplUDVZbmN6eUx4QnZxSndNZzNUV3E1MnpzS3JoRngyY3lmRTlpWi1tbjdaWkpXLVpxeHVaRDdGM09Wd3JYVldNTzFmS0llYjZaVGQybUM0UmRyMA?oc=5",
   "source": "Google News: Security",
@@ -1685,16 +1705,6 @@
   "source": "Google News: Security",
   "published": "2026-11-09T04:15:13+00:00",
   "summary": "Palo Alto Networks จ่อปิดดีลซื้อ Clutch Security สตาร์ตอัปความปลอดภัย AI Agent มูลค่า 500 ล้านดอลลาร์ &nbsp;&nbsp; TechTalkThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ส่อง 3 หุ้นยักษ์ Cyber Security มาร์เก็ตแคปใหญ่สุดในโลก ทางเลือกลงทุนรับภัยไซเบอร์ป่วนโลก - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vOElvR1phUjJ6WmNZUmxvQ2FLZUt5bHdLQ3M3TzBHc3dXTkZpN3dYZUoteVp6aGdsWW1nWmVTd3RDd0VSLUl3REoteWJsVDA1MUdwRUVR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-11-05T08:00:00+00:00",
-  "summary": "ส่อง 3 หุ้นยักษ์ Cyber Security มาร์เก็ตแคปใหญ่สุดในโลก ทางเลือกลงทุนรับภัยไซเบอร์ป่วนโลก &nbsp;&nbsp; LINE TODAY",
   "severity": "info",
   "image": "",
   "imgTried": true

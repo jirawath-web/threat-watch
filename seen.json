@@ -1,12 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkZyMlVEM0JOTmhwUEh2V2xNdFBMWkZJREo5ZEZuV2xpZkZ5ZkliRUxRTTBIUXhGLVNuVU4zWmswbjZ1MjBHbTNCZWpWWHkydzV1dlpqVC1JeEw0ZXBwY0RXUlRTS19OYmljajdydmVwanlVdVlNNDBLdFRnOW91X0liZGdvblVXWXVheUtpaXFLOFZMZ3BqSmdQUGRGWnNQOXc?oc=5",
- "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVGM4TjRFOWw2OFdnVDRxTEcxd2dQeWw2dnhCbjlCUFFCSUd5OVpxb01zUFRmWVUwbjNFdXJiS2M0UFVvdjcxOFA5ckZvb296NFo0N1V0Uy16SFJRcjVCLXVzUUF1Q0h1c1hZODdpMXdJSG9HdWJ1NEFtbm1IYW5OaEl1OWpqUnBlWmFILTR0SWxCY3FIWk92dGxZeE1NdUNmenFBeVZyb2wtdUVIbEtDekhiOUlYTXU0RWhFWVQtVFdvV2FjZWNVbDd3?oc=5",
- "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEs2X1lWc1ZQOW9vb2R6ZGJRYldzUVFneEp4eWU1U2hmZjc0Y2dzRDFfNF9ucXgydzVPQmFIQkRSRTlId2ZFVzNtRUZhZUdnRXNfd05mOGN1ZUtMWERIZHN4QnlmbG5nc05wU2szLW50Z2d4TjZHVXBFQlM1MXVxVE01bkdSM0YtZ3E3aHJjcmg?oc=5",
- "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUg2X0d0WFl1dkVYMUtXQzRIMXd1elRDaFlpUnpWRWtna3lCUllHYnFFQTAyeF85WVFNSUFrX3VFdzgtaXdJZWJ4YzYyMVpUOGJJSmx2ZkloMFhwVXYtRDQzdjF4THczUHZ2bVlSYzlSdW9zbE5jVmsxTW9zMFAxVmw5VzNhb2RzVUpYaXMxa1JVaE5qWkRLS1JfWFVCZw?oc=5",
- "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVA3dlBCVVZQVUJFcTFERFpyU1JkUjlySHA0ckNZcWd1V25Ud29wOFB6WXJ2YWhGWWlwZU5MUU4zdTdJV2VxT0tDQXJFZ0FzRmJiaGRwVXhqMkZRYlppallQckRtaklXRjVQUTJrYzNUWVFHMXZZcDdKZEtSTVpHY0FWdFBXTW5uWnpzMEVvMWhIdkpobllqeUJB?oc=5",
- "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVk84dGFLMU5aWkFyTFpYY3lZcFV6dGNXaTMtZ2xldlBWd081QXpWUklRLUMtRE05R1k4QVVScDhkcTN6TUxTY1hfS2NtMGxRdmVWdkFkd2owVzZJZy12bWhpTmpBaXo4amphSWJZZ2RuckRrblEwVms3Y0JGM0UxeWZn?oc=5",
- "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeF9FaGpyLTdRVGF1a1JBMEhDMHoybHhHOTVVVkdaZTNsRXpTdHRwR011ZkNIUDAzeXo4OUxWbW5IM3RZZFU0eVJjeXZ5X1F2V3BYVWR3amhBR3BNUkdlZWp0NzlZeVhkaGxwdkJEZW1SM3V4dmxrX3N5X3RacXF5YTMzV09icU1IYVNiRUhZZDhIbUpkc2RoaU9UZ056d1NhVS1RSFg2M1ZLZFRRanc?oc=5",
- "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2dUFJc1l6RHp0Nm1aU0g0N1p5MGVvWlBjMVZIWFJEWUxPTFJLenBVSzRJSEhuSTBETGlocVRidzZaVFU1dWxkZEJKMGwzMjJpM2VwdWlYbl9CcmlvcUdRVjlJbHlCYVFaQTFaZGg4czk?oc=5",
  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRUNQZ2Fzc1RwR0gzMDhORnNUdEFVQXZkVHlYNjJUV2gxWmhVUVNNcFhEQmFjVVI5OEtRNzJiZXFlZERTOU1DTDF0QURHZklaVVZDZzE4VjJLbEV6NVBtMHB5VnZYOHpOb0hfakJYSWtCeGZ0VWNaUklEc0ItYVk?oc=5",
  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVEzZEhzajljY3VFOWw2VThwNUEtLTVGaGNhZWZVMlJYWUlnNU9WaEw5aEtibkNIbDgtbEVFT3IydDVrb0daWmFZN2gtWXlVTFFjdm53UnVXTEtQR2xOVTF1cHZuWG90c0tKYkRTVGNGTTc0cjhTU040czZGXzJhU2oxdl9JN0NTbVhpbFlFU05jTWhG?oc=5",
  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRTRnZWFjNTNZcGJaOXJ4ZzJsVk42OWZEdWF2akNJUU8xekxYMUtfMXNmMjFFMU9naDVoR3R0N2VTa2lIZGh0X0JFbjNBSzVZdm5QTHcwUThhSkQ0V3lPbQ?oc=5",
@@ -2998,5 +2990,13 @@
  "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-github-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5/",
  "https://www.thaicert.or.th/2026/12/15/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-365-%e0%b8%aa%e0%b9%88/",
  "https://www.thaicert.or.th/2026/12/15/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%99%e0%b8%b4%e0%b8%a7%e0%b8%8b%e0%b8%b5%e0%b9%81%e0%b8%a5%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%9b%e0%b8%b4/",
- "https://www.thaicert.or.th/2026/12/15/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9b%e0%b8%a5%e0%b8%b1%e0%b9%8a%e0%b8%81%e0%b8%ad%e0%b8%b4%e0%b8%99-popup-maker-%e0%b8%9a%e0%b8%99-wordpress-%e0%b8%96/"
+ "https://www.thaicert.or.th/2026/12/15/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9b%e0%b8%a5%e0%b8%b1%e0%b9%8a%e0%b8%81%e0%b8%ad%e0%b8%b4%e0%b8%99-popup-maker-%e0%b8%9a%e0%b8%99-wordpress-%e0%b8%96/",
+ "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+ "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+ "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+ "https://www.blognone.com/node/152426",
+ "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUXpMbWNYNWZVdmRpV09sWVU0d0xBR0Ryc3NRRjNiX1lsS1N0ZFlRU3RZcUdBbFRfclozZnRoaU5VY0JjMDd3TWZFVFJKWnhCeExtZUZEUUx2QS13SVVuNlk4bWQ4a3dsc3c?oc=5",
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdzlCUVVsVVI2QjlYMEFZY3gzSFV2Q3dwM2JjdkJNUUt1R3FnVHV0Nzc5ckxSUDBQcjFaYlQ5VGtuZE9hNzJ2RzN6Y0tNWVNTRDNjTENVZ2VCVzlmdGZOaHNST1pDYXQ3Q3pETWZHWlJVX3pIc2paLWFFYlpRenJSOVFNTzZaekd1ZWtHck9xYnhkTjQ?oc=5",
+ "https://it24hrs.com/2026/paotang-train-fare-17-45-registration/"
 ]
