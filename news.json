@@ -1,5 +1,24 @@
 [
  {
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T14:27:17+00:00",
+  "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg"
+ },
+ {
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T14:00:00+00:00",
+  "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
+  "imgTried": true
+ },
+ {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
   "link": "https://it24hrs.com/2026/k-eta-data-breach-2026/",
   "source": "IT 24HRS",
@@ -18,6 +37,24 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
   "imgTried": true
+ },
+ {
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T12:40:00+00:00",
+  "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
+ },
+ {
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+  "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T12:35:00+00:00",
+  "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
  },
  {
   "title": "Claude now lets you create widgets on iOS and Android",
@@ -1568,15 +1605,6 @@
   "imgTried": true
  },
  {
-  "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-  "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-  "source": "The Hacker News",
-  "published": "2026-12-11T06:35:13+00:00",
-  "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg"
- },
- {
   "title": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลัง JAL ออกกฎใหม่เริ่มปี 2570",
   "link": "https://it24hrs.com/2026/jal-power-bank-carry-on-rules-2027/",
   "source": "IT 24HRS",
@@ -1585,15 +1613,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/jal-power-bank-carry-on-rules-2027-a.jpg",
   "imgTried": true
- },
- {
-  "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
-  "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-  "source": "The Hacker News",
-  "published": "2026-12-11T05:03:54+00:00",
-  "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), ",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg"
  },
  {
   "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า - มติชนออนไลน์",
@@ -1633,15 +1652,6 @@
   "severity": "info",
   "image": "",
   "imgTried": true
- },
- {
-  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-  "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T18:44:25+00:00",
-  "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg"
  },
  {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
