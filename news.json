@@ -1,5 +1,45 @@
 [
  {
+  "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
+  "link": "https://it24hrs.com/2026/k-eta-data-breach-2026/",
+  "source": "IT 24HRS",
+  "published": "2026-12-15T12:45:52+00:00",
+  "summary": "ระบบ K-ETA ข้อมูลรั่ว! กระทรวงยุติธรรมเกาหลีใต้ยืนยันว่ [&#8230;] The post K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/k-eta-data-breach-2026-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T12:41:58+00:00",
+  "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T12:24:20+00:00",
+  "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T12:00:00+00:00",
+  "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
   "title": "Woolworths reports $180 million sales loss after cyberattacks",
   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
   "source": "BleepingComputer",
@@ -8,6 +48,15 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg",
   "imgTried": true
+ },
+ {
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "source": "The Hacker News",
+  "published": "2026-12-15T11:00:00+00:00",
+  "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif"
  },
  {
   "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
@@ -1593,15 +1642,6 @@
   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg"
- },
- {
-  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-  "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-  "source": "The Hacker News",
-  "published": "2026-12-10T18:18:28+00:00",
-  "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg"
  },
  {
   "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
