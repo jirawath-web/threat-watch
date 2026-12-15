@@ -1,5 +1,71 @@
 [
  {
+  "title": "แจ้งเตือน! GitHub ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล หลังถูกโจมตีผ่าน Software Supply Chain และถูกขโมยข้อมูลจาก Repository ภายในประมาณ 4,300 แห่ง",
+  "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-github-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-15T08:57:19+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! GitHub ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล หลังถูกโจมตีผ่าน Software Supply Chain และถูกขโมยข้อมูลจาก Repository ภายในประมาณ 4,300 แห่ง fi",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/GitHub-ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล-1024x574.png"
+ },
+ {
+  "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T08:55:30+00:00",
+  "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/iisworm.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T08:47:51+00:00",
+  "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง",
+  "link": "https://www.thaicert.or.th/2026/12/15/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-365-%e0%b8%aa%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-15T07:42:00+00:00",
+  "summary": "687/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด [&#8230;] The post พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง first appeared on Thailand Computer Emergency Response Tea",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-6-1024x768.png"
+ },
+ {
+  "title": "ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง",
+  "link": "https://www.thaicert.or.th/2026/12/15/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%99%e0%b8%b4%e0%b8%a7%e0%b8%8b%e0%b8%b5%e0%b9%81%e0%b8%a5%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%9b%e0%b8%b4/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-15T07:41:00+00:00",
+  "summary": "686/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 เมื่อวันท [&#8230;] The post ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง first appeared on Thailand Compute",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-6-1024x768.png"
+ },
+ {
+  "title": "เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress",
+  "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9b%e0%b8%a5%e0%b8%b1%e0%b9%8a%e0%b8%81%e0%b8%ad%e0%b8%b4%e0%b8%99-popup-maker-%e0%b8%9a%e0%b8%99-wordpress-%e0%b8%96/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-15T07:40:00+00:00",
+  "summary": "685/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด [&#8230;] The post เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress first appeared on Thailand Computer Emergency Response Te",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-6-1024x768.png"
+ },
+ {
+  "title": "Barnes & Noble discloses data breach exposing customer info",
+  "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T07:29:12+00:00",
+  "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/BarnesandNoble.jpg",
+  "imgTried": true
+ },
+ {
   "title": "iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม",
   "link": "https://it24hrs.com/2026/icloud-plus-apple-tv-arcade-thailand/",
   "source": "IT 24HRS",
@@ -576,6 +642,16 @@
   "summary": "Facebook, Instagram, Messenger ล่มทั่วโลก Body ผู้ใช้งานบริการออนไลน์ของ Meta ทั้ง Facebook, Instagram, Messenger ไปจนถึง WhatsApp, Threads และ Muse ตอนนี้พบปัญหาไม่สามารถใช้งาน ข้อมูลจาก Downdetector ยืนยันปัญหาว่าเริ่ม",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_4883.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง เชื่อมวัตถุดิบเกษตรไทยสู่นวัตกรรม รักษาอันดับ 1 ส่งออกโลก - banmuang.co.th",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Dd3FDWXhCWnEwVXFnd0EtVmFRUGx0N0tsZUNINEh1U2ZNV2VsamNPOHRLZC1NMnRMOHlRM0FpYXNTLWM2R05pVEVQdHBaQno1Wnpidmp6MGZRZw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-14T04:55:00+00:00",
+  "summary": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง เชื่อมวัตถุดิบเกษตรไทยสู่นวัตกรรม รักษาอันดับ 1 ส่งออกโลก &nbsp;&nbsp; banmuang.co.th",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1482,36 +1558,6 @@
   "imgTried": true
  },
  {
-  "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-  "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T21:38:10+00:00",
-  "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg",
-  "imgTried": true
- },
- {
-  "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T20:18:19+00:00",
-  "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg",
-  "imgTried": true
- },
- {
-  "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-  "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-  "source": "BleepingComputer",
-  "published": "2026-12-10T19:39:59+00:00",
-  "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg",
-  "imgTried": true
- },
- {
   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
   "source": "The Hacker News",
@@ -1649,16 +1695,6 @@
   "source": "Google News: Security",
   "published": "2026-11-05T08:00:00+00:00",
   "summary": "ส่อง 3 หุ้นยักษ์ Cyber Security มาร์เก็ตแคปใหญ่สุดในโลก ทางเลือกลงทุนรับภัยไซเบอร์ป่วนโลก &nbsp;&nbsp; LINE TODAY",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ทันหุ้นออนไลน์. . 📊 \" SICT ผ่าแผนย้ายเข้า SET ยกระดับ Data Security \" - ดร. บดินทร์ เกษมเศรษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท ซิลิคอน คราฟท์ เทคโนโลยี จำกัด (มหาชน) หรือ SICT จัดเต็มทุกกลยุทธ์ วิเคราะห์เจาะลึกสไตล์ทันหุ้",
-  "link": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxNeWZUMVZwbFhSR0s2eHJMbS0zNVY0N3lieDVONF93TlFMZ0gzbHQ0VFRaZ2V3ZWc3SWhzM2cyMEhNd0pGcWdiUHVTZ2RUOUdWM05VMHp0MEQ4TXc4T0FqaEZYUUJMZFRtQ2lYS2tjQWtQaGlIeFFqTHgzNE9MdmFlblhacDVIWVprb1BLSFJka09iUEpmeXVHdUZ4RzBibHVJZ1pSTzljQjFVZlNBVVpNV1lvUE5oNnFsWV9RZkE3dnRRODI0RU9Td1VNcTQ1eF9rUnE1T0NoNWpncWZaYWx5RHlLMzBmUjJhZkNubF9CWWZPWWd4TGNIOEh4VGpXN3lVUmpiQkRzclhqaVJKQlV4cGZ4bFFWOFh4ZWx5cFVnaDl1NTVLMTdVdjVQMmhUa1hSSGthZmNZNUg2RlNibi1TOU1CaWg0RG9kMmdEbTU0UUNzZUFTZEg0MmJDMklEd0RMVS1WNzR1cjUxU3ItNEoxWnluN1pDd3pvalRsOVppLVF3ZHFod0ZRWnJ6SHBWWFRpNDlLemRYRU9LVEFsNERhWmo1MnBOR2FGQzZHR08wamVGNHFjSEo0ZWxrZm9Hb0R6d0tRSGlyaTJuS3g0WnRhWjRHNUtzU2FVQ0xVR2NrQS1mU0hDSGF5TlJrbXplNlBkYlYzS0dPbGQxSklQaW9LYUJyUFlmYlJtTWoxbUlwRzZPS0VhVFM0d00zWE1qTmF2cVpUQ2tWUHB0VEFYVFdBZUZ4Z1V6LTRYMXFjSTNTcWxaZXV1SDhKaFc1b2pqdTJONUVZVmtldkFNQ0JsZzlsMEpxS1kxWWpuczNnTU5OSU1BbW9VejJ6MmlkQ1FpVTNCeUVMRmhCaFd6cjZRdVVVN25IbE43WHpiOHZpS1FCQmlvY0pkQ0JvSVRLOWZJMVV3RjRyUkxKUXUtcXZDZlFUT21XNVNtODhjaVgteHlDeEprbUotODI1eDhnU0E1RVFYUXVSZEJuZzJkNW1EaW8yVEk0U19TRnpiY2c?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-10-28T07:00:00+00:00",
-  "summary": "ทันหุ้นออนไลน์. . 📊 \" SICT ผ่าแผนย้ายเข้า SET ยกระดับ Data Security \" - ดร. บดินทร์ เกษมเศรษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท ซิลิคอน คราฟท์ เทคโนโลยี จำกัด (มหาชน) หรือ SICT จัดเต็มทุกกลยุทธ์ วิเคราะห์เจาะลึกสไตล์ทันหุ้",
   "severity": "info",
   "image": "",
   "imgTried": true
