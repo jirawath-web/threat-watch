@@ -1,5 +1,23 @@
 [
  {
+  "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
+  "link": "https://www.techtalkthai.com/cisco-secure-firewall-asa-ftd-cvss-10-flaw-exploited/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T23:41:27+00:00",
+  "summary": "Cisco เตือนช่องโหว่ Remote Code Execution ระดับความรุนแรงสูงสุดบน Secure Firewall ASA และ FTD ที่กำลังถูกใช้โจมตีจริง ซึ่งอาจเปิดทางให้แฮกเกอร์เข้าควบคุมอุปกรณ์ได้ทั้งหมดโดยไม่ต้องยืนยันตัวตน ช่องโหว่ดังกล่าวมีรหัส CVE-2",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png"
+ },
+ {
+  "title": "Google เปิดตัว Gemini Titanium โมเดล AI ด้าน Cyber Defense สำหรับพาร์ทเนอร์ที่ผ่านการคัดกรอง",
+  "link": "https://www.techtalkthai.com/google-launches-gemini-titanium-ai-model-for-cyber-defense/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T23:39:10+00:00",
+  "summary": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับงาน Cyber Defense โดยเปิดให้เฉพาะพาร์ทเนอร์ที่ได้รับอนุมัติใช้งานผ่าน Fairwind Beacon ซึ่งเป็น tier ใหม่ที่มีการคัดกรองเพิ่มเติมและมาตรการควบคุมเข้มงวดที่สุดใน Fairwind Progr",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-titanium__blog-cover__16-9.width-1300-640x360.png"
+ },
+ {
   "title": "‘บิ๊กคอร์ป’ ตั้งการ์ด 'ภัยไซเบอร์' ดึงต่างชาติวางระบบป้องกัน สำรองแผน Manual - bangkokbiznews",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDR3M3a2JEeS0tUGN3WFItanhtNFh6NjNGWExUbi00MVFKV0hOdEU3ekJ1dExkSnJleElBMFJaWFN5SnJqSi10SElRQXR3UGlyOEh5dUtOTVBrRkZX?oc=5",
   "source": "Google News: Security",
