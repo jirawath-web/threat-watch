@@ -1,5 +1,15 @@
 [
  {
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T22:01:11+00:00",
+  "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+  "severity": "critical",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+  "imgTried": true
+ },
+ {
   "title": "Hostelworld data breach exposes guest bookings, contact details",
   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
   "source": "BleepingComputer",
@@ -1777,16 +1787,6 @@
   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-  "imgTried": true
- },
- {
-  "title": "There’s more to the AI viking slop that’s circulating the internet",
-  "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-13T16:00:00+00:00",
-  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
   "imgTried": true
  },
  {
