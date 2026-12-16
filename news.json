@@ -1,5 +1,45 @@
 [
  {
+  "title": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
+  "link": "https://www.blognone.com/node/152437",
+  "source": "Blognone News",
+  "published": "2026-12-16T11:06:34+00:00",
+  "summary": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท Body วนกลับมาที่ข่าวเรื่อง OpenAI กับฮาร์ดแวร์ AI อีกครั้ง ข้อมูลล่าสุดก่อนหน้านี้บอกว่าจะเป็น ลำโพงอัจฉริยะไม่มีหน้าจอ รูปทรงแบบโดนัท โดยข้อมูล",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design_1.png",
+  "imgTried": true
+ },
+ {
+  "title": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia",
+  "link": "https://www.blognone.com/node/152436",
+  "source": "Blognone News",
+  "published": "2026-12-16T10:59:20+00:00",
+  "summary": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia Body Wikimedia Foundation หน่วยงานไม่แสวงหากำไรที่ดูแล Wikipedia เปิดเผยผลกระทบในการให้บริการจากปัญหาฮาร์ดแวร์ที่ราคาเพ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/1-1024px-wikimedia_foundation_servers_2015-54.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T10:54:04+00:00",
+  "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "รวมคำศัพท์งานพระราชพิธีพระบรมศพพระพันปีหลวง ดาวน์โหลดฟรีในรูปแบบ E-BOOK",
+  "link": "https://it24hrs.com/2026/royal-funeral-glossary-ebook/",
+  "source": "IT 24HRS",
+  "published": "2026-12-16T10:49:49+00:00",
+  "summary": "รวมคำศัพท์งานพระราชพิธีพระบรมศพพระพันปีหลวง โดยกรมศิลปา […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/royal-funeral-glossary-ebook-b.jpeg",
+  "imgTried": true
+ },
+ {
   "title": "OpenThai 2.1 ASR Offline: ศิษย์แซงครู โมเดลเปิดที่เรียนจาก Chinda ASR Pro ขึ้นอันดับ 1 บน Thai ASR Leaderboard [PR]",
   "link": "https://www.techtalkthai.com/iapp-openthai-2-1-asr-offline-pr/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1510,15 +1550,6 @@
   "imgTried": true
  },
  {
-  "title": "Windows 11 ออก Wallpaper พื้นฐานคอลเลกชันใหม่ แทนที่ดอกไม้สีฟ้า Bloom เดิม แยกตามประเภทอุปกรณ์",
-  "link": "https://www.blognone.com/node/152404",
-  "source": "Blognone News",
-  "published": "2026-12-13T12:54:00+00:00",
-  "summary": "Windows 11 ออก Wallpaper พื้นฐานคอลเลกชันใหม่ แทนที่ดอกไม้สีฟ้า Bloom เดิม แยกตามประเภทอุปกรณ์ Body ไมโครซอฟท์ออกคอลเลกชันภาพพื้นหลัง (Wallpaper) ใหม่ สำหรับ Windows 11 เพื่อมาแทนที่ภาพพื้นหลังเดิมที่คุ้นเคยคือดอกไม้สีฟ้",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/windows-wallpapers-1-1024x228.png"
- },
- {
   "title": "แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ",
   "link": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%ab%e0%b8%a5%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab-2/",
   "source": "Cyber News by thaicert.or.th",
@@ -1526,16 +1557,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ first appe",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/พบหลายช่องโหว่ในไลบรารี-Python-orjson-1024x597.png"
- },
- {
-  "title": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin",
-  "link": "https://www.blognone.com/node/152406",
-  "source": "Blognone News",
-  "published": "2026-12-13T10:08:24+00:00",
-  "summary": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin Body Sebastian Mallaby นักเขียนผู้เขียนหนังสื่อเรื่อง The Infinity Machine เล่าประวัติของ Demis Hassabis ผู้ก่อตั้ง DeepMind ออกมาให้สัม",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/infinity-machine.jpg",
-  "imgTried": true
  },
  {
   "title": "นักวิเคราะห์เตือนว่าภัยคุกคามจากควอนตัมเป็นจริง ไม่ใช่การปฏิบัติการทางจิตวิทยาของบิตคอยน์ - Bitcoin News",
@@ -1807,16 +1828,6 @@
   "summary": "GPT-6 Cyber เทียบกับ Claude Opus 5 Security: ราคาและเกต OrcaRouter",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-  "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T19:28:28+00:00",
-  "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg",
   "imgTried": true
  },
  {
