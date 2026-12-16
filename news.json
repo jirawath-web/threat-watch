@@ -1,5 +1,24 @@
 [
  {
+  "title": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น",
+  "link": "https://www.blognone.com/node/152428",
+  "source": "Blognone News",
+  "published": "2026-12-16T00:21:36+00:00",
+  "summary": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น Body กูเกิลอัปเดตโมเดล AI สร้างเพลง Lyria 4 รุ่นถัดจาก Lyria 3.5 ที่ออกมาเมื่อเดือนกันยายน โดยบอกว่ามีความสามารถในการวางโครงสร้างและออกแบบ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/lyria_blog_social-share_16-9.width-1300.png",
+  "imgTried": true
+ },
+ {
+  "title": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ",
+  "link": "https://www.blognone.com/node/152429",
+  "source": "Blognone News",
+  "published": "2026-12-16T00:16:28+00:00",
+  "summary": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ Body กูเกิลออกโมเดลตัดสินใจ Gemini Decision 2 ที่อัพเกรดขึ้นจาก Gemini Decision 1 ในเดือนพฤศจิกายน Gemini Decision 2 พัฒนาขึ้นจากเวอร์ชัน 1 ม",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/gemini-decision-2-table-light_1.original.png"
+ },
+ {
   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
   "source": "TechCrunch AI",
@@ -1326,26 +1345,6 @@
   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
-  "imgTried": true
- },
- {
-  "title": "เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์",
-  "link": "https://www.blognone.com/node/152399",
-  "source": "Blognone News",
-  "published": "2026-12-12T13:12:16+00:00",
-  "summary": "เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์ Body FromSoftware และ Bandai Namco เปิดตัว Armored Core Prisoner's Vigil ภาคใหม่ของเกมสงครามหุ่นยนต์ Armored Core ที่นับเป็นภาคเจ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/armored.webp",
-  "imgTried": true
- },
- {
-  "title": "Cloudflare เตรียมปิดบริการ 1.1.1.1 ในเบลเยียม บอกเป็นผลจากคำสั่งศาล และอาจสร้างผลกระทบในวงกว้างได้",
-  "link": "https://www.blognone.com/node/152395",
-  "source": "Blognone News",
-  "published": "2026-12-12T12:47:00+00:00",
-  "summary": "Cloudflare เตรียมปิดบริการ 1.1.1.1 ในเบลเยียม บอกเป็นผลจากคำสั่งศาล และอาจสร้างผลกระทบในวงกว้างได้ Body Cloudflare ประกาศว่าบริษัทจะยุติการให้บริการ 1.1.1.1 ที่เป็น DNS สาธารณะ ในประเทศเบลเยียม ตั้งแต่วันที่ 2 มกราคม 202",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/_image.webp",
   "imgTried": true
  },
  {
