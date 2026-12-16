@@ -47,6 +47,10 @@
     {
       "name": "ข่าวสาร by iphone-droid.net",
       "url": "https://www.iphone-droid.net/feed/"
+    },
+    {
+      "name": "Jirawath.blog",
+      "url": "http://jirawath.blogspot.com/feeds/posts/default"
     }
   ],
   "keywords": [
