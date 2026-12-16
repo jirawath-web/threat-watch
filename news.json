@@ -1,5 +1,25 @@
 [
  {
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T21:37:40+00:00",
+  "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini Titanium กับ Claude Opus 5 ด้านความปลอดภัย: สองด่าน - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTdmYWwwZmstLW0wZ1ZpZnY3cHluMzZ3UjhHNzA2WGVnc01FSEVCeVJJWmZfTVMtYkNaYUZLMXhlcEpISWpYYU1DYkFfS3N5U0M5b0NCRWwzc2lsR084cFVqTGI0NURpSFlJMUlzOWRaTFNscUo1emJrWDNKS00wTQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-16T21:19:12+00:00",
+  "summary": "Gemini Titanium กับ Claude Opus 5 ด้านความปลอดภัย: สองด่าน OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "State AGs say they don’t need new laws to rein in frontier AI",
   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
   "source": "TechCrunch AI",
@@ -50,6 +70,16 @@
   "imgTried": true
  },
  {
+  "title": "Guardian ของ Perplexity ตรวจสอบบันทึกความปลอดภัยเทียบกับนโยบายภาษาธรรมดา - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0MtLWtaSUpzMEtEMlA1LXgzei1KanNUcUJMalFhR1lNMVhBSF9sMmoyWnduQTIwSmNnbGlrX2F4elVOR1J2aFg2YV9IMTBmWWFUc3p1RktzcWRlZEdkUzFUMzZIajZjczNZTFF2VEFTdUowbmZIblA3by1UeU5VcEE2NTJpTTRKMnctdlQ5bkdTOGw2V092LXRySk1odw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-16T19:37:04+00:00",
+  "summary": "Guardian ของ Perplexity ตรวจสอบบันทึกความปลอดภัยเทียบกับนโยบายภาษาธรรมดา Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
   "source": "The Hacker News",
@@ -86,6 +116,16 @@
   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
+ },
+ {
+  "title": "Cognition เตรียมเข้าซื้อ Zellic และ V12 เพื่อขยาย Devin Security - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPS1VpTkpRX0pCOUt0SGlrSjNLMEh1Q0x0dGc1b0ZBMkt0QW1ydDl1MXRuRTF4QjdlMkNaSFRKUy1IOXFFemZDak5GdVhMb1BzU3VoSE1oaC1Nak9BVFYwRldVTzk2UXFRV2dEaGFxSjh1NDhtaVFmcjUxZllEZVdXYXhPMk5NVnM0dkpR?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-16T18:20:07+00:00",
+  "summary": "Cognition เตรียมเข้าซื้อ Zellic และ V12 เพื่อขยาย Devin Security Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -1426,16 +1466,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T12:53:26+00:00",
-  "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/18/Windows_Server-wave.jpg",
-  "imgTried": true
- },
- {
   "title": "Tomorrowland Thailand 2026 ดูย้อนหลังที่ไหน? เซ็ตเต็มจากทุกเวทีเตรียมทยอยลง 16 ธันวาคมนี้",
   "link": "https://it24hrs.com/2026/tomorrowland-thailand-2026-replay/",
   "source": "IT 24HRS",
@@ -2002,16 +2032,6 @@
   "imgTried": true
  },
  {
-  "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า - มติชนออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGQ0tQOHJtZUk3UFVBdGptZmJCeGllRE1BUTRNaUo0TndRWjZtb3dqQlNQT2hySTRZWVNNdVhIb2NkcTNqWTJydWdZcDNjaXBTcFk5LTN6Tk1JTFBLVW1nMktCSXBuVDJfTnc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-11T02:47:43+00:00",
-  "summary": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า มติชนออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! HashiCorp ถูกโจมตีระบบ CI/CD เสี่ยงข้อมูลรับรองรั่วไหลและกระทบกระบวนการพัฒนาและเผยแพร่ซอฟต์แวร",
   "link": "https://www.thaicert.or.th/2026/12/11/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-hashicorp-%e0%b8%96%e0%b8%b9%e0%b8%81%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%a3%e0%b8%b0%e0%b8%9a/",
   "source": "Cyber News by thaicert.or.th",
@@ -2019,26 +2039,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! HashiCorp ถูกโจมตีระบบ CI/CD เสี่ยงข้อมูลรับรองรั่วไหลและกระทบกระบวนการพัฒนาและเผยแพร่ซอฟต์แวร first appeared on Thailand Computer Eme",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/HashiCorp-ถูกโจมตี-CI_CD-1024x595.jpg"
- },
- {
-  "title": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNGNkbC1jU0RwMktoLXlMZzRUc2NKRUtaa0xsSWYxeHVhMnFERkdBZTFGSE4xN1JoTVduX2ZrdGZHOG9JdnRncHIzTDJkeGp4ZGsyM0R4OEhHU2FuY193NXFERHFaVlVpdDFUMGlqUHo1SHptcE4zdnRXT3I5V3ZFZ1BMOGlrR2VocEMzNTBub0hjZHBoTVlGdDJmY01nYWZyXzFmNWVITjladWM?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-10T23:19:47+00:00",
-  "summary": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง TechTalkThai",
-  "severity": "critical",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "BOK Financial | ARS: Annual Report to Security Holders - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFFaZ1JuVm5FbzA3Z0tXTXdGVTBMVThRRDlUVG52endFZEZGOHpPbnktVlNxTmVydkxTYVV0T1RkVWVzTS1PUzNCOHM0T2RtWS13YVBQWmZLWjF4VlNNaWV2VERIckVrYkthekNFZGpoOFlfNDJDVkh3bGxkN0Y3NzBHRF9SZzZXSzgtWVZrdVQxekxzMVhkLVVCazAxeU4x?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-10T22:38:00+00:00",
-  "summary": "BOK Financial | ARS: Annual Report to Security Holders Moomoo",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือน! พบการเผยแพร่ข้อมูลช่องโหว่ใน Linux Kernel กว่า 2,300 รายการภายใน 2 สัปดาห์ พร้อมพบช่องโหว่ที่มีอยู่ในระบบมานานกว่า 9 ปี ควรเร่งอัปเดตทันที",
