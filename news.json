@@ -1,5 +1,15 @@
 [
  {
+  "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
+  "link": "https://www.blognone.com/node/152434",
+  "source": "Blognone News",
+  "published": "2026-12-16T06:03:52+00:00",
+  "summary": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ Body Anthropic, OpenAI, และ Meta ออกรายงานตรวจพบการใช้งาน Claude และ ChatGPT เพื่อการจัดหาทหารให้กับกองทัพรัสเซียผ่านทางบริษัทจัดหางาน เสนอให้เงินก้อนใหญ่แ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-16-at-12.45.41.png",
+  "imgTried": true
+ },
+ {
   "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
   "link": "https://it24hrs.com/2026/google-lyria-4-ai-music-generator/",
   "source": "IT 24HRS",
@@ -1269,15 +1279,6 @@
   "severity": "info",
   "image": "",
   "imgTried": true
- },
- {
-  "title": "OpenAI เผยข้อมูล \"1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่?\"",
-  "link": "https://www.blognone.com/node/152403",
-  "source": "Blognone News",
-  "published": "2026-12-13T08:25:08+00:00",
-  "summary": "OpenAI เผยข้อมูล \"1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่?\" Body เชื่อว่าทุกคนน่าจะเคยเห็นเนื้อหาที่ส่งต่อกันช่วงหลายปีมานี้ ว่าการใช้งาน AI เป็นการบริโภคทรัพยากรที่สูงมากไม่ว่าจะเป็นน้ำหรือไฟฟ้าในเพียงหนึ่งคิวรี่ ก็",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/how-much-water-does-chatgpt-use-typical-median-onsite-water-use-0.002-milliliters-per-chatgpt-query.png"
  },
  {
   "title": "BlackRock และ Fidelity ร่วมตั้งกลุ่มปกป้อง Bitcoin จากภัย AI และควอนตัม เตรียมทุ่ม $15 ล้านด้านความปลอดภัย - Siam Blockchain",
