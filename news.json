@@ -1,5 +1,35 @@
 [
  {
+  "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+  "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T15:54:58+00:00",
+  "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
+  "imgTried": true
+ },
+ {
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T15:34:04+00:00",
+  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T15:28:51+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and ",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
+  "imgTried": true
+ },
+ {
   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
   "source": "BleepingComputer",
@@ -1780,16 +1810,6 @@
   "imgTried": true
  },
  {
-  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-  "source": "BleepingComputer",
-  "published": "2026-12-12T15:16:54+00:00",
-  "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
-  "imgTried": true
- },
- {
   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
   "source": "The Hacker News",
@@ -1857,16 +1877,6 @@
   "imgTried": true
  },
  {
-  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-  "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-11T20:57:05+00:00",
-  "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "Crypto exchanges accelerate post-quantum security plans as Bitcoin faces quantum fears - tmgm.com",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSjhMeHNjLWY5aGNYdkEwc0hHeUdjRzREbG1tUjloNzBIU2pzZDE1V05TNzhLaWt6UkQyQmZoZlNpQWpDTDZQVDE5ODAwTmc4VF9XZFU2RnkzTnZDd243bEVGSUFPbjY4ZmNWaERYTXh2WmtwN1F6eF9uTHZQUEtvaTRQeWx1TEUyZ3JieXFZTUlhTl9ZNERXSHhCd2ZiN0pGMmRRWFZTQnUxQjRFNC02bHYtWUpKaXR2LTBYVnpXcldHNFJ6OHFFNERLeFRrb2ZiQUs1cHZORGxsUGNXZl9ud2dhRGNMY28?oc=5",
   "source": "Google News: Security",
@@ -1893,16 +1903,6 @@
   "summary": "GPT-6 Cyber เทียบกับ Claude Opus 5 Security: ราคาและเกต OrcaRouter",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-  "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-11T16:10:27+00:00",
-  "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
   "imgTried": true
  },
  {
