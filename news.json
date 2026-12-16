@@ -1,5 +1,15 @@
 [
  {
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T22:32:21+00:00",
+  "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Google launches Titanium, its first dedicated frontier cyber model",
   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
   "source": "TechCrunch AI",
@@ -1426,16 +1436,6 @@
   "summary": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ Body Dario Amodei ซีอีโอ Anthropic ให้สัมภาษณ์กับรายการข่าว 60 Minutes พูดในหลายประเด็นเกี่ยวกับควา",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_3718.webp",
-  "imgTried": true
- },
- {
-  "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-  "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T14:04:56+00:00",
-  "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
   "imgTried": true
  },
  {
