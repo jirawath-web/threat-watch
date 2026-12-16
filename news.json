@@ -1,5 +1,14 @@
 [
  {
+  "title": "OpenThai 2.1 ASR Offline: ศิษย์แซงครู โมเดลเปิดที่เรียนจาก Chinda ASR Pro ขึ้นอันดับ 1 บน Thai ASR Leaderboard [PR]",
+  "link": "https://www.techtalkthai.com/iapp-openthai-2-1-asr-offline-pr/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T09:58:26+00:00",
+  "summary": "OpenThai (เดิมคือ OpenThaiGPT) และ iApp เปิดตัว OpenThai 2.1 ASR Offline โมเดลถอดเสียงพูดภาษาไทยแบบเปิดน้ำหนักขนาด 809 ล้านพารามิเตอร์ สำหรับไฟล์เสียงที่บันทึกไว้ เช่น การประชุม การบรรยาย การสัมภาษณ์ และวิดีโอ โมเดลนี้เร",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/iappthaiasrleaderboaradpr-640x335.png"
+ },
+ {
   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
   "source": "BleepingComputer",
