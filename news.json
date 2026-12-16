@@ -1,5 +1,45 @@
 [
  {
+  "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
+  "link": "https://it24hrs.com/2026/google-lyria-4-ai-music-generator/",
+  "source": "IT 24HRS",
+  "published": "2026-12-16T05:50:33+00:00",
+  "summary": "Google เปิดตัว Lyria 4 โมเดล AI สร้างเพลงรุ่นใหม่จาก Go [&#8230;] The post เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้ appeared first on iT24Hrs by ปานระพี .",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย)",
+  "link": "https://www.blognone.com/node/152433",
+  "source": "Blognone News",
+  "published": "2026-12-16T05:29:49+00:00",
+  "summary": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย) Body กูเกิลอัพเกรดความสามารถให้แอพ Gemini for Mac หลายอย่างดังนี้ Computer Use หรือการควบคุมคอมพิวเตอร์ เดิมทีต้องเป็นสมาชิก Google AI แบบเสียเงิน ล่าสุด",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-computer-use.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oZGhldHVkM3VyTTlBUFpKYi1xeW5ybGRMUjhDZExTbGxETFEzelNyVy1MYzR5TEhObkU2TVVmd05vdllRaEFVT1FyWHk4c2k1ZjFxWGpvSGxUQ2h2UVFaOHh4enlhcWVsX2VNTEZrZ2JOSEd2UGNr?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-16T05:29:30+00:00",
+  "summary": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย &nbsp;&nbsp; TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
+  "link": "https://www.blognone.com/node/152432",
+  "source": "Blognone News",
+  "published": "2026-12-16T05:16:15+00:00",
+  "summary": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้ Body บริษัท Cloudflare เปิดตัว Cloudflare Everywhere เป็นครั้งแรกที่เราสามารถนำซอฟต์แวร์ของ Cloudflare ไปรันแบบ on-premise หรือใ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/cloudflare.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
   "source": "TechCrunch AI",
@@ -149,6 +189,16 @@
  {
   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+  "source": "BleepingComputer",
+  "published": "2026-12-15T16:18:25+00:00",
+  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
   "source": "BleepingComputer",
   "published": "2026-12-15T16:18:25+00:00",
   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
@@ -1240,16 +1290,6 @@
   "imgTried": true
  },
  {
-  "title": "อินเดียออกคำสั่งให้แอปแชท ต้องผูกกับซิมโทรศัพท์ ตลอดเวลาที่ใช้งาน",
-  "link": "https://www.blognone.com/node/152402",
-  "source": "Blognone News",
-  "published": "2026-12-13T07:59:03+00:00",
-  "summary": "อินเดียออกคำสั่งให้แอปแชท ต้องผูกกับซิมโทรศัพท์ ตลอดเวลาที่ใช้งาน Body รัฐบาลอินเดียออกคำสั่งให้แอปรับส่งข้อความ ต้องเพิ่มกระบวนการตรวจสอบและผูกบัญชีเข้ากับซิมโทรศัพท์ มีผลกับบัญชีที่สมัครใหม่ตั้งแต่ 1 มกราคม 2027 เป็นต้",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/omkgbjf2h-c.png",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Palo Alto Networks PAN-OS เสี่ยงทำให้ไฟร์วอลล์หยุดให้บริการและเข้าถึงระบบโดยไม่ได้รับอนุญาต",
   "link": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-4/",
   "source": "Cyber News by thaicert.or.th",
@@ -1275,16 +1315,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือนช่องโหว่ใน Cisco Secure Email Gateway ถูกใช้โจมตีจริงผ่านอีเมลอันตราย หน่วยงานที่ใช้งานควรเร่งอัปเดต Anti-Spam Engine ทันที first appear",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ระบบ-Anti-Spam-Engine-1024x576.png"
- },
- {
-  "title": "Seagate ระบุยอดผลิตของปี 2027 ถูกจองหมดแล้ว เตรียมขึ้นราคา",
-  "link": "https://www.blognone.com/node/152401",
-  "source": "Blognone News",
-  "published": "2026-12-13T04:02:41+00:00",
-  "summary": "Seagate ระบุยอดผลิตของปี 2027 ถูกจองหมดแล้ว เตรียมขึ้นราคา Body Gianluca Romano ซีเอฟโอของ Seagate ผู้ผลิตฮาร์ดดิสก์รายใหญ่ บรรยายในงาน Barclays 24th Annual Global Technology Conference โดยระบุว่ากำลังผลิตของปี 2027 ทั้ง",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-13-at-11.01.35.jpg",
-  "imgTried": true
  },
  {
   "title": "สาวอินเดียกลืนมือถือทั้งเครื่อง หลังแม่จับได้ว่าคุยกับแฟน แพทย์ต้องผ่าตัดช่วยชีวิต",
@@ -1540,16 +1570,6 @@
   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg",
-  "imgTried": true
- },
- {
-  "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-  "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T17:09:20+00:00",
-  "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/chaos-ransomware-header.jpg",
   "imgTried": true
  },
  {
@@ -1826,15 +1846,5 @@
   "summary": "บทบาทของธนาคารในวันนี้อาจไม่ได้จำกัดอยู่แค่การรับฝากเงินและปล่อยสินเชื่ออีกต่อไป เมื่อโลกกำลังเผชิญกับการเปลี่ยนผ่านทั้งด้านสิ่งแวดล้อม เทคโนโลยี และโครงสร้างเศรษฐกิจ ภาคการเงินจึงเป็นหนึ่งในกลไกสำคัญที่สามารถกำหนดทิศทาง",
   "severity": "info",
   "image": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg"
- },
- {
-  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUXpMbWNYNWZVdmRpV09sWVU0d0xBR0Ryc3NRRjNiX1lsS1N0ZFlRU3RZcUdBbFRfclozZnRoaU5VY0JjMDd3TWZFVFJKWnhCeExtZUZEUUx2QS13SVVuNlk4bWQ4a3dsc3c?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-03T00:35:55+00:00",
-  "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows &nbsp;&nbsp; OpenAI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  }
 ]
