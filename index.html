@@ -57,6 +57,11 @@ body.open #scrim{opacity:1;pointer-events:auto}body.open #drawer{transform:none}
 input[type=text],input[type=search]{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 @media (prefers-reduced-motion:reduce){#scrim,#drawer{transition:none}}
+.act{flex-wrap:wrap;align-items:center}
+.share{display:inline-flex;gap:6px;margin-left:4px}
+.sh{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;line-height:1;text-decoration:none;color:#fff}
+.sh.fb{background:#1877f2}.sh.x{background:#14171a;border:1px solid var(--line)}.sh.ln{background:#05a248}
+@media (pointer:coarse){.sh{width:40px;height:40px}}
 .sidenav{display:none}
 @media (pointer:coarse){.chip{min-height:44px}}
 @media (min-width:768px){
@@ -138,10 +143,13 @@ function hue(s){let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;r
 function img(i){const ph=Array.from(i.source||"?")[0].toUpperCase(),bg=`hsl(${hue(i.source)},38%,36%)`;
  if(i.image&&/^https:\/\//i.test(i.image))return `<img class="th" src="${esc(i.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(ph)}" data-bg="${bg}">`;
  return `<div class="th ph" style="background:${bg}" aria-hidden="true">${esc(ph)}</div>`}
+function share(i){const l=safe(i.link);if(l==="#")return"";const u=encodeURIComponent(l),t=encodeURIComponent(i.title||"");
+ const L=[["Facebook","f","https://www.facebook.com/sharer/sharer.php?u="+u,"fb"],["X","X","https://twitter.com/intent/tweet?url="+u+"&text="+t,"x"],["LINE","L","https://social-plugins.line.me/lineit/share?url="+u,"ln"]];
+ return `<span class="share">${L.map(([n,s,h,c])=>`<a class="sh ${c}" href="${esc(h)}" target="_blank" rel="noopener noreferrer" aria-label="แชร์ไป ${n}" title="แชร์ไป ${n}">${s}</a>`).join("")}</span>`}
 function card(i){const s=sev(i),on=saved.includes(i.link);
  return `<article class="item ${s}"><div class="meta"><span class="sev">${SEV[s]}</span><span>${esc(i.source)}</span><span>${esc(fmt(i.published))}</span></div>
  <h2><a href="${esc(safe(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a></h2>
- <div class="body">${img(i)}<div class="txt">${i.summary?`<p>${esc(i.summary)}</p>`:""}<div class="act"><a class="chip" href="${esc(safe(i.link))}" target="_blank" rel="noopener">อ่านต่อ</a><button class="chip" data-save="${esc(i.link)}" aria-pressed="${on}">${on?"บันทึกแล้ว":"บันทึก"}</button></div></div></div></article>`}
+ <div class="body">${img(i)}<div class="txt">${i.summary?`<p>${esc(i.summary)}</p>`:""}<div class="act"><a class="chip" href="${esc(safe(i.link))}" target="_blank" rel="noopener">อ่านต่อ</a><button class="chip" data-save="${esc(i.link)}" aria-pressed="${on}">${on?"บันทึกแล้ว":"บันทึก"}</button>${share(i)}</div></div></div></article>`}
 function list(){let a=items.filter(i=>!off.has(i.source));
  if(q)a=a.filter(i=>((i.title||"")+(i.summary||"")).toLowerCase().includes(q));
  if(tab==="urgent")a=a.filter(i=>["critical","high"].includes(sev(i)));
