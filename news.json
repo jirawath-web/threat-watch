@@ -1,5 +1,25 @@
 [
  {
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T09:34:00+00:00",
+  "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Allstate.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
+  "link": "https://www.blognone.com/node/152435",
+  "source": "Blognone News",
+  "published": "2026-12-16T09:04:41+00:00",
+  "summary": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ Body OpenAI ออกบทความชื่อ Preserving human understanding in the age of superintelligence เป็นการแสดงวิสัยทัศน์และจุดยืนว่า การพัฒ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/openai.jpg",
+  "imgTried": true
+ },
+ {
   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
   "source": "BleepingComputer",
@@ -254,6 +274,16 @@
   "source": "Google News: Security",
   "published": "2026-12-15T21:06:45+00:00",
   "summary": "TELUS Digital พบว่าผู้บริหารฝ่ายความปลอดภัยมั่นใจน้อยลงในการรักษาความปลอดภัยให้ AI Agent Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3Uxb2ZKQkNoRUZpMnNWOG1qZmxnQVlGSzRxbFZTVkE2aVVEdGRjOS1iS2k3QVJDYmh4TmN1THZnb1JUS0J3LVZpX3V1V2VIbWlNQ2JUbDhkUDRnVU1rSC0wVnRkMFRENUZ2cHhGczVoeTM0LTgtTGxFMVVFZ1RjZEZhcnJ2YkgtRHNKTWpINVBtVjhVMHc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-15T20:59:02+00:00",
+  "summary": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud TechTalkThai",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1499,16 +1529,6 @@
   "imgTried": true
  },
  {
-  "title": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1",
-  "link": "https://www.blognone.com/node/152405",
-  "source": "Blognone News",
-  "published": "2026-12-13T09:55:03+00:00",
-  "summary": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1 Body กูเกิลออกโมเดลสำหรับถอดข้อความจากเสียงตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1 ที่สร้างจากโมเดล AI ส่วนกา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini_transcribe_bundle-blog-header.width-1300.jpg",
-  "imgTried": true
- },
- {
   "title": "นักวิเคราะห์เตือนว่าภัยคุกคามจากควอนตัมเป็นจริง ไม่ใช่การปฏิบัติการทางจิตวิทยาของบิตคอยน์ - Bitcoin News",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQU90LWlrRTlaWnJkc21nc2FDQTVpRGNUVjRjQU15dHdiUUsyYUpDRERXMndtQ211Z1VmS0Fyem8tM3c0NEZKYkRXTEpGTEF4VGJzMU56RjZENHM1SWx6SldZSTdLTjdCZHNSNkFhcG1HRkhNU0JhY0RrRDBZTlZRVHVsNHVtQ29XekJxdk9JeW5GSVphdUsyNGdYam5TV1lyZ1Qxa1FEb3Fka0ktVVc0d2JHUkE1YUxMYVlzWVB4VE9URFdZY2cxdkhiX0lGM3VyQ05tT2EybFJiTURpOHJMb1VTQ25JSTg?oc=5",
   "source": "Google News: Security",
@@ -1791,16 +1811,6 @@
   "imgTried": true
  },
  {
-  "title": "Czech government shuts down IT systems to contain cyberattack",
-  "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T18:20:25+00:00",
-  "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/czech.jpg",
-  "imgTried": true
- },
- {
   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "source": "The Hacker News",
@@ -1978,16 +1988,6 @@
   "source": "Google News: Security",
   "published": "2026-12-10T22:38:00+00:00",
   "summary": "BOK Financial | ARS: Annual Report to Security Holders Moomoo",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZN0ZQSkl5U3ZyZzlMdjZSVk5xR0wza2xHY1poSFgzSUtqaVpuVWZ0VmNrMXlVa0pWUXRhb19yZkNORFFpd3BLN0hRd1hnVDZSYWJhODhzUEVtOGRleElsdFhiTUx4dTY2X1loang4RHpFTGwxRTl5RC1R?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-10T14:00:00+00:00",
-  "summary": "Lava Security รายงานว่า RunPod แก้ไขช่องโหว่การแยกพื้นที่จัดเก็บข้อมูลบนคลาวด์แล้ว Unite.AI",
   "severity": "info",
   "image": "",
   "imgTried": true
