@@ -1847,5 +1847,230 @@
   "summary": "บทบาทของธนาคารในวันนี้อาจไม่ได้จำกัดอยู่แค่การรับฝากเงินและปล่อยสินเชื่ออีกต่อไป เมื่อโลกกำลังเผชิญกับการเปลี่ยนผ่านทั้งด้านสิ่งแวดล้อม เทคโนโลยี และโครงสร้างเศรษฐกิจ ภาคการเงินจึงเป็นหนึ่งในกลไกสำคัญที่สามารถกำหนดทิศทาง",
   "severity": "info",
   "image": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg"
+ },
+ {
+  "title": "สร้างแอปเตือนภัยไซเบอร์ส่วนตัว ด้วย GitHub และ Telegram โดยไม่ต้องเช่าเซิร์ฟเวอร์",
+  "link": "https://jirawath.blogspot.com/2026/11/github-telegram.html",
+  "source": "Jirawath.blog",
+  "published": "2026-11-28T08:01:04+00:00",
+  "summary": "&nbsp; บล็อกเล่าที่มา วิธีทำงาน และบทเรียนจากการสร้างแอปรวบรวมข่าวภัยคุกคามทางไซเบอร์ที่เปิดดูได้ทั้งบนมือถือและคอมพิวเตอร์ ปัญหาที่อยากแก้ ข่าวภัยไซเบอร์ออกใหม่แทบทุกวัน กระจายอยู่ตามเว็บหลายสิบแห่ง ทั้งช่องโหว่ที่ถูกโจ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTICAW-yxvPWyn3tjfWGvFFno1Px9hyFHRxM7reiyfHlH2X9Mm_yxEjSCGCqiwXJUjWb3WBiXYiWt-KYbxU1jBFfAPykDLrFUdIo2YBI7PXE0YO8rmgh6luv8g5Qy16IOp9sGtfjQTYKw-HqaTZ6oSY5bV7AqPw2hx6wKVkq8U-j0jvdcorn-gUBLHpQbA/s72-w640-h348-c/github_tel.png"
+ },
+ {
+  "title": "เมื่อ AI มาเคาะประตู Open Source: ความเสี่ยงที่ผู้ดูแลและผู้ใช้งาน Server ต้องรู้",
+  "link": "https://jirawath.blogspot.com/2026/11/ai-open-source-server.html",
+  "source": "Jirawath.blog",
+  "published": "2026-11-20T03:46:59+00:00",
+  "summary": "&nbsp; บทนำ ซอฟต์แวร์ open source คือรากฐานของโลกอินเทอร์เน็ต ตั้งแต่ Linux, Nginx, Apache ไปจนถึง PostgreSQL และ MySQL แต่โปรเจกต์จำนวนมากเหล่านี้ดูแลโดยอาสาสมัครกลุ่มเล็ก ๆ ที่ไม่มีงบด้านความปลอดภัยโดยเฉพาะ เมื่อ AI ทำ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-LY95Kdnq-3ShzLvO42DXptW0WCd2cz2RxnIh7cJPtU0fU952n6flLuPSPkvZ2rw9EzUIqQGbJQg8HKMrYgTTclEKMhA6HWL0XBCjyws1t8LQVlNngOdWU7LTQ335s2kKq1YqWfDdG7j6ONy9F6esoo0zzk0gJ4oBYJCCIdpQ_rH2aOFVnIJyY7dib0nr/s72-w640-h348-c/ai_oss.png"
+ },
+ {
+  "title": "ROM ที่ใช้พื้นฐาน HyperOS: Xiaomi.eu และ ROM พอร์ต",
+  "link": "https://jirawath.blogspot.com/2026/11/rom-hyperos-xiaomieu-rom.html",
+  "source": "Jirawath.blog",
+  "published": "2026-11-18T05:58:49+00:00",
+  "summary": "&nbsp; บทความนี้อธิบายภาพรวมของ custom ROM กลุ่มที่ยังคงหน้าตาและฟีเจอร์ของ HyperOS ไว้ ได้แก่ Xiaomi.eu และ ROM พอร์ต เหมาะสำหรับผู้ที่สนใจลง ROM เองแต่ยังอยากได้ประสบการณ์ใช้งานแบบ HyperOS HyperOS คืออะไร HyperOS คือระ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0_4gX_ICPGhCjqLOTtkS_m4A5C73m9xPwph5_eXuMSjXqGpRisrEc_Kh1CecilDZyGiplNE6EN-PLWPBUkPhkutOr0b8wvd4nJQkCzE9iID0nCoyi20whq01SNOCYdB5c9ykD9phJaPupZbVSemAf4_C9tYvX-lLDabnh47mzrT4OuwKx4m3rvt1Rdyeg/s72-w640-h350-c/hyperos_rom.png"
+ },
+ {
+  "title": "สร้างแอปบันทึกรายรับ-รายจ่ายด้วย Google Sheets และ Drive ในเวลาไม่ถึงชั่วโมง ด้วย AI",
+  "link": "https://jirawath.blogspot.com/2026/11/google-sheets-drive-ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-11-12T08:22:08+00:00",
+  "summary": "แอปจดบัญชีมีให้โหลดเป็นร้อย แต่หลายตัวเก็บข้อมูลไว้ในระบบของผู้พัฒนา ส่งออกยาก และปรับให้เข้ากับนิสัยการใช้เงินของเราไม่ได้ ผมเลยลองสร้างแอปของตัวเองขึ้นมา โดยมีเงื่อนไขง่ายๆ ว่าข้อมูลต้องอยู่ในบัญชี Google ของเราเอง เปิ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKFyige3hya5rrCK0-w38JRnxdFRe-URumOLq7ACYptDG6gigFrDlkgjflinUqZ_-7eMNtg80eQYPnxziTGytqnOixFpmSFxCu9Uh4BrFB0wEMwgDCnN7Db2lhxUdP9nWvRGe7DUxywxm0Z3hcr4MfY5HeydjOcDYsnIBwCh_RuMozqP2C4k6bVnJM3KRM/s72-w640-h350-c/Gemini_Generated_Image_lczyj1lczyj1lczy.jfif"
+ },
+ {
+  "title": "PixelOS : Custom ROM สไตล์ Pixel สำหรับมือถือ Android",
+  "link": "https://jirawath.blogspot.com/2026/10/pixelos-custom-rom-pixel-android.html",
+  "source": "Jirawath.blog",
+  "published": "2026-10-24T09:13:31+00:00",
+  "summary": "PixelOS คืออะไร ถ้าคุณเคยอิจฉาความลื่นไหลและความสะอาดตาของมือถือ Google Pixel แต่ใช้มือถือยี่ห้ออื่นอยู่ PixelOS อาจเป็นคำตอบที่น่าสนใจ มันคือ Custom ROM ที่พัฒนาต่อยอดจาก AOSP (Android Open Source Project) โดยตั้งเป้าให",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQ7hADyR6Q9DHLJVc1ACKTEvcssuDPal9hETDxZa4PRqYNDkZRjD7mjKjoPkUJt9U3snDNAathedhp1c6YDkzAgwBnOI8bwZJDIhWnSfRk_kmwbdQSSP7sjp8Y2DjIQOylbiO8a7BltVU3Y6vC0VCuFagV-Fs6Sd2aijL0fFcaThWx8ANQ1xbSwmPAwku6/s72-w640-h350-c/Gemini_Generated_Image_1kiqcs1kiqcs1kiq.jfif"
+ },
+ {
+  "title": "โปรแกรมทั่วไป กับ AI ต่างกันอย่างไร และความซับซ้อนที่เพิ่มขึ้น",
+  "link": "https://jirawath.blogspot.com/2026/10/ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-10-22T09:28:01+00:00",
+  "summary": "คนจำนวนมากมักเรียกทั้งแอปบนมือถือ ซอฟต์แวร์ในคอมพิวเตอร์ และ AI รวม ๆ กันว่า \"โปรแกรม\" ซึ่งไม่ผิดนัก เพราะทั้งหมดล้วนทำงานบนคอมพิวเตอร์ แต่ถ้ามองลึกลงไป แนวคิดเบื้องหลังของสองสิ่งนี้แตกต่างกันมาก บทความนี้จะอธิบายความต่า",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxOSfNN2qQyy9z8QQMoe735vCR9kw_DaClEvT_Dex0NFrSPOFB5KtzD_D5vZqvCZ5hpJ3XsV1rhumZLBJtFzbrxDEddqv_HVscE9lUD2JKgSBHjrjYWWTT1ejCtcUjTecMyK-dqoYM7GpsK1giIxoQXCSCSXbB3pcLZE46YRiG7R53PtL7MvQX0wpKrhw0/s72-w640-h350-c/Gemini_Generated_Image_5zzevo5zzevo5zze.jfif"
+ },
+ {
+  "title": "Gemini 4 Argon: Google กลับเข้าสู่สนามโมเดลแนวหน้าอีกครั้ง",
+  "link": "https://jirawath.blogspot.com/2026/10/gemini-4-argon-google.html",
+  "source": "Jirawath.blog",
+  "published": "2026-10-05T09:11:31+00:00",
+  "summary": "Google ประกาศเปิดตัว Gemini 4 Argon โมเดลระดับ frontier สำหรับงานเขียนโค้ดจริง งานความรู้ในองค์กร และการป้องกันภัยไซเบอร์ เมื่อวันที่ 30 กันยายน 2026 นี่คือโมเดลใหม่ตัวแรกของ Google ที่อยู่เหนือระดับ Flash ในรอบกว่า 7 เด",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz6hnQmB5kj-xD1Wq04425HkMNc8g8Ycg6_8JKh-o3jq3hddG2y4aMZMBv9MiwlbzZZyu1vN9SqFJV0prO_GoWeaSu_YsmrJnd97gQwUlnMzZVvHtctIBY30FeOKE1jW0SsAsLB6CppA32k3ToGXLLSR1Gm10mjWtlNW6WGwriyolNoA6EjWVeIaNx_mBe/s72-w400-h219-c/Gemini_Generated_Image_7wa87j7wa87j7wa8.jfif"
+ },
+ {
+  "title": "Google เข้มงวดระบบ Sideloading บน Android: จุดเปลี่ยนของความเป็น \"Open Platform\" ที่ทุกคนต้องรู้",
+  "link": "https://jirawath.blogspot.com/2026/09/google-sideloading-android-open-platform.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-24T09:22:12+00:00",
+  "summary": "ตลอดระยะเวลากว่าทศวรรษที่ผ่านมา หนึ่งในจุดขายสำคัญที่ทำให้ Android แตกต่างจาก iOS คือความเปิดกว้าง — ผู้ใช้สามารถติดตั้งแอปพลิเคชันจากแหล่งใดก็ได้ ไม่จำเป็นต้องผ่าน Google Play Store เท่านั้น ฟีเจอร์นี้เรียกว่า \"sideload",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhp7vz0yI1Dff4N8o86nayFDyKvhjOu_ISUUYdkmedAFMTWuYvjwCwGyUyzePw-Nl5IUHbF5ZP8SsAh1DRpKhw3wNxjYlENKvNmdl0838trfbPu5aKCwER3TuEAeiRnGNXHXSfHRlJIWWOGTR05H9N99PwofEBC-xPCATTaPjeNbtwhNxRBTt7pIKxr1lmz/s72-w400-h219-c/Gemini_Generated_Image_1wfst81wfst81wfs.jfif"
+ },
+ {
+  "title": "Wireless Debugging บน Android: วิธีใช้งานและความเสี่ยงด้านความปลอดภัย",
+  "link": "https://jirawath.blogspot.com/2026/09/wireless-debugging-android.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-23T06:12:29+00:00",
+  "summary": "&nbsp; Wireless Debugging (การดีบักไร้สาย) เป็นฟีเจอร์ที่เปิดตัวมาพร้อมกับ Android 11 ช่วยให้นักพัฒนาแอปสามารถเชื่อมต่อเครื่อง Android เข้ากับคอมพิวเตอร์ผ่าน ADB (Android Debug Bridge) ได้โดยไม่ต้องใช้สาย USB อีกต่อไป ก่",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlFr6_O9FRottgbSNibwKDyCnErFWCs94DYWa4wugu2agtXYhUAZP_1n-shFA0duMps8cSm9Q7Lg3VZ2rHaGLyLPSylXjQrC550ufOIM_Ws903ZUSCCeyGU8OR8pps6GeJXSsNjfeZkO4S_rfKhIDbh9OaHL-xm7oLBujawDfV4Ll_br5zdm_HmKWkz1Q6/s72-w400-h219-c/Gemini_Generated_Image_wre9euwre9euwre9.jfif"
+ },
+ {
+  "title": "iPhone 18 Series: จับตาไลน์อัพมือถือ Apple ที่แตกไทม์ไลน์ครั้งประวัติศาสตร์",
+  "link": "https://jirawath.blogspot.com/2026/09/iphone-18-series-apple.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-19T08:09:54+00:00",
+  "summary": "&nbsp;Apple สร้างความเซอร์ไพรส์ให้วงการมือถือในปี 2026 ด้วยการ \"แหกกฎ\" การเปิดตัวไอโฟนที่ทำมาต่อเนื่องกว่า 10 ปี แทนที่จะเปิดตัวทุกรุ่นพร้อมกันในเดือนกันยายนเหมือนเคย Apple เลือกแบ่งไลน์อัพ iPhone 18 ออกเป็นสองช่วง พร้อม",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAqsIvm4U-4fneck4XKgtQacUMjXoUn2xbdVcuE1MvvTVwfrj6FVgSGxXav82aMFnMUPNdLijgLRgitDuP0wMuasU_F_bUjKWSdtpApUUV2QqDXaPj-m-zxM5KUcWPa14kDXf-MGQ5-jIN87WpEnU7RO0obbe10QVnDBR-qzjL2DP4qF0IeYPIQMXjBfS8/s72-w369-h400-c/Image%202.png"
+ },
+ {
+  "title": "เจาะลึก GPT-6 Astra: โมเดลเรือธงและก้าวสำคัญสู่ยุค AGI",
+  "link": "https://jirawath.blogspot.com/2026/09/gpt-6-astra-agi.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-04T07:34:47+00:00",
+  "summary": "ในช่วงเดือนสิงหาคม 2026 วงการ AI ทั่วโลกเต็มไปด้วยกระแสข่าวลือและการคาดเดาเกี่ยวกับโมเดลภาษาขนาดใหญ่รุ่นถัดไปของ OpenAI ที่รู้จักกันในชื่อรหัส \"Astra\" ซึ่งหลายฝ่ายเชื่อว่านี่คือ GPT-6 รุ่นถัดไปที่ทุกคนรอคอย แม้ OpenAI จะ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/a/AVvXsEimklCjAcEVWMUH6VGXv5mhzvBL1kHxV9ziW7mf-hoZ6BubQEcp5FCFtxR5D2Vr1QrkV4M-UkFcWltZi4KtAL7Z7RMX3BvVqrCW8p_SJicrDrFDKybp22MTeNpMm0c8UXXAWS_g1GxNlSUmX4yT2LoZKIETtkq488yEw85x5-3NMPxDxOhDN6B8hXuD9qqB=s72-c"
+ },
+ {
+  "title": "ก้าวล้ำไปอีกขั้นกับ Google Pixel: นิยามใหม่ของสมาร์ตโฟน AI ตัวจริง",
+  "link": "https://jirawath.blogspot.com/2026/09/google-pixel-ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-04T06:57:42+00:00",
+  "summary": "สมาร์ตโฟนตระกูล Google Pixel ยังคงตอกย้ำความเป็นผู้นำด้านนวัตกรรม AI และการถ่ายภาพระดับแถวหน้า ด้วยการเปิดตัวไลน์อัปใหม่ล่าสุดที่ผสานฮาร์ดแวร์ระดับพรีเมียมเข้ากับพลังประมวลผลอัจฉริยะจาก Google ได้อย่างลงตัว 1. ชิปประมวลผ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiw_3ZcBGPJdSg_8x0x-rCkZtDXCv_zkROUXd2BI7utBN8GHtiMLnfODZcLuQQHfbFQlUimaxUvwQeoBiH0kFpw7NycWNK95wPropBTL52TSOB58zZ-qbDS6zMtAPwqhAB974YPwImI-mTM7M6GY8jpkOMVL5UgJwxTKBJBJn2EJlXgOQha-qGmaj543vJa=s72-c"
+ },
+ {
+  "title": "Gemini ของ Google: จากจุดเริ่มต้นสู่โมเดล AI ที่ทรงพลังที่สุด",
+  "link": "https://jirawath.blogspot.com/2026/09/gemini-google-ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-09-01T09:15:18+00:00",
+  "summary": "Gemini คือตระกูลโมเดลปัญญาประดิษฐ์ของ Google ที่พัฒนาโดยทีม Google DeepMind ซึ่งเข้ามาแทนที่ทั้ง LaMDA และ PaLM 2 ที่ใช้ขับเคลื่อน Bard ในยุคแรก นับตั้งแต่เปิดตัวปลายปี 2023 Gemini ได้ผ่านการอัปเดตครั้งใหญ่มาแล้วหลายรุ่น",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiegYlQ6kAO5rzF0vIs7AgWFJQnaxHWfm862UaUMpGzSFtfWxIPXb5Z-tU6cvan9XbMEoqfwcrt6_bkpdiMdLMvnuLYMiboi9NYkhe7_a2ECKAyuvmBn0jAkZnefZWCp6jr26e_LhvteisbPI5MOYwMrsXMgGOOo08-JVt8w7hA9TGGZGxnGB65rw59zGvb/s72-w640-h640-c/Generated_Image_jgamjlybhjQyGzzU.png"
+ },
+ {
+  "title": "คู่มือใช้งาน de.aipass.net (AiPASS) ฉบับละเอียด",
+  "link": "https://jirawath.blogspot.com/2026/08/deaipassnet-aipass-ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-08-31T08:04:37+00:00",
+  "summary": "de.aipass.net (AiPASS) คือเว็บไซต์ทางการของโครงการ TH-AI Passport ดำเนินการโดยสำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ (BDE) ภายใต้กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม (DE) ปัจจุบันโครงการเปิดใช้งานเต็มรูปแบ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTvSFFJ7KBNKQKOdQBkvKTv72jZE0eW7RjTNlxeY-NNpR2Pe2TWsM-M6LjkvwWiUTwXvaagyCvvb5R_IN5Cg0QOzXyibpLqCuxrZWCyo6gNTF6TjbRLoS4QsBXKXkMcU5KgIhv8BeEXjr-ptGTORdF02hc_bdA9kahZGXh6ifJq4m0r6k-xI6RCmPKZ3X5/s72-w640-h640-c/Generated_Image_IdIt1dMnylTy0NdA.png"
+ },
+ {
+  "title": "Custom Recovery บน Android: จากพื้นฐานสู่ขั้นสูง",
+  "link": "https://jirawath.blogspot.com/2026/08/custom-recovery-android.html",
+  "source": "Jirawath.blog",
+  "published": "2026-08-15T10:17:21+00:00",
+  "summary": "สำหรับผู้ที่ชื่นชอบการปรับแต่งมือถือ Android คำว่า \"Recovery\" คือหนึ่งในหัวใจสำคัญที่เปิดประตูไปสู่โลกของการปลดล็อกศักยภาพเครื่องอย่างเต็มรูปแบบ ไม่ว่าจะเป็นการติดตั้ง Custom ROM, การรูท, การสำรองข้อมูลระบบ หรือการกู้เคร",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjuxeN6qVveC5U_C9j2ABOPpgemSCf7wr0hz5fQpU2-Oe5Sh6LGe8aBql9yqcDe1wWvgkR8IOhdOOF-AZutHKAeYXWCqd5wI7_qaHLqcer0IKXFl5YuZKaWW39RolU_FxmIUx1krzVtXlrY2_i8c2Kx2vWcdz0TTwyZIEpm4yNMK85iQi98u4obPEzzKcTU=s72-w640-h349-c"
+ },
+ {
+  "title": "Evolution X: คัสตอมรอมสาย Pixel ที่ครองใจนักแต่งโทรศัพท์",
+  "link": "https://jirawath.blogspot.com/2026/07/evolution-x-pixel.html",
+  "source": "Jirawath.blog",
+  "published": "2026-07-25T09:08:06+00:00",
+  "summary": "&nbsp; Evolution X คืออะไร Evolution X เป็นคัสตอมรอม (Custom ROM) สำหรับ Android ที่ต่อยอดมาจากฐานของ LineageOS โดยมีจุดขายหลักคือการจำลอง \"ประสบการณ์แบบ Google Pixel\" ให้กับโทรศัพท์ยี่ห้ออื่นที่ไม่ใช่ Pixel พร้อมเสริมลู",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib9fMDGqE-L8snrctZt1Eu9Ieb5oveRrfPrtNDc1ruh3p9VcXYxnUmole5XXTL1VSIqjh4Br71oWJCEczibV1qYMAXS6KuRGPmjP8TwXvgwJEyyrm34ahaI1YKnFSRn-qWDFd26AH5nmGb4VPTtjkKuPOvIc1ca3wnRl8U1ofEi5TFYaPMO3j4Gza1nUl6/s72-w400-h219-c/Gemini_Generated_Image_dy5vdcdy5vdcdy5v.png"
+ },
+ {
+  "title": "ด้านมืดของความฉลาด: เมื่อ AI กำลังทำโลก \"ร้อน\" ขึ้นทุกวินาที",
+  "link": "https://jirawath.blogspot.com/2026/06/ai-app.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-25T08:17:00+00:00",
+  "summary": "ในยุคที่ปัญญาประดิษฐ์ (AI) อย่าง ChatGPT, Midjourney หรือระบบวิเคราะห์ข้อมูลขั้นสูงเข้ามามีบทบาทในชีวิตประจำวัน เรามักจะตื่นตาตื่นใจกับความสามารถอันอัจฉริยะของมัน แต่เบื้องหลังคำตอบที่ชาญฉลาดและรูปภาพที่สวยงามเหล่านั้น ม",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj89i3UF23G5-QdWUzYlrydsRtpAVROV6Nlhs-wvO9DNn6PeuC-lqQlMmbUMuppbTqB05CTmlfHs39nf4UFoS9BG3zS7gULUZ8Iwgvs1GgBuKNT3XWnw0mCVdTdaQJbfzCIZRsiB28qfllrU6a1Xxh2OvzNSxgC9bYvPbE0N7BaVyZkcotz-0pSDGRzuEup/s72-w400-h224-c/Gemini_Generated_Image_o6cgqjo6cgqjo6cg.png"
+ },
+ {
+  "title": "พลังแห่งอนาคต: เมื่อ AI จับมือกับเทคโนโลยีใหม่ เพื่อมวลมนุษยชาติ",
+  "link": "https://jirawath.blogspot.com/2026/06/ai.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-19T07:11:27+00:00",
+  "summary": "มนุษยชาติกำลังก้าวเข้าสู่ยุคที่ไม่ได้ใช้ AI เพียงเพื่อความสะดวกสบายหรือการเพิ่มมูลค่าทางเศรษฐกิจเท่านั้น แต่เรากำลังเข้าสู่เทรนด์ที่เรียกว่า \"AI for Humanity\" หรือการนำปัญญาประดิษฐ์มาเป็นเครื่องมือหลักในการขับเคลื่อนสิ่ง",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz4OZr00YuhZQZ98e4gsOXZT7aMPt8al2uZRdtp_NsSV3tGMyWkMXhrYBhnUdjBtwlfyQzRkJrRhvkVyeEu9rl7TSgomhYYc-hrWRx8MZ7UVG-s8o8-B34PQu-goPHHLMPUWs3_LTzxagzIrO8yVeMwr3xdRGfV7uFgTcRWR2S-fPk-auWJZlXUvH0dqtv/s72-w400-h219-c/Gemini_Generated_Image_ubhua8ubhua8ubhu.png"
+ },
+ {
+  "title": "ลองให้ AI สร้าง App สำหรับคำนวณการใช้เงินไทยช่วยไทยพลัส 60/40",
+  "link": "https://jirawath.blogspot.com/2026/06/ai-app-6040.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-11T08:57:33+00:00",
+  "summary": "เครื่องคำนวณ ไทยช่วยไทยพลัส 60/40 &amp; กระทรวงการคลัง 2569 ไทยช่วยไทยพลัส 60/40 คำนวณ · บันทึก · ติดตามยอดสะสม 🧮 คำนวณ 📋 ประวัติ 📊 สรุปรายเดือน ℹ️ ข้อมูล 👥 ประชาชนทั่วไป 🟡 บัตรสวัสดิการ เดือนที่ใช้จ่าย มิ.ย. 2569 ก.ค. 2",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii5cXNI2eIXHE-8h21x44TguDJCoD4oart5OX1n45VW4vDNV-0qGUjLykwM2uzgp2W2rcTTymeGyrcf014SExv-Fdm0P3o23KNYxSuQ1R03vyqONMeDl2Ae1fjNkuQ2qR7KJXpgxvkHv0CMJIz0x2evsSVJFffoJN1ruxF9aJW_eNJNI19VVobaI5XY7el/s72-c/Image%2083.png"
+ },
+ {
+  "title": "Custom ROM Android: รวมความรู้ รอมยอดนิยม และคู่มือการติดตั้งฉบับสมบูรณ์ 2026",
+  "link": "https://jirawath.blogspot.com/2026/06/custom-rom-android-2026.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-11T07:12:06+00:00",
+  "summary": "ตั้งแต่ผมเริ่มเขียนบล็อกเรื่อง Custom rom ในที่สุด AI ก็ช่วยย่อยทุกองค์ความรู้ให้หมดแล้ว หลังจากนี้ไป เราจะมีอะไรมาเล่าอีกเปล่านิ Custom ROM Android: คู่มือฉบับสมบูรณ์ บทความนี้รวบรวมข้อมูลเกี่ยวกับ Custom ROM ยอดนิยม วิ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjys9bN0OtN3s29Ka5nxmDaPKhUOxVgVgZiHhH7ZbAqD5GNtg37IOHRv_TFqaKyfgl_1Sgo95CgqjoXfO1K-ibVCOjOCVd1MJiJfEbJ62K_W_i7TAWBC71r09ZQoHLHEy5ogYNxRxj20zLzz_ZFvyOYCmryli129l3PwTeN3oqR0OafeBNjBv_IUe6IV-jj/s72-w400-h219-c/Gemini_Generated_Image_lullyclullyclull.png"
+ },
+ {
+  "title": "Apple เปิดยุค Siri AI พร้อมส่งไม้ต่อ ครั้งสุดท้ายของ Tim Cook",
+  "link": "https://jirawath.blogspot.com/2026/06/apple-siri-ai-tim-cook.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-09T07:11:01+00:00",
+  "summary": "&amp;&amp; Apple เปิดยุค Siri AI พร้อมส่งไม้ต่อครั้งสุดท้ายของ Tim Cook เมื่อคืนที่ผ่านมา Apple จัด WWDC 2026 keynote อย่างเป็นทางการที่ Steve Jobs Theater ใน Apple Park และนี่คือ keynote ครั้งสุดท้ายของ Tim Cook ในฐานะ ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0bH6QIrd5nES0YT_eLgS4A0RAPASxFe2fHamABIdx93jsBAmRVjSpC_uQW30-5l6KfpyJ7-y3Q3sBGrPGDAfT-lPnPrsluK1YpZaIu8IIvxaRV0oGEpaHAksH5iWd6mcDOXqGoqejmtIPT6G_on13RLmGEAMU4BQbhWOe0hbys6e30c1wMA_hmskrHG5u/s72-w400-h219-c/Gemini_Generated_Image_6tp66s6tp66s6tp6.png"
+ },
+ {
+  "title": "Seamless Updates บน Android: การอัปเดตระบบที่ราบรื่น ไร้รอยต่อ",
+  "link": "https://jirawath.blogspot.com/2026/06/seamless-updates-android.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-08T03:33:58+00:00",
+  "summary": "ลองจินตนาการถึงยุคที่เรากดอัปเดตระบบปฏิบัติการบนสมาร์ทโฟน แล้วหน้าจอจะขึ้นรูปหุ่นยนต์ Android สีเขียวพร้อมแถบดาวน์โหลดที่วิ่งอย่างช้าๆ ในระหว่างนั้นเราทำได้เพียงแค่นั่งรอ โดยไม่สามารถใช้โทรศัพท์ติดต่อใครหรือเล่นแอปใดๆ ได",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC6lLwsnOG1TbCnbDPrZCNvAeMG0H-HvfkR8HTleIyyp7uORt9qwLdwUcKtOs5LK69LO8UcOYnPCm4IZF87Vm5HgByYEd0hjyJ58DFxIpQv3qCaE0ARm3aK6IFope6YGzA1JHhyBbgWO0A3RTE2CV4rDX4earT7xK_5LGqeEwhyphenhyphenK2tj5joPy_XPeIMNLx2/s72-w400-h219-c/Gemini_Generated_Image_jr894ijr894ijr89.png"
+ },
+ {
+  "title": "ก้าวต่อไปของ IT Support: จาก \"ผู้ซ่อม\" สู่ \"ผู้ขับเคลื่อน\"",
+  "link": "https://jirawath.blogspot.com/2026/06/it-support.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-05T07:14:57+00:00",
+  "summary": "ในยุคที่ AI สามารถเขียนโค้ดได้อย่างลื่นไหล ระบบ Cloud แทบจะจัดการตัวเองได้ และอุปกรณ์เทคโนโลยีต่าง ๆ มีระบบ Automation ที่อัจฉริยะขึ้น คำถามที่ว่า \"IT Support จะยังอยู่รอดไหม?\" จึงเป็นคำถามที่คนในสายงานนี้ถวิลหาคำตอบมากท",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5T9srlax1mboZQymS4QubU1u9FpeaRoWbb4GoQPMHfbPvuB_OlzY5gTiI1xW-4tfzcQokSVgrnMcoNrsy2Zgv3ynyLuD5CJFESIiW9Cr2NLuHJPieO8p4nroAhQSLmJQ0WAc_3IHLJS2vjaeSn5KAIBmbmTaGq3_sRJa__Rz2PYc8Kt_-JVnhNlmxgys6/s72-w400-h219-c/Gemini_Generated_Image_9fc3xw9fc3xw9fc3.png"
+ },
+ {
+  "title": "คู่มือ AI Tools ที่คุณต้องรู้ รวม AI ยอดนิยมในปี 2026",
+  "link": "https://jirawath.blogspot.com/2026/06/ai-tools-ai-2026.html",
+  "source": "Jirawath.blog",
+  "published": "2026-06-04T06:00:08+00:00",
+  "summary": "🚀 อัปเดตมิถุนายน 2026 คู่มือ AI Tools 2026 ฉบับสมบูรณ์ รวม AI ยอดนิยมพร้อมราคา ข้อดี ข้อจำกัด และคำแนะนำว่าเหมาะกับใคร — อ่านจบเลือกได้เลย 10+ AI แนะนำ 3 หมวดหมู่ $0 เริ่มต้นฟรี ภาพรวมราคาปี 2026: ราคา Pro tier มาตรฐานอย",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCG963NSXTmoABJ_EkgBzH51pHTXvHW_x3eFfTxtQyEATkCxf-kwWaKtrwnoL3s_fmFS1ZjO6slh-NC_CqvkJ2mZmzQhEqfewtmlZsOnE_6-4WKZTvlvVbLJ1C6TGGpJugJvPhV5lZP-6I9TUkdUP7GBcbNA8pGcSZCX5npX_NMScCgz2VRFw1kn5nc8CC/s72-w400-h219-c/watermarked_img_10987010603895306231.jpg"
+ },
+ {
+  "title": "อัปเดต AI บน Android จาก Google I/O 2026 — สิ่งที่นักพัฒนาต้องรู้",
+  "link": "https://jirawath.blogspot.com/2026/05/ai-android-google-io-2026.html",
+  "source": "Jirawath.blog",
+  "published": "2026-05-29T07:45:04+00:00",
+  "summary": "ในงาน Google I/O 2026 Google ได้ประกาศทิศทางใหม่ของ Android — การเปลี่ยนผ่านจากระบบปฏิบัติการทั่วไปไปสู่ \"ระบบอัจฉริยะ\" (Intelligence System) พร้อมเปิดตัวเครื่องมือที่ช่วยให้นักพัฒนาสามารถฝัง AI ของ Google เข้าไปในแอปได้",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhl1wHgZCq1a5pep97t1j7ZJbEC3t3N3CC8m9t0NZTpRmpoOo09GR1g7sB6kzjMP81uZGfQ2RlG1b6ZDs9sANe13RHnPZoWyap5-D2EbUCj-W0lFzQ286Cnscm5ExAi6smzD3mm43EoF4PWoazaxERB2nH7_O0UG4VW7dYlIdH1IIeV01RQaDxKI85W1zI/s72-w640-h190-c/BLOG%20HERO_BLOGGER@2x.png"
  }
 ]
