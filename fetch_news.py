@@ -46,7 +46,10 @@ def iso(entry):
 
 
 def clean(html):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()[:220]
+    """ตัดแท็ก HTML, แปลง entity (เช่น &#8230;) และตัดท้ายข้อความที่เว็บ WordPress แปะมา ("The post ... appeared first on ...")"""
+    text = unescape(re.sub(r"<[^>]+>", " ", html or ""))
+    text = re.sub(r"\s*The post .*? appeared first on .*$", "", text, flags=re.S)
+    return re.sub(r"\s+", " ", text).strip()[:220]
 
 
 def image(entry):
@@ -119,6 +122,8 @@ seen = set(seen_list)
 news = {i["link"]: i for i in read(NEWS_FILE, [])}
 
 # ลบข่าวของฟีดที่ถูกลบออกจาก feeds.json แล้ว (ป้องกันกรณีไฟล์ feeds.json ว่างจนลบข่าวทั้งหมด)
+for v in news.values():  # ล้างข่าวเก่าที่เก็บไว้ก่อนหน้า (entity และข้อความท้ายที่ไม่ต้องการ)
+    v["title"], v["summary"] = clean(v.get("title")), clean(v.get("summary"))
 names = {f.get("name") or f["url"] for f in cfg.get("feeds", [])}
 if names:
     news = {k: v for k, v in news.items() if v.get("source") in names}

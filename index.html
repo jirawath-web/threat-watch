@@ -58,15 +58,21 @@ input[type=text],input[type=search]{width:100%;font:inherit;color:inherit;backgr
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 @media (prefers-reduced-motion:reduce){#scrim,#drawer{transition:none}}
 .act{flex-wrap:wrap;align-items:center}
-.share{display:inline-flex;gap:6px;margin-left:4px}
-.sh{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;line-height:1;text-decoration:none;color:#fff}
-.sh.fb{background:#1877f2}.sh.x{background:#14171a;border:1px solid var(--line)}.sh.ln{background:#05a248}
-@media (pointer:coarse){.sh{width:40px;height:40px}}
+.item{display:flex;flex-direction:column}
+.item .body{margin-bottom:12px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.foot .act{margin:0}
+.share{display:inline-flex;align-items:center;gap:6px}
+.sh{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:none;text-decoration:none}
+.sh svg{width:20px;height:20px;fill:currentColor}
+.sh.fb{color:#1877f2}.sh.x{color:var(--ink)}.sh.ln{color:#05a248}
+@media (hover:hover){.sh:hover{background:var(--bg)}}
+@media (pointer:coarse){.sh{width:44px;height:44px}}
 .sidenav{display:none}
 @media (pointer:coarse){.chip{min-height:44px}}
 @media (min-width:768px){
 .wrap{max-width:980px}
-.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
 .list .item{margin-bottom:0}
 .th{width:96px;height:96px}
 }
@@ -143,13 +149,14 @@ function hue(s){let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;r
 function img(i){const ph=Array.from(i.source||"?")[0].toUpperCase(),bg=`hsl(${hue(i.source)},38%,36%)`;
  if(i.image&&/^https:\/\//i.test(i.image))return `<img class="th" src="${esc(i.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(ph)}" data-bg="${bg}">`;
  return `<div class="th ph" style="background:${bg}" aria-hidden="true">${esc(ph)}</div>`}
+const ICO={fb:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.6V3.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.5H8.3V13H11v8h3.5z"/></svg>',x:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',ln:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-4.7 0-8.5 3-8.5 6.8 0 3.3 2.9 6.1 6.9 6.6.3.1.6.3.5.7l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8.1-6c1-1.1 1.6-2.2 1.6-3.4 0-3.8-3.8-6.1-9.4-6.1z" transform="translate(-.5 0)"/></svg>'};
 function share(i){const l=safe(i.link);if(l==="#")return"";const u=encodeURIComponent(l),t=encodeURIComponent(i.title||"");
- const L=[["Facebook","f","https://www.facebook.com/sharer/sharer.php?u="+u,"fb"],["X","X","https://twitter.com/intent/tweet?url="+u+"&text="+t,"x"],["LINE","L","https://social-plugins.line.me/lineit/share?url="+u,"ln"]];
- return `<span class="share">${L.map(([n,s,h,c])=>`<a class="sh ${c}" href="${esc(h)}" target="_blank" rel="noopener noreferrer" aria-label="แชร์ไป ${n}" title="แชร์ไป ${n}">${s}</a>`).join("")}</span>`}
+ const L=[["Facebook","fb","https://www.facebook.com/sharer/sharer.php?u="+u],["X","x","https://twitter.com/intent/tweet?url="+u+"&text="+t],["LINE","ln","https://social-plugins.line.me/lineit/share?url="+u]];
+ return `<span class="share">${L.map(([n,c,h])=>`<a class="sh ${c}" href="${esc(h)}" target="_blank" rel="noopener noreferrer" aria-label="แชร์ไป ${n}" title="แชร์ไป ${n}">${ICO[c]}</a>`).join("")}</span>`}
 function card(i){const s=sev(i),on=saved.includes(i.link);
  return `<article class="item ${s}"><div class="meta"><span class="sev">${SEV[s]}</span><span>${esc(i.source)}</span><span>${esc(fmt(i.published))}</span></div>
  <h2><a href="${esc(safe(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a></h2>
- <div class="body">${img(i)}<div class="txt">${i.summary?`<p>${esc(i.summary)}</p>`:""}<div class="act"><a class="chip" href="${esc(safe(i.link))}" target="_blank" rel="noopener">อ่านต่อ</a><button class="chip" data-save="${esc(i.link)}" aria-pressed="${on}">${on?"บันทึกแล้ว":"บันทึก"}</button>${share(i)}</div></div></div></article>`}
+ <div class="body">${img(i)}<div class="txt">${i.summary?`<p>${esc(i.summary)}</p>`:""}</div></div><div class="foot"><div class="act"><a class="chip" href="${esc(safe(i.link))}" target="_blank" rel="noopener">อ่านต่อ</a><button class="chip" data-save="${esc(i.link)}" aria-pressed="${on}">${on?"บันทึกแล้ว":"บันทึก"}</button></div>${share(i)}</div></article>`}
 function list(){let a=items.filter(i=>!off.has(i.source));
  if(q)a=a.filter(i=>((i.title||"")+(i.summary||"")).toLowerCase().includes(q));
  if(tab==="urgent")a=a.filter(i=>["critical","high"].includes(sev(i)));
