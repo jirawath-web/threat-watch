@@ -1,5 +1,15 @@
 [
  {
+  "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+  "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T16:46:07+00:00",
+  "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDS",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
   "source": "TechCrunch AI",
@@ -24,10 +34,19 @@
   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
   "source": "BleepingComputer",
   "published": "2026-12-16T15:28:51+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and ",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and",
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
   "imgTried": true
+ },
+ {
+  "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+  "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "source": "The Hacker News",
+  "published": "2026-12-16T15:16:11+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
  },
  {
   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
@@ -1770,16 +1789,6 @@
   "imgTried": true
  },
  {
-  "title": "EVE Online data breach exposes players' real-world identities",
-  "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-  "source": "BleepingComputer",
-  "published": "2026-12-12T17:50:56+00:00",
-  "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg",
-  "imgTried": true
- },
- {
   "title": "OpenAI reportedly sees major revenue slowdown",
   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
   "source": "TechCrunch AI",
@@ -1826,15 +1835,6 @@
   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
- },
- {
-  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-  "source": "The Hacker News",
-  "published": "2026-12-12T10:10:06+00:00",
-  "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
  },
  {
   "title": "AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น และองค์กรต้องป้องกันเอเจนต์อย่างไรในมุม HP - Techsauce",
