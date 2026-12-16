@@ -1,5 +1,55 @@
 [
  {
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T20:48:54+00:00",
+  "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+  "imgTried": true
+ },
+ {
+  "title": "Resy dining reservation service taken offline after security incident",
+  "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T20:46:03+00:00",
+  "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T20:42:34+00:00",
+  "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T20:40:00+00:00",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Muse arrives on Meta AI glasses in the US",
+  "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T20:38:07+00:00",
+  "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+  "imgTried": true
+ },
+ {
   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
   "source": "The Hacker News",
@@ -1396,16 +1446,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft says December security updates may fail on some PCs",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T11:46:23+00:00",
-  "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows-Update-error.jpg",
-  "imgTried": true
- },
- {
   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
   "source": "The Hacker News",
@@ -1432,16 +1472,6 @@
   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential a",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
- },
- {
-  "title": "Deloitte discloses data breach affecting employee payroll info",
-  "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T10:40:07+00:00",
-  "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/deloitte__headpic.jpg",
-  "imgTried": true
  },
  {
   "title": "Hermes Agent ออกเวอร์ชัน 1.0 ปรับปรุงแคช Prompt ลดการเรียก API ลง 15%",
@@ -1730,26 +1760,6 @@
   "imgTried": true
  },
  {
-  "title": "There’s more to the AI viking slop that’s circulating on the internet",
-  "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-13T16:00:00+00:00",
-  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-  "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-13T15:00:00+00:00",
-  "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ",
   "link": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%ab%e0%b8%a5%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab-2/",
   "source": "Cyber News by thaicert.or.th",
@@ -1804,16 +1814,6 @@
   "summary": "เกิดเหตุการณ์สุดเหลือเชื่อเกิดขึ้นที่ประเทศอินเดีย เมื่ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/indian-teen-swallows-mobile-phone-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Google may have paused its work with data labeling startup Mercor",
-  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-12T20:50:56+00:00",
-  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
   "imgTried": true
  },
  {

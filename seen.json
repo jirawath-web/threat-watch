@@ -1,9 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2dUVS02OXZndmxqX3lxN3FvYkV0XzVPSjhYMDNXb2t3YWJ4MjNsQnpoeHV6cExlaFVENEphMFpRVkhyTko3a2ZnVTZ4bERFR01FWWhSaUpSS0lMalM5TDdmekhTOHpVRXBoYjJaenBBNzlrUXY1RmpIWlZVQlJudXdFLWhvSVFUSFpfNFJ3?oc=5",
- "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWFKeE83aFVDVmxUODdhTUQ0ZktueXVhcGY3Y0lhVjRoSmZiSmNiYmVFVGVHdldFXzduYnFaa1c3Z052M0tmTVYzQnJFUmJEZmFBSGwteGgzUkVyVE5PUWcySVc3cXpsTWFfRUd3aWF4TTRlZUR3SFdrUmp0d19Ua2hDYzV2bXVRdmxGMGpHUjVuZDJNZHFYMEx0ZzNpZXkya3RaUGkyQXJGQngxM1lpdHh6V0poLWpTeGh6bUZ3?oc=5",
- "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXBEVWdlZnJhb0MzTGhfNGltdjc2U2oxWU9reG1UTEFvNlJ3TU11SFBySWlvTHVqVkJkYmFta1BTSi1kc0NnMnZrUFllWVdzSGZtNDVIVGc0Z1BaVWp5VnRkb0oxZnJjcnlUYXhPdUVacW1nWUt0U0ZFekFOU01Sc2Y0N2w?oc=5",
- "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVJpeGRJYmsxZmdHQzU5T0FLT3lQaTNPMFlpUnllRVd4QjF6Z0lKd2Z2REgxcDVHNnAzZS1xTUF4czFjcGdMTnlYSEtuSFY5THg3RDBBUkJjX2JOdVNieHhCOUhVbUp0SElxNi1XalNlUTA4YWE1VmpMSDRfbXBKNHNOUjk4Q0ht?oc=5",
- "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmg4R182NkdwbkNuZ191R0FSNHhIVlFmVnJoRFJ1M1FqYm5kTFozaW1NSVBZQjd1NUh5ZndPRzQyR3A3ak5OcGthUk51Ni00TGRicHZ6M2QtN3pSVFVqVXF3d0I4R2E4YS1MQms5SVBxU3c0anl6NERnQ2tFTGp4Wl9mcERpcG93aDdPQ09NSUtQYXVyZFZnMWxuRlNYRFFYaDN2MUZ3WEhGaWxjU2JKUV8tTko3TEQ3WWpsa2l3Z3JsSGdSaEVudy13VmlVS0U?oc=5",
  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWxsYUVPMXRXTFdZcjhkU013UjhBSkNoWjNSbzA3SF92Z0x4ZTJpQ0hiMGFGeUw2N0Z5T3pLUWpneW10VW5CWmlUQnFWUnBHeEFBYzRRUVFKeU5yLUxXX0JGZ1FseEJHcFp6TW1KWk9HaVBEbnlfUWUtY0YzSHQxQXl5RjZZQzRlNXRFcF9wYjVoZGVBbmZuT0pxcXBOS1Z3OW9yc3ZXTmE4V2lzd1VreHg3WWtxSmtE?oc=5",
  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR24yc0txT0dTeTN6VHJ3RmhBSWM2MFdTRXk1dFVFTWU1enpNUFRtOGZpeGdUZDc2RE5IQlpiSG5wTGlLUnhOckwwUmlwcndBaFVFd3BaTG83OFg2OHo4NkY2YVhiY2FXNW9oS0xKRzVTTFJFelJudW1jYlBQRDM3emRQcHVDNVBJeTlRSXhwaWFkZ0txN2RXYTRzc0NwNFRFcWo5QVNCNEhDN0txS0JrUDR3?oc=5",
  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVluSGhWNGkyRE9IRXlycTFVLVY3Qlg5dkMtOUNqYy12Rmh1Uk42SVdvT1UyUGJia2JtY0tORG52VF8zWUhsVkF6UHo1dHEwd2ZDWkZJcGt5MVJ5dm0xOGNNSE9ScVJWZlZKYUJMWEJJeWJpMkU2akZvX3NZQlFNU0c0WQ?oc=5",
@@ -2998,5 +2993,10 @@
  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
- "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+ "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+ "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+ "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+ "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+ "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+ "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
 ]
