@@ -1,5 +1,24 @@
 [
  {
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T07:19:18+00:00",
+  "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/MetLife-HQ.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-12-16T06:26:32+00:00",
+  "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg"
+ },
+ {
   "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
   "link": "https://www.blognone.com/node/152434",
   "source": "Blognone News",
@@ -18,6 +37,15 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
   "imgTried": true
+ },
+ {
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-16T05:46:48+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg"
  },
  {
   "title": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย)",
@@ -1564,16 +1592,6 @@
   "imgTried": true
  },
  {
-  "title": "FL Studio tells users 'please update' to fix code execution flaw",
-  "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T17:30:58+00:00",
-  "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg",
-  "imgTried": true
- },
- {
   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "source": "The Hacker News",
@@ -1670,15 +1688,6 @@
   "imgTried": true
  },
  {
-  "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-  "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-  "source": "The Hacker News",
-  "published": "2026-12-11T09:19:37+00:00",
-  "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNnVZJAGcN8TOA2z18vNhSUL7IhvsGffXomrIfnVV-ZzgKhwK0vJcnr3KLMTqeaACorBdslPuzgivCImWgl0a2BJHpUOFr4hb9EaXPFDcAkP5i9wnAgfPYIb3yIN4AbuO4qRQi2uaVupLhlS5MMAUjIOkaj27ABfgyouQhFQ9pDH5GxbcfqVBciRcU23y/s1600/sharepoint-citrix.jpg"
- },
- {
   "title": "ไทย ซีคอม จับมือ AVTEL เสริมระบบรักษาความปลอดภัย Data Center ในไทย - Thansettakij",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZHliemdBUlozQkRUTFppX2dvYXRMUkJkZ2FJU0NRSWhhUEJZUC1KaksxQ2lVdDZHeWVZallVSm85dl8xRGtUSGU5Q242eVprZnVfWHhpTUMwZw?oc=5",
   "source": "Google News: Security",
@@ -1696,15 +1705,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post แจ้งเตือน! พบความพยายามโจมตี Ivanti ITSM หลังเปิดเผยช่องโหว่ระดับ Critical เสี่ยงถูกเข้าควบคุมระบบ first appeared on Thailand Computer Emergency ",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-ITSM-1024x576.png"
- },
- {
-  "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-  "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-  "source": "The Hacker News",
-  "published": "2026-12-11T08:13:21+00:00",
-  "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg"
  },
  {
   "title": "Apache HTTP Server แก้ไขช่องโหว่ใน HTTP/2 เสี่ยงถูกสั่งให้ระบบประมวลผลคำสั่งที่เป็นอันตราย",
