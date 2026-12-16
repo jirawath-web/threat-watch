@@ -1,5 +1,33 @@
 [
  {
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T17:39:53+00:00",
+  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+  "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "source": "The Hacker News",
+  "published": "2026-12-16T17:00:55+00:00",
+  "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
+ },
+ {
+  "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "source": "The Hacker News",
+  "published": "2026-12-16T16:56:17+00:00",
+  "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed ",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
+ },
+ {
   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
   "source": "BleepingComputer",
@@ -1819,24 +1847,6 @@
   "imgTried": true
  },
  {
-  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-  "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-  "source": "The Hacker News",
-  "published": "2026-12-12T11:48:35+00:00",
-  "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
- },
- {
-  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-  "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-  "source": "The Hacker News",
-  "published": "2026-12-12T10:53:27+00:00",
-  "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
- },
- {
   "title": "AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น และองค์กรต้องป้องกันเอเจนต์อย่างไรในมุม HP - Techsauce",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXRmeUhObVlZOVlyY1lfcHdZX3dCbDVoS0VmLUw3MXBKc0lxdW85NDB4US1xMm1NaHF1aGwwZ1cycmktWmRSQk9kSllrZmUxMGZYdm5zYUxJcEY0djZjZlZXTS1jc045TFRJX1prQmpqRHRfSjNwZnFwTmtrWUhxR2JXLXFoZw?oc=5",
   "source": "Google News: Security",
@@ -1854,16 +1864,6 @@
   "summary": "ใครที่ตัดคลิป Reels บนมือถือแล้วมีโปรเจกต์ค้างอยู่จนพื้ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/instagram-edits-cloud-free-10gb-a.jpg",
-  "imgTried": true
- },
- {
-  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-  "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-12T00:11:21+00:00",
-  "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
   "imgTried": true
  },
  {
