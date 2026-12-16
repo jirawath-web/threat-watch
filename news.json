@@ -1,5 +1,15 @@
 [
  {
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T19:04:36+00:00",
+  "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Cisco.jpg",
+  "imgTried": true
+ },
+ {
   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
   "source": "BleepingComputer",
@@ -1479,16 +1489,6 @@
   "summary": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย | The Bangkok Insight LINE TODAY",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T08:44:29+00:00",
-  "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg",
   "imgTried": true
  },
  {
