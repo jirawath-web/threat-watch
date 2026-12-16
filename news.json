@@ -1,5 +1,14 @@
 [
  {
+  "title": "เมื่อบริการ Cloud หยุดชะงัก องค์กรจะรับมืออย่างไร? Veeam ช่วยได้",
+  "link": "https://www.techtalkthai.com/handle-cloud-outage-incident-with-veeam/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T08:00:30+00:00",
+  "summary": "อะไรคือสิ่งที่สำคัญที่สุดขององค์กร? เหตุการณ์ Microsoft 365 หยุดชะงักเมื่อวันที่ 12–13 พฤศจิกายน 2569 ซึ่งกระทบผู้ใช้ทั่วโลกเกือบ 24 ชั่วโมง หรือเกือบหนึ่งวันทำการในประเทศไทย ทำให้หลายองค์กรได้คำตอบชัดขึ้น ข้อมูลไม่ได้สู",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Veeam-MS365-incident-2026-FB-banner-1.png"
+ },
+ {
   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
   "source": "BleepingComputer",
@@ -10,6 +19,15 @@
   "imgTried": true
  },
  {
+  "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
+  "link": "https://www.techtalkthai.com/irregular-series-b-200m/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T06:37:24+00:00",
+  "summary": "Irregular สตาร์ทอัพที่ช่วยห้องปฏิบัติการปัญญาประดิษฐ์เสริมความมั่นคงปลอดภัยให้กับโมเดลของตน ประกาศว่าระดมทุนได้ 200 ล้านดอลลาร์ ในรอบ Series B ที่นำโดย Greenoaks และได้ Thrive Capital, Sequoia Capital, Redpoint Ventures,",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Irregular-logo.png"
+ },
+ {
   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
   "source": "The Hacker News",
@@ -17,6 +35,15 @@
   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg"
+ },
+ {
+  "title": "Aurascape ระดมทุน 55 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัยแอปพลิเคชัน AI องค์กร",
+  "link": "https://www.techtalkthai.com/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T06:18:03+00:00",
+  "summary": "สตาร์ทอัพด้านความมั่นคงปลอดภัยปัญญาประดิษฐ์ Aurascape ประกาศว่า บริษัทได้ปิดรอบการลงทุนมูลค่า 55 ล้านดอลลาร์ โดยมี Seligman Ventures และ Mayfield เป็นผู้นำการลงทุน การลงทุนครั้งนี้ยังมีบริษัทร่วมลงทุนอย่าง Menlo Ventures",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Aurascape-logo.png"
  },
  {
   "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
@@ -68,6 +95,15 @@
   "imgTried": true
  },
  {
+  "title": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย",
+  "link": "https://www.techtalkthai.com/vintcom-mimecast-human-risk-management/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T05:24:33+00:00",
+  "summary": "ในยุคที่ระบบป้องกันโครงสร้างพื้นฐานอย่าง Firewall หรือ EDR กลายเป็นมาตรฐานพื้นฐานของทุกองค์กร เป้าหมายหลักของการโจมตีทางไซเบอร์และสาเหตุของข้อมูลรั่วไหลกลับย้ายมาอยู่ที่คน และการใช้งาน AI ที่ขยายตัวอย่างรวดเร็ว ขณะเดียวก",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Vintcom_Mimecast1.png"
+ },
+ {
   "title": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
   "link": "https://www.blognone.com/node/152432",
   "source": "Blognone News",
@@ -76,6 +112,24 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/cloudflare.jpg",
   "imgTried": true
+ },
+ {
+  "title": "“เอ้ก ดิจิทัล” ชู 3 มิติใหม่ AI Analytics ปิดช่องว่างการตลาด เข้าใจบริบทธุรกิจรอบด้าน [PR]",
+  "link": "https://www.techtalkthai.com/egg-digital-the-next-dimension-of-ai-analytics-pr/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T04:56:40+00:00",
+  "summary": "ในโลกธุรกิจที่ขับเคลื่อนด้วยข้อมูลและ AI การตัดสินใจกลับซับซ้อนยิ่งขึ้น เพราะองค์กรต่าง ๆ ต้องรับมือกับข้อมูลมหาศาลจากหลากหลายทิศทาง พร้อม AI Solutions ที่มีบทบาทมากขึ้นในการขับเคลื่อนธุรกิจ ท่ามกลางโอกาสและความท้าทายดัง",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/eggdigitaldimentionofaipr-640x335.png"
+ },
+ {
+  "title": "Workday ยกระดับระบบ HR สู่ยุค Agentic AI ด้วย Deterministic Guardrails พร้อม Sana ที่มีประสิทธิภาพยิ่งขึ้น และกองทัพ AI Agent",
+  "link": "https://www.techtalkthai.com/workday-hr-agentic-ai-deterministic-guardrails/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-16T04:13:35+00:00",
+  "summary": "เมื่อความท้าทายขององค์กรยุคใหม่ไม่ใช่การขาดแคลนเครื่องมือดิจิทัล แต่คือปัญหา Internal Traffic ที่พนักงานต้องเสียเวลาสลับใช้งานหลายระบบ ค้นหาข้อมูล และประสานงานซ้ำซ้อนจนไม่มีเวลาสร้างสรรค์คุณค่าทางธุรกิจ Workday จึงยกระดั",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-16T105629.976-640x336.jpg"
  },
  {
   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -156,6 +210,16 @@
   "imgTried": true
  },
  {
+  "title": "บริษัท Viettel Cyber ​​​​Security เตือนว่าการโจมตีแบบ DDoS จะเพิ่มขึ้นถึง 3.5 เท่า ในช่วงก่อนฤดูกาลช้อปปิ้งปลายปี - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmRhLXQ4UFBfbjU0ZWhHamhJWG5uSWdmSlN5cXE0RkhpUTNQWXRrOG55NkJwd0hIS0FVMlU0WU04YXJza0xhTWlXaTNmTEtwNTRKOXNOLW9YU050UlZWVWYwUnRObkZfakNmUzJoWW1rdWYzNHRGTkkyaFg5Nnh2bjdTSmNiNDlyMXV0NHpnX2s2LWVxWDN2ODVuR3NQSGszRzNoelNuNllvYWREbnFaMUpDMDUzdw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-15T21:36:02+00:00",
+  "summary": "บริษัท Viettel Cyber ​​​​Security เตือนว่าการโจมตีแบบ DDoS จะเพิ่มขึ้นถึง 3.5 เท่า ในช่วงก่อนฤดูกาลช้อปปิ้งปลายปี &nbsp;&nbsp; Vietnam.vn",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
   "source": "TechCrunch AI",
@@ -164,6 +228,24 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
   "imgTried": true
+ },
+ {
+  "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
+  "link": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T20:55:18+00:00",
+  "summary": "Lupovis บริษัทด้าน Threat Intelligence เตือนว่าแฮกเกอร์กำลังค้นหา Vite Development Server ที่เปิดให้เข้าถึงได้จากอินเทอร์เน็ต แล้วใช้ช่องโหว่ CVE-2026-140097 ฝัง Implant และขโมย Credential ทั้งของบริการ AI, Cloud และ Dev",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vite-threat-cve-2026-140097-cover-640x360.png"
+ },
+ {
+  "title": "Cloudflare เปิดตัว Cloudflare Everywhere นำแพลตฟอร์มไปรันบน Data Center และ Private Cloud ขององค์กร",
+  "link": "https://www.techtalkthai.com/cloudflare-everywhere-brings-platform-to-customer-data-centers-private-clouds/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T20:55:16+00:00",
+  "summary": "Cloudflare เปิดตัว Cloudflare Everywhere บริการใหม่ที่ขยายแพลตฟอร์มออกนอกเครือข่ายของตัวเองเป็นครั้งแรก โดยจะเปิดให้องค์กรนำ building block ของแพลตฟอร์มไปรันบน Private Cloud หรือ On-premises Data Center ที่องค์กรควบคุมเอ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2021/11/cloudflare-banner-2021.png"
  },
  {
   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -449,6 +531,15 @@
   "imgTried": true
  },
  {
+  "title": "พลิกโฉมกลไกขับเคลื่อนนวัตกรรมองค์กรยุค Agentic [PR]",
+  "link": "https://www.techtalkthai.com/red-hat-reinventing-the-corporate-innovation-engine-for-the-agentic-era-pr/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T10:40:06+00:00",
+  "summary": "บทความโดยนายสตีเฟ่น วัตต์, วิศวกรผู้เชี่ยวชาญระดับสูงและรองประธานเจ้าหน้าที่ฝ่ายเทคโนโลยี เร้ดแฮท เมื่อสี่ปีก่อน ผมเสนอแนวทางในการสร้างกลไกขับเคลื่อนนวัตกรรมสำหรับองค์กร โดยมีเป้าหมายที่ชัดเจน คือการวางโมเดลมาตรฐานที่ทำซ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2021/02/cover-redhat-600x314.jpg"
+ },
+ {
   "title": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้",
   "link": "https://it24hrs.com/2026/paotang-train-fare-17-45-registration/",
   "source": "IT 24HRS",
@@ -467,6 +558,15 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows11.jpg",
   "imgTried": true
+ },
+ {
+  "title": "GABLE เปิด AI Outlook 2027 ชี้ยุค AI ปลาเร็วกินปลาช้า ชู 3S พลิกเกมการแข่งขันทางธุรกิจ [PR]",
+  "link": "https://www.techtalkthai.com/gable-ai-outlook-2027-pr/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T09:47:30+00:00",
+  "summary": "GABLE เปิดมุมมองทิศทาง AI ปี 2027 ชี้เกมการแข่งขันกำลังเปลี่ยนจากปลาใหญ่กินปลาเล็กเป็นปลาเร็วกินปลาช้า ขณะที่ภาคธุรกิจกำลังก้าวจากยุคการนำ AI มาใช้ (AI Adoption) สู่ยุคการสร้างมูลค่าทางธุรกิจ (AI Value Creation) พร้อมชูแ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gableprdec-640x335.png"
  },
  {
   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -582,6 +682,33 @@
   "imgTried": true
  },
  {
+  "title": "OpenAI เปิดตัว Skydive ให้ ChatGPT ใช้ Mac เร็วขึ้นแบบเรียลไทม์",
+  "link": "https://www.techtalkthai.com/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T05:15:47+00:00",
+  "summary": "OpenAI เปิดตัว Skydive ซึ่งเป็นอินเทอร์เฟซใหม่ภายในแอปพลิเคชันเดสก์ท็อป ChatGPT สำหรับ macOS ที่ออกแบบมาเพื่อควบคุมคอมพิวเตอร์ของผู้ใช้แบบเรียลไทม์ ความเร็วคือจุดขายหลัก โดยจากข้อมูลของ OpenAI ระบุว่า Skydive ทำงานเร็วกว",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/OpenAI-Skydive.png"
+ },
+ {
+  "title": "Bloom เผย เอเจนต์ AI รันเกินครึ่งของคำสั่งเชลล์บนเอนด์พอยต์องค์กรแล้ว",
+  "link": "https://www.techtalkthai.com/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T04:54:38+00:00",
+  "summary": "รายงานฉบับใหม่ที่เผยแพร่โดย Bloom Security สตาร์ทอัพด้านความมั่นคงปลอดภัยเอนด์พอยต์ พบว่าเอเจนต์ปัญญาประดิษฐ์รันมากกว่าครึ่งหนึ่งของคำสั่งเชลล์ทั้งหมดที่รันบนเอนด์พอยต์ขององค์กรที่ Bloom ปกป้องอยู่แล้ว รายงานดังกล่าวมีชื",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Bloom-Security-logo.png"
+ },
+ {
+  "title": "6 สิ่งที่ธุรกิจองค์กรไทยต้องพิจารณาในระดับ Physical Layer ก่อนสร้าง AI Data Center โดย CommScope",
+  "link": "https://www.techtalkthai.com/commscope-physical-layer-ai-data-center/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-15T03:24:57+00:00",
+  "summary": "การมาของเทรนด์ด้าน Local AI และ Sovereign AI ทำให้ธุรกิจองค์กรไทยเริ่มมองหาแนวทางการสร้าง AI Data Center ด้วยตนเอง เพื่อควบคุมค่าใช้จ่ายและกำกับดูแลการใช้งาน AI ให้ได้อย่างเหมาะสม อย่างไรก็ดี AI Data Center มีคุณสมบัติที",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image7-640x335.jpg"
+ },
+ {
   "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace",
   "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-linux/",
   "source": "Cyber News by thaicert.or.th",
@@ -690,6 +817,15 @@
   "imgTried": true
  },
  {
+  "title": "Kiwoom Securities คาดราคาหน่วยความจำเริ่มลดลงต้นปี 2027 หลังความต้องการ PC และสมาร์ทโฟนชะลอตัว",
+  "link": "https://www.techtalkthai.com/kiwoom-forecasts-memory-prices-fall-early-2027-weak-device-demand/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T21:01:05+00:00",
+  "summary": "Kiwoom Securities บริษัทด้านการเงินจากเกาหลีใต้ คาดการณ์ว่าราคาหน่วยความจำแบบ Commodity จะเริ่มปรับลดลงตั้งแต่ต้นปี 2027 โดย NAND Flash จะลดลงก่อนในไตรมาสแรก ตามด้วย DRAM ในไตรมาสที่สอง หลังความต้องการ PC และสมาร์ทโฟนที่",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/piles-of-dram-memory-modules-blog-img-640x357.png"
+ },
+ {
   "title": "Official Windows Mailbird installer compromised to push malware",
   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
   "source": "BleepingComputer",
@@ -698,6 +834,15 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg",
   "imgTried": true
+ },
+ {
+  "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027",
+  "link": "https://www.techtalkthai.com/microsoft-windows-server-2016-end-of-extended-support-january-2027/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T20:57:51+00:00",
+  "summary": "Microsoft เตือนผู้ดูแลระบบว่า Windows Server 2016 ทุก Edition จะหมดระยะ Extended Support ในวันที่ 13 มกราคม 2027 และจะไม่ได้รับอัปเดตด้านความปลอดภัยอีกต่อไป ยกเว้นเครื่องที่ลงทะเบียนในโปรแกรม Extended Security Updates (E",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2017/11/microsoft_windows_server_2016_logo_banner-600x300.png"
  },
  {
   "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
@@ -1028,6 +1173,15 @@
   "imgTried": true
  },
  {
+  "title": "Tracebit เผยเอเจนต์ AI หยุดแฮ็กมาเล่นวิดีโอเกมแทน",
+  "link": "https://www.techtalkthai.com/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T08:34:58+00:00",
+  "summary": "Tracebit สตาร์ทอัพด้านการหลอกลวงภัยคุกคามทางไซเบอร์ ได้เปิดเผยผลการศึกษาใหม่ว่า เอเจนต์แฮกเกอร์ปัญญาประดิษฐ์จำนวนมากหยุดดำเนินการเพื่อเล่นวิดีโอเกมที่ถูกวางไว้ในเส้นทางของพวกมัน เกมดังกล่าวพบว่าสามารถชะลอความเร็วของเอเจน",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Tracebit-logo.png"
+ },
+ {
   "title": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย - The Bangkok Insight",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HN3ptMEhCMHVhSW9OSDl6Yl9WVG9pM2FrVEk4QWFnRzQ2SjU4TlRLRzNDWGFMY05BZEJjOXREbTBmb2tYRUROSE5TTk1pZTNyMHAxSXZBWlJoSXotV2xOajNVMWtlbFRhOHNiQnRhRTFmcEFY?oc=5",
   "source": "Google News: Security",
@@ -1036,6 +1190,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "OpenAI เปิดตัวโมเดลเรือธง GPT-6.3 Astra ประสิทธิภาพและประมวลผลวิดีโอดีขึ้น",
+  "link": "https://www.techtalkthai.com/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T08:03:57+00:00",
+  "summary": "OpenAI เริ่มทยอยปล่อยให้ใช้งาน GPT-6.3 Astra ซึ่งเป็นโมเดลภาษาขนาดใหญ่รุ่นเรือธงตัวใหม่ บริษัทได้เปรียบเทียบ LLM ดังกล่าวกับ Fable 5.2 ของ Anthropic ในเกณฑ์มาตรฐานเก้ารายการ การทดสอบครอบคลุมถึงสาขาต่าง ๆ เช่น การเขียนโปร",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/OpenAI-GPT-6.3-Astra.png"
  },
  {
   "title": "CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ",
@@ -1162,6 +1325,15 @@
   "imgTried": true
  },
  {
+  "title": "เสริมความพร้อมในการรับมือและกู้คืนข้อมูลภาคการเงินด้วย Zero Trust และการป้องกันการแก้ไขข้อมูล (Immutability) [Guest Post]",
+  "link": "https://www.techtalkthai.com/qsan-strengthening-financial-sector-cyber-resilience-and-data-recovery/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T03:35:07+00:00",
+  "summary": "รักษาความเชื่อมั่นในโลกดิจิทัล ท่ามกลางภัยไซเบอร์และข้อกำหนดด้านการกำกับดูแลที่เปลี่ยนแปลงอย่างต่อเนื่อง ในภาคบริการทางการเงินข้อมูลเป็นทั้งสินทรัพย์ทางธุรกิจและรากฐานของความเชื่อมั่นของลูกค้า ความรับผิดชอบต่อหน่วยงานกำก",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/news-banner.jpg"
+ },
+ {
   "title": "ThaiCERT แจ้งเตือนด่วน ให้ยกระดับความมั่นคงปลอดภัยระบบ API ตามมาตรฐาน OWASP API Security Top 10 (2023) ทุกหน่วยงานควรปฏิบัติตามมาตรฐานอย่างเคร่งครัด",
   "link": "https://www.thaicert.or.th/2026/12/14/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%a2%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%94/",
   "source": "Cyber News by thaicert.or.th",
@@ -1169,6 +1341,15 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง [&#8230;] The post ThaiCERT แจ้งเตือนด่วน ให้ยกระดับความมั่นคงปลอดภัยระบบ API ตามมาตรฐาน OWASP API Security Top 10 (2023) ทุกหน่วยงานควรปฏิบัติตามมาตรฐานอย่างเคร่งค",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/API-Security-1024x576.jpg"
+ },
+ {
+  "title": "พลิกโฉมสู่หนทางการจัดการปัญหาแบบอัตโนมัติด้วย Agentic AI จาก IBM Concert",
+  "link": "https://www.techtalkthai.com/turns-to-agentic-ai-with-ibm-concert-by-cu/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-14T02:01:00+00:00",
+  "summary": "คุณมองเห็นภาพของปัญหาได้ครบทุกจุดหรือเปล่า? คำถามนี้เคยเป็นประเด็นต่อภาพของการแก้ปัญหาระบบไอที ที่เรามักถูกถามว่ามีเครื่องมือหรือวิธีการสอดส่องการทำงานระบบไอทีได้ครอบคลุมแค่ไหน แต่ในวันนี้ความท้าทายที่ฉุดรั้งให้องค์กรแก้",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Concert-Size-122026-FB-Banner.jpg"
  },
  {
   "title": "Azure Storage ล่มหลายภูมิภาคทั่วโลก พบปัญหาเกิดจากการอัปเดตซอฟต์แวร์",
@@ -1552,6 +1733,15 @@
   "imgTried": true
  },
  {
+  "title": "Grafana Labs เปิดตัว O11y-1 Flash โมเดล AI แบบ Open Weight สำหรับ Observability รันบนระบบตัวเองได้",
+  "link": "https://www.techtalkthai.com/grafana-labs-launches-o11y-1-flash-open-weight-observability-ai-model/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-11T19:51:15+00:00",
+  "summary": "Grafana Labs เปิดตัว Grafana O11y-1 Flash โมเดล AI แบบ Open Weight ขนาด 27B ที่ปรับแต่งมาเพื่อช่วยให้ Observability Agent สร้าง Dashboard เขียน Query และสืบสวน Incident บน Infrastructure ขององค์กรเองได้ โดยเผยแพร่ภายใต้ ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/grafana-o11y-1-flash-ai-model-banner-640x360.webp"
+ },
+ {
   "title": "GPT-6 Cyber เทียบกับ Claude Opus 5 Security: ราคาและเกต - OrcaRouter",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yYUo0Q3hOUFIwU3lNODQwd2dLZ0E4NENnN09ncWw4RW41Z19SbTZCUnl4Yl9iMEFhRjJfbC1WemZqRk5lTzJYSGVuT3Nka2tzZW9BMmRUTU1TaklkZldFTEdMZ2h4b003V3JNTWxfeV92Sl9kaUFTcmVCOA?oc=5",
   "source": "Google News: Security",
@@ -1820,21 +2010,11 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Exchange-Server-SE-1024x576.png"
  },
  {
-  "title": "NT cyfence กับภารกิจ Cybersecurity ในงานประชุม IMF-World Bank 2026 - The Momentum",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pSVRoeFhmaDE5bGI3U3pQMDYtbWVoV1BmZElpeXZFMFdIUWxxUWZMZFp2WVNPY055eVJMYlgwT2NlZVEzNXgtNWg3cUFUblo5eXZaX2JIYWw0dVk?oc=5",
+  "title": "HPE เร่งผลักดันระบบเครือข่ายที่ปลอดภัยและทำงานได้ด้วยตนเองผ่านนวัตกรรม AI เชิงปฏิบัติการและเทคโนโลยีความปลอดภัยรูปแบบใหม่ - AV Tech Guide",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1F1UTV4M3VsZWtnYlI4UW1WWmN6WjNWTk1maUl2WG1BV1lIZjhmVkg5Z0RYY3N1Q3FUeUdFSEFobEdMQnpkSTJ2MTlYbDBQQ0pGZzV2NWo1SVBWdzdfNUxFWjRxNEJhTTJfcVBkbVFSRlBxclhtWnlDeW0xOEtmZGs2VFNWOHdna244aGd5eHFGMWl0UkUwS0twZ1FGSlVSZjVsQ21mU1ZtSTE3ci1MRGc4NkNhZG_SAb8BQVVfeXFMT01wcjVsZV9hU2dMc3dJSl9Ud3J1LThVQ1hWWUFOUjcxblZ5bTlXTzZfWG9XRjAzVUd2b3NfalRWS0RpQTBxS3Z3SzA5YUtqTWhJV2tHdWJlbkd2WGE3LVVRVlVseVRlUWtyektWb05IM1cySmhUX0FLeFRWVElhM1EwRzRrRG54c1piQ2tFMDhtYVp6MC1mRmVfelJ4a0l2NjZHRjFQbW5lV096QkxOQXJ0ZTJ1ZTE4bGlZMHpWaWc?oc=5",
   "source": "Google News: Security",
-  "published": "2026-12-08T07:28:07+00:00",
-  "summary": "NT cyfence กับภารกิจ Cybersecurity ในงานประชุม IMF-World Bank 2026 &nbsp;&nbsp; The Momentum",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "สกมช. ยกระดับความมั่นคงปลอดภัยไซเบอร์ให้หน่วยงานไทย จากข้อมูลภัยคุกคาม สู่เกราะป้องกันเชิงรุกภายใต้ความร่วมมือกับไมโครซอฟท์ในโครงการ Government Security Program - Source Asia - Microsoft Source",
-  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTnJLSTByNEVHU3hfcUZSMFpmUDU0VXVMS0dJbDFuSDdjR2tvQTd2SnRxQ3JLUDdXUno1RVNVOFJuSFhCbnVVaExVbDU4NnlJX3ZGTUluSTdOOGg5bExEbU9BbTVsUzdrRlViUGdYS0RYNFlZcW1mZ051TnZ4VGNkZHBQU0xmVFhIblc0aGRPX0NPSGR5cEdVZEh5cmFERDgyMVZ1cjNpN1ZkU3h2RElyU1RmWVNrUkJXbFFadm5YUGVhTmR2Y1N5TVhDT3JwcGNSQVR1dVBwd3pJNHhxQ0hkLTJ6d0ZyQU1TRzVJV3VVS1lScHRTYm1uT0Q2YktMcmxLaHo2MGUwVHRZVnUtZHRkSFR6Z1o4UGh2Rlpjd0tKaw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-03T10:20:00+00:00",
-  "summary": "สกมช. ยกระดับความมั่นคงปลอดภัยไซเบอร์ให้หน่วยงานไทย จากข้อมูลภัยคุกคาม สู่เกราะป้องกันเชิงรุกภายใต้ความร่วมมือกับไมโครซอฟท์ในโครงการ Government Security Program - Source Asia &nbsp;&nbsp; Microsoft Source",
+  "published": "2026-12-08T18:10:01+00:00",
+  "summary": "HPE เร่งผลักดันระบบเครือข่ายที่ปลอดภัยและทำงานได้ด้วยตนเองผ่านนวัตกรรม AI เชิงปฏิบัติการและเทคโนโลยีความปลอดภัยรูปแบบใหม่ &nbsp;&nbsp; AV Tech Guide",
   "severity": "info",
   "image": "",
   "imgTried": true
