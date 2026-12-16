@@ -1,10 +1,30 @@
 [
  {
+  "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
+  "link": "https://it24hrs.com/2026/gpt-6-3-astra-shredded-documents/",
+  "source": "IT 24HRS",
+  "published": "2026-12-16T13:03:39+00:00",
+  "summary": "GPT-6.3 Astra ต่อเอกสารที่ถูกย่อยแล้ว ถูกต่อกลับคืนได้แ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/gpt-6-3-astra-shredded-documents-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+  "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T13:01:09+00:00",
+  "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [..",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/web-browser-windows-attack.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Rebuild the planet",
   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
   "source": "The Hacker News",
   "published": "2026-12-16T11:46:04+00:00",
-  "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and ",
+  "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg"
  },
@@ -1835,16 +1855,6 @@
   "summary": "Crypto exchanges accelerate post-quantum security plans as Bitcoin faces quantum fears tmgm.com",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-  "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-  "source": "BleepingComputer",
-  "published": "2026-12-11T20:16:48+00:00",
-  "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg",
   "imgTried": true
  },
  {
