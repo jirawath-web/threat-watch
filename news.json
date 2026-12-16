@@ -1,5 +1,25 @@
 [
  {
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "source": "BleepingComputer",
+  "published": "2026-12-16T18:15:05+00:00",
+  "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-16T18:00:00+00:00",
+  "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
+  "imgTried": true
+ },
+ {
   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
   "source": "TechCrunch AI",
@@ -23,7 +43,7 @@
   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
   "source": "The Hacker News",
   "published": "2026-12-16T16:56:17+00:00",
-  "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed ",
+  "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
  },
@@ -1701,16 +1721,6 @@
   "imgTried": true
  },
  {
-  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-  "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-  "source": "BleepingComputer",
-  "published": "2026-12-13T15:26:13+00:00",
-  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg",
-  "imgTried": true
- },
- {
   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
   "source": "TechCrunch AI",
@@ -1814,16 +1824,6 @@
   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-  "imgTried": true
- },
- {
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-12T17:27:55+00:00",
-  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
   "imgTried": true
  },
  {
