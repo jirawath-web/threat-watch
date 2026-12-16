@@ -51,6 +51,10 @@
     {
       "name": "Jirawath.blog",
       "url": "http://jirawath.blogspot.com/feeds/posts/default"
+    },
+    {
+      "name": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+      "url": "https://www.techtalkthai.com/feed/"
     }
   ],
   "keywords": [
