@@ -1,5 +1,25 @@
 [
  {
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T23:48:41+00:00",
+  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+  "imgTried": true
+ },
+ {
+  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+  "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-15T23:35:00+00:00",
+  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+  "imgTried": true
+ },
+ {
   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
   "source": "TechCrunch AI",
@@ -1636,16 +1656,6 @@
   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg"
- },
- {
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-11T07:41:20+00:00",
-  "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
-  "imgTried": true
  },
  {
   "title": "Apache HTTP Server แก้ไขช่องโหว่ใน HTTP/2 เสี่ยงถูกสั่งให้ระบบประมวลผลคำสั่งที่เป็นอันตราย",
