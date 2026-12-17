@@ -1,5 +1,25 @@
 [
  {
+  "title": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น",
+  "link": "https://www.blognone.com/node/152446",
+  "source": "Blognone News",
+  "published": "2026-12-17T12:28:55+00:00",
+  "summary": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น Body Meta อัปเดตโมเดล AI สร้างรูปภาพและวิดีโอรุ่นใหม่ Muse Image 2 และ Muse Video 2 ต่อจากรุ่นแรกที่ ออกมาเมื่อกลางปี โมเดลสร้",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T12:21:42+00:00",
+  "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg",
+  "imgTried": true
+ },
+ {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
   "link": "https://it24hrs.com/2026/gpt-6-3-astra-guess-phone-pin/",
   "source": "IT 24HRS",
@@ -1781,16 +1801,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/piles-of-dram-memory-modules-blog-img-640x357.png"
  },
  {
-  "title": "Official Windows Mailbird installer compromised to push malware",
-  "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T20:59:49+00:00",
-  "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg",
-  "imgTried": true
- },
- {
   "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027",
   "link": "https://www.techtalkthai.com/microsoft-windows-server-2016-end-of-extended-support-january-2027/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1874,16 +1884,6 @@
   "summary": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ Body DeepSeek ออกอัปเดตย่อย DeepSeek-V4.1-Flash เป็นรุ่น 1214 (ตามวันที่ออก วันที่ 14 เดือนธันวาคม) โดยแสดงผลทดสอบบางชุดเพิ่มขึ้นอย่างก้าวกระโดด แม้จะยั",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/hzf9ekia0aaowrk.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ",
-  "link": "https://www.blognone.com/node/152415",
-  "source": "Blognone News",
-  "published": "2026-12-14T14:55:14+00:00",
-  "summary": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ Body Dario Amodei ซีอีโอ Anthropic ให้สัมภาษณ์กับรายการข่าว 60 Minutes พูดในหลายประเด็นเกี่ยวกับควา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_3718.webp",
   "imgTried": true
  },
  {
