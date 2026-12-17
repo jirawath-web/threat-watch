@@ -1,5 +1,34 @@
 [
  {
+  "title": "MSC นำ Use Case Discovery และ AI-DLC Workshop ช่วยลูกค้ากว่า 30 องค์กรต่อยอดโจทย์ธุรกิจสู่ต้นแบบ Application ด้วย Kiro [Guest Post]",
+  "link": "https://www.techtalkthai.com/msc-use-case-discovery-ai-dlc-workshop-kiro-application-prototype-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-17T01:54:00+00:00",
+  "summary": "กลุ่มธุรกิจคลาวด์ บริษัท เมโทรซิสเต็มส์คอร์ปอเรชั่น จำกัด (มหาชน) หรือ MSC จัดเวิร์กช็อปให้ลูกค้ากว่า 30 องค์กรในปี 2026 โดยนำกระบวนการ Use Case Discovery มาเชื่อมกับ AI-Driven Development Life Cycle (AI-DLC) เพื่อให้ทีม",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-MSC-640x335.png"
+ },
+ {
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T01:34:34+00:00",
+  "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น",
+  "link": "https://www.blognone.com/node/152441",
+  "source": "Blognone News",
+  "published": "2026-12-17T01:25:25+00:00",
+  "summary": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น Body กูเกิลเปิดตัวโมเดลสำหรับการสนทนาเสียงเรียลไทม์ Gemini Live 1 และ Gemini Live Duplex 1 ซึ่งปรับปรุงจากโมเดลเสียง Gemini 4 Live ที่เปิดตัวเมื่อต้นเ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoci79j.png",
+  "imgTried": true
+ },
+ {
   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
   "source": "TechCrunch AI",
@@ -321,6 +350,15 @@
   "imgTried": true
  },
  {
+  "title": "แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย",
+  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-nemesiis-autohunt/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-16T14:39:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย first appea",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มัลแวร์-NemesIIS-Autohunt-1024x574.png"
+ },
+ {
   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
   "source": "TechCrunch AI",
@@ -530,6 +568,15 @@
   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg"
+ },
+ {
+  "title": "แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root",
+  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-16T06:55:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root first appeared on Thailand Computer Emergency Response Team (Th",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/CVE-2026-140097-ฝัง-Backdoor-1024x576.jpg"
  },
  {
   "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
@@ -1485,16 +1532,6 @@
   "imgTried": true
  },
  {
-  "title": "Backup is now a security control: Building the 2027 MSP stack",
-  "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T15:01:11+00:00",
-  "summary": "[...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2023/10/27/hackers-in-a-datacenter.jpg",
-  "imgTried": true
- },
- {
   "title": "Dario Amodei บอก AI เป็นเทคโนโลยีที่ซับซ้อนคาดเดาได้ยาก แต่ทุกโมเดลที่ Anthropic พัฒนายังปลอดภัยพอที่จะเผยแพร่ต่อสาธารณะ",
   "link": "https://www.blognone.com/node/152415",
   "source": "Blognone News",
@@ -1779,16 +1816,6 @@
   "imgTried": true
  },
  {
-  "title": "สายการบิน ANA ถูกแฮก ปิดระบบสมาชิก และ ANA Cargo ชั่วคราว",
-  "link": "https://www.blognone.com/node/152410",
-  "source": "Blognone News",
-  "published": "2026-12-14T04:13:00+00:00",
-  "summary": "สายการบิน ANA ถูกแฮก ปิดระบบสมาชิก และ ANA Cargo ชั่วคราว Body สายการบิน ANA เปิดเผยว่าระบบถูกแฮก ทำให้ตอนนี้ต้องปิดระบบ ANA Mileage Club และ ANA Cargo ลงส่งผลกระทบต่อลูกค้า การปิดระบบ ANA Mileage Club ทำให้ไม่สามารถจองเ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/airbus_a380_ana-lani_livery-f-wwsh.jpg",
-  "imgTried": true
- },
- {
   "title": "เสริมความพร้อมในการรับมือและกู้คืนข้อมูลภาคการเงินด้วย Zero Trust และการป้องกันการแก้ไขข้อมูล (Immutability) [Guest Post]",
   "link": "https://www.techtalkthai.com/qsan-strengthening-financial-sector-cyber-resilience-and-data-recovery/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1880,6 +1907,16 @@
   "summary": "เกิดเหตุการณ์สุดเหลือเชื่อเกิดขึ้นที่ประเทศอินเดีย เมื่ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/indian-teen-swallows-mobile-phone-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "วิเคราะห์บอล นาโปลี พบ เอซี มิลาน 13 ธ.ค. 69 บิ๊กแมตช์เซเรียอา อโมริมล่าชัย 7 นัดรวด - Siamsport",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oOTRaMzd6SFp4Mm1wUEh3VHVMaW9XbjNlX0Y5Z09FcE5ueWtlOHVLQnIzTzZYeS1lT2hLdzVXTjExWnBLLTNiNkhwUi1OZ0Y2X0VYcWVWR3lfUnp2VGdKUnBRQlVBTFNab2FhQnV2UWdaeEhP?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-13T00:08:40+00:00",
+  "summary": "วิเคราะห์บอล นาโปลี พบ เอซี มิลาน 13 ธ.ค. 69 บิ๊กแมตช์เซเรียอา อโมริมล่าชัย 7 นัดรวด Siamsport",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1999,16 +2036,6 @@
   "summary": "Quick Share เพิ่มแบ็กอัปรูปจาก Android ลง Windows อัตโน […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/android-quick-share-auto-backup-photos-windows-a2.jpeg",
-  "imgTried": true
- },
- {
-  "title": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1RObWlzMmhONWFUOFZhdW5vOTRINkp0Sm9ScVJsS1djbUZTdDc3c1VjcDRHRVNCMUlXY3hvUE9NaXZsUThoXzdjX2tGeDJwcUxEbDFRdGZfcVJvZ1ZCM2ttdWdrdGUtRDlQTHZuODJ2VGhFU3VvUEhSODUyZWVCeTNpaVlJQ0U4M3VJR1NSeDB0bWRwdm9hdVgwTmQ1UGtfdHNpd3JlenZON3dWUlBzNGFkbGRWMFhyNEE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-11T09:45:26+00:00",
-  "summary": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน TechTalkThai",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
