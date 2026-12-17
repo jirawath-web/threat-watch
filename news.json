@@ -1,5 +1,15 @@
 [
  {
+  "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+  "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T10:00:00+00:00",
+  "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg",
+  "imgTried": true
+ },
+ {
   "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน",
   "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-16/",
   "source": "Cyber News by thaicert.or.th",
@@ -17,6 +27,33 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+  "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T08:47:35+00:00",
+  "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
+ },
+ {
+  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T08:36:28+00:00",
+  "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
+ },
+ {
+  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+  "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T08:30:11+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
  },
  {
   "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
@@ -46,6 +83,15 @@
   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
+ },
+ {
+  "title": "Nutanix .NEXT on Tour Bangkok 2026 “One Platform, One Experience” ตอบโจทย์ทุกความต้องการขององค์กรในแพลตฟอร์มเดียว",
+  "link": "https://www.techtalkthai.com/nutanix-next-on-tour-bangkok-2026-one-platform-one-experience/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-17T07:58:54+00:00",
+  "summary": "Nutanix .NEXT on Tour Bangkok 2026 ถือเป็นงานใหญ่ระดับภูมิภาคที่ Nutanix ที่จัดขึ้นครั้งที่ 2 แล้วในประเทศไทย เพื่อตอกย้ำและให้ความมั่นใจว่าประเทศไทยคือฐานที่พวกเขาให้ความสำคัญ และพร้อมช่วยเหลือธุรกิจไทยให้หลุดกับดับของก",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Nutanix-Next-on-Tour-2026-FB-Banner-V1.png"
  },
  {
   "title": "พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน",
@@ -1793,16 +1839,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
  },
  {
-  "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-  "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T16:36:17+00:00",
-  "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/akira.jpg",
-  "imgTried": true
- },
- {
   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
   "source": "The Hacker News",
@@ -1850,15 +1886,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
  },
  {
-  "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-  "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T13:16:08+00:00",
-  "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\"",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
- },
- {
   "title": "Etherscan ยืนยันว่ามีการบุกรุกเซิร์ฟเวอร์ผ่านช่องโหว่ของ Microsoft - Bitcoin News",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDgzUEpUTEVRYlZhRnJvbTZLU0VSR0k0elphY2xOUnFaZTJsc3lFMlpJd3pOM1hHcUxHOVBzR3lQbXFhLVNTdDBFM2FtMnJVa3Y3QVBzSGZTbHNaVmE3RGZxaHBSMjhkZ1hKRVFJV0NvSzNyT0dkT3BjcE8wZ2VjQ0ViNzl2QldpSENhSXNDOVg0TFNXWThWN0xyS09FeEhyOWUzWEV4Y2s4TnN4VXBN?oc=5",
   "source": "Google News: Security",
@@ -1879,15 +1906,6 @@
   "imgTried": true
  },
  {
-  "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-  "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T11:40:03+00:00",
-  "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg"
- },
- {
   "title": "5 วีรกรรม AI สร้างปัญหา ที่ไม่ช่วยงาน แต่กลับสร้างเรื่องให้บริษัท",
   "link": "https://it24hrs.com/2026/ai-trouble-problems/",
   "source": "IT 24HRS",
@@ -1896,15 +1914,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-trouble-problems.png",
   "imgTried": true
- },
- {
-  "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-  "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T10:59:08+00:00",
-  "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential a",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
  },
  {
   "title": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ - Bitcoin News",
