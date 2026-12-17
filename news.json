@@ -1,5 +1,14 @@
 [
  {
+  "title": "GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย",
+  "link": "https://www.thaicert.or.th/2026/12/17/gitlab-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-17T10:35:46+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย first appeared on Thailand Computer Emergency Response ",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ExifTool-1024x576.png"
+ },
+ {
   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
   "source": "BleepingComputer",
@@ -2147,15 +2156,6 @@
   "summary": "681/69 (IT) ประจำวันศุกร์ที่ 11 ธันวาคม 2569 Apache Sof […] The post Apache HTTP Server แก้ไขช่องโหว่ใน HTTP/2 เสี่ยงถูกสั่งให้ระบบประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailand Computer Emergency Response",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-5-1024x768.png"
- },
- {
-  "title": "พบมัลแวร์ TURNTAG มุ่งเป้าโจมตีระบบควบคุมอุตสาหกรรม ส่งผลกระทบต่อระบบผลิตน้ำประปาในสหรัฐฯ",
-  "link": "https://www.thaicert.or.th/2026/12/11/%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-turntag-%e0%b8%a1%e0%b8%b8%e0%b9%88%e0%b8%87%e0%b9%80%e0%b8%9b%e0%b9%89%e0%b8%b2%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-11T07:31:00+00:00",
-  "summary": "680/69 (IT) ประจำวันศุกร์ที่ 11 ธันวาคม 2569 บริษัทด้าน […] The post พบมัลแวร์ TURNTAG มุ่งเป้าโจมตีระบบควบคุมอุตสาหกรรม ส่งผลกระทบต่อระบบผลิตน้ำประปาในสหรัฐฯ first appeared on Thailand Computer Emergency Response",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-5-1024x768.png"
  },
  {
   "title": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลัง JAL ออกกฎใหม่เริ่มปี 2570",
