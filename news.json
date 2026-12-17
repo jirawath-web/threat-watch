@@ -1,5 +1,25 @@
 [
  {
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T17:00:00+00:00",
+  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
+  "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+  "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T16:38:25+00:00",
+  "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/19/php-logo-cyber.jpg",
+  "imgTried": true
+ },
+ {
   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
   "source": "BleepingComputer",
@@ -1698,16 +1718,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T09:54:27+00:00",
-  "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows11.jpg",
-  "imgTried": true
- },
- {
   "title": "GABLE เปิด AI Outlook 2027 ชี้ยุค AI ปลาเร็วกินปลาช้า ชู 3S พลิกเกมการแข่งขันทางธุรกิจ [PR]",
   "link": "https://www.techtalkthai.com/gable-ai-outlook-2027-pr/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1922,16 +1932,6 @@
   "summary": "Perplexity's pivot to enterprise AI is working.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-  "imgTried": true
- },
- {
-  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-  "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-14T19:38:11+00:00",
-  "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
   "imgTried": true
  },
  {
