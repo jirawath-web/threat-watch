@@ -1,5 +1,25 @@
 [
  {
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T20:58:38+00:00",
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T20:52:29+00:00",
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+  "imgTried": true
+ },
+ {
   "title": "Booking.com warns of third-party breach exposing ID verification data",
   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
   "source": "BleepingComputer",
@@ -18,6 +38,15 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
   "imgTried": true
+ },
+ {
+  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T19:48:21+00:00",
+  "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
  },
  {
   "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -406,6 +435,16 @@
   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
+ },
+ {
+  "title": "เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 Cyber Security และ AI ครองแชมป์ดาวรุ่งอันดับ 1 รับกระแสเทคโนโลยีที่กำลังเปลี่ยนโลกธุรกิจ ขณะที่ร้านอินเทอร์เน็ต ร้านหนังสือ และสื่อสิ่งพิมพ์ เป็นธุรกิจขาลง ท่ามกลางคลื่น Digital Di",
+  "link": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxONlZCYmZfYU9mSGhuN1N4V2hjWnh2aU9XNlNWNi1Fc3k5Zl9vRWtOYTZqc3RnUmZBeXhfZG1DUjltdVAtZ2JGaWcxVTJaSk9tNWEzQ3hsMmlOejRScnB0SmMzR2RPRHB2RkxXVW5xUDdHMmE3cmowbmo2TjFLY25XOWhBN0Ftcks0OW9KbnRHSGp4SVFjWUszUmMxamFBVWtEVkRsNWJuazJGQTNwb1NmcGNXOG1ER19McGtfdUNlcHpOX1RXVjUxOE94ai13bUc3NXlFb0Z0T3hBRHFDdmdpdEc3QjZJOFhwVUljaGJnXzRhVm5iQUFueXJ6NnNuN0RPMjZPM1BQMGpOdHp1VmwxQ2VtMUFQbjVISWd5OWxqY2JCUWoySHdsMTlneFctV0NNdHAtb0Z1Z21VZDlSZkJxbm1RU3NmcFg0YWNGMVJ1VURrbU1CV1NpUFlnME9POUFYcmhRT21ZNDh4OERObENsbER6THQxMlNIeDVwaEI2MC0yQTJ1T1pScWpFdnBmVVlWYjBzTVdETm1feGRubDZ6X0JTQjczQUlQc2dSNmJ0OWctZTlhQ1E1YnA3aEdsQTMtdFhid2VkNi1LYnE4VEpia3VBNFpnSnN5TDc2eVBLNFNWUVVhOGIzczQxT0JITU9DSkVLSktHbGFTNTR0QXkxNjhRTVNWLTVrcENlcVVHbDNqQ3UyaVdiRnpUVWNTcEc2NXB1S1czdDNSYnZQMThOMGVrY3RXZlUwWGlSVnJubk1xUDF1aUx5MGk2dUxrVzdnanVYTVN0UFhTa2ZKUEhRei1RQmdpdDY4Q0dydjIwTmNmZ002d1gtSy1IMUpCaTZNSFU3Q05CVHF2SGxVbk9fVWotRE9iVTgxSFBsV19qZFpsamc3UnNfLUw2a3puNWVRczBsdzlIVnBVR1N5NUpncmpIV1FuR1RXa0hQTDFQQVdDb2JxMUdHV3R1MUxlMEZuaS01TWROaEdvVUU?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T08:41:39+00:00",
+  "summary": "เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 Cyber Security และ AI ครองแชมป์ดาวรุ่งอันดับ 1 รับกระแสเทคโนโลยีที่กำลังเปลี่ยนโลกธุรกิจ ขณะที่ร้านอินเทอร์เน็ต ร้านหนังสือ และสื่อสิ่งพิมพ์ เป็นธุรกิจขาลง ท่ามกลางคลื่น Digital Di",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -1574,16 +1613,6 @@
   "imgTried": true
  },
  {
-  "title": "Will a cuter robot get physical AI into homes faster?",
-  "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T20:28:45+00:00",
-  "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
-  "imgTried": true
- },
- {
   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
   "source": "BleepingComputer",
@@ -1591,16 +1620,6 @@
   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
-  "imgTried": true
- },
- {
-  "title": "AI agents are running into a busywork problem",
-  "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T19:48:51+00:00",
-  "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
   "imgTried": true
  },
  {
@@ -1672,16 +1691,6 @@
   "imgTried": true
  },
  {
-  "title": "Vitalik Buterin เสนอให้ Ethereum ใช้มาตรฐานความปลอดภัย 160 บิต - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJBTnZWWFV1cXpzbUt5U3ZibGJjWGJ6TElTbUFhRmZYTTZfWTJRdGdXWERlODdhbXhtTEwyU3JncmNWTnJ4OE8wRDFSbGV2S3Y5bU1ueUs0YmtaRm81TlA0NG5jUnlWTGp4NjV1RGJIVkJlcXl1NjdPajdvMVpiMDVEMnhfaDl3eVVlWmJPWQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-15T14:30:00+00:00",
-  "summary": "Vitalik Buterin เสนอให้ Ethereum ใช้มาตรฐานความปลอดภัย 160 บิต CoinMarketCap",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "source": "The Hacker News",
@@ -1709,15 +1718,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/k-eta-data-breach-2026-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-  "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-  "source": "The Hacker News",
-  "published": "2026-12-15T12:40:00+00:00",
-  "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
  },
  {
   "title": "แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์",

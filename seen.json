@@ -1,8 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMic0FVX3lxTE13R1RCVTZaNDNfa3dnV1dla0tHRTJhdTdNNmhGcjVsRXNWMnVsVlRBUWUzdDZpSF9IOFVmbXg3MUw4S2Fibi1UY3pBMGMtT1hfTzRhcXNfTFJzTkwwSjY4LVh3OEc3bUVLZnh0SG5NQ0R1WW8?oc=5",
- "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HM0g4YVFDcHpxVjZzaXVPZjlUS254VnRhVzlCUGRMVG5iM3p2VHRXc0l5QUdwNE41LS1qdjZLQzlSRFJadXJ3M1BaWFZOYUQ0X0ZnU2Z6UTBRdw?oc=5",
- "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWpDaGhxT1hyTkF1U3VwcWlZbldQcWg2QXRWUjlsT3hVd1lDZXVqaDZETzdGVjFCc2FTb0FVRmdwdk00M0FOVGdkbmVWRmxSQkxoS2RfZmFnR2d5c1MzRTJSQzJQU0ZYdi1ueHBId291b1NTYTlzN0ljcjNGRmFCczQydw?oc=5",
- "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6dUhocUtHNE5XNDlhQXV2cjFQT1IwUmtXeDRReVVQTlhxNEN5MlE0SEEzQUdOUVI2bjJZTlBQODNtVElWZjU3enJEM3BseXlvSVZzajFwaFd1Mm1LYmc?oc=5",
  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSHdPYVdoNGdkVVJKeHJNTXc0N0NpV2xISFQ5NE5HS1czZ3M5c1RPUUlPYkNTMG05R2hmOUtJdW9Od1BlQVlJTGI3ejNZOGtfZExlR2VVZGk2cFpDS1FTTFZhSE02dVB1VGc?oc=5",
  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkNrQXpwcVFRc29YN282ZkloOHB6dFNSbHNobUtTRDZFMGpOc2xIMndDQ0RIZzh2WjJqWHpKc19FVl9NZ0hHODdjTUIybU1OcFVBdmE1dHcyWV9MNHhCcnhwN2VzNGprQUl6NW9DNmExUWhlZ21nZEp5QVV3WHhIckhYaFhJZzRMa0lWT05teXZDak90RjVKVlRLYVVJbkZVZFAtbE84eUVFVnFLUjVFTWp5dmRTb1prRTVFbjVPb2dVRmlGcFhrcnh3?oc=5",
  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QSlFlWHROOXAwem9IMi1sVVJydXlaSGRvcUR4RXR0eW1rQ2Y1NTlzUjdlX1NaR1JDak9ZVHR6aGZxSjU3T1pmb2txUGhPbUNPc2RZblRKWmc0VTMtVkdKbHdmS05aQk5hS3VZ?oc=5",
@@ -2998,5 +2994,9 @@
  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
- "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+ "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+ "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+ "https://news.google.com/rss/articles/CBMi6wVBVV95cUxONlZCYmZfYU9mSGhuN1N4V2hjWnh2aU9XNlNWNi1Fc3k5Zl9vRWtOYTZqc3RnUmZBeXhfZG1DUjltdVAtZ2JGaWcxVTJaSk9tNWEzQ3hsMmlOejRScnB0SmMzR2RPRHB2RkxXVW5xUDdHMmE3cmowbmo2TjFLY25XOWhBN0Ftcks0OW9KbnRHSGp4SVFjWUszUmMxamFBVWtEVkRsNWJuazJGQTNwb1NmcGNXOG1ER19McGtfdUNlcHpOX1RXVjUxOE94ai13bUc3NXlFb0Z0T3hBRHFDdmdpdEc3QjZJOFhwVUljaGJnXzRhVm5iQUFueXJ6NnNuN0RPMjZPM1BQMGpOdHp1VmwxQ2VtMUFQbjVISWd5OWxqY2JCUWoySHdsMTlneFctV0NNdHAtb0Z1Z21VZDlSZkJxbm1RU3NmcFg0YWNGMVJ1VURrbU1CV1NpUFlnME9POUFYcmhRT21ZNDh4OERObENsbER6THQxMlNIeDVwaEI2MC0yQTJ1T1pScWpFdnBmVVlWYjBzTVdETm1feGRubDZ6X0JTQjczQUlQc2dSNmJ0OWctZTlhQ1E1YnA3aEdsQTMtdFhid2VkNi1LYnE4VEpia3VBNFpnSnN5TDc2eVBLNFNWUVVhOGIzczQxT0JITU9DSkVLSktHbGFTNTR0QXkxNjhRTVNWLTVrcENlcVVHbDNqQ3UyaVdiRnpUVWNTcEc2NXB1S1czdDNSYnZQMThOMGVrY3RXZlUwWGlSVnJubk1xUDF1aUx5MGk2dUxrVzdnanVYTVN0UFhTa2ZKUEhRei1RQmdpdDY4Q0dydjIwTmNmZ002d1gtSy1IMUpCaTZNSFU3Q05CVHF2SGxVbk9fVWotRE9iVTgxSFBsV19qZFpsamc3UnNfLUw2a3puNWVRczBsdzlIVnBVR1N5NUpncmpIV1FuR1RXa0hQTDFQQVdDb2JxMUdHV3R1MUxlMEZuaS01TWROaEdvVUU?oc=5",
+ "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+ "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
 ]
