@@ -1,5 +1,34 @@
 [
  {
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T19:30:32+00:00",
+  "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Redis suffers security breach exposing customer database backups",
+  "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T19:24:00+00:00",
+  "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T18:55:47+00:00",
+  "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+ },
+ {
   "title": "Mistral takes aim at China’s open AI dominance with two new models",
   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
   "source": "TechCrunch AI",
@@ -1643,16 +1672,6 @@
   "imgTried": true
  },
  {
-  "title": "Cloud security: Credentials can be rotated, but trust can't",
-  "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T15:01:11+00:00",
-  "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/14/Keys-can",
-  "imgTried": true
- },
- {
   "title": "Vitalik Buterin เสนอให้ Ethereum ใช้มาตรฐานความปลอดภัย 160 บิต - CoinMarketCap",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJBTnZWWFV1cXpzbUt5U3ZibGJjWGJ6TElTbUFhRmZYTTZfWTJRdGdXWERlODdhbXhtTEwyU3JncmNWTnJ4OE8wRDFSbGV2S3Y5bU1ueUs0YmtaRm81TlA0NG5jUnlWTGp4NjV1RGJIVkJlcXl1NjdPajdvMVpiMDVEMnhfaDl3eVVlWmJPWQ?oc=5",
   "source": "Google News: Security",
@@ -1682,16 +1701,6 @@
   "imgTried": true
  },
  {
-  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-  "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T14:00:00+00:00",
-  "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
-  "imgTried": true
- },
- {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
   "link": "https://it24hrs.com/2026/k-eta-data-breach-2026/",
   "source": "IT 24HRS",
@@ -1709,15 +1718,6 @@
   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
- },
- {
-  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-  "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-  "source": "The Hacker News",
-  "published": "2026-12-15T12:35:00+00:00",
-  "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
  },
  {
   "title": "แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์",
