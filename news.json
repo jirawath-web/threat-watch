@@ -1,5 +1,33 @@
 [
  {
+  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T01:09:22+00:00",
+  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "imgTried": true
+ },
+ {
+  "title": "ยกระดับการตัดสินใจของ AI Agent ในองค์กร ด้วยข้อมูลแบบเรียลไทม์ โดย IBM Confluent",
+  "link": "https://www.techtalkthai.com/real-time-data-driven-for-agentic-with-ibm-confluent-by-cu/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-17T01:00:00+00:00",
+  "summary": "โลกธุรกิจทุกวันนี้ต่างแข่งขันกันที่ความเร็ว การรอคอยเพื่อประมวลผลข้อมูลแบบข้ามคืน(Batch) เป็นเรื่องที่ยอมรับไม่ได้ในหลายกรณี เพราะทุกข้อมูลที่หลั่งไหลเข้ามาต่างส่งสัญญาณบางอย่างที่ช่วยให้ธุรกิจตัดสินใจได้เร็วขึ้น อีกมุมห",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Confluent_-CU_FB-Banner.jpg"
+ },
+ {
+  "title": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ",
+  "link": "https://www.blognone.com/node/152440",
+  "source": "Blognone News",
+  "published": "2026-12-17T00:55:34+00:00",
+  "summary": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ Body กูเกิลเปิดตัว Gemini Titanium โมเดล AI ความสามารถสูงสำหรับงานความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งโมเดลนี้จะเผยแพร่ให้ใช้งานเฉพาะองค์กรและหน่วยความปลอดภ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-titanium-benchmarks-table.gif"
+ },
+ {
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
   "source": "TechCrunch AI",
@@ -1761,16 +1789,6 @@
   "imgTried": true
  },
  {
-  "title": "ไมโครซอฟท์ออก DirectStorage 1.4 เพิ่มการบีบอัด Zstd ให้ไฟล์เกมขนาดเล็กลง",
-  "link": "https://www.blognone.com/node/152409",
-  "source": "Blognone News",
-  "published": "2026-12-14T03:51:12+00:00",
-  "summary": "ไมโครซอฟท์ออก DirectStorage 1.4 เพิ่มการบีบอัด Zstd ให้ไฟล์เกมขนาดเล็กลง Body ไมโครซอฟท์ออกอัพเดต DirectStorage 1.4 และ Game Asset Conditioning Library (GACL) 1.2 ซึ่งเป็นสองเทคนิคที่ช่วยให้ขนาดของไฟล์เกมบนพีซีเล็กลง แก้",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/directstorage-1-4-gacl-zstd-pipeline.webp",
-  "imgTried": true
- },
- {
   "title": "เสริมความพร้อมในการรับมือและกู้คืนข้อมูลภาคการเงินด้วย Zero Trust และการป้องกันการแก้ไขข้อมูล (Immutability) [Guest Post]",
   "link": "https://www.techtalkthai.com/qsan-strengthening-financial-sector-cyber-resilience-and-data-recovery/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1805,16 +1823,6 @@
   "summary": "Cyber Security ต้นทุน(ใหม่)ที่มิอาจเลี่ยงได้.! ข่าวหุ้นธุรกิจออนไลน์",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-  "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-13T21:51:05+00:00",
-  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
   "imgTried": true
  },
  {
