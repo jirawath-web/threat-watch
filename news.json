@@ -1,5 +1,44 @@
 [
  {
+  "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน",
+  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-16/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-17T08:57:50+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Resp",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Oracle24Shell-1024x576.png"
+ },
+ {
+  "title": "10 ธุรกิจดาวรุ่ง-เสี่ยงตกงาน ปี 2027? ‘AI-Cyber Security-Longevity’ มาแรง สวนทางสิ่งพิมพ์-โรงเรียนเอกชนเผชิญวิกฤตขาลง - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81SFZveGhTdTFiVkh1WjdxbVlVTTdyRm5QMzhXQkw2b1lKaTRyajdPcWhFVzVBV2wyUURhZWpkU1padVlyQi1va09DM0dVZm9BSkJRTWFLR3lwNlphQ0ZXTlFjZk1WWHVzOGQzN2UzYVdqeXJNYVE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T08:48:45+00:00",
+  "summary": "10 ธุรกิจดาวรุ่ง-เสี่ยงตกงาน ปี 2027? ‘AI-Cyber Security-Longevity’ มาแรง สวนทางสิ่งพิมพ์-โรงเรียนเอกชนเผชิญวิกฤตขาลง thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
+  "link": "https://it24hrs.com/2026/thailand-business-trends-2570/",
+  "source": "IT 24HRS",
+  "published": "2026-12-17T08:24:59+00:00",
+  "summary": "ศูนย์พยากรณ์เศรษฐกิจและธุรกิจ มหาวิทยาลัยหอการค้าไทย เผ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/thailand-business-trends-2570-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "เปิด ‘ธุรกิจดาวรุ่ง-ดาวร่วง ปี’70’ คนรุ่นใหม่อยากทำธุรกิจต้องรู้ ความปลอดภัยด้านไซเบอร์มาแรง - springnews",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUXRTVnlkT0U4bmZwSnpVUk8xRHRpa3NLTHQyRl9uUVNmMGpHQUk4WE1uUEpyb1h0VTRGRlE4QUFrQlJNWnd2UWdRNHc4N1poWmluMXFmT0NjZEl1LWtr?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T08:19:43+00:00",
+  "summary": "เปิด ‘ธุรกิจดาวรุ่ง-ดาวร่วง ปี’70’ คนรุ่นใหม่อยากทำธุรกิจต้องรู้ ความปลอดภัยด้านไซเบอร์มาแรง springnews",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
   "source": "The Hacker News",
@@ -1925,16 +1964,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Tracebit-logo.png"
  },
  {
-  "title": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย - The Bangkok Insight",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HN3ptMEhCMHVhSW9OSDl6Yl9WVG9pM2FrVEk4QWFnRzQ2SjU4TlRLRzNDWGFMY05BZEJjOXREbTBmb2tYRUROSE5TTk1pZTNyMHAxSXZBWlJoSXotV2xOajNVMWtlbFRhOHNiQnRhRTFmcEFY?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-14T08:11:31+00:00",
-  "summary": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย The Bangkok Insight",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "OpenAI เปิดตัวโมเดลเรือธง GPT-6.3 Astra ประสิทธิภาพและประมวลผลวิดีโอดีขึ้น",
   "link": "https://www.techtalkthai.com/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1978,16 +2007,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว f",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/NemesIIS-1024x576.png"
- },
- {
-  "title": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง แนะไทยใช้จุดแข็งเป็นฐานวัตถุดิบ ผลิตสินค้าป้อนตลาด - ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MXBfRk13Q1VnUXpCdGhHX1dCUzVHOWZEdjFQd2lWQVZ5bEpWMUNkSDh5d3Uxd1loOW1qTnBUMXJZZDhZaUx0N3FHR0l1bzgtaC1DVUNPZTVRTnFOM2N4Tg?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-14T05:51:00+00:00",
-  "summary": "“Pet Food Security” จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง แนะไทยใช้จุดแข็งเป็นฐานวัตถุดิบ ผลิตสินค้าป้อนตลาด ผู้จัดการออนไลน์",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "เปิดตัว GPT-6.3 Astra วิเคราะห์วิดีโอพร้อมเสียง เขียนโค้ดและออกแบบเว็บดีขึ้น",
@@ -2128,15 +2147,6 @@
   "summary": "680/69 (IT) ประจำวันศุกร์ที่ 11 ธันวาคม 2569 บริษัทด้าน […] The post พบมัลแวร์ TURNTAG มุ่งเป้าโจมตีระบบควบคุมอุตสาหกรรม ส่งผลกระทบต่อระบบผลิตน้ำประปาในสหรัฐฯ first appeared on Thailand Computer Emergency Response",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-5-1024x768.png"
- },
- {
-  "title": "Palo Alto Networks แจ้งเตือนช่องโหว่บน PAN-OS (CVE-2026-0342) หลังพบความพยายามโจมตีจริง",
-  "link": "https://www.thaicert.or.th/2026/12/11/palo-alto-networks-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%9a%e0%b8%99-pan-os-c/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-11T07:30:00+00:00",
-  "summary": "679/69 (IT) ประจำวันศุกร์ที่ 11 ธันวาคม 2569 Palo Alto […] The post Palo Alto Networks แจ้งเตือนช่องโหว่บน PAN-OS (CVE-2026-0342) หลังพบความพยายามโจมตีจริง first appeared on Thailand Computer Emergency Response Tea",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-5-1024x768.png"
  },
  {
   "title": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลัง JAL ออกกฎใหม่เริ่มปี 2570",
