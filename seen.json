@@ -1,13 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWZucWJNWG8wbFVGcDRJSlA3X2pQeXBIWUp5YURPbWxTNlgybWV5TzBfT1lsdmdJbDJ5R1B1eTlOZTlRWmZtOU1ZY2ZBVXZSRlRfaDdwZjNKM3lUMElKdnpPVXlFUDVpa0NtZFdBam83OFg1cDExd0lOSHM0eElHX3ZVQnByR2FMVXFfVTIzM19QVjR2Q3EyWTZQSFJ4WFlrYjAwczJB?oc=5",
- "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSEVfNkZNVDk2YkhmWHp1WUtaS1ZiWlVXOUxIX3VxN0dwZWw4WkJaUzBSUVFlMmkybWVvMk5WczFrUWxBUnhkckhyT2h4enBqQmMzbWZNV08wanVzWE1UcVAzQUQtODgyYU53c2F3S0tkMVVxTzlwTDRKY3pITFVBbWgySEdxOFdSNld0aHg2dWg1QkllNkVDMVE5ZUpYN1J5?oc=5",
- "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTVZZM1RnMTZEdldqZjhEeUVuUHJ5X3VZdG8wa18tVXlCUWo4YVhKSVZla3d2c2Nmb05aRENLb084R0pUVjlWc3dJSQ?oc=5",
- "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVFM5YTBlMEl0cXowSV9GYTlNMS14MDFjVmZudzVZaF9VZXhaMWo0R1l1WExPUFZVY0VOTDliV0M2azFjU3psajVZYnJ0TmktVG1zTFE3bGJwdTVzZ0E?oc=5",
- "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSFNuWG9iTDVreFVBMXJqVDJrczRXeVF2YzktOE5XRGtBQm4wMG5UZmN0M1d6S3lXNmZLRHhLbHZJek0wOUZRak1RVzc0djJEMGh3aWlFVU9NUm_SAWBBVV95cUxNS2xKSU13VV9XUy1LaGIzdTJwRlFmVWl2UlRMSDlGbHQ5ejF6UzlBMVhNenh4aWpCakRhU1phQlhiMThaa2syaTFTYVkwb3ZWRG9ubFFDRl9weDg4N2RJUHU?oc=5",
- "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2xURzhWeW94cG9yTlFNUFptV1cyLVJ0b2xMQ2U4THlEVzgtUWhTcks0czZhSHZfMXlnYWxYTmo2V1BUTVB3MFZaaEk5ZWxFWENCVmVwcmV0Y0ZqYVo2Qk02SDA0QjlfR1FrREg1OXlheGF1OFhZc3p5YjFsVllodWFFc1A?oc=5",
- "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckFlc0hhQ1ZLajlxTzVHaGU5RGNlN3lFb0JHM2xucllPcGRZRUdod25pWjFGUWtxSHp0YkhpU0l6Sm1lQzROb0dfaWRmQmR2T2Qwb2dTR2E4SFNWRXJEUjVra051TUJ2WXZJYW5JZE9wNHlVUnJWak0tMTJ1QzdUNjljZkZvN3ozN1Mtc0hVa1lCUGNwZl90YkZzRUlXOTFDQlE?oc=5",
- "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ycnlOMTgweUtRdEF6SUNhblhtTWt1bDVrOHpYYXNocTZYcW4wZTJMRFVwVloxZXJrOHhYR215RTlTNkV3YXY4S2FycUZBSGRM?oc=5",
- "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wZTE4TExkS1hLQWFWV3VjcHY4R2F1d3lIeEkzVXpqcWZ1RkJraWxqbi1jVHRZSTMzamI3YXJmck4yb2VQYVk1M2JkYkNOdGtjM254bmIyX0NhSHRWU3dTVUp1QUFjLTFwLXc?oc=5",
  "https://news.google.com/rss/articles/CBMifkFVX3lxTFByTW12bW1zZDJld1pUeEs2Qk1BQ1hjNm1SZ1pQNmcya1p3NklGcFhVdUxpM1BRSE55eFlWdV9xZWVBMHBfSy1NUzJweDA1Ym90YkhPeHg2YWJjRGN0RlJwd0Z5d2dOMXluZ29HcThPOW9UV080ZnY3dlRxRzRNZw?oc=5",
  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QMmg1UlNwdG1XT1Q0RE9tdno5aC1CTkh4WjZjM2h2eFJTWU42LUtuMHRpODB3NkZ1azhoQUtINU9TZHdnaWFiR1U3TmtfRjJaSzRVRWR5TDM0OVpF?oc=5",
  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU09ZSnh5ejdOaUo3YmoxWEt4bjhDd2ozRGNzUkc3S0lvZlF2RnMyYkNiOEEtNHdwMUxlMmVxT0JGOGlpcHZrN01GMkg1TjVIcmw0QVBmWVk1SEFvVm54czh2MTNlTHo4cEV6bkpnMF84Q1NVZzd6VE5VVjRsNl9VNTY4TXJnTWlMV2N4TFpUV2lqbGJEZF9UbGRLZXBVaW1zMWF2S1VCSElnNmdrOG1TUHBjek93R3pO?oc=5",
@@ -2998,5 +2989,14 @@
  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXhuWWtHNVFSYUVCdFdXT1lHUlJkZktNeG1uSWM1emRPVlFqdE9DR1RBeFdlMWY1Y29hdC10YUtqakJNM0Y2d0pZajhYR3FhZHl3VEJDMUlFZnlRNk5yY1BVNG53bDE3VUI5b0ZHbEQ3WDRWZUN0eEt3VjAwVE1nblhMOGVKV3E2eVZ3MmlZUVF6cURpNnBwYw?oc=5",
  "https://it24hrs.com/2026/canva-dream-lab-ai-video/",
  "https://www.techtalkthai.com/huawei-cloud-inspire-apac-2026-pr/",
- "https://www.techtalkthai.com/kaspersky-ransomware-attack-in-2027-prediction-pr/"
+ "https://www.techtalkthai.com/kaspersky-ransomware-attack-in-2027-prediction-pr/",
+ "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+ "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzA2aWtYdmVwWjJOTmd4dHZPV3FsNVU1Z3NBMHVqcGVHekR1V3RJUl9uN0dwWm8wVHJYNGhjMmlrRzMyeEc0WG9pZmlwMlo5WmlNWWpCVml3NmVGX0VPdGh4cGp0cHF2amtTNnJmWF8xRXRwWk1CTU96RTVyczNrYjhiaw?oc=5",
+ "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10X1hiNjhNR1RTRlJzRE1abFNTWGQyd1VWRE02TVR2Z3J5TUtIMjJlNUQtaVd5ckQ2dzJGOGhFM3F1blNMNGExUVR6NlpzMTB0ZGRIX0xTVVdsV2NlazFrWHhNQQ?oc=5",
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zb0pndDlOZ1c5SXQ1eE11ZHVySm85RDduSjZfM21TNldLN244YzBVM1loS1FlNENZM3R2VGdvaXNiZUJlUHFqLU1UcE9TTTN6Z0tzMU1GX0dCZlI3NVRqS3RscGpCSGwwN01YZ2U2SmczWDBqaFJFaUtyTm1OUQ?oc=5",
+ "https://www.thaicert.or.th/2026/12/17/%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83%e0%b8%99-oracle-database-%e0%b9%80/",
+ "https://www.thaicert.or.th/2026/12/17/cisa-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1-ransomware-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad/",
+ "https://www.thaicert.or.th/2026/12/17/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a7%e0%b8%b4%e0%b8%81%e0%b8%a4/",
+ "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b8%ad/"
 ]
