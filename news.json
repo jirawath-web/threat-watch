@@ -20,6 +20,16 @@
   "imgTried": true
  },
  {
+  "title": "Mercor ระบุว่า เหตุการณ์ด้านความปลอดภัยถูกควบคุมได้ภายใน 24 ชั่วโมง - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQWVINlVKeVk2SnNOaGVhbFQ2OW1DY082am9manNJangtM2FreHQ3NW5KMjNUaVhXRWpTSzFiWGdBS3E5ZnBrX0dDZnJ2bkNMZEswR25DNGpvZFV5c3FaRzI3cUoxZDhzNzkxSTVfNTNaWWxYbHBudW9hSXgxTjNPdXhJRUpjdjdEUGhyQw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T20:34:06+00:00",
+  "summary": "Mercor ระบุว่า เหตุการณ์ด้านความปลอดภัยถูกควบคุมได้ภายใน 24 ชั่วโมง Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Booking.com warns of third-party breach exposing ID verification data",
   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
   "source": "BleepingComputer",
@@ -1666,16 +1676,6 @@
   "source": "Google News: Security",
   "published": "2026-12-15T15:43:34+00:00",
   "summary": "ความเสี่ยงด้านความปลอดภัยของ AI ที่แท้จริงอยู่ที่พฤติกรรมของเอเจนต์ ไม่ใช่ Shadow AI Unite.AI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Vantage จ้าง Verichains ทดสอบความปลอดภัยแพลตฟอร์มเทรด - FinanceFeeds",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUpmal9YRE5OdDc2YXRJeHMwYS1TNEF1TlBndldvckV2a1hELXB3dVJrcVg3U1hVdmZmSU8td2IxSjFBZ3ZxdGJSbDFyNUVrV2lnQ0JmalFNeVlzU1lHMEJXSXFiMDB0bnBwT2ZwdFRNNml3by1pQkpOdUhsY0xtQVBn?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-15T15:22:38+00:00",
-  "summary": "Vantage จ้าง Verichains ทดสอบความปลอดภัยแพลตฟอร์มเทรด FinanceFeeds",
   "severity": "info",
   "image": "",
   "imgTried": true
