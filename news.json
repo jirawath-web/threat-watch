@@ -1,5 +1,25 @@
 [
  {
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T17:42:57+00:00",
+  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Germany sends Android device alerts to Keenadu malware victims",
+  "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T17:32:37+00:00",
+  "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/alert.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
   "source": "TechCrunch AI",
@@ -1679,16 +1699,6 @@
   "imgTried": true
  },
  {
-  "title": "Woolworths reports $180 million sales loss after cyberattacks",
-  "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T11:14:19+00:00",
-  "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg",
-  "imgTried": true
- },
- {
   "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
   "link": "https://www.blognone.com/node/152426",
   "source": "Blognone News",
@@ -1923,16 +1933,6 @@
   "summary": "Microsoft เตือนผู้ดูแลระบบว่า Windows Server 2016 ทุก Edition จะหมดระยะ Extended Support ในวันที่ 13 มกราคม 2027 และจะไม่ได้รับอัปเดตด้านความปลอดภัยอีกต่อไป ยกเว้นเครื่องที่ลงทะเบียนในโปรแกรม Extended Security Updates (E",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2017/11/microsoft_windows_server_2016_logo_banner-600x300.png"
- },
- {
-  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-  "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-14T20:41:52+00:00",
-  "summary": "Perplexity's pivot to enterprise AI is working.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
