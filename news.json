@@ -1,5 +1,15 @@
 [
  {
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T22:16:36+00:00",
+  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
   "title": "Mercor acknowledges customers paused projects after security incident",
   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
   "source": "TechCrunch AI",
@@ -1610,16 +1620,6 @@
   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
-  "imgTried": true
- },
- {
-  "title": "A new kind of cyberattack is targeting coding agents",
-  "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T20:49:47+00:00",
-  "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
   "imgTried": true
  },
  {
