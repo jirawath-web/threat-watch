@@ -1,10 +1,19 @@
 [
  {
+  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T08:01:26+00:00",
+  "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
+ },
+ {
   "title": "พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน",
   "link": "https://www.thaicert.or.th/2026/12/17/%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83%e0%b8%99-oracle-database-%e0%b9%80/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-17T07:17:00+00:00",
-  "summary": "690/69 (IT) ประจำวันพฤหัสบดีที่ 17 ธันวาคม 2569 Oracle […] The post พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (ThaiCERT) ",
+  "summary": "690/69 (IT) ประจำวันพฤหัสบดีที่ 17 ธันวาคม 2569 Oracle […] The post พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (ThaiCERT)",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-7-1024x768.png"
  },
@@ -1857,15 +1866,6 @@
   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential a",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
- },
- {
-  "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-  "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T10:03:00+00:00",
-  "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Ser",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg"
  },
  {
   "title": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ - Bitcoin News",
