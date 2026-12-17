@@ -1,5 +1,15 @@
 [
  {
+  "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+  "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T15:29:51+00:00",
+  "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/e1f09b73-60a2-4475-851c-572b6aab6dab.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
   "source": "TechCrunch AI",
@@ -33,7 +43,7 @@
   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "source": "The Hacker News",
   "published": "2026-12-17T14:49:19+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence ",
+  "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
  },
@@ -42,7 +52,7 @@
   "link": "https://www.blognone.com/node/152447",
   "source": "Blognone News",
   "published": "2026-12-17T14:41:54+00:00",
-  "summary": "Google จ่ายค่าเสียหาย 1 พันล้านดอลลาร์ จากคดีที่ FTC ฟ้อง และให้สถาบันการศึกษาปิด AI Mode ใน Search ได้ Body กูเกิลประกาศว่าบัญชีของนักเรียนในสถาบันการศึกษาระดับมัธยมลงมา (K-12) ผู้ดูแลสามารถเลือกให้ Search ไม่แสดงผล AI ",
+  "summary": "Google จ่ายค่าเสียหาย 1 พันล้านดอลลาร์ จากคดีที่ FTC ฟ้อง และให้สถาบันการศึกษาปิด AI Mode ใน Search ได้ Body กูเกิลประกาศว่าบัญชีของนักเรียนในสถาบันการศึกษาระดับมัธยมลงมา (K-12) ผู้ดูแลสามารถเลือกให้ Search ไม่แสดงผล AI",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/search_experience_keyword_hero.width-1300.png",
   "imgTried": true
@@ -82,7 +92,7 @@
   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
   "source": "The Hacker News",
   "published": "2026-12-17T14:24:20+00:00",
-  "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human ",
+  "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
  },
@@ -1714,16 +1724,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! GitHub ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล หลังถูกโจมตีผ่าน Software Supply Chain และถูกขโมยข้อมูลจาก Repository ภายในประมาณ 4,300 แห่ง fi",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/GitHub-ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล-1024x574.png"
- },
- {
-  "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T08:55:30+00:00",
-  "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/iisworm.jpg",
-  "imgTried": true
  },
  {
   "title": "พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง",
