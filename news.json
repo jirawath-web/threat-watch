@@ -1,5 +1,43 @@
 [
  {
+  "title": "TikTok fined $2 bilion in Europe over addictive design",
+  "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T13:24:48+00:00",
+  "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "‘Cyber Security- AI Software’ แชมป์ธุรกิจดาวรุ่ง ปี 2570 ขณะที่ ‘ธุรกิจสายมู’ ก็แรงไม่แผ่ว - Positioningmag",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DNlRIZTlMbTdudk5Gb3ZmVGt0bHFoQlAzQ3dnNlNXM3J1eWxJa0xDX2hoRGpmdEk2ak10eDE2bVpHdGhuM2tjaE45Z3JTVEVRVG00?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T13:23:11+00:00",
+  "summary": "‘Cyber Security- AI Software’ แชมป์ธุรกิจดาวรุ่ง ปี 2570 ขณะที่ ‘ธุรกิจสายมู’ ก็แรงไม่แผ่ว Positioningmag",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+  "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T12:57:41+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg"
+ },
+ {
+  "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+  "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T12:40:00+00:00",
+  "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png"
+ },
+ {
   "title": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น",
   "link": "https://www.blognone.com/node/152446",
   "source": "Blognone News",
@@ -20,6 +58,16 @@
   "imgTried": true
  },
  {
+  "title": "ม.หอการค้าไทย เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 เทคโนโลยี AI – Cyber Security แชมป์ดาวรุ่ง - Brand Buffet",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQk5rR25TR1J4RklDZkpCNm5SQ09mTXBnZnhYaExmaldRU0NWXzVweFBNd2ZxNnhMTXhxNFFUVGpIT2ZDbllVSTNwMEdmY3hpTXZQYWRqVXBYUzliZTNra0VQYTZCelRFeDJzLWVnRnZGR0VJUENCSjdheUhIRV85T0xZOA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T12:12:29+00:00",
+  "summary": "ม.หอการค้าไทย เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 เทคโนโลยี AI – Cyber Security แชมป์ดาวรุ่ง Brand Buffet",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
   "link": "https://it24hrs.com/2026/gpt-6-3-astra-guess-phone-pin/",
   "source": "IT 24HRS",
@@ -28,6 +76,15 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/gpt-6-3-astra-guess-phone-pin-b.jpeg",
   "imgTried": true
+ },
+ {
+  "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+  "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+  "source": "The Hacker News",
+  "published": "2026-12-17T11:30:39+00:00",
+  "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg"
  },
  {
   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -1772,16 +1829,6 @@
   "imgTried": true
  },
  {
-  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-  "source": "BleepingComputer",
-  "published": "2026-12-14T21:56:54+00:00",
-  "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg",
-  "imgTried": true
- },
- {
   "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 - TechTalkThai",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzBLOXplc3JtZlVlSE80MnFpdDNKdDU0dkJwbUtiQTFrbndqUG03cnltZWdVWDNTcXpFcm02bUxBTWU4bk5tcDdVeW1SXzdQbXZQaTRkYjlnSjVRUDB1cVZvQmkzR2kxRGF5R0JmU3VGSVNJUy05MDRPQzdqekg4UW44RW5jWWVkUGdqMjFVWTEtaEZPS2I4NFkyM04?oc=5",
   "source": "Google News: Security",
@@ -1859,24 +1906,6 @@
   "imgTried": true
  },
  {
-  "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-  "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T16:52:05+00:00",
-  "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
- },
- {
-  "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-  "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T15:37:39+00:00",
-  "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistan",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
- },
- {
   "title": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
   "link": "https://www.blognone.com/node/152416",
   "source": "Blognone News",
@@ -1894,15 +1923,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอ",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apache-HTTP-Server--1024x576.jpg"
- },
- {
-  "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-  "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-  "source": "The Hacker News",
-  "published": "2026-12-14T13:16:33+00:00",
-  "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative ne",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
  },
  {
   "title": "Etherscan ยืนยันว่ามีการบุกรุกเซิร์ฟเวอร์ผ่านช่องโหว่ของ Microsoft - Bitcoin News",
@@ -1935,16 +1955,6 @@
   "imgTried": true
  },
  {
-  "title": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ - Bitcoin News",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYU9tN1hTS19qLWRac3ZNVXgtNS1UcndoODlBRXJROWxaRWZiU3RrM2JrajFGdjFTZVpkQXQ5SXk0UmVZdTFFNWtMM19CcWlQYW5LU212SDNreDVVdmdsUGx2Rnd0Q3lFaTdEZThoZUZIVFM2a0x4UFVsOHBEaUlvb3pTNFZELXk5RTdTcnBUbEQ2Ui1PdlNfRXZRdlBocXJ6cEprN3BfRTQzVWl0WWlkRVJHanNENTY1dVN3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-14T10:02:06+00:00",
-  "summary": "ควอนตัมปลุกกระแสถกความปลอดภัย ดันดีเบตขนาดบล็อกบิตคอยน์คืนชีพ Bitcoin News",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? 10 สิ่งที่ควรหลีกเลี่ยงก่อนต่อเน็ตฟรี",
   "link": "https://it24hrs.com/2026/public-wifi-safety-tips/",
   "source": "IT 24HRS",
@@ -1971,16 +1981,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต first appeared on Thailand C",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Turntag-1024x579.jpg"
- },
- {
-  "title": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย | The Bangkok Insight - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUdKY0FhU1c3YUhDZUZzWkpFNVJlREhGV1hPWVp6MHBDbjM3UC13b2ZNZ0NhUkJTTWFxcFVPWi0xQXhxX1FSV1cwNFZwdmo5TTNISXlwazN4MW5nRHdEanRWcEdyT3NETUF4V1dTSDczNUtCNng5c0piSGRvTjZySg?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-14T08:49:56+00:00",
-  "summary": "‘Pet Food Security’ จุดเปลี่ยนตลาดอาหารสัตว์เลี้ยง โอกาสวัตถุดิบเกษตรไทย | The Bangkok Insight LINE TODAY",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "Tracebit เผยเอเจนต์ AI หยุดแฮ็กมาเล่นวิดีโอเกมแทน",
