@@ -1,5 +1,35 @@
 [
  {
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T18:09:35+00:00",
+  "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+  "imgTried": true
+ },
+ {
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T18:00:31+00:00",
+  "summary": "The same model powering Muse's voice interactions is now available to developers.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "imgTried": true
+ },
+ {
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T18:00:08+00:00",
+  "summary": "Claude can also now live translate a conversation with another person",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+  "imgTried": true
+ },
+ {
   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
   "source": "TechCrunch AI",
@@ -27,6 +57,16 @@
   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
+  "title": "PHP Foundation ประกาศเตรียมปล่อยแพตช์ความปลอดภัยระดับวิกฤต กระทบทุกเวอร์ชันที่ยังซัพพอร์ต — nutlab news - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPQ0RLcl9oanZQYlg3M0RpTVBQNHhxanBYd3NaOVhZdWxtZWdSZUVrZVdfMUFZUmNZVVB3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T16:59:25+00:00",
+  "summary": "PHP Foundation ประกาศเตรียมปล่อยแพตช์ความปลอดภัยระดับวิกฤต กระทบทุกเวอร์ชันที่ยังซัพพอร์ต — nutlab news Howl.Link",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1670,16 +1710,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
  },
  {
-  "title": "Claude now lets you create widgets on iOS and Android",
-  "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T12:24:20+00:00",
-  "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์",
   "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-shadowwraith/",
   "source": "Cyber News by thaicert.or.th",
@@ -1687,16 +1717,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์ first appe",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ShadowWraith-1024x576.png"
- },
- {
-  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-  "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T12:00:00+00:00",
-  "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
-  "imgTried": true
  },
  {
   "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
@@ -1868,16 +1888,6 @@
   "imgTried": true
  },
  {
-  "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
-  "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T00:46:47+00:00",
-  "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
   "link": "https://www.blognone.com/node/152419",
   "source": "Blognone News",
@@ -1904,16 +1914,6 @@
   "summary": "Gemini Agent เรียกใช้งานผ่านแอป Gemini ได้แล้ว เพิ่มความสามารถมากขึ้น ไทยได้ใช้ต้นปีหน้า Body กูเกิลขยายบริการผู้ช่วย Gemini agent ที่ เปิดตัว เมื่อสัปดาห์ที่แล้วผ่านบริการต่าง ๆ ของกูเกิล มาสู่แอป Gemini แล้ว อยู่ในแท็บ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
-  "imgTried": true
- },
- {
-  "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzBLOXplc3JtZlVlSE80MnFpdDNKdDU0dkJwbUtiQTFrbndqUG03cnltZWdVWDNTcXpFcm02bUxBTWU4bk5tcDdVeW1SXzdQbXZQaTRkYjlnSjVRUDB1cVZvQmkzR2kxRGF5R0JmU3VGSVNJUy05MDRPQzdqekg4UW44RW5jWWVkUGdqMjFVWTEtaEZPS2I4NFkyM04?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-14T21:11:10+00:00",
-  "summary": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027 TechTalkThai",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
