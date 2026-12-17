@@ -1,5 +1,34 @@
 [
  {
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-17T14:30:22+00:00",
+  "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-17T14:27:54+00:00",
+  "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
+  "link": "https://www.techtalkthai.com/softwareone-microsoft-copilot-the-right-ai/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-17T14:05:35+00:00",
+  "summary": "AI อยู่รอบตัวเราในทุกวันนี้ แต่ AI ส่วนใหญ่ที่มีอยู่ในตลาดอาจไม่ได้ถูกออกแบบมาเพื่อตอบโจทย์ความต้องการขององค์กรคุณโดยเฉพาะ AI สำหรับผู้ใช้งานทั่วไป (Consumer-grade AI) มักทำงานแยกส่วนกัน และยังมีความเสี่ยงในหลายด้าน ทั้ง",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/SWO.png"
+ },
+ {
   "title": "TikTok fined $2 bilion in Europe over addictive design",
   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
   "source": "BleepingComputer",
@@ -1675,16 +1704,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-6-1024x768.png"
  },
  {
-  "title": "Barnes & Noble discloses data breach exposing customer info",
-  "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T07:29:12+00:00",
-  "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/BarnesandNoble.jpg",
-  "imgTried": true
- },
- {
   "title": "iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม",
   "link": "https://it24hrs.com/2026/icloud-plus-apple-tv-arcade-thailand/",
   "source": "IT 24HRS",
@@ -1894,16 +1913,6 @@
   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg"
- },
- {
-  "title": "Google’s new Gemini agent takes on Muse and Instinct",
-  "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-14T17:00:00+00:00",
-  "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
-  "imgTried": true
  },
  {
   "title": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
