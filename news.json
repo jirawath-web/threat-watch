@@ -1,5 +1,33 @@
 [
  {
+  "title": "1password links November security breach to fake job interview",
+  "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T08:13:51+00:00",
+  "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Mistral เปิดตัว Nano และ Flash สองโมเดล AI แรกจากตระกูล Mistral 5",
+  "link": "https://www.techtalkthai.com/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T07:14:34+00:00",
+  "summary": "ผู้พัฒนาโมเดลพื้นฐานจากปารีส Mistral AI ได้ประกาศเปิดตัวโมเดลตระกูล Mistral 5 โดยประเดิมด้วยรุ่น Nano และรุ่น Flash ซึ่งได้รับการขนานนามอย่างเป็นทางการว่า “NanoChonks” ทางบริษัทระบุด้วยว่า เมื่อเทียบกันตามสัดส่วนน้ำหนักแ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/06/Mistral-logo.png"
+ },
+ {
+  "title": "Apple เซ็นดีล 8.5 พันล้านดอลลาร์ ซื้อชิปหน่วยความจำผลิตในสหรัฐจาก Micron",
+  "link": "https://www.techtalkthai.com/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T06:57:20+00:00",
+  "summary": "Apple รับรองว่าจะมีซัพพลายชิปหน่วยความจำที่จำเป็นสำหรับอนาคตอันใกล้นี้ โดยได้บรรลุข้อตกลงมูลค่า 8.5 พันล้านดอลลาร์กับบริษัทเซมิคอนดักเตอร์ Micron Technology เพื่อจัดซื้อชิปจากโรงงานในสหรัฐอเมริกา ข้อตกลงดังกล่าวจะทำให้ M",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Micron-1-alpha.png"
+ },
+ {
   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
   "source": "The Hacker News",
@@ -450,6 +478,16 @@
   "summary": "Google จ่ายค่าเสียหาย 1 พันล้านดอลลาร์ จากคดีที่ FTC ฟ้อง และให้สถาบันการศึกษาปิด AI Mode ใน Search ได้ Body กูเกิลประกาศว่าบัญชีของนักเรียนในสถาบันการศึกษาระดับมัธยมลงมา (K-12) ผู้ดูแลสามารถเลือกให้ Search ไม่แสดงผล AI",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/search_experience_keyword_hero.width-1300.png",
+  "imgTried": true
+ },
+ {
+  "title": "Transmit Security เข้าซื้อกิจการ RainGuard AI เพื่อวิจัยภัยคุกคามจากเอเจนต์ - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUN0RW9iRTVKMmtLaWxmbERpRlZlN196WF9ZVnpIUGwxT0FkVUFqZHlZTTlFWnQ5aVBwWnhETTJBZU1za2xQYl93QmM4QVFpdjhJRnhhQjM4b0EzV29aeXdrNXZxY1NuRk5zV0JGM0RyWXotQktSX1hPVkxFcnR2WVhmd2xzLXpNelJ3bFBXbXVWa2Vx?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T14:38:04+00:00",
+  "summary": "Transmit Security เข้าซื้อกิจการ RainGuard AI เพื่อวิจัยภัยคุกคามจากเอเจนต์ Unite.AI",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1609,16 +1647,6 @@
   "imgTried": true
  },
  {
-  "title": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oZGhldHVkM3VyTTlBUFpKYi1xeW5ybGRMUjhDZExTbGxETFEzelNyVy1MYzR5TEhObkU2TVVmd05vdllRaEFVT1FyWHk4c2k1ZjFxWGpvSGxUQ2h2UVFaOHh4enlhcWVsX2VNTEZrZ2JOSEd2UGNr?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-16T05:29:30+00:00",
-  "summary": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย TechTalkThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย",
   "link": "https://www.techtalkthai.com/vintcom-mimecast-human-risk-management/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1764,16 +1792,6 @@
  {
   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T16:18:25+00:00",
-  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
-  "imgTried": true
- },
- {
-  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
   "source": "BleepingComputer",
   "published": "2026-12-15T16:18:25+00:00",
   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
@@ -2008,15 +2026,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/piles-of-dram-memory-modules-blog-img-640x357.png"
  },
  {
-  "title": "Microsoft เตือน Windows Server 2016 จะหมดระยะ Extended Support ในเดือนมกราคม 2027",
-  "link": "https://www.techtalkthai.com/microsoft-windows-server-2016-end-of-extended-support-january-2027/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T20:57:51+00:00",
-  "summary": "Microsoft เตือนผู้ดูแลระบบว่า Windows Server 2016 ทุก Edition จะหมดระยะ Extended Support ในวันที่ 13 มกราคม 2027 และจะไม่ได้รับอัปเดตด้านความปลอดภัยอีกต่อไป ยกเว้นเครื่องที่ลงทะเบียนในโปรแกรม Extended Security Updates (E",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2017/11/microsoft_windows_server_2016_logo_banner-600x300.png"
- },
- {
   "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
   "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-apache-http-server-%e0%b9%80/",
   "source": "Cyber News by thaicert.or.th",
@@ -2072,15 +2081,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต first appeared on Thailand C",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Turntag-1024x579.jpg"
- },
- {
-  "title": "Tracebit เผยเอเจนต์ AI หยุดแฮ็กมาเล่นวิดีโอเกมแทน",
-  "link": "https://www.techtalkthai.com/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T08:34:58+00:00",
-  "summary": "Tracebit สตาร์ทอัพด้านการหลอกลวงภัยคุกคามทางไซเบอร์ ได้เปิดเผยผลการศึกษาใหม่ว่า เอเจนต์แฮกเกอร์ปัญญาประดิษฐ์จำนวนมากหยุดดำเนินการเพื่อเล่นวิดีโอเกมที่ถูกวางไว้ในเส้นทางของพวกมัน เกมดังกล่าวพบว่าสามารถชะลอความเร็วของเอเจน",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Tracebit-logo.png"
  },
  {
   "title": "CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ",
