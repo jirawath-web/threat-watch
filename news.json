@@ -1,5 +1,15 @@
 [
  {
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-18T01:32:25+00:00",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
   "source": "TechCrunch AI",
@@ -1562,16 +1572,6 @@
   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-  "imgTried": true
- },
- {
-  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-  "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T23:35:00+00:00",
-  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
   "imgTried": true
  },
  {
