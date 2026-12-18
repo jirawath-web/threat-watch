@@ -1,5 +1,44 @@
 [
  {
+  "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T11:24:48+00:00",
+  "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Spotify เพิ่มระบบ Local Files ใหม่ ฟังไฟล์เสียงส่วนตัวที่อัปโหลดได้ข้ามอุปกรณ์ แชร์ให้เพื่อนกลุ่มเล็กได้",
+  "link": "https://www.blognone.com/node/152451",
+  "source": "Blognone News",
+  "published": "2026-12-18T11:15:05+00:00",
+  "summary": "Spotify เพิ่มระบบ Local Files ใหม่ ฟังไฟล์เสียงส่วนตัวที่อัปโหลดได้ข้ามอุปกรณ์ แชร์ให้เพื่อนกลุ่มเล็กได้ Body Spotify ประกาศว่าผู้ใช้งานสามารถอัปโหลดไฟล์เสียงของตนเอง ไม่ว่าจะเป็น เพลงแต่งและร้องเอง, บันทึกเสียงที่ต้องกา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+  "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T11:13:35+00:00",
+  "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
+ },
+ {
+  "title": "AI เจาะรหัส Bitcoin ? นักวิจัยใช้ GPT-6.3 Astra คิดวิธีถอดรหัสได้โดยไม่ต้องใช้ Quantum Computer ในเวลาแค่ 10 ชม.",
+  "link": "https://it24hrs.com/2026/ai-hack-btc-bitcoin-in-10-hours/",
+  "source": "IT 24HRS",
+  "published": "2026-12-18T10:41:05+00:00",
+  "summary": "AI เจาะรหัส Bitcoin ใช้เวลาเพียง 10 ชั่วโมงคิดค้นวิธีโจ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-hack-btc-bitcoin-in-10-hours09.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
   "source": "BleepingComputer",
@@ -1553,15 +1592,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/openaiskydivepr-640x335.png"
  },
  {
-  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T10:24:02+00:00",
-  "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS scor",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg"
- },
- {
   "title": "OpenThai 2.1 ASR Offline: ศิษย์แซงครู โมเดลเปิดที่เรียนจาก Chinda ASR Pro ขึ้นอันดับ 1 บน Thai ASR Leaderboard [PR]",
   "link": "https://www.techtalkthai.com/iapp-openthai-2-1-asr-offline-pr/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1809,16 +1839,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2021/11/cloudflare-banner-2021.png"
  },
  {
-  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T20:53:52+00:00",
-  "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
-  "imgTried": true
- },
- {
   "title": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan",
   "link": "https://www.blognone.com/node/152422",
   "source": "Blognone News",
@@ -2025,15 +2045,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault_0.jpg",
   "imgTried": true
- },
- {
-  "title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
-  "link": "https://www.blognone.com/node/152419",
-  "source": "Blognone News",
-  "published": "2026-12-15T00:19:39+00:00",
-  "summary": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก Body แอปเปิลอัปเดตซอฟต์แวร์หมายเลข 27.3 ให้กับระบบปฏิบัติการของอุปกรณ์ต่าง ๆ วันนี้ โดยเน้นเพิ่มความสามารถของ Siri AI และปรับปรุงแ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/apple-iphone-duo-face-recognition_big.jpg.large_.jpg"
  },
  {
   "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
