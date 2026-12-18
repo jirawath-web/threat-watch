@@ -1,5 +1,15 @@
 [
  {
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-18T23:43:27+00:00",
+  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
   "source": "BleepingComputer",
@@ -1625,16 +1635,6 @@
   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-  "imgTried": true
- },
- {
-  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-  "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T15:34:04+00:00",
-  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
   "imgTried": true
  },
  {
