@@ -1,5 +1,15 @@
 [
  {
+  "title": "FreshBooks takes accounting platform offline after security threat",
+  "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T21:11:31+00:00",
+  "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/freshbooks-red-header.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
   "source": "TechCrunch AI",
@@ -827,6 +837,16 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
  },
  {
+  "title": "Palo Alto Networks เตรียมซื้อกิจการ Clutch Security เพื่อรักษาความปลอดภัย AI - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EcEduRnplWHVUWC1WYjF1ZG0tQ2lSeWRyZlFkTGF5ajBOVkJBVGVKbXVvX3VFTEVZa2hEaEhsX3dBX0s1X1ZrSGRQYmFqSVdlMlFnclJIYjZ4U2lObFd0Vk82QmVQMmxDbnp6LWdtMA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-17T14:13:00+00:00",
+  "summary": "Palo Alto Networks เตรียมซื้อกิจการ Clutch Security เพื่อรักษาความปลอดภัย AI Investing.com",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
   "link": "https://www.techtalkthai.com/softwareone-microsoft-copilot-the-right-ai/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1402,16 +1422,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-titanium__blog-cover__16-9.width-1300-640x360.png"
  },
  {
-  "title": "‘บิ๊กคอร์ป’ ตั้งการ์ด 'ภัยไซเบอร์' ดึงต่างชาติวางระบบป้องกัน สำรองแผน Manual - bangkokbiznews",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDR3M3a2JEeS0tUGN3WFItanhtNFh6NjNGWExUbi00MVFKV0hOdEU3ekJ1dExkSnJleElBMFJaWFN5SnJqSi10SElRQXR3UGlyOEh5dUtOTVBrRkZX?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-16T23:00:00+00:00",
-  "summary": "‘บิ๊กคอร์ป’ ตั้งการ์ด 'ภัยไซเบอร์' ดึงต่างชาติวางระบบป้องกัน สำรองแผน Manual bangkokbiznews",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
   "source": "BleepingComputer",
@@ -1695,16 +1705,6 @@
   "summary": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia Body Wikimedia Foundation หน่วยงานไม่แสวงหากำไรที่ดูแล Wikipedia เปิดเผยผลกระทบในการให้บริการจากปัญหาฮาร์ดแวร์ที่ราคาเพ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/1-1024px-wikimedia_foundation_servers_2015-54.webp",
-  "imgTried": true
- },
- {
-  "title": "Microsoft fixes Windows Hello issues caused by December updates",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T10:54:04+00:00",
-  "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg",
   "imgTried": true
  },
  {
