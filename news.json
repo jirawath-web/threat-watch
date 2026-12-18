@@ -1,5 +1,33 @@
 [
  {
+  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+  "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T06:04:58+00:00",
+  "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
+ },
+ {
+  "title": "Google Vids เพิ่มโควตาสร้างวิดีโอ AI ฟรีสูงสุด 25 คลิป มีเงื่อนไขอะไรบ้าง?",
+  "link": "https://it24hrs.com/2026/google-vids-free-25-ai-videos/",
+  "source": "IT 24HRS",
+  "published": "2026-12-18T06:04:09+00:00",
+  "summary": "ข่าวดีสำหรับครีเอเตอร์และคนที่กำลังมองหาเครื่องมือสร้าง […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-vids-free-25-ai-videos-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T06:00:54+00:00",
+  "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
+ },
+ {
   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
   "source": "The Hacker News",
@@ -97,6 +125,16 @@
   "source": "Google News: Security",
   "published": "2026-12-18T02:09:03+00:00",
   "summary": "ไทยอันดับ 1 Pet Food Security อาหารสัตว์เลี้ยง เชื่อมวัตถุดิบเกษตรไทยสู่นวัตกรรม จส. 100",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Coinbase เพิ่มความปลอดภัยบัญชี รับมือฟิชชิ่งที่ AI ทำให้ตรวจจับยากขึ้น - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNDNrNHVuLURBLXdaa2JXWndOSG8wcC1GTzUtYl9WUmJfcUR0ODZJTGY5SlV4UU9uS2hLenkyVkFDYWFfbkdidi01Zlpha05ZcF8zdEo1akxnTmdlRTBQaDV4bXBwd3hsaGxiLW1BdWpkRC1GUDFCbHhtS0lhUE92R2c0ZDBSdFhrUkFzZ3RoWUFzakRrZWkzbF9WWnVwZzFXZ0xZcHJ4UHpybU5nZXdVclp1cTBWSDZXcHdIdlQ3c3J6dw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-18T01:48:00+00:00",
+  "summary": "Coinbase เพิ่มความปลอดภัยบัญชี รับมือฟิชชิ่งที่ AI ทำให้ตรวจจับยากขึ้น Bitcoin News",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1532,15 +1570,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Irregular-logo.png"
  },
  {
-  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-  "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T06:26:32+00:00",
-  "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg"
- },
- {
   "title": "Aurascape ระดมทุน 55 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัยแอปพลิเคชัน AI องค์กร",
   "link": "https://www.techtalkthai.com/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1568,15 +1597,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-  "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T05:46:48+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg"
  },
  {
   "title": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย)",
@@ -1701,16 +1721,6 @@
   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-  "imgTried": true
- },
- {
-  "title": "บริษัท Viettel Cyber ​​​​Security เตือนว่าการโจมตีแบบ DDoS จะเพิ่มขึ้นถึง 3.5 เท่า ในช่วงก่อนฤดูกาลช้อปปิ้งปลายปี - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmRhLXQ4UFBfbjU0ZWhHamhJWG5uSWdmSlN5cXE0RkhpUTNQWXRrOG55NkJwd0hIS0FVMlU0WU04YXJza0xhTWlXaTNmTEtwNTRKOXNOLW9YU050UlZWVWYwUnRObkZfakNmUzJoWW1rdWYzNHRGTkkyaFg5Nnh2bjdTSmNiNDlyMXV0NHpnX2s2LWVxWDN2ODVuR3NQSGszRzNoelNuNllvYWREbnFaMUpDMDUzdw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-15T21:36:02+00:00",
-  "summary": "บริษัท Viettel Cyber ​​​​Security เตือนว่าการโจมตีแบบ DDoS จะเพิ่มขึ้นถึง 3.5 เท่า ในช่วงก่อนฤดูกาลช้อปปิ้งปลายปี Vietnam.vn",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
