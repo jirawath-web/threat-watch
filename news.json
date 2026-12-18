@@ -1,5 +1,15 @@
 [
  {
+  "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+  "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T10:20:40+00:00",
+  "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI",
   "link": "https://it24hrs.com/2026/microsoft-365-copilot-subscriber-growth-slowdown/",
   "source": "IT 24HRS",
@@ -28,6 +38,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post]",
+  "link": "https://www.techtalkthai.com/geton-dell-technologies-endpoint-security-2027-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T09:08:29+00:00",
+  "summary": "การเลือกซื้อคอมพิวเตอร์สำหรับองค์กรในปัจจุบัน นอกจากประสิทธิภาพการทำงาน ความทนทาน และความคุ้มค่าแล้ว อีกหนึ่งปัจจัยสำคัญที่ไม่ควรมองข้ามคือ ความปลอดภัยที่มาพร้อมกับตัวเครื่องตั้งแต่วันแรก จะดีกว่าไหม หากคอมพิวเตอร์ทุกเคร",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-Got-Dell-640x335.png"
  },
  {
   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -1800,16 +1819,6 @@
   "imgTried": true
  },
  {
-  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T20:00:03+00:00",
-  "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
-  "imgTried": true
- },
- {
   "title": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan",
   "link": "https://www.blognone.com/node/152422",
   "source": "Blognone News",
@@ -2025,15 +2034,6 @@
   "summary": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก Body แอปเปิลอัปเดตซอฟต์แวร์หมายเลข 27.3 ให้กับระบบปฏิบัติการของอุปกรณ์ต่าง ๆ วันนี้ โดยเน้นเพิ่มความสามารถของ Siri AI และปรับปรุงแ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/apple-iphone-duo-face-recognition_big.jpg.large_.jpg"
- },
- {
-  "title": "Kiwoom Securities คาดราคาหน่วยความจำเริ่มลดลงต้นปี 2027 หลังความต้องการ PC และสมาร์ทโฟนชะลอตัว",
-  "link": "https://www.techtalkthai.com/kiwoom-forecasts-memory-prices-fall-early-2027-weak-device-demand/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T21:01:05+00:00",
-  "summary": "Kiwoom Securities บริษัทด้านการเงินจากเกาหลีใต้ คาดการณ์ว่าราคาหน่วยความจำแบบ Commodity จะเริ่มปรับลดลงตั้งแต่ต้นปี 2027 โดย NAND Flash จะลดลงก่อนในไตรมาสแรก ตามด้วย DRAM ในไตรมาสที่สอง หลังความต้องการ PC และสมาร์ทโฟนที่",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/piles-of-dram-memory-modules-blog-img-640x357.png"
  },
  {
   "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
