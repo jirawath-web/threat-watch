@@ -1,5 +1,15 @@
 [
  {
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-18T16:00:00+00:00",
+  "summary": "The feature is powered by a new model called GPT-Live-1.2",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+  "imgTried": true
+ },
+ {
   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
   "source": "BleepingComputer",
@@ -1884,16 +1894,6 @@
   "summary": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ Body กูเกิลออกโมเดลตัดสินใจ Gemini Decision 2 ที่อัพเกรดขึ้นจาก Gemini Decision 1 ในเดือนพฤศจิกายน Gemini Decision 2 พัฒนาขึ้นจากเวอร์ชัน 1 ม",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/gemini-decision-2-table-light_1.original.png"
- },
- {
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-15T23:48:41+00:00",
-  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-  "imgTried": true
  },
  {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
