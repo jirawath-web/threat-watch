@@ -1,5 +1,14 @@
 [
  {
+  "title": "ไมโครซอฟท์เจาะลึก 7 คำถามสำคัญ ชี้ทิศทาง AI ปี 2570 จากขีดความสามารถ สู่ความไว้วางใจ การตัดสินใจของมนุษย์ และความมั่นคงปลอดภัยไซเบอร์ [PR]",
+  "link": "https://www.techtalkthai.com/microsoft-7-big-question-for-2027-pr/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T05:00:29+00:00",
+  "summary": "เมื่อก้าวเข้าสู่ปี 2570 ประเด็นสำคัญเกี่ยวกับ AI กำลังเปลี่ยนจากคำถามที่ว่า AI สามารถสร้างสรรค์อะไรได้บ้าง ไปสู่การทำความเข้าใจว่า AI จะส่งผลต่อวิธีการทำงาน การค้นพบองค์ความรู้ใหม่ การดูแลสุขภาพ และความปลอดภัยของผู้คนอย่",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/microsoftsevenbigquestionpr-640x335.png"
+ },
+ {
   "title": "จาก Quantum Threat สู่ Crypto-Agility : ปกป้องข้อมูลวันนี้ พร้อมรับมือภัยคุกคามในอนาคต ด้วย IBM Quantum Safe และ Certificate Lifecycle Management [Guest Post]",
   "link": "https://www.techtalkthai.com/ibm-quantum-safe-and-cert-lifecycle-management-by-cu/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -13,7 +22,7 @@
   "link": "https://www.techtalkthai.com/arise-idc-aws-thailand-region-arise-idc-success-case/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
   "published": "2026-12-18T03:19:16+00:00",
-  "summary": "การย้ายระบบขององค์กรระดับ Enterprise ไม่ได้ท้าทายแค่เรื่องเทคโนโลยี แต่ยังต้องประสานงานหลายฝ่ายภายใต้ข้อจำกัด ทั้ง Compliance ความต่อเนื่องทางธุรกิจ และมาตรฐานความปลอดภัยขององค์กร บทความนี้รวบรวมประสบการณ์จากโครงการย้าย ",
+  "summary": "การย้ายระบบขององค์กรระดับ Enterprise ไม่ได้ท้าทายแค่เรื่องเทคโนโลยี แต่ยังต้องประสานงานหลายฝ่ายภายใต้ข้อจำกัด ทั้ง Compliance ความต่อเนื่องทางธุรกิจ และมาตรฐานความปลอดภัยขององค์กร บทความนี้รวบรวมประสบการณ์จากโครงการย้าย",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Arise-IDC-AWS-Thailand-Region-Success-Case-TTT-Cover-640x335.jpg"
  },
@@ -2062,15 +2071,6 @@
   "summary": "Tracebit สตาร์ทอัพด้านการหลอกลวงภัยคุกคามทางไซเบอร์ ได้เปิดเผยผลการศึกษาใหม่ว่า เอเจนต์แฮกเกอร์ปัญญาประดิษฐ์จำนวนมากหยุดดำเนินการเพื่อเล่นวิดีโอเกมที่ถูกวางไว้ในเส้นทางของพวกมัน เกมดังกล่าวพบว่าสามารถชะลอความเร็วของเอเจน",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Tracebit-logo.png"
- },
- {
-  "title": "OpenAI เปิดตัวโมเดลเรือธง GPT-6.3 Astra ประสิทธิภาพและประมวลผลวิดีโอดีขึ้น",
-  "link": "https://www.techtalkthai.com/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T08:03:57+00:00",
-  "summary": "OpenAI เริ่มทยอยปล่อยให้ใช้งาน GPT-6.3 Astra ซึ่งเป็นโมเดลภาษาขนาดใหญ่รุ่นเรือธงตัวใหม่ บริษัทได้เปรียบเทียบ LLM ดังกล่าวกับ Fable 5.2 ของ Anthropic ในเกณฑ์มาตรฐานเก้ารายการ การทดสอบครอบคลุมถึงสาขาต่าง ๆ เช่น การเขียนโปร",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/OpenAI-GPT-6.3-Astra.png"
  },
  {
   "title": "CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ",
