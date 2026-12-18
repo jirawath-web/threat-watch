@@ -1,5 +1,44 @@
 [
  {
+  "title": "Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI",
+  "link": "https://it24hrs.com/2026/microsoft-365-copilot-subscriber-growth-slowdown/",
+  "source": "IT 24HRS",
+  "published": "2026-12-18T09:25:02+00:00",
+  "summary": "Microsoft 365 Copilot โตช้าลงอย่างหนัก หลังมีรายงานว่าจ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/microsoft-365-copilot-subscriber-growth-slowdown-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T09:16:32+00:00",
+  "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post] - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTNUYXVtRnJ2eHpCdnJHMzhqOHVCaEZnbGN0eU9wazliclhya2lHWUV3Y1VONFBHa19KYXhDY1N5NkdvWVJGTzZ5bDRJQ3FGYzUwX3hxLXhmSTBhbjVUbnVtQjl2dm5nczJKZFNMQVNITDlLNF81OUl1UmQwbW9paVZ3NndsRmZETGRwMGJpS0g?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-18T09:10:10+00:00",
+  "summary": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post] TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T08:56:08+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
+ },
+ {
   "title": "1password links November security breach to fake job interview",
   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
   "source": "BleepingComputer",
@@ -1253,16 +1292,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
  },
  {
-  "title": "Cognition เตรียมเข้าซื้อ Zellic และ V12 เพื่อขยาย Devin Security - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPS1VpTkpRX0pCOUt0SGlrSjNLMEh1Q0x0dGc1b0ZBMkt0QW1ydDl1MXRuRTF4QjdlMkNaSFRKUy1IOXFFemZDak5GdVhMb1BzU3VoSE1oaC1Nak9BVFYwRldVTzk2UXFRV2dEaGFxSjh1NDhtaVFmcjUxZllEZVdXYXhPMk5NVnM0dkpR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-16T18:20:07+00:00",
-  "summary": "Cognition เตรียมเข้าซื้อ Zellic และ V12 เพื่อขยาย Devin Security Unite.AI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
   "source": "BleepingComputer",
@@ -1581,15 +1610,6 @@
   "imgTried": true
  },
  {
-  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-  "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T07:14:09+00:00",
-  "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg"
- },
- {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root",
   "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/",
   "source": "Cyber News by thaicert.or.th",
@@ -1787,16 +1807,6 @@
   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
-  "imgTried": true
- },
- {
-  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-  "source": "BleepingComputer",
-  "published": "2026-12-15T16:18:25+00:00",
-  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
   "imgTried": true
  },
  {
