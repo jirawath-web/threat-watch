@@ -1,5 +1,23 @@
 [
  {
+  "title": "จาก Quantum Threat สู่ Crypto-Agility : ปกป้องข้อมูลวันนี้ พร้อมรับมือภัยคุกคามในอนาคต ด้วย IBM Quantum Safe และ Certificate Lifecycle Management [Guest Post]",
+  "link": "https://www.techtalkthai.com/ibm-quantum-safe-and-cert-lifecycle-management-by-cu/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T03:20:30+00:00",
+  "summary": "เมื่อข้อมูลที่เข้ารหัสอย่างปลอดภัยในวันนี้ อาจถูกถอดรหัสในอนาคต องค์กรจะเตรียมความพร้อมอย่างไรให้สามารถรับมือกับภัยคุกคามจาก Quantum Computing พร้อมรักษาความปลอดภัยและความต่อเนื่องทางธุรกิจในปัจจุบัน? ปัจจุบันองค์กรต่างพ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image-d2f03226.png"
+ },
+ {
+  "title": "เปิดประสบการณ์การย้ายระบบ Enterprise หลายร้อย VM สู่ AWS Thailand Region โดยทีม Arise IDC",
+  "link": "https://www.techtalkthai.com/arise-idc-aws-thailand-region-arise-idc-success-case/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T03:19:16+00:00",
+  "summary": "การย้ายระบบขององค์กรระดับ Enterprise ไม่ได้ท้าทายแค่เรื่องเทคโนโลยี แต่ยังต้องประสานงานหลายฝ่ายภายใต้ข้อจำกัด ทั้ง Compliance ความต่อเนื่องทางธุรกิจ และมาตรฐานความปลอดภัยขององค์กร บทความนี้รวบรวมประสบการณ์จากโครงการย้าย ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Arise-IDC-AWS-Thailand-Region-Success-Case-TTT-Cover-640x335.jpg"
+ },
+ {
   "title": "IBM Confluent : เปลี่ยนข้อมูลให้เป็น Real-time เพื่อขับเคลื่อน Enterprise AI [Guest Post]",
   "link": "https://www.techtalkthai.com/ibm-confluent-drive-your-entp-ai-with-real-time-data-by-cu/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -20,6 +38,16 @@
  {
   "title": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
   "link": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxPWDJMeFlUajVoVFdYbEl2aHJFQ0lOV2R6Qm5SaUwzV0c4Y3BmUXpzc2xUdDluUnlneFV0Vjk2WW5DamtkTktZaXRvdW5wNjFfeUY3Q0p2dlJPNXItVW1NLXQtUndCQ2V6cEU0VDdCZ3JZTFlOWnExdUIybkdqZkZSQlk4NDNVZGdVNVJXaGdvcEU2YUZCWHBqa1JZWmg1ZmUzM3Y1MGpnX1M4TUZGelhLNGtCMmVucjU3cVd4dVl2SC11Z2JtTHcxcHdUSGtkRG9mcmpWRDZNYUpQU3lxTTBYRWs0V2dXbUtEMFZsNXpNSjRIMFd3OFVpOXNIYU5xODE1ZnJiZUp3UDJyT0phelF2Y1BYTVBvWUJUVGtnaGFPZnJRa3VVQV9YQUVwajYxb0JrUUFLQlc4Z2FuOHkzdVR2OG5qaXRqY3dVc2p5Zzlod0pxLUx2Y1p5QndIVk5sMURyOGNXNkNTRDJ4SWNMcE9pWVNzd24xdjJmOUtiNTVwUmpaSW1wdTJrN2dEOW1ORFFtY2xVcml3VkdJV3NObjU3ZXFNblA4MmloMGd5NndwdWdjaU5aaERWczI1aENVUzFfdHN1LXhjTzBiQ0Y1XzladVh1MWNrOFFHekZtbGNjd1VHaUswX0dsZEVmNWhmWVFTeHBTUXVWS1lleVhsTDI3WUdPVTFZaTlvUFhGbDhiczdPUXhBUlp6c0N5eXhQcjkyakF4YlRsdFp4dk1ObnhsbGZBQ1F2M0xES1R3eEZSeFY0eDBLQlZkUUhTQjIxYzdvMnRFX0pQS3gxTjU5eUsxNHZLV2tTVWNaV0h4VHdoNmlGQ19UNnJNT1BjWU00b0ZidUVVZmNFaVRTc0g3NVJTZ29wQnhxSUJXLWJOWEh5enA5MnVJakNjVjRCVHlaMHpIZ0ZjVzFTWTJwQUJOUm1kV3lvcE5mWTFDOHlISS1lTWt5emdIRGVMZ1ZjcUw4OEVpSGZ5R0JPVTV4UXJQaWFfT05xTk4zYnVxVVVTc1BXQ3BnOTliVDF4enh4MkxWWkpsWUE5OGR5MVlUeWI0RFVYR0lUcW9pR1ZwZ3RKOW01YTVScEc5R2ZVdVhkSFUxbmlIU0NpMGVURUYwbDhBak5zNmZvQzVyX3FGeGlhUllOa0ZhRVhQSHozbWc0djh3RFQ5dVE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-18T03:00:08+00:00",
+  "summary": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
+  "link": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxOMk9hVGxBZFMyaFhaZnNRcU4wNnRqSl8taFJSa2lUc2RGZm5FLU55SlkzdkdIXzNWSEUycS1kNDVDNGRlVncyQm50M2JScUJQNUhEX0pfODkxNDhVMXJGb1Z6ZXhRR25CWjhWVmMzRTRUUDdENERydzlmaVZCZEVTYXctdk5RRFd1LUw3dWdleDlOc3kyeUZUQlFZWGgwcTJDVEtxRC04TXlNbVFEQ1V6Tm9iRjFEUVpRU1Z2Nm5Sd0xSNjJSVXRydGpTbWN3d3RmLTR4YTRfMkp3aWk5emw0Rlc3UlFfUkVvM2tlY3BybVV4eDNBN2x2cUJ2blU5Mi05OFF6VVUtZ0ZRWWwxQU5wVENQY25BVFBsc2RzNm4wajR4Vzh5T0d1S1VhWC1DLUhqemt6d0U4WWFuNnA5UFY3SmhXb01lRENhcWZhWGZQSURwdDN6U2x5Z3l0cnhQalZtakk3aWRZczVlNkFmN2ZVZ3VvWnhhUlpkcXVPX1otWldtVVFkYUJlU01rbzJKTFpJQ2dnc3lNbWhMdFNSM1lxcmN4VGtPc3NiRzJWaHd3MjRqZE15SkoyOXlzcWVMNF9PRFIzZzlmbFI4V2todmRGaEFFdW0zSHFyNEtHT1pnZEQ0aXg4aHMzWUp6eS0zV0xSaUE5bVJWUHZ3WDNhWlNLTVhqTHh6QXZuRlBzOFZlQ2tlRkVIMzNQZktkV1B1MUY0VDUwcXhNMXR6ODBNblRta1pRZkU3UnR0UWxFeW1MdEFpU1pVeHFwYl93ZXpsZ2hKOFVWSXMxSHlCMENVNmdJVFBITnhEVXhyMko1dlhrSV94dHBESkRhZVJQV2ZKY2JqREctSGM1a1loazRJZi1PWEFRMWNEWmsyMWNWSVNWRmZIZjdJR2gxNzRlWThkcGNKeng3RVZNcWl4bTFVREJlNmZOQjM5TGhKMnFUUjFhNXp1RXZEMUJVMjhuWmhyNlk2QUMzbHVWdlQtM3RiVlFKcy1uMFlPOThDeEVfZUJoR2FIbmlCR1VNakFsZHBfQVI5ZXlEbGhIUGs5OWloVGFYWlF6aF9NWU9yWGRSR2E2UGJraEVOVEdOcm9VM211NjFOQXFNd015TEtEVHhlUll2WjNOZXBjdTFtNHB0RWxnTGJkd0JDNy1mUXFoMEVjX1o0djZINEs3bTJ3V2kyV1E?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-18T03:00:08+00:00",
   "summary": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
@@ -52,7 +80,7 @@
   "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-critical/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-18T01:30:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer ",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ONLYOFFICE-1024x576.png"
  },
@@ -1650,16 +1678,6 @@
   "imgTried": true
  },
  {
-  "title": "TELUS Digital พบว่าผู้บริหารฝ่ายความปลอดภัยมั่นใจน้อยลงในการรักษาความปลอดภัยให้ AI Agent - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oeXZxTkxtNjJlaDhJcFU5TWFqMnRrMjFKYjRYMW9kbUg2WEMzNzdyRW4tRDFLc0ZxN0d3VVVTd3hCOGJtWGpxTEFPN1ltR3hpRU1wZHRYSDhOTzI2WGhSQ05XQkluUHZQNVdCdUtkUkRMMmc4YWpDVHRIZw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-15T21:06:45+00:00",
-  "summary": "TELUS Digital พบว่าผู้บริหารฝ่ายความปลอดภัยมั่นใจน้อยลงในการรักษาความปลอดภัยให้ AI Agent Unite.AI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
   "link": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2101,15 +2119,6 @@
   "imgTried": true
  },
  {
-  "title": "เสริมความพร้อมในการรับมือและกู้คืนข้อมูลภาคการเงินด้วย Zero Trust และการป้องกันการแก้ไขข้อมูล (Immutability) [Guest Post]",
-  "link": "https://www.techtalkthai.com/qsan-strengthening-financial-sector-cyber-resilience-and-data-recovery/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T03:35:07+00:00",
-  "summary": "รักษาความเชื่อมั่นในโลกดิจิทัล ท่ามกลางภัยไซเบอร์และข้อกำหนดด้านการกำกับดูแลที่เปลี่ยนแปลงอย่างต่อเนื่อง ในภาคบริการทางการเงินข้อมูลเป็นทั้งสินทรัพย์ทางธุรกิจและรากฐานของความเชื่อมั่นของลูกค้า ความรับผิดชอบต่อหน่วยงานกำก",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/news-banner.jpg"
- },
- {
   "title": "ThaiCERT แจ้งเตือนด่วน ให้ยกระดับความมั่นคงปลอดภัยระบบ API ตามมาตรฐาน OWASP API Security Top 10 (2023) ทุกหน่วยงานควรปฏิบัติตามมาตรฐานอย่างเคร่งครัด",
   "link": "https://www.thaicert.or.th/2026/12/14/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%a2%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%94/",
   "source": "Cyber News by thaicert.or.th",
@@ -2117,15 +2126,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ThaiCERT แจ้งเตือนด่วน ให้ยกระดับความมั่นคงปลอดภัยระบบ API ตามมาตรฐาน OWASP API Security Top 10 (2023) ทุกหน่วยงานควรปฏิบัติตามมาตรฐานอย่างเคร่งค",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/API-Security-1024x576.jpg"
- },
- {
-  "title": "พลิกโฉมสู่หนทางการจัดการปัญหาแบบอัตโนมัติด้วย Agentic AI จาก IBM Concert",
-  "link": "https://www.techtalkthai.com/turns-to-agentic-ai-with-ibm-concert-by-cu/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-14T02:01:00+00:00",
-  "summary": "คุณมองเห็นภาพของปัญหาได้ครบทุกจุดหรือเปล่า? คำถามนี้เคยเป็นประเด็นต่อภาพของการแก้ปัญหาระบบไอที ที่เรามักถูกถามว่ามีเครื่องมือหรือวิธีการสอดส่องการทำงานระบบไอทีได้ครอบคลุมแค่ไหน แต่ในวันนี้ความท้าทายที่ฉุดรั้งให้องค์กรแก้",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Concert-Size-122026-FB-Banner.jpg"
  },
  {
   "title": "แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ",
