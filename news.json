@@ -1,5 +1,42 @@
 [
  {
+  "title": "Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว",
+  "link": "https://it24hrs.com/2026/meta-muse-ai-glasses-update/",
+  "source": "IT 24HRS",
+  "published": "2026-12-18T12:29:49+00:00",
+  "summary": "Meta อัปเกรดแว่นตา AI ด้วย Muse ผู้ช่วย AI ส่วนตัวที่ไม […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/meta-muse-ai-glasses-update-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T12:02:23+00:00",
+  "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
+ },
+ {
+  "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+  "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T11:37:38+00:00",
+  "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
+ },
+ {
+  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+  "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T11:25:19+00:00",
+  "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications ha",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
+ },
+ {
   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
   "source": "BleepingComputer",
@@ -1496,24 +1533,6 @@
   "imgTried": true
  },
  {
-  "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-  "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T12:54:08+00:00",
-  "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg"
- },
- {
-  "title": "Rebuild the planet",
-  "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T11:46:04+00:00",
-  "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg"
- },
- {
   "title": "[ลือ] MacBook Air, MacBook Neo รุ่นอัปเกรดมาต้นปีหน้า ส่วน Apple Watch จะออกแบบใหม่ทั้งฮาร์ดแวร์-ซอฟต์แวร์",
   "link": "https://www.blognone.com/node/152439",
   "source": "Blognone News",
@@ -1532,15 +1551,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/india_jolly_01_16x9b2.jpg",
   "imgTried": true
- },
- {
-  "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-  "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T11:24:34+00:00",
-  "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg"
  },
  {
   "title": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
