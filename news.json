@@ -1,5 +1,23 @@
 [
  {
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T17:45:31+00:00",
+  "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
+ },
+ {
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "source": "The Hacker News",
+  "published": "2026-12-18T17:44:35+00:00",
+  "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
+ },
+ {
   "title": "ฟอร์ติเน็ต กางแผนรับมือภัยไซเบอร์ 2027 ชู AI Firewall - FortiAgent - BiztalkNEWS",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1UxUjBza1B6RUxuVVFOeExXQ25OLTJuVEFzVU1HbDAzMml6a0U0RzJ6dzk4b05VUm50RkM4OWxwUjBSdFR0M2dGaTJqS1NpZTEwNEpraVliOWRqSldVVnNhWWx4RmZjNUZBTFBsOHJYNzljTmhBbWp4QzVXaEVXQXppRlQ2RlRNdHpGazUwT05iay1DMFpGRGlVa3dvTXplOFY4emlqa3F2a1QwMmxJNFpHQ3lnZw?oc=5",
   "source": "Google News: Security",
@@ -236,6 +254,16 @@
   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+  "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+  "source": "Google Project Zero",
+  "published": "2026-12-18T08:00:00+00:00",
+  "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such c",
+  "severity": "info",
+  "image": "https://projectzero.google/images/preview_image.png",
   "imgTried": true
  },
  {
@@ -1511,15 +1539,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
  },
  {
-  "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-  "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T16:56:17+00:00",
-  "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
- },
- {
   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
   "source": "BleepingComputer",
@@ -1558,15 +1577,6 @@
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
   "imgTried": true
- },
- {
-  "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-  "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T15:16:11+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
  },
  {
   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
