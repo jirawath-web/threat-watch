@@ -1,5 +1,25 @@
 [
  {
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T20:12:09+00:00",
+  "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/energy.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Side-channel attack could leak 1Password vault data to any site",
+  "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T19:54:51+00:00",
+  "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg",
+  "imgTried": true
+ },
+ {
   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
   "source": "The Hacker News",
@@ -1706,16 +1726,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/iappthaiasrleaderboaradpr-640x335.png"
  },
  {
-  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-  "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T09:34:00+00:00",
-  "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Allstate.jpg",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ",
   "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-ivanti-virtual-traffic-man/",
   "source": "Cyber News by thaicert.or.th",
@@ -1732,16 +1742,6 @@
   "summary": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ Body OpenAI ออกบทความชื่อ Preserving human understanding in the age of superintelligence เป็นการแสดงวิสัยทัศน์และจุดยืนว่า การพัฒ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/openai.jpg",
-  "imgTried": true
- },
- {
-  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-  "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T08:29:14+00:00",
-  "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg",
   "imgTried": true
  },
  {
