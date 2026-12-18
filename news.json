@@ -1,5 +1,15 @@
 [
  {
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-18T20:48:26+00:00",
+  "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+  "imgTried": true
+ },
+ {
   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
   "source": "BleepingComputer",
@@ -1846,16 +1856,6 @@
   "summary": "เมื่อความท้าทายขององค์กรยุคใหม่ไม่ใช่การขาดแคลนเครื่องมือดิจิทัล แต่คือปัญหา Internal Traffic ที่พนักงานต้องเสียเวลาสลับใช้งานหลายระบบ ค้นหาข้อมูล และประสานงานซ้ำซ้อนจนไม่มีเวลาสร้างสรรค์คุณค่าทางธุรกิจ Workday จึงยกระดั",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-16T105629.976-640x336.jpg"
- },
- {
-  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-  "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T03:42:00+00:00",
-  "summary": "Muse app will be available only on iOS in India at launch",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-  "imgTried": true
  },
  {
   "title": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี",
