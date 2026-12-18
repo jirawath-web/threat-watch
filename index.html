@@ -101,8 +101,8 @@ nav{display:none}
   <strong>ตัวกรองข่าว</strong>
   <h3>ค้นหาคำสำคัญ</h3>
   <input type="search" id="q" placeholder="เช่น ransomware, Cisco">
-  <h3>แหล่งข่าว</h3>
-  <div id="sources"></div>
+  <div id="srcbox"><h3>แหล่งข่าว</h3>
+  <div id="sources"></div></div>
   <div class="row"><button class="chip" id="clear">ล้างตัวกรอง</button><button class="chip" id="close">ปิดเมนู</button></div>
 </aside>
 <div id="app">
@@ -120,6 +120,7 @@ nav{display:none}
   </div></nav>
 </div>
 <script>
+const ADMIN=(()=>{try{const p=new URLSearchParams(location.search).get("admin");if(p==="1")localStorage.setItem("tw-admin","1");if(p==="0")localStorage.removeItem("tw-admin");return localStorage.getItem("tw-admin")==="1"}catch(e){return false}})();
 const TITLES={latest:"ข่าวล่าสุด",urgent:"ข่าวด่วน",saved:"ที่บันทึกไว้",settings:"ตั้งค่า"};
 const SEV={critical:"ร้ายแรง",high:"สูง",medium:"ปานกลาง",info:"ทั่วไป"};
 const SAMPLE=[
@@ -132,7 +133,7 @@ function ld(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}ca
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 let repoFeeds=null;const removed=new Set();
 let gh=Object.assign({repo:"",path:"feeds.json",token:""},ld("tw-gh",{}));
-const DEF={url:"news.json",theme:"auto",feeds:[{name:"BleepingComputer",url:"https://www.bleepingcomputer.com/feed/"},{name:"The Hacker News",url:"https://feeds.feedburner.com/TheHackersNews"}],keywords:["zero-day","actively exploited","critical","ransomware","thailand"]};
+const DEF={url:"news.json",theme:"auto",feeds:[],keywords:[]};
 let cfg=Object.assign({},DEF,ld("tw-cfg",{})),saved=ld("tw-saved",[]),items=[],live=false,tab="latest",q="",off=new Set(),shown=20,PAGE=20;
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const safe=u=>/^https?:\/\//i.test(u)?u:"#";
@@ -143,7 +144,7 @@ function applyTheme(){const r=document.documentElement;cfg.theme==="auto"?r.remo
 async function load(){
  try{const r=await fetch(cfg.url,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j))throw 0;items=j;live=true}
  catch(e){items=SAMPLE;live=false}
- try{const r=await fetch("feeds.json",{cache:"no-store"});if(r.ok){const j=await r.json();repoFeeds=Array.isArray(j.feeds)?j.feeds.map(f=>f.name||f.url):null}}catch(e){repoFeeds=null}
+ try{if(!ADMIN)throw 0;const r=await fetch("feeds.json",{cache:"no-store"});if(r.ok){const j=await r.json();repoFeeds=Array.isArray(j.feeds)?j.feeds.map(f=>f.name||f.url):null}}catch(e){repoFeeds=null}
  items.sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));render()}
 function hue(s){let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;return h}
 function img(i){const ph=Array.from(i.source||"?")[0].toUpperCase(),bg=`hsl(${hue(i.source)},38%,36%)`;
@@ -166,13 +167,13 @@ function render(){
  document.querySelectorAll("[data-tab]").forEach(b=>b.dataset.tab===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
  const cnt={};items.forEach(i=>{cnt[i.source]=(cnt[i.source]||0)+1});
  const names=(live?[...new Set([...(repoFeeds||[]),...cfg.feeds.map(f=>f.name),...Object.keys(cnt)])]:Object.keys(cnt)).filter(s=>!removed.has(s));
- $("#sources").innerHTML=names.map(s=>`<label><input type="checkbox" data-src="${esc(s)}" ${off.has(s)?"":"checked"}>${esc(s)} <span class="meta">(${cnt[s]||0})</span></label>`).join("");
+ $("#sources").innerHTML=!ADMIN?"":names.map(s=>`<label><input type="checkbox" data-src="${esc(s)}" ${off.has(s)?"":"checked"}>${esc(s)} <span class="meta">(${cnt[s]||0})</span></label>`).join("");
  let h="";
- if(tab==="settings"){h=`<div class="item"><h2>แหล่งข้อมูลข่าว</h2><p>ใส่ที่อยู่ไฟล์ news.json ที่สคริปต์ของคุณสร้างขึ้น (เช่น บน GitHub Pages)</p><div class="row"><input type="text" id="url" value="${esc(cfg.url)}"></div><div class="act"><button class="chip" id="saveurl">บันทึกและโหลดใหม่</button></div></div>
- <div class="item"><h2>ฟีดข่าว (RSS)</h2><p>เพิ่มหรือลบฟีดที่ต้องการติดตาม แล้วคัดลอกไฟล์ feeds.json ไปวางในโปรเจกต์ GitHub เพื่อให้สคริปต์ใช้ฟีดชุดนี้</p>${cfg.feeds.map((f,i)=>`<div class="row" style="align-items:center"><span style="flex:1;min-width:0;overflow-wrap:anywhere"><strong>${esc(f.name)}</strong><br><span class="meta">${esc(f.url)}</span></span><button class="chip" data-delfeed="${i}">ลบ</button></div>`).join("")||"<p>ยังไม่มีฟีด</p>"}<div class="row"><input type="text" id="newname" placeholder="ชื่อฟีด"><input type="text" id="newurl" placeholder="https://.../feed"></div><div class="act"><button class="chip" id="addfeed">เพิ่มฟีด</button></div><h2 style="margin-top:16px">คำสำคัญที่ใช้ส่งแจ้งเตือน</h2><div class="row"><input type="text" id="kw" value="${esc(cfg.keywords.join(", "))}"></div><div class="act"><button class="chip" id="savekw">บันทึกคำสำคัญ</button></div><h2 style="margin-top:16px">ไฟล์ feeds.json</h2><textarea id="out" readonly rows="9" style="width:100%;font:.8rem/1.4 ui-monospace,Menlo,monospace;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px">${esc(JSON.stringify({feeds:cfg.feeds,keywords:cfg.keywords},null,2))}</textarea><div class="act"><button class="chip" id="copyfeeds">คัดลอก</button><button class="chip" id="dlfeeds">ดาวน์โหลด</button></div></div>
- <div class="item"><h2>เชื่อม GitHub (บันทึกฟีดอัตโนมัติ)</h2><p>ใช้ได้เมื่อเปิดแอปจาก GitHub Pages ของคุณ ใส่ token แบบ fine-grained ที่จำกัดเฉพาะ repo นี้และมีสิทธิ์ Contents: Read and write โทเค็นจะเก็บในเบราว์เซอร์เครื่องนี้เท่านั้น</p><div class="row"><input type="text" id="ghrepo" placeholder="ชื่อผู้ใช้/ชื่อ repo" value="${esc(gh.repo)}"><input type="text" id="ghpath" placeholder="พาธไฟล์" value="${esc(gh.path)}"></div><div class="row"><input type="password" id="ghtoken" placeholder="GitHub token" value="${esc(gh.token)}" autocomplete="off"></div><div class="act"><button class="chip" id="ghsave">บันทึกฟีดขึ้น GitHub</button><button class="chip" id="ghload">ดึงฟีดจาก GitHub</button><button class="chip" id="ghclear">ลบ token จากเครื่องนี้</button></div><p id="ghmsg" role="status"></p></div>
- <div class="item"><h2>ธีม</h2><div class="row">${["auto","light","dark"].map(t=>`<button class="chip" data-theme="${t}" aria-pressed="${cfg.theme===t}">${{auto:"อัตโนมัติ",light:"สว่าง",dark:"มืด"}[t]}</button>`).join("")}</div></div>
- <div class="item"><h2>รูปแบบไฟล์ news.json</h2><p>รายการของ title, link, source, published, summary และ severity (critical, high, medium, info; ไม่ใส่ก็ได้ ระบบจะเดาจากคำในหัวข้อ)</p></div>`}
+ if(tab==="settings"){h=(ADMIN?`<div class="item"><h2>แหล่งข้อมูลข่าว</h2><p>ใส่ที่อยู่ไฟล์ news.json ที่สคริปต์ของคุณสร้างขึ้น (เช่น บน GitHub Pages)</p><div class="row"><input type="text" id="url" value="${esc(cfg.url)}"></div><div class="act"><button class="chip" id="saveurl">บันทึกและโหลดใหม่</button></div></div>
+ <div class="item"><h2>ฟีดข่าว (RSS)</h2><p>เพิ่มหรือลบฟีดที่ต้องการติดตาม แล้วคัดลอก JSON ด้านล่างไปวางในตัวแปรลับ FEEDS_JSON ที่ GitHub (Settings > Secrets and variables > Actions) หรือบันทึกลงไฟล์ feeds.json ผ่านปุ่มเชื่อม GitHub ด้านล่าง</p>${cfg.feeds.map((f,i)=>`<div class="row" style="align-items:center"><span style="flex:1;min-width:0;overflow-wrap:anywhere"><strong>${esc(f.name)}</strong><br><span class="meta">${esc(f.url)}</span></span><button class="chip" data-delfeed="${i}">ลบ</button></div>`).join("")||"<p>ยังไม่มีฟีด</p>"}<div class="row"><input type="text" id="newname" placeholder="ชื่อฟีด"><input type="text" id="newurl" placeholder="https://.../feed"></div><div class="act"><button class="chip" id="addfeed">เพิ่มฟีด</button></div><h2 style="margin-top:16px">คำสำคัญที่ใช้ส่งแจ้งเตือน</h2><div class="row"><input type="text" id="kw" value="${esc(cfg.keywords.join(", "))}"></div><div class="act"><button class="chip" id="savekw">บันทึกคำสำคัญ</button></div><h2 style="margin-top:16px">ไฟล์ feeds.json</h2><textarea id="out" readonly rows="9" style="width:100%;font:.8rem/1.4 ui-monospace,Menlo,monospace;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px">${esc(JSON.stringify({feeds:cfg.feeds,keywords:cfg.keywords},null,2))}</textarea><div class="act"><button class="chip" id="copyfeeds">คัดลอก</button><button class="chip" id="dlfeeds">ดาวน์โหลด</button></div><h2 style="margin-top:16px">นำเข้า JSON</h2><textarea id="imp" rows="4" placeholder='{"feeds":[{"name":"...","url":"https://..."}],"keywords":["..."]}' style="width:100%;font:.8rem/1.4 ui-monospace,Menlo,monospace;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea><div class="act"><button class="chip" id="impbtn">นำเข้า</button></div><p id="impmsg" role="status"></p></div>
+ <div class="item"><h2>เชื่อม GitHub (บันทึกฟีดอัตโนมัติ)</h2><p>ใช้ได้เมื่อเปิดแอปจาก GitHub Pages ของคุณ ใส่ token แบบ fine-grained ที่จำกัดเฉพาะ repo นี้และมีสิทธิ์ Contents: Read and write โทเค็นจะเก็บในเบราว์เซอร์เครื่องนี้เท่านั้น</p><div class="row"><input type="text" id="ghrepo" placeholder="ชื่อผู้ใช้/ชื่อ repo" value="${esc(gh.repo)}"><input type="text" id="ghpath" placeholder="พาธไฟล์" value="${esc(gh.path)}"></div><div class="row"><input type="password" id="ghtoken" placeholder="GitHub token" value="${esc(gh.token)}" autocomplete="off"></div><div class="act"><button class="chip" id="ghsave">บันทึกฟีดขึ้น GitHub</button><button class="chip" id="ghload">ดึงฟีดจาก GitHub</button><button class="chip" id="ghclear">ลบ token จากเครื่องนี้</button></div><p id="ghmsg" role="status"></p></div>`:"")+`
+ <div class="item"><h2>ธีม</h2><div class="row">${["auto","light","dark"].map(t=>`<button class="chip" data-theme="${t}" aria-pressed="${cfg.theme===t}">${{auto:"อัตโนมัติ",light:"สว่าง",dark:"มืด"}[t]}</button>`).join("")}</div></div>`+(ADMIN?`
+ <div class="item"><h2>รูปแบบไฟล์ news.json</h2><p>รายการของ title, link, source, published, summary และ severity (critical, high, medium, info; ไม่ใส่ก็ได้ ระบบจะเดาจากคำในหัวข้อ)</p></div>`:"")}
  else{if(!live)h+=`<div class="notice">กำลังแสดงข้อมูลตัวอย่าง ยังไม่ได้เชื่อมต่อไฟล์ข่าวจริง ไปที่ตั้งค่าเพื่อใส่ที่อยู่ news.json</div>`;
   const a=list();h+=a.length?'<div class="list">'+a.slice(0,shown).map(card).join("")+'</div>'+(a.length>shown?`<div class="act" style="justify-content:center"><button class="chip" id="more">โหลดเพิ่ม (เหลืออีก ${a.length-shown} ข่าว)</button></div>`:""):`<div class="empty">${tab==="saved"?"ยังไม่มีข่าวที่บันทึก กดปุ่มบันทึกที่ข่าวที่ต้องการอ่านภายหลัง":"ไม่พบข่าวที่ตรงกับตัวกรอง"}</div>`}
  $("#view").innerHTML=h}
@@ -205,6 +206,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)r
  else if(t.id==="savekw"){cfg.keywords=$("#kw").value.split(",").map(s=>s.trim()).filter(Boolean);sv("tw-cfg",cfg);render()}
  else if(t.id==="copyfeeds"){const o=$("#out");o.select();try{navigator.clipboard.writeText(o.value)}catch(e){try{document.execCommand("copy")}catch(e2){}}}
  else if(t.id==="dlfeeds"){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([$("#out").value],{type:"application/json"}));a.download="feeds.json";a.click()}catch(e){}}
+ else if(t.id==="impbtn"){const msg=m=>{const e=$("#impmsg");if(e)e.textContent=m};try{const d=JSON.parse($("#imp").value);if(!d||!Array.isArray(d.feeds))throw 0;const ok=d.feeds.filter(f=>f&&/^https:\/\//i.test(f.url||""));cfg.feeds=ok.map(f=>{let n=String(f.name||"");if(!n){try{n=new URL(f.url).hostname}catch(e){n=f.url}}return{name:n,url:f.url}});if(Array.isArray(d.keywords))cfg.keywords=d.keywords.map(String);sv("tw-cfg",cfg);render();msg("นำเข้าแล้ว "+cfg.feeds.length+" ฟีด")}catch(e){msg("รูปแบบ JSON ไม่ถูกต้อง")}}
  else if(t.id==="ghsave")ghSave();
  else if(t.id==="ghload")ghLoad();
  else if(t.id==="more"){shown+=PAGE;render()}
@@ -218,6 +220,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")document.body.classL
 $("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();shown=PAGE;render()});
 $("#sources").addEventListener("change",e=>{const s=e.target.dataset.src;e.target.checked?off.delete(s):off.add(s);shown=PAGE;render()});
 document.addEventListener("error",e=>{const t=e.target;if(t.classList&&t.classList.contains("th")&&t.tagName==="IMG"){const d=document.createElement("div");d.className="th ph";d.setAttribute("aria-hidden","true");d.style.background=t.dataset.bg;d.textContent=t.dataset.ph;t.replaceWith(d)}},true);
+$("#srcbox").hidden=!ADMIN;
 applyTheme();load();
 </script>
 <script>
