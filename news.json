@@ -1,5 +1,14 @@
 [
  {
+  "title": "Google เปิดตัว Gemini Helium โมเดล AI ที่เร็วและประหยัดกว่า Hydrogen สำหรับงานปริมาณมากและ Subagent",
+  "link": "https://www.techtalkthai.com/google-launches-gemini-helium-fast-ai-model-for-high-volume-workloads/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-18T22:11:40+00:00",
+  "summary": "Google เปิดตัว Gemini Helium โมเดล AI ที่ทำงานเร็วขึ้นและมีต้นทุนต่ำกว่า Gemini Hydrogen ออกแบบมาสำหรับงานปริมาณมาก การรัน Subagent แบบขนาน และงานเขียนโค้ด โดยเริ่มทยอยเปิดให้ใช้งานผ่าน Gemini API, Gemini for business แล",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-helium__blog-cover.width-1300-640x360.png"
+ },
+ {
   "title": "FreshBooks takes accounting platform offline after security threat",
   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
   "source": "BleepingComputer",
@@ -2082,15 +2091,6 @@
   "summary": "รายงานฉบับใหม่ที่เผยแพร่โดย Bloom Security สตาร์ทอัพด้านความมั่นคงปลอดภัยเอนด์พอยต์ พบว่าเอเจนต์ปัญญาประดิษฐ์รันมากกว่าครึ่งหนึ่งของคำสั่งเชลล์ทั้งหมดที่รันบนเอนด์พอยต์ขององค์กรที่ Bloom ปกป้องอยู่แล้ว รายงานดังกล่าวมีชื",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Bloom-Security-logo.png"
- },
- {
-  "title": "6 สิ่งที่ธุรกิจองค์กรไทยต้องพิจารณาในระดับ Physical Layer ก่อนสร้าง AI Data Center โดย CommScope",
-  "link": "https://www.techtalkthai.com/commscope-physical-layer-ai-data-center/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T03:24:57+00:00",
-  "summary": "การมาของเทรนด์ด้าน Local AI และ Sovereign AI ทำให้ธุรกิจองค์กรไทยเริ่มมองหาแนวทางการสร้าง AI Data Center ด้วยตนเอง เพื่อควบคุมค่าใช้จ่ายและกำกับดูแลการใช้งาน AI ให้ได้อย่างเหมาะสม อย่างไรก็ดี AI Data Center มีคุณสมบัติที",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image7-640x335.jpg"
  },
  {
   "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace",
