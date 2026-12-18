@@ -1,5 +1,25 @@
 [
  {
+  "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+  "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "source": "BleepingComputer",
+  "published": "2026-12-18T22:41:27+00:00",
+  "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-18T22:19:44+00:00",
+  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+  "imgTried": true
+ },
+ {
   "title": "Google เปิดตัว Gemini Helium โมเดล AI ที่เร็วและประหยัดกว่า Hydrogen สำหรับงานปริมาณมากและ Subagent",
   "link": "https://www.techtalkthai.com/google-launches-gemini-helium-fast-ai-model-for-high-volume-workloads/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1647,16 +1667,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มัลแวร์-NemesIIS-Autohunt-1024x574.png"
  },
  {
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T14:00:00+00:00",
-  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-  "imgTried": true
- },
- {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
   "link": "https://it24hrs.com/2026/gpt-6-3-astra-shredded-documents/",
   "source": "IT 24HRS",
@@ -1664,16 +1674,6 @@
   "summary": "GPT-6.3 Astra ต่อเอกสารที่ถูกย่อยแล้ว ถูกต่อกลับคืนได้แ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/gpt-6-3-astra-shredded-documents-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-  "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T13:01:09+00:00",
-  "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [..",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/web-browser-windows-attack.jpg",
   "imgTried": true
  },
  {
