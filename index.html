@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ข่าวภัยไซเบอร์</title>
-<meta name="claude:search" content="แอปรวบรวมข่าวภัยคุกคามทางไซเบอร์จากฟีด RSS แสดงเป็นการ์ดข่าวพร้อมรูปและระดับความรุนแรง มีเมนูล่าง ค้นหา กรองแหล่งข่าว บันทึกข่าว และตั้งค่าฟีด ใช้ได้ทั้งมือถือและคอมพิวเตอร์ คล้ายตัวอ่านข่าว RSS หรือแดชบอร์ดข่าวความปลอดภัย (cyber security news, threat intelligence feed reader)">
+<title>ข่าวไอทีประจำวัน</title>
+<meta name="claude:search" content="ข่าวไอทีประจำวัน เว็บแอปรวบรวมข่าวไอทีและความปลอดภัยไซเบอร์จากฟีด RSS แสดงเป็นการ์ดข่าวพร้อมรูปและระดับความรุนแรง มีเมนูล่าง ค้นหา กรองแหล่งข่าว บันทึกข่าว แชร์ไป Facebook X LINE ใช้ได้ทั้งมือถือและคอมพิวเตอร์ คล้ายตัวอ่านข่าว RSS หรือแดชบอร์ดข่าวเทคโนโลยี (daily IT news reader, tech news feed)">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1d4f91">
 <link rel="icon" href="icons/icon-192.png">
@@ -68,6 +68,7 @@ input[type=text],input[type=search]{width:100%;font:inherit;color:inherit;backgr
 .sh.fb{color:#1877f2}.sh.x{color:var(--ink)}.sh.ln{color:#05a248}
 @media (hover:hover){.sh:hover{background:var(--bg)}}
 @media (pointer:coarse){.sh{width:44px;height:44px}}
+.brand{font-weight:600;font-size:1.1rem;margin:0 0 12px}
 .sidenav{display:none}
 @media (pointer:coarse){.chip{min-height:44px}}
 @media (min-width:768px){
@@ -96,7 +97,7 @@ nav{display:none}
 </head>
 <body>
 <div id="scrim"></div>
-<aside id="drawer" aria-label="เมนู">
+<aside id="drawer" aria-label="เมนู"><div class="brand">ข่าวไอทีประจำวัน</div>
   <div class="sidenav" role="navigation" aria-label="เมนูหลัก"><button data-tab="latest"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10"/></svg>ล่าสุด</button><button data-tab="urgent"><svg viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17.5v.01"/></svg>ด่วน</button><button data-tab="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>บันทึก</button><button data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>ตั้งค่า</button></div>
   <strong>ตัวกรองข่าว</strong>
   <h3>ค้นหาคำสำคัญ</h3>

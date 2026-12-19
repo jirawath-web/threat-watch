@@ -1,8 +1,8 @@
-// Service worker ของ Threat Watch
+// Service worker ของ ข่าวไอทีประจำวัน
 // - ตัวแอป (index.html ฯลฯ): เปิดจากแคชก่อนแล้วอัปเดตเบื้องหลัง (เปิดครั้งถัดไปจะเห็นเวอร์ชันใหม่)
 // - news.json / feeds.json: ลองโหลดจากเน็ตก่อน ถ้าออฟไลน์ใช้ชุดล่าสุดที่เคยโหลดไว้
 // - รูปข่าว ฟอนต์ และ GitHub API (คนละโดเมน): ไม่ยุ่ง ให้เบราว์เซอร์โหลดตามปกติ
-const VERSION = "tw-v6";
+const VERSION = "tw-v7";
 const SHELL = ["./", "index.html", "manifest.json", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
