@@ -1,5 +1,33 @@
 [
  {
+  "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
+  "link": "https://www.blognone.com/node/152459",
+  "source": "Blognone News",
+  "published": "2026-12-19T07:04:31+00:00",
+  "summary": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining ที่เป็นการสร้าง LLM ช่วงเริ่มต้นด้วยนโยบายแบบเดียวกับการใช้ Claude ในงานความปลอ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-24.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "source": "The Hacker News",
+  "published": "2026-12-19T06:57:04+00:00",
+  "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png"
+ },
+ {
+  "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "source": "The Hacker News",
+  "published": "2026-12-19T06:49:06+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
+ },
+ {
   "title": "Thai SECOM บุก ตลาด Data Center ชูจุดแข็งความปลอดภัย ตรวจสอบย้อนกลับ - posttoday",
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VMFhDcVZjd3B1UkFPbk9IRkQ2Z0J6ajNLUVU5c2pFemNxcUV4TjVuWmsxR284dThKQ3VFSFluZjFIandRWnV3TG5mbXFkby1uMklV?oc=5",
   "source": "Google News: Security",
@@ -77,6 +105,16 @@
   "imgTried": true
  },
  {
+  "title": "Dell และ CrowdStrike ผสานรวม Falcon Guardian, Cloud Security และ SIEM รุ่นใหม่ล่าสุด เข้าไว้ใน Dell AI Factory... - StorageReview.com",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNajQxRjEweGVKSGhoLVA1SVFHbnlsQUFFcFBlWWxrM2Vkbk9pb3NES3Y3bHE4NzFweFM5bGhMdzZaU0ViQ283MHZLSkN5cUExMlRIamlDbENPVll2blN2N0dNNmFaTnR1MWkxYjFxa1ltS0x6bnJFT1VFWXdJVkM2QzN0cV9SRnFjOFoxVUJDV0RDZ25LX0pyTHFCLWdpYlNxbGJHaU11dVFRdW1STGk2eVQ0LWpfT1HSAbcBQVVfeXFMTWo0MUYxMHhlSkhoaC1QNUlRR255bEFBRXBQZVlsazNlZG5PaW9zREt2N2xxODcxcHhTOWxoTHc2WlNFYkNvNzB2S0pDeXFBMTJUSGppQ2xDT1ZZdm5TdjdHTTZhWk50dTFpMWIxcWtZbUtMem5yRU9VRVl3SVZDNkMzdHFfUkZxYzhaMVVCQ1dEQ2duS19KckxxQi1naWJTcWxiR2lNdXVRUXVtUkxpNnlUNC1qX09R?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-18T23:32:31+00:00",
+  "summary": "Dell และ CrowdStrike ผสานรวม Falcon Guardian, Cloud Security และ SIEM รุ่นใหม่ล่าสุด เข้าไว้ใน Dell AI Factory... StorageReview.com",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
   "source": "BleepingComputer",
@@ -84,6 +122,16 @@
   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "04. security cargo hkt - techhub.in.th",
+  "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaXNhWTZWZkFzVV9GLUZYTG5UY1JyaFVtM25Kc0Joc1dHN2hSMGt3TTAyZldpcjItbUJna0NQakg2bHpsZHRfdHRSN3JUZ3EwS2lUYWprdHJHaW1HNHV1dkhOdEpJcTVZeWtXZ3ozeUpvR193VUR4Vk9MWmlicURzTlNfcE5IMlR4R3ljdUN0ZjdMSWt0dHF6WFJZR0lLRzdVbWtJVURZME15WlhzTzNvRnlhNGYxUTlpUlJlaFBmNVN1TlB5Mzg1Z0NuUXBVSE51RDg2SG9oT19NcmMxREdIbEI4SV9OajRfNWh6V05OdVY0VmhBd01Lb3MxX0YyNzE2TDMtcE1WdU1fNVQzS0NtWDRkQVp6SlBEcFFxRnVoU0RBTlpVLURRRURUR0RxZWRIOHU4UE96b255OWZydnVNb3U3RVAzRFo4YmdSUmdyTTlsT1FISFpiblNua0ROUUtBeU9vbWx3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-18T22:38:32+00:00",
+  "summary": "04. security cargo hkt techhub.in.th",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1345,26 +1393,6 @@
   "imgTried": true
  },
  {
-  "title": "ความปลอดภัยด้าน AI ของ Kaspersky ปี 2026: โครงการนำร่อง AI Firewall, KATA และ EDR - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TR3N3S1BFaEtJRmFHVF9xZDBiVE52SEpMSE92WUFwVmpmRDkyUFFmSDNlX3U2TGhMRXVwSHhiOUx1WDJkWTMydHUxTklOa1Ywd1hoS3ZaVm9ieEczTlc2NUJYWVZyUQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:01:21+00:00",
-  "summary": "ความปลอดภัยด้าน AI ของ Kaspersky ปี 2026: โครงการนำร่อง AI Firewall, KATA และ EDR OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Fortinet AI Security 2026: FortiAI, FortiAIGate, ราคา - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvMFNTTC11bVhDYUxVRmJCTGcwbnU3UDEwRUNHYVlIalYtdkV0eFBXYXJqdXMxWHZoNWJxT0o1MUlyazZNUDE5RmVqaDN5X25wWUl4NTFtNmNUQ1dZVmxSSF9NR1I?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T04:58:54+00:00",
-  "summary": "Fortinet AI Security 2026: FortiAI, FortiAIGate, ราคา OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว",
   "link": "https://www.blognone.com/node/152444",
   "source": "Blognone News",
@@ -1617,15 +1645,6 @@
   "imgTried": true
  },
  {
-  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-  "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T18:49:03+00:00",
-  "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
- },
- {
   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
   "source": "BleepingComputer",
@@ -1654,15 +1673,6 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
   "imgTried": true
- },
- {
-  "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-  "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-  "source": "The Hacker News",
-  "published": "2026-12-16T17:00:55+00:00",
-  "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
  },
  {
   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -1951,15 +1961,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/lyria_blog_social-share_16-9.width-1300.png",
   "imgTried": true
- },
- {
-  "title": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ",
-  "link": "https://www.blognone.com/node/152429",
-  "source": "Blognone News",
-  "published": "2026-12-16T00:16:28+00:00",
-  "summary": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ Body กูเกิลออกโมเดลตัดสินใจ Gemini Decision 2 ที่อัพเกรดขึ้นจาก Gemini Decision 1 ในเดือนพฤศจิกายน Gemini Decision 2 พัฒนาขึ้นจากเวอร์ชัน 1 ม",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/gemini-decision-2-table-light_1.original.png"
  },
  {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
