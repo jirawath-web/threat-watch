@@ -1,5 +1,35 @@
 [
  {
+  "title": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2",
+  "link": "https://www.blognone.com/node/152456",
+  "source": "Blognone News",
+  "published": "2026-12-19T02:39:43+00:00",
+  "summary": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2 Body OpenAI อัปเดตโมเดล AI สำหรับการสนทนาเสียง GPT‑Live‑1.2 ซึ่งเพิ่มความสามารถในการฟัง-ดูภาพจากวิดีโอ เพื่อโต้ตอบไปพร้อมกันได้ ในตัวอย่าง",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/chatgpt-voice-cup-social.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
+  "link": "https://www.blognone.com/node/152457",
+  "source": "Blognone News",
+  "published": "2026-12-19T02:39:01+00:00",
+  "summary": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027 Body ไมโครซอฟท์ประกาศเลื่อนแผนการอัพเกรดอัลกอริทึมการเข้ารหัสของตัวเองเป็น post-quantum cryptography (PQC) ให้เร็วขึ้น จากเดิมวางแผนไว้ป",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/frodokem.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม",
+  "link": "https://www.blognone.com/node/152455",
+  "source": "Blognone News",
+  "published": "2026-12-19T02:12:26+00:00",
+  "summary": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม Body กูเกิลเพิ่มฟีเจอร์ใหม่ให้ระบบปฏิบัติการ Googlebook OS สามารถรันแอพจากลินุกซ์ได้ ฟีเจอร์นี้ชื่อว่า Apps Lab เป็นการรันแอพดังๆ อย่าง GIMP, Blen",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/googlebook-linux.webp",
+  "imgTried": true
+ },
+ {
   "title": "Gemini มีกี่รุ่น ออกเมื่อไหร่ เก่งด้านไหน: คู่มือฉบับละเอียดสำหรับคนที่อยากเริ่มใช้งาน",
   "link": "https://jirawath.blogspot.com/2026/12/gemini.html",
   "source": "Jirawath.blog",
@@ -1961,16 +1991,6 @@
   "imgTried": true
  },
  {
-  "title": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM",
-  "link": "https://www.blognone.com/node/152427",
-  "source": "Blognone News",
-  "published": "2026-12-15T14:12:44+00:00",
-  "summary": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM Body ทีมพัฒนาภาษา Go เล่าปัญหาของโลกยุค LLM เขียนโค้ด ว่าเจอปัญหาเหมือนกับโครงการโอเพนซอร์สอื่นๆ คือ การส่งโค้ดเข้ามาเยอะขึ้นมากกว่าเดิม 2",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gopher5logo.jpg",
-  "imgTried": true
- },
- {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
   "link": "https://it24hrs.com/2026/k-eta-data-breach-2026/",
   "source": "IT 24HRS",
@@ -1988,16 +2008,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์ first appe",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ShadowWraith-1024x576.png"
- },
- {
-  "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
-  "link": "https://www.blognone.com/node/152426",
-  "source": "Blognone News",
-  "published": "2026-12-15T10:48:57+00:00",
-  "summary": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146% Body Oracle รายงานผลประกอบการของไตรมาสที่ 2 ตามปีการเงินบริษัท 2027 สิ้นสุดเดือนพฤศจิกายน รายได้รวมเพิ่มขึ้น 38% เมื่อเทียบกับไตรมาสเดียวกันในปีก่อนเป",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_4992.jpeg",
-  "imgTried": true
  },
  {
   "title": "พลิกโฉมกลไกขับเคลื่อนนวัตกรรมองค์กรยุค Agentic [PR]",
@@ -2081,16 +2091,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต first appeared on Thailand Computer",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/SharePoint-1024x576.jpg"
- },
- {
-  "title": "Apple เพิ่ม Apple TV, Apple Arcade และ Apple Music Select ให้ลูกค้า iCloud+ ในไทย ไม่ต้องจ่ายเพิ่ม",
-  "link": "https://www.blognone.com/node/152425",
-  "source": "Blognone News",
-  "published": "2026-12-15T05:17:56+00:00",
-  "summary": "Apple เพิ่ม Apple TV, Apple Arcade และ Apple Music Select ให้ลูกค้า iCloud+ ในไทย ไม่ต้องจ่ายเพิ่ม Body แอปเปิลประกาศว่าลูกค้าที่สมัครสมาชิก iCloud+ ในประเทศไทย จะสามารถใช้งาน Apple TV, Apple Arcade และ Apple Music Selec",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_4970.jpeg",
-  "imgTried": true
  },
  {
   "title": "OpenAI เปิดตัว Skydive ให้ ChatGPT ใช้ Mac เร็วขึ้นแบบเรียลไทม์",
