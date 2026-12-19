@@ -1,5 +1,15 @@
 [
  {
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-19T20:43:28+00:00",
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+  "imgTried": true
+ },
+ {
   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
   "source": "TechCrunch AI",
@@ -1732,16 +1742,6 @@
   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-  "imgTried": true
- },
- {
-  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-  "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T17:39:53+00:00",
-  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
   "imgTried": true
  },
  {
