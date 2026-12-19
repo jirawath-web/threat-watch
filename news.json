@@ -10,6 +10,16 @@
   "imgTried": true
  },
  {
+  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+  "source": "BleepingComputer",
+  "published": "2026-12-19T15:26:32+00:00",
+  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
   "source": "BleepingComputer",
@@ -1712,16 +1722,6 @@
   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-  "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T16:46:07+00:00",
-  "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDS",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg",
   "imgTried": true
  },
  {
