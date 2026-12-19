@@ -1,5 +1,15 @@
 [
  {
+  "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
+  "link": "https://www.blognone.com/node/152460",
+  "source": "Blognone News",
+  "published": "2026-12-19T14:34:33+00:00",
+  "summary": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo Body ไมโครซอฟท์ประกาศจับมือกับ Skydance ( บริษัทแม่ของ Paramount และ Warner Bros. หลังควบกิจการ ) ทำซีรีส์ดัดแปลงจากเกม Warcraft เพื่อฉายทางทีวี และประกาศทำ Ha",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/xbox_skydance.jpg",
+  "imgTried": true
+ },
+ {
   "title": "เปิดตัว GPT-Live-1.2 ให้ ChatGPT มองเห็นคุณและสิ่งรอบข้าง พร้อมคุยโต้ตอบกันได้เลย",
   "link": "https://it24hrs.com/2026/openai-gpt-live-1-2-chatgpt-real-time-video/",
   "source": "IT 24HRS",
@@ -1961,16 +1971,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีช่องโหว่ใน Mitel MiCollab และ MiVoice Business SVI ที่ยังไม่มีแพตช์ ผู้ดูแลระบบควรเร่งดำเนินมาตรการลดความเสี่ยงทันที first a",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Mitel-1024x595.jpg"
- },
- {
-  "title": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น",
-  "link": "https://www.blognone.com/node/152428",
-  "source": "Blognone News",
-  "published": "2026-12-16T00:21:36+00:00",
-  "summary": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น Body กูเกิลอัปเดตโมเดล AI สร้างเพลง Lyria 4 รุ่นถัดจาก Lyria 3.5 ที่ออกมาเมื่อเดือนกันยายน โดยบอกว่ามีความสามารถในการวางโครงสร้างและออกแบบ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/lyria_blog_social-share_16-9.width-1300.png",
-  "imgTried": true
  },
  {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
