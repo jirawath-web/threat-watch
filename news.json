@@ -1,5 +1,25 @@
 [
  {
+  "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+  "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+  "source": "BleepingComputer",
+  "published": "2026-12-19T15:26:32+00:00",
+  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "source": "BleepingComputer",
+  "published": "2026-12-19T15:17:34+00:00",
+  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+  "imgTried": true
+ },
+ {
   "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
   "link": "https://www.blognone.com/node/152460",
   "source": "Blognone News",
@@ -1712,26 +1732,6 @@
   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-  "imgTried": true
- },
- {
-  "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T15:28:51+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
-  "imgTried": true
- },
- {
-  "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-  "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T15:00:10+00:00",
-  "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligenc",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/vulnerability-countdown-72-hours.jpg",
   "imgTried": true
  },
  {
