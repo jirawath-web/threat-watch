@@ -1,5 +1,14 @@
 [
  {
+  "title": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40%",
+  "link": "https://www.blognone.com/node/152454",
+  "source": "Blognone News",
+  "published": "2026-12-19T00:29:39+00:00",
+  "summary": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40% Body กูเกิลเปิดตัว Gemini Helium โมเดล AI สำหรับถามเร็ว-ตอบเร็ว เหมาะกับงานที่มีปริมาณเวิร์กโหลดมาก หรืองานที่สามารถกระจาย Tasks ย่อยจำน",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-helium-evals-table.gif"
+ },
+ {
   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
   "source": "TechCrunch AI",
@@ -2100,16 +2109,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace first appeared on Thail",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ช่องโหว่ใหม่-2-รายการใน-Linux-1024x576.jpg"
- },
- {
-  "title": "Gemini Live เพิ่มความสามารถทำงานหลายอย่างขนานกันได้ ไม่ต้องรอสั่งทีละงาน",
-  "link": "https://www.blognone.com/node/152424",
-  "source": "Blognone News",
-  "published": "2026-12-15T02:15:37+00:00",
-  "summary": "Gemini Live เพิ่มความสามารถทำงานหลายอย่างขนานกันได้ ไม่ต้องรอสั่งทีละงาน Body กูเกิลอัพเดตความสามารถให้ Gemini Live ผู้ช่วยสนทนาแบบเรียลไทม์ ดังนี้ Gemini Live สามารถทำงานได้หลายอย่างขนานกัน ของเดิมคือเราสั่งงาน Gemini L",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-live.webp",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
