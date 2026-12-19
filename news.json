@@ -384,16 +384,6 @@
   "imgTried": true
  },
  {
-  "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-  "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-  "source": "Google Project Zero",
-  "published": "2026-12-18T08:00:00+00:00",
-  "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such c",
-  "severity": "info",
-  "image": "https://projectzero.google/images/preview_image.png",
-  "imgTried": true
- },
- {
   "title": "Mistral เปิดตัว Nano และ Flash สองโมเดล AI แรกจากตระกูล Mistral 5",
   "link": "https://www.techtalkthai.com/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2244,15 +2234,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/jal-power-bank-carry-on-rules-2027-a.jpg",
   "imgTried": true
- },
- {
-  "title": "กรุงศรี-MUFG มองอนาคตเศรษฐกิจไทย เมื่อความยั่งยืนและอุตสาหกรรมชิปคือโจทย์ใหม่ของภาคการเงิน",
-  "link": "https://www.beartai.com/biz/executive/1513537/",
-  "source": "IT News by BT",
-  "published": "2026-12-03T02:57:25+00:00",
-  "summary": "บทบาทของธนาคารในวันนี้อาจไม่ได้จำกัดอยู่แค่การรับฝากเงินและปล่อยสินเชื่ออีกต่อไป เมื่อโลกกำลังเผชิญกับการเปลี่ยนผ่านทั้งด้านสิ่งแวดล้อม เทคโนโลยี และโครงสร้างเศรษฐกิจ ภาคการเงินจึงเป็นหนึ่งในกลไกสำคัญที่สามารถกำหนดทิศทาง",
-  "severity": "info",
-  "image": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg"
  },
  {
   "title": "สร้างแอปเตือนภัยไซเบอร์ส่วนตัว ด้วย GitHub และ Telegram โดยไม่ต้องเช่าเซิร์ฟเวอร์",
