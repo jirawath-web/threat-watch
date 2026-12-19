@@ -1,5 +1,15 @@
 [
  {
+  "title": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean",
+  "link": "https://www.blognone.com/node/152461",
+  "source": "Blognone News",
+  "published": "2026-12-19T18:47:07+00:00",
+  "summary": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean Body Anthropic ปล่อยซอร์สโค้ดโครงการภาษา Rattle เป็นภาษาสำหรับเขียนโปรแกรมที่ต้องการการตรวจสอบความถูกต้องอย่างละเอียด พร้อมกับรับรองความปลอ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-25.webp",
+  "imgTried": true
+ },
+ {
   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
   "source": "BleepingComputer",
@@ -1951,16 +1961,6 @@
   "summary": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี Body Roblox เตรียมเพิ่มโฆษณาวิดีโอแบบ pre-roll ก่อนกดเข้าเกมในจักรวาล Roblox ในวันที่ 15 ธันวาคม 2026 โดยจะเริ่มจากผู้เล่นบนมือถือเฉพาะกลุ่มเล็กๆ ก่อน แล",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/roblox-ad.webp",
-  "imgTried": true
- },
- {
-  "title": "[ลือ] Copilot มีผู้ใช้ฝั่งธุรกิจ 80 ล้านคน เพิ่มขึ้นเท่าตัวจากปีก่อนหน้า",
-  "link": "https://www.blognone.com/node/152430",
-  "source": "Blognone News",
-  "published": "2026-12-16T01:47:27+00:00",
-  "summary": "[ลือ] Copilot มีผู้ใช้ฝั่งธุรกิจ 80 ล้านคน เพิ่มขึ้นเท่าตัวจากปีก่อนหน้า Body ไมโครซอฟท์อาจถูกปรามาสว่า Copilot ไม่มีใครใช้ ซึ่งอาจจริงในฝั่งคอนซูเมอร์ แต่ Copilot ฝั่งธุรกิจนั้นยังไปได้ และตัวเลขล่าสุดดูจะไปได้ดีด้วย Bl",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/copilot.webp",
   "imgTried": true
  },
  {
