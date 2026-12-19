@@ -25,10 +25,6 @@
       "url": "https://feeds.feedburner.com/TheHackersNews"
     },
     {
-      "name": "Google Project Zero",
-      "url": "https://projectzero.google/feed.xml"
-    },
-    {
       "name": "Droidsans News",
       "url": "https://droidsans.com/feed/"
     },
@@ -37,16 +33,8 @@
       "url": "https://it24hrs.com/feed/"
     },
     {
-      "name": "IT News by BT",
-      "url": "https://www.beartai.com/feed/"
-    },
-    {
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-    },
-    {
-      "name": "ข่าวสาร by iphone-droid.net",
-      "url": "https://www.iphone-droid.net/feed/"
     },
     {
       "name": "Jirawath.blog",
