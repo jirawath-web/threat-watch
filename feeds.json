@@ -39,6 +39,10 @@
     {
       "name": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
       "url": "https://www.techtalkthai.com/feed/"
+    },
+    {
+      "name": "Google News: AI regulation",
+      "url": "https://news.google.com/search?q=ai&hl=th&gl=TH&ceid=TH%3Ath"
     }
   ],
   "keywords": [
