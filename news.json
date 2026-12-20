@@ -1,5 +1,25 @@
 [
  {
+  "title": "OpenAI Skydive จุดชนวนฝันร้ายด้านความปลอดภัย สวมรอยเป็นตัวผู้ใช้ข้ามระบบป้องกันบอต - Thisisgame",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdmwtRmFaa2tNdW1BUVJLNW5UaFY0SzlBWGlRU0txV0xFS0hRdDN5WG84X1I0RUwzRDg5YWEtOFlWM3pCQkNtVHFFdnNBbHFkX2F6TVJXdFo2QUZvZG8tNVd3YmNVcnFiQXlLdW83TzRBVFc5OVdDU3pVdW9mMmM?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-20T05:00:00+00:00",
+  "summary": "OpenAI Skydive จุดชนวนฝันร้ายด้านความปลอดภัย สวมรอยเป็นตัวผู้ใช้ข้ามระบบป้องกันบอต Thisisgame",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว",
+  "link": "https://www.blognone.com/node/152464",
+  "source": "Blognone News",
+  "published": "2026-12-20T04:45:00+00:00",
+  "summary": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว Body Anthropic เป็นบริษัทเทคโนโลยีล่าสุดที่มีมูลค่ากิจการตามราคาหุ้น (Market Cap) สูงกว่า 2 ล้านล้านดอลลาร์ หลังจากราคาหุ้นบริษัทปิดการซื้อขายเมื่อคืนวันศุกร์ที่ผ่าน",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/0ab_1tfe.jpg",
+  "imgTried": true
+ },
+ {
   "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
   "link": "https://it24hrs.com/2026/chatgpt-skydive-windows-voice-control/",
   "source": "IT 24HRS",
@@ -1511,16 +1531,6 @@
   "imgTried": true
  },
  {
-  "title": "Okta AI Security 2026: เอเจนต์ เกตเวย์ และราคา - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOTHZhWjdfbi1pTVFIZUNlQ3RUNnRJVllzTEVoTldELWE5ejc3MEkwcWp3Z0NEWkVhbktWNW0tbE5uLTJBWDN2UGRtbkdhYzhqd3pRTFV5T1N1UUFWeXIw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:07:55+00:00",
-  "summary": "Okta AI Security 2026: เอเจนต์ เกตเวย์ และราคา OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว",
   "link": "https://www.blognone.com/node/152444",
   "source": "Blognone News",
@@ -1924,16 +1934,6 @@
   "summary": "สตาร์ทอัพด้านความมั่นคงปลอดภัยปัญญาประดิษฐ์ Aurascape ประกาศว่า บริษัทได้ปิดรอบการลงทุนมูลค่า 55 ล้านดอลลาร์ โดยมี Seligman Ventures และ Mayfield เป็นผู้นำการลงทุน การลงทุนครั้งนี้ยังมีบริษัทร่วมลงทุนอย่าง Menlo Ventures",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Aurascape-logo.png"
- },
- {
-  "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
-  "link": "https://www.blognone.com/node/152434",
-  "source": "Blognone News",
-  "published": "2026-12-16T06:03:52+00:00",
-  "summary": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ Body Anthropic, OpenAI, และ Meta ออกรายงานตรวจพบการใช้งาน Claude และ ChatGPT เพื่อการจัดหาทหารให้กับกองทัพรัสเซียผ่านทางบริษัทจัดหางาน เสนอให้เงินก้อนใหญ่แ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/screenshot-2026-12-16-at-12.45.41.png",
-  "imgTried": true
  },
  {
   "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
