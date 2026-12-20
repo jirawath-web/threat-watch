@@ -40,6 +40,16 @@
   "imgTried": true
  },
  {
+  "title": "วุฒิสภาสหรัฐผ่าน H.R. 8730 Connected Vehicle Security Act ฉบับแก้ไข คุมรถเชื่อมต่อโยงจีน เพดานถือหุ้น 25% ถึงปี 2572 - SiamCar",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZ0tHSHlHU2FaWFBFVVhlVFBidHRFRjc4SzJzUUhtdDdNR0U0TFB2ZzROSjMwdlVSYTJUZXJNd1ZGUDN1bVlKSFZLZEpqYktwakM2aFM1Y3NDbkx4V3p6Ng?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-20T04:00:13+00:00",
+  "summary": "วุฒิสภาสหรัฐผ่าน H.R. 8730 Connected Vehicle Security Act ฉบับแก้ไข คุมรถเชื่อมต่อโยงจีน เพดานถือหุ้น 25% ถึงปี 2572 SiamCar",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น",
   "link": "https://www.blognone.com/node/152462",
   "source": "Blognone News",
@@ -1519,16 +1529,6 @@
   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
- },
- {
-  "title": "ความปลอดภัยด้วย AI ของ Rapid7 ในปี 2026: ผลิตภัณฑ์ ราคา และข้อจำกัด - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Bd1ktakZWRHRvSnkyTGlJQXJiT0x0eExjMnRkX1Byd2ZobXMwWGxNYUVDWkhfNUNPaDFNcGFWV1IycC1LaHRlejVRS3VsakE1ZEJ2ZEdVa0NCZ1J5VjlMQnhB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:10:26+00:00",
-  "summary": "ความปลอดภัยด้วย AI ของ Rapid7 ในปี 2026: ผลิตภัณฑ์ ราคา และข้อจำกัด OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว",
