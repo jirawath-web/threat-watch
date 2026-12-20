@@ -1,5 +1,24 @@
 [
  {
+  "title": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น",
+  "link": "https://www.blognone.com/node/152462",
+  "source": "Blognone News",
+  "published": "2026-12-20T03:23:55+00:00",
+  "summary": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น Body Anthropic เพิ่มความสามารถ Quick Write ในแอป Claude บนเดสก์ท็อป สถานะเบต้า เพื่อป้อนข้อมูลด้วยการพูดแทนการพิมพ์ รองรับการทำ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/og.png",
+  "imgTried": true
+ },
+ {
+  "title": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี",
+  "link": "https://www.blognone.com/node/152463",
+  "source": "Blognone News",
+  "published": "2026-12-20T03:15:54+00:00",
+  "summary": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี Body Meta เปิดตัวโมเดล Muse Glimmer 1.5 โมเดลที่ออกแบบมาเพื่อรันแบบโลคอลในพีซีหรือแมค เป็นเวอร์ชันอัพเกรดจาก Muse Glimmer 1.0 ที่ออกในเดือนสิง",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/meta-ai.jpg"
+ },
+ {
   "title": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3X2xNZjFCVEs4NF9FTmlXT1ZWRnR4ejkxWFkzbzhnNGxoUFVfbWxyUXhEVmRYOVh4akttcy1YTHo5VXhQektTczhucGwySl9XSG94Yk13dTJKVk1Cb1hIU3RJWUZYUWVheTdsNFdsWjFpVDBKTEpTVw?oc=5",
   "source": "Google News: Security",
@@ -1926,16 +1945,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Vintcom_Mimecast1.png"
  },
  {
-  "title": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
-  "link": "https://www.blognone.com/node/152432",
-  "source": "Blognone News",
-  "published": "2026-12-16T05:16:15+00:00",
-  "summary": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้ Body บริษัท Cloudflare เปิดตัว Cloudflare Everywhere เป็นครั้งแรกที่เราสามารถนำซอฟต์แวร์ของ Cloudflare ไปรันแบบ on-premise หรือใ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/cloudflare.jpg",
-  "imgTried": true
- },
- {
   "title": "“เอ้ก ดิจิทัล” ชู 3 มิติใหม่ AI Analytics ปิดช่องว่างการตลาด เข้าใจบริบทธุรกิจรอบด้าน [PR]",
   "link": "https://www.techtalkthai.com/egg-digital-the-next-dimension-of-ai-analytics-pr/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1952,16 +1961,6 @@
   "summary": "เมื่อความท้าทายขององค์กรยุคใหม่ไม่ใช่การขาดแคลนเครื่องมือดิจิทัล แต่คือปัญหา Internal Traffic ที่พนักงานต้องเสียเวลาสลับใช้งานหลายระบบ ค้นหาข้อมูล และประสานงานซ้ำซ้อนจนไม่มีเวลาสร้างสรรค์คุณค่าทางธุรกิจ Workday จึงยกระดั",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-16T105629.976-640x336.jpg"
- },
- {
-  "title": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี",
-  "link": "https://www.blognone.com/node/152431",
-  "source": "Blognone News",
-  "published": "2026-12-16T02:07:06+00:00",
-  "summary": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี Body Roblox เตรียมเพิ่มโฆษณาวิดีโอแบบ pre-roll ก่อนกดเข้าเกมในจักรวาล Roblox ในวันที่ 15 ธันวาคม 2026 โดยจะเริ่มจากผู้เล่นบนมือถือเฉพาะกลุ่มเล็กๆ ก่อน แล",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/roblox-ad.webp",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือน! พบการโจมตีช่องโหว่ใน Mitel MiCollab และ MiVoice Business SVI ที่ยังไม่มีแพตช์ ผู้ดูแลระบบควรเร่งดำเนินมาตรการลดความเสี่ยงทันที",
