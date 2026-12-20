@@ -1,5 +1,15 @@
 [
  {
+  "title": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3X2xNZjFCVEs4NF9FTmlXT1ZWRnR4ejkxWFkzbzhnNGxoUFVfbWxyUXhEVmRYOVh4akttcy1YTHo5VXhQektTczhucGwySl9XSG94Yk13dTJKVk1Cb1hIU3RJWUZYUWVheTdsNFdsWjFpVDBKTEpTVw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-20T02:30:51+00:00",
+  "summary": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
   "source": "TechCrunch AI",
@@ -1467,16 +1477,6 @@
   "source": "Google News: Security",
   "published": "2026-12-17T05:07:55+00:00",
   "summary": "Okta AI Security 2026: เอเจนต์ เกตเวย์ และราคา OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Qualys AI Security: TotalAI, TruRisk และจุดบอดที่มองไม่เห็น - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12eXNPS0RHenJhRmFUZXE3WFhabnhQOTBPMDdEVUFpVl9iRUN0OHhXcEZHTUk0OGdBbUpnYTRKV092M1ViN2IxUk14UUo2V3NCSmEzcFRYSnBRUjZ5eGw0Zi13?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:06:56+00:00",
-  "summary": "Qualys AI Security: TotalAI, TruRisk และจุดบอดที่มองไม่เห็น OrcaRouter",
   "severity": "info",
   "image": "",
   "imgTried": true
