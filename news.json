@@ -1,5 +1,35 @@
 [
  {
+  "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
+  "link": "https://www.blognone.com/node/152468",
+  "source": "Blognone News",
+  "published": "2026-12-20T13:03:12+00:00",
+  "summary": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์ Body คณะกรรมาธิการแห่งสหภาพยุโรปหรือ European Commission (EC) ออกคำสั่ง ปรับ TikTok เป็นเงิน 1,910 ล้านยูโร หรือประมาณ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/1b018536d86cb533dfa3939aa37e6754_0.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Meta จะเริ่มใช้บทสนทนาใน Muse AI Agent ประกอบการแสดงโฆษณาบน Facebook, Instagram",
+  "link": "https://www.blognone.com/node/152467",
+  "source": "Blognone News",
+  "published": "2026-12-20T10:44:00+00:00",
+  "summary": "Meta จะเริ่มใช้บทสนทนาใน Muse AI Agent ประกอบการแสดงโฆษณาบน Facebook, Instagram Body Meta เปิดตัวคุณสมบัติใหม่ Interests ซึ่งอธิบายว่าเป็นทางเลือกสำหรับการเชื่อมต่อ (optional) ระหว่างแอปผู้ช่วย AI Muse กับแอปอื่นของ Meta",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/og-image.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ",
+  "link": "https://www.blognone.com/node/152466",
+  "source": "Blognone News",
+  "published": "2026-12-20T08:55:00+00:00",
+  "summary": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ Body Grok Build ( Cursor เดิม ) ประกาศเพิ่มความสามารถให้ Cloud Agent โดยเพิ่ม macOS VM และรองรับการรัน Android Emulator ทำให้การสร้างและทดสอบแอ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/grok01.png",
+  "imgTried": true
+ },
+ {
   "title": "OpenAI Skydive จุดชนวนฝันร้ายด้านความปลอดภัย สวมรอยเป็นตัวผู้ใช้ข้ามระบบป้องกันบอต - Thisisgame",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdmwtRmFaa2tNdW1BUVJLNW5UaFY0SzlBWGlRU0txV0xFS0hRdDN5WG84X1I0RUwzRDg5YWEtOFlWM3pCQkNtVHFFdnNBbHFkX2F6TVJXdFo2QUZvZG8tNVd3YmNVcnFiQXlLdW83TzRBVFc5OVdDU3pVdW9mMmM?oc=5",
   "source": "Google News: Security",
@@ -71,6 +101,16 @@
  {
   "title": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3X2xNZjFCVEs4NF9FTmlXT1ZWRnR4ejkxWFkzbzhnNGxoUFVfbWxyUXhEVmRYOVh4akttcy1YTHo5VXhQektTczhucGwySl9XSG94Yk13dTJKVk1Cb1hIU3RJWUZYUWVheTdsNFdsWjFpVDBKTEpTVw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-20T02:30:51+00:00",
+  "summary": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVmdybFNPOVFKWkNiUWZWWUVUTS1ENTJiU1dPU3FyR19NZ0Zwa0N0TTVlS2ZXbVBzS3h3RUNGSlVhZ01BT2EzVUdyWmY2UDh4dUVuUzJFdUl1SFdXbktEZDZteUZ0S3djYm9iRE02SHBRcHdnUl9vWUl1Z3N0b2JwMlgwb3ZHcG0zRW1peUZfeTdPRFV5VEc4RWowY0RKcTFybDhWRFp4R0c3c2hJT1R1OVZ4MndTS2lFMnJrS2pNM1dfVVNRNFpfb01sSklPWjh1UnNFbEJuZE9xRGQyeHNnUzN5cjY1Njg4NUFHcw?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-20T02:30:51+00:00",
   "summary": "ระวังอีเมลปลอม หลอกแจ้งเตือนความปลอดภัย ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
@@ -1512,16 +1552,6 @@
   "imgTried": true
  },
  {
-  "title": "Splunk AI Security 2026: ES 8.9, AI Assistant, ราคา - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxeEg2YzZLSzhJUUNGcE1DNzhlMDdBWDVUY1h6NFNMaFZBZEE0djh1S0toa21HaHVUSHlKWHFrQW9jNno0NDI4YlJESnRZQTZWeF9zWXhWQklJVTViZUlnX3FB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:16:41+00:00",
-  "summary": "Splunk AI Security 2026: ES 8.9, AI Assistant, ราคา OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
   "source": "The Hacker News",
@@ -1833,26 +1863,6 @@
   "imgTried": true
  },
  {
-  "title": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
-  "link": "https://www.blognone.com/node/152437",
-  "source": "Blognone News",
-  "published": "2026-12-16T11:06:34+00:00",
-  "summary": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท Body วนกลับมาที่ข่าวเรื่อง OpenAI กับฮาร์ดแวร์ AI อีกครั้ง ข้อมูลล่าสุดก่อนหน้านี้บอกว่าจะเป็น ลำโพงอัจฉริยะไม่มีหน้าจอ รูปทรงแบบโดนัท โดยข้อมูล",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design_1.png",
-  "imgTried": true
- },
- {
-  "title": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia",
-  "link": "https://www.blognone.com/node/152436",
-  "source": "Blognone News",
-  "published": "2026-12-16T10:59:20+00:00",
-  "summary": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia Body Wikimedia Foundation หน่วยงานไม่แสวงหากำไรที่ดูแล Wikipedia เปิดเผยผลกระทบในการให้บริการจากปัญหาฮาร์ดแวร์ที่ราคาเพ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/1-1024px-wikimedia_foundation_servers_2015-54.webp",
-  "imgTried": true
- },
- {
   "title": "รวมคำศัพท์งานพระราชพิธีพระบรมศพพระพันปีหลวง ดาวน์โหลดฟรีในรูปแบบ E-BOOK",
   "link": "https://it24hrs.com/2026/royal-funeral-glossary-ebook/",
   "source": "IT 24HRS",
@@ -1888,16 +1898,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ first appeared on Thailand Computer Emergency Respon",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-1024x595.jpg"
- },
- {
-  "title": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
-  "link": "https://www.blognone.com/node/152435",
-  "source": "Blognone News",
-  "published": "2026-12-16T09:04:41+00:00",
-  "summary": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ Body OpenAI ออกบทความชื่อ Preserving human understanding in the age of superintelligence เป็นการแสดงวิสัยทัศน์และจุดยืนว่า การพัฒ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/openai.jpg",
-  "imgTried": true
  },
  {
   "title": "เมื่อบริการ Cloud หยุดชะงัก องค์กรจะรับมืออย่างไร? Veeam ช่วยได้",
