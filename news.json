@@ -1,5 +1,25 @@
 [
  {
+  "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
+  "link": "https://it24hrs.com/2026/chatgpt-skydive-windows-voice-control/",
+  "source": "IT 24HRS",
+  "published": "2026-12-20T04:17:15+00:00",
+  "summary": "ChatGPT Skydive บน Windows มาแล้ว หลังเปิดตัวบน Mac เพี […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/chatgpt-skydive-windows-voice-control-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini",
+  "link": "https://www.blognone.com/node/152465",
+  "source": "Blognone News",
+  "published": "2026-12-20T04:02:59+00:00",
+  "summary": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini Body FInancial Times มีบทความที่เหมือนเป็นคำเฉลยว่าทำไมท่าทีของกูเกิลในช่วงหลังถึงเปลี่ยนไป เริ่มตั้งแต่ การลาออก (อีกรอบ) ของ Noam",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sergey.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น",
   "link": "https://www.blognone.com/node/152462",
   "source": "Blognone News",
@@ -1923,16 +1943,6 @@
   "summary": "Google เปิดตัว Lyria 4 โมเดล AI สร้างเพลงรุ่นใหม่จาก Go […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย)",
-  "link": "https://www.blognone.com/node/152433",
-  "source": "Blognone News",
-  "published": "2026-12-16T05:29:49+00:00",
-  "summary": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย) Body กูเกิลอัพเกรดความสามารถให้แอพ Gemini for Mac หลายอย่างดังนี้ Computer Use หรือการควบคุมคอมพิวเตอร์ เดิมทีต้องเป็นสมาชิก Google AI แบบเสียเงิน ล่าสุด",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-computer-use.webp",
   "imgTried": true
  },
  {
