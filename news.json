@@ -1,5 +1,35 @@
 [
  {
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-20T17:26:34+00:00",
+  "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+  "imgTried": true
+ },
+ {
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-20T16:10:00+00:00",
+  "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "source": "BleepingComputer",
+  "published": "2026-12-20T15:26:44+00:00",
+  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
+  "imgTried": true
+ },
+ {
   "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
   "link": "https://www.blognone.com/node/152468",
   "source": "Blognone News",
@@ -1784,16 +1814,6 @@
   "imgTried": true
  },
  {
-  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-  "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T19:13:34+00:00",
-  "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
   "source": "BleepingComputer",
@@ -1801,26 +1821,6 @@
   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Cisco.jpg",
-  "imgTried": true
- },
- {
-  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-  "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T18:15:05+00:00",
-  "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg",
-  "imgTried": true
- },
- {
-  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-  "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T18:00:00+00:00",
-  "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
   "imgTried": true
  },
  {
