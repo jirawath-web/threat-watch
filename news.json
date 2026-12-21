@@ -1,5 +1,170 @@
 [
  {
+  "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เก่งขึ้นด้าน Coding และ Vision ในราคาเดิม",
+  "link": "https://www.techtalkthai.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-coding-vision/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-21T23:30:32+00:00",
+  "summary": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดล AI รุ่นใหม่ที่ทำงานได้ดีขึ้นในงานเขียนโค้ด การวิเคราะห์ และงานออกแบบ ในราคาต่อ token เท่ารุ่นก่อน พร้อม safeguard ที่เข้มงวดในกลุ่มงานความเสี่ยงสูง และเปิดให้",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/claude-opus-sonnet-5-6-banner-img-640x336.jpg"
+ },
+ {
+  "title": "Yazio data breach exposes personal data of 26.5 million users",
+  "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T23:00:16+00:00",
+  "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/YAZIO.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Pluto Security พบ IDE สำหรับเขียนโค้ดด้วย AI สามรายการเสี่ยงต่อการรันโค้ดจากระยะไกลผ่านโฟลเดอร์อันตราย - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEhXVUZTdmNxUV9DOWxpSXNwS2U3XzlxTG1nNUN2VjVvQXBOM3hpSjlrbUU0cU9PVWxRM2VBb3ZhOFhqMlc1OWRHakJobE5yRlNfVEp6VGVOVjQydXRmNDJSN0h5dXFadjB3bFRFOExCN0t4Q29TMXNLYVlaUkRQWkZiWVpHYk1ldWltbnljdGVacmZtZDB4OFNB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T22:40:04+00:00",
+  "summary": "Pluto Security พบ IDE สำหรับเขียนโค้ดด้วย AI สามรายการเสี่ยงต่อการรันโค้ดจากระยะไกลผ่านโฟลเดอร์อันตราย Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T21:55:48+00:00",
+  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T21:35:40+00:00",
+  "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+  "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T21:02:55+00:00",
+  "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/poet.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T20:14:47+00:00",
+  "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T19:30:00+00:00",
+  "summary": "Pricing will remain the same for both models.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T19:02:59+00:00",
+  "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/chip-fab.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+  "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T18:53:31+00:00",
+  "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg"
+ },
+ {
+  "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+  "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T18:33:29+00:00",
+  "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg"
+ },
+ {
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T18:13:37+00:00",
+  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+  "imgTried": true
+ },
+ {
+  "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+  "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T18:09:44+00:00",
+  "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg"
+ },
+ {
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T18:05:35+00:00",
+  "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+  "imgTried": true
+ },
+ {
+  "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+  "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T17:56:57+00:00",
+  "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian securit",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
+ },
+ {
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T17:42:29+00:00",
+  "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+  "imgTried": true
+ },
+ {
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
+  "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T17:00:00+00:00",
+  "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+  "imgTried": true
+ },
+ {
   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
   "source": "TechCrunch AI",
@@ -22,6 +187,16 @@
  {
   "title": "Coinbase data breach exposes customer KYC verification information",
   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T15:26:55+00:00",
+  "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+  "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
   "source": "BleepingComputer",
   "published": "2026-12-21T15:26:55+00:00",
   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
@@ -1475,46 +1650,6 @@
   "imgTried": true
  },
  {
-  "title": "Lovable now lets you vibe-code native iOS and Android apps",
-  "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T18:09:35+00:00",
-  "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-  "imgTried": true
- },
- {
-  "title": "Meta’s Muse wants to be the voice of your app",
-  "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T18:00:31+00:00",
-  "summary": "The same model powering Muse's voice interactions is now available to developers.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-  "imgTried": true
- },
- {
-  "title": "Claude will now let you trigger tasks and write emails by voice",
-  "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T18:00:08+00:00",
-  "summary": "Claude can also now live translate a conversation with another person",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-  "imgTried": true
- },
- {
-  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-  "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T17:42:57+00:00",
-  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-  "imgTried": true
- },
- {
   "title": "Germany sends Android device alerts to Keenadu malware victims",
   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
   "source": "BleepingComputer",
@@ -1522,16 +1657,6 @@
   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/alert.jpg",
-  "imgTried": true
- },
- {
-  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-  "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T17:00:00+00:00",
-  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
   "imgTried": true
  },
  {
@@ -1571,16 +1696,6 @@
   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/e1f09b73-60a2-4475-851c-572b6aab6dab.jpg",
-  "imgTried": true
- },
- {
-  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-  "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T15:21:16+00:00",
-  "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
   "imgTried": true
  },
  {
@@ -1651,16 +1766,6 @@
   "imgTried": true
  },
  {
-  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-  "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T14:30:22+00:00",
-  "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
-  "imgTried": true
- },
- {
   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
   "source": "BleepingComputer",
@@ -1680,16 +1785,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
  },
  {
-  "title": "Palo Alto Networks เตรียมซื้อกิจการ Clutch Security เพื่อรักษาความปลอดภัย AI - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EcEduRnplWHVUWC1WYjF1ZG0tQ2lSeWRyZlFkTGF5ajBOVkJBVGVKbXVvX3VFTEVZa2hEaEhsX3dBX0s1X1ZrSGRQYmFqSVdlMlFnclJIYjZ4U2lObFd0Vk82QmVQMmxDbnp6LWdtMA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T14:13:00+00:00",
-  "summary": "Palo Alto Networks เตรียมซื้อกิจการ Clutch Security เพื่อรักษาความปลอดภัย AI Investing.com",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
   "link": "https://www.techtalkthai.com/softwareone-microsoft-copilot-the-right-ai/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1699,43 +1794,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/SWO.png"
  },
  {
-  "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-  "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T13:51:19+00:00",
-  "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
- },
- {
-  "title": "TikTok fined $2 bilion in Europe over addictive design",
-  "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T13:24:48+00:00",
-  "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg",
-  "imgTried": true
- },
- {
-  "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-  "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T12:57:41+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg"
- },
- {
-  "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-  "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T12:40:00+00:00",
-  "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png"
- },
- {
   "title": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น",
   "link": "https://www.blognone.com/node/152446",
   "source": "Blognone News",
@@ -1743,16 +1801,6 @@
   "summary": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น Body Meta อัปเดตโมเดล AI สร้างรูปภาพและวิดีโอรุ่นใหม่ Muse Image 2 และ Muse Video 2 ต่อจากรุ่นแรกที่ ออกมาเมื่อกลางปี โมเดลสร้",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T12:21:42+00:00",
-  "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg",
   "imgTried": true
  },
  {
@@ -1766,25 +1814,6 @@
   "imgTried": true
  },
  {
-  "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-  "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T11:30:39+00:00",
-  "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg"
- },
- {
-  "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T11:19:46+00:00",
-  "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg",
-  "imgTried": true
- },
- {
   "title": "GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย",
   "link": "https://www.thaicert.or.th/2026/12/17/gitlab-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88/",
   "source": "Cyber News by thaicert.or.th",
@@ -1792,16 +1821,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย first appeared on Thailand Computer Emergency Response",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ExifTool-1024x576.png"
- },
- {
-  "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-  "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T10:00:00+00:00",
-  "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน",
@@ -1895,16 +1914,6 @@
   "summary": "งาน Huawei Cloud INSPIRE APAC 2026 ปิดฉากลงในวันนี้ ณ ประเทศสิงคโปร์ โดยหัวเว่ย คลาวด์ ได้เปิดตัวแพลตฟอร์มและผลิตภัณฑ์ AI Agent ระดับองค์กรสำหรับตลาดเอเชียแปซิฟิก พร้อมผนึกกำลังกับลูกค้าและพันธมิตรในภูมิภาค เปิดตัวโครงกา",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/huaweiinspireapacpr-640x335.png"
- },
- {
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T04:53:24+00:00",
-  "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
-  "imgTried": true
  },
  {
   "title": "แคสเปอร์สกี้คาดปี 2027 แรนซัมแวร์องค์กรในเอเชียแปซิฟิก จะเปลี่ยนเป็นการเรียกค่าไถ่โดยไม่เข้ารหัส เตือนไทยเฝ้าระวังการจารกรรมไซเบอร์ – ซัพพลายเชน [PR]",
@@ -2164,15 +2173,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์ first appe",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ShadowWraith-1024x576.png"
- },
- {
-  "title": "พลิกโฉมกลไกขับเคลื่อนนวัตกรรมองค์กรยุค Agentic [PR]",
-  "link": "https://www.techtalkthai.com/red-hat-reinventing-the-corporate-innovation-engine-for-the-agentic-era-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T10:40:06+00:00",
-  "summary": "บทความโดยนายสตีเฟ่น วัตต์, วิศวกรผู้เชี่ยวชาญระดับสูงและรองประธานเจ้าหน้าที่ฝ่ายเทคโนโลยี เร้ดแฮท เมื่อสี่ปีก่อน ผมเสนอแนวทางในการสร้างกลไกขับเคลื่อนนวัตกรรมสำหรับองค์กร โดยมีเป้าหมายที่ชัดเจน คือการวางโมเดลมาตรฐานที่ทำซ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2021/02/cover-redhat-600x314.jpg"
  },
  {
   "title": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้",
