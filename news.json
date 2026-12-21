@@ -1,10 +1,222 @@
 [
  {
+  "title": "Coinbase data breach exposes customer KYC verification information",
+  "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T15:26:55+00:00",
+  "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+  "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T15:10:41+00:00",
+  "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
+ },
+ {
+  "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+  "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T15:01:11+00:00",
+  "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/posts/2026/12/17/specops-please-logon.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T14:52:36+00:00",
+  "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T14:34:10+00:00",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Nestlé data breach exposed information of 1 million accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T12:56:24+00:00",
+  "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T12:29:54+00:00",
+  "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg"
+ },
+ {
+  "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+  "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T12:21:36+00:00",
+  "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
+ },
+ {
+  "title": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร - The Momentum",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16eGFqajNDcWpzNzhrZXExVnFwbWJ3NmdLS0NHRl9abklHUTJSdmxfenQwNS14b294OEl4cTFQNGtibkU4dUZ1OFgxcjJRQmJBTjBKM2Jmc3FBb3VNaEZZR1ZnTkYyMnBNMGc5alRQOEI?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T12:14:31+00:00",
+  "summary": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร The Momentum",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "การโจมตีทางไซเบอร์ต่อ Artex กระตุ้นหุ้นกลุ่มไซเบอร์ให้พุ่งขึ้น; OneSpan นำหน้า - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNydkI3Z05zTVAtV0lCS09RVnBDWjBZV2xtc0JCSndjQjEtRU83eGY0al9IZllGaVNYS09xVWkwQlZwNWVRTEFQeXVpU3lfX0hhZjl5dnNWQ0lxSXRoQUVYa2loTFZpQS1OTDB0WWlQUjRLYkV2anE1bXVGYnpkRzFxZVZwcHA0a0hxRjFFVy01RUxVV2o4OWNVc05NemZ0WGtsWEV0Yw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T11:41:45+00:00",
+  "summary": "การโจมตีทางไซเบอร์ต่อ Artex กระตุ้นหุ้นกลุ่มไซเบอร์ให้พุ่งขึ้น; OneSpan นำหน้า OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "European railway operator Eurostar discloses data breach",
+  "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T11:38:02+00:00",
+  "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Eurostar-hero.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ARTEX ถูกนำไปใช้ในทางที่ผิดเพื่อการโจมตีทั่วโลก: สิ่งที่บันทึกไว้แสดงให้เห็น - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekZMcFNyZk9XbWlBRWwzeVBNX3RCNmlOQXpDUjFLdDlfTFZBTVVzRVZIV01fQ2V5TE9sbUF4ZklvUDNCbS1rQnk5VGoyQTJGMGNzMTRDSV9WcmdOdGE1cjh1S2Z5MzM4aEFuMllGbFl2UFJ1Y0ZqN1I2Z3g5OUIxV0xHNUxPR2NDU3g4LVpRa2RqaWdyYlBLNGZGV0dWNnZySTU1UkJYQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T11:30:26+00:00",
+  "summary": "ARTEX ถูกนำไปใช้ในทางที่ผิดเพื่อการโจมตีทั่วโลก: สิ่งที่บันทึกไว้แสดงให้เห็น OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+  "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T11:30:25+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg"
+ },
+ {
+  "title": "Your Post-Quantum Migration Needs Five Deadlines",
+  "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T11:30:00+00:00",
+  "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg"
+ },
+ {
+  "title": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmNBNmdkd2hrZVhJZnpoYXVjd1BESnZaZDFPZGt4dUFIUGxlRU1ZN3VmMHVMUmNjRFdJQzNpSk4yTG04SC1zczFuN0QyelMzc01hTkRoR1hYWllFZmxfVzBQZ2k5WTg2eThOLXZOLTZwaHNadFRIaGh0VXRGTEtrazd6dzZzZkVkM3N1a0gwd0FGQ0h2aHZrX0FZVUhsS0VjalM4?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T11:27:55+00:00",
+  "summary": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "การโจมตีทางไซเบอร์ทั่วโลกของ Artex: สิ่งที่บันทึกของวันที่ 21 ธันวาคมแสดงให้เห็น - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2tvQVpCTDlDblUxN1ptRllYM1NOMGlpS3Y1ZC1DMExQb1JXR1lnamtoNkRYOExxc2FYRUc0MFU3U1ZBQVRRM1NPNy05SGRPZXByd1RnTGRhTWVBbTlkdXNOSm5BQ3loYi1KaXpKSGp6aEE3YU9hTktzSWJjNGU1WXFQdnpvVWpMRE1XS0toNFU1ajViaXZHcEFSNXpJOWp5U1lWZXg4cw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T11:26:47+00:00",
+  "summary": "การโจมตีทางไซเบอร์ทั่วโลกของ Artex: สิ่งที่บันทึกของวันที่ 21 ธันวาคมแสดงให้เห็น OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "อธิบายการเข้าซื้อกิจการ Clutch Security ของ Palo Alto Networks - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhsZWRLYVlTZXJfeGMzcU5CSzNqN1N3VnE5Xzl1dGp0Q3Q3S01LNmx0RmdBeDBVbjkyY09ySklYaEVJMkQ4ckpkUE9HemV0MzNSYXZrUTZtQ2piNFNvVkVLOHVnM1N4VlAtVkNBaFp4N0RfOV9mQ2JKcmg2RzdzTFphM1VJMTdnN25QVkowU1pGTk56QXBHUHZQUW1TLXlhQ2VqaTlGOA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T11:22:53+00:00",
+  "summary": "อธิบายการเข้าซื้อกิจการ Clutch Security ของ Palo Alto Networks OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "5 เคล็ดลับเพิ่มความปลอดภัยบน iPhone รับเทศกาลปีใหม่ - iMoD",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80LUtIcXhHTWFOdHNEQVFLbEFPZTZuNndPa19uTUlXaUlodWxEQmVQbzktMngxQmM2bkp2c3VFclMxOFo5UlJ3Z2N2MHpoc1c5V1lfTHJlNFpuSkFRRTR3dzRYUFlzbEVZOS1HMVkzdlRnQWFMUFBWc0NFdXFGNmM?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T10:59:48+00:00",
+  "summary": "5 เคล็ดลับเพิ่มความปลอดภัยบน iPhone รับเทศกาลปีใหม่ iMoD",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NxYXR0d0szMXJkeWJBNzVhUXVzdmpidVZYU3dtNm53a05XTFhNbFZrbnFINTNNVFJLQmxjdk5QWkpaYUhEb0g1NFBvYXV5Z1FDWjc4TlNmS3lIYm0zR29vV0JONEpvTU1sMWFLanZqMWo4WEphYXpuZG5tTmNSSU5qYUxiYkxwaVFabV9Dd1JOUmxNSXJtTDAtalYyUVhZdlR6bTNqZGR1OHRWTVhfZUd2RWM?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T10:12:07+00:00",
+  "summary": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia",
+  "link": "https://www.techtalkthai.com/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-21T10:11:06+00:00",
+  "summary": "วุฒิสภาแห่งสหรัฐอเมริกาได้ผ่านร่างกฎหมายควบคุมการส่งออกชิปปัญญาประดิษฐ์ด้วยมติเอกฉันท์ในช่วงเช้าวันอาทิตย์ที่ผ่านมาตามเวลาท้องถิ่น ส่งผลให้ร่างกฎหมายดังกล่าวถูกส่งต่อไปยังสภาผู้แทนราษฎร หลังจากมีการไต่สวนนานหลายสัปดาห์เก",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/US-Capitol-Congress.png"
+ },
+ {
+  "title": "ผู้ให้กู้ OpenAI ขอระยะเวลาชำระคืนสั้นลง พร้อมเงื่อนไขเข้มงวดขึ้น ก่อนให้เงินเพิ่ม",
+  "link": "https://www.techtalkthai.com/open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-provide-funding/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-21T09:39:01+00:00",
+  "summary": "มีรายงานว่า OpenAI Group กำลังประสบความยากลำบากอย่างมากกับบรรดาผู้ให้กู้ ในขณะที่บริษัทกำลังแสวงหาเงินทุนเพิ่มเติมเพื่อขับเคลื่อนแผนการลงทุนโครงสร้างพื้นฐานปัญญาประดิษฐ์อันทะเยอทะยาน โดยผู้ให้บริการสินเชื่อกำลังเรียกร้อง",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/10/OpenAI-logo.png"
+ },
+ {
+  "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+  "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "source": "The Hacker News",
+  "published": "2026-12-21T07:27:23+00:00",
+  "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg"
+ },
+ {
   "title": "Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP",
   "link": "https://www.thaicert.or.th/2026/12/21/google-%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%9c%e0%b8%a5%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%94%e0%b8%aa%e0%b8%ad%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-lin/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-21T07:22:00+00:00",
-  "summary": "696/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 นักวิจัยด […] The post Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP first appeared on Thailand Computer Emergency Response Team (ThaiCERT) ",
+  "summary": "696/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 นักวิจัยด […] The post Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP first appeared on Thailand Computer Emergency Response Team (ThaiCERT)",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-8-1024x768.png"
  },
@@ -49,7 +261,7 @@
   "link": "https://www.blognone.com/node/152470",
   "source": "Blognone News",
   "published": "2026-12-21T06:30:46+00:00",
-  "summary": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้ Body ธนาคารในบังกลาเทศอย่างน้อย 10 ธนาคาร ประกาศมาตรการความปลอดภัยไซเบอร์เพิ่มเติม และหลายแห่งเลือกปิดบริการออนไลน์ไปทั้งหมด ",
+  "summary": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้ Body ธนาคารในบังกลาเทศอย่างน้อย 10 ธนาคาร ประกาศมาตรการความปลอดภัยไซเบอร์เพิ่มเติม และหลายแห่งเลือกปิดบริการออนไลน์ไปทั้งหมด",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-26.webp",
   "imgTried": true
@@ -59,7 +271,7 @@
   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
   "source": "BleepingComputer",
   "published": "2026-12-21T03:53:54+00:00",
-  "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or ",
+  "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or",
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
   "imgTried": true
@@ -81,6 +293,16 @@
   "summary": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด Body Elon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "การที่วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออก ซึ่งรวมถึงกฎหมายควบคุมปัญญาประดิษฐ์ (Artificial Intelligence Regulation Act) และกฎหมายความปลอดภัยของชิป (Chip Security Act) มีความเสี่ยงอะไรบ้าง? - TOP1markets",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMFhRTmM4WDg2NzJBTjFfb28wV2NKVmRrMmFLaUZ3U1hoYy1IZ1AwSTVzOXJMQzVLR1ZfSTdJdWt1ZmJyd0pGZXBnQVZNYlV1dE9IRmtZSFJsUThlbk9NZ0U3dDRzUGZjT0FHaGVaWnV3QXVuaWpqa2RuZUg5NG5VMnAwdFJocnBtS2lETnVkN19rZ2RCT3N3clpDUURoWndKWlFvMy05cHNhSnFGd01TUUN1LU9GTm9aSlFUYjI0TzNyODFKazNsUktiQUNBUXBmQUppclBoSlBLVnNOOWtBc3VKdGhZMFROcXFCUjBBSWFuTWlhVFVKNkdiMDk5Qmh6NW1Ia2N1R3lJc0k?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T01:24:43+00:00",
+  "summary": "การที่วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออก ซึ่งรวมถึงกฎหมายควบคุมปัญญาประดิษฐ์ (Artificial Intelligence Regulation Act) และกฎหมายความปลอดภัยของชิป (Chip Security Act) มีความเสี่ยงอะไรบ้าง? TOP1markets",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -138,7 +360,7 @@
   "link": "https://www.thaicert.or.th/2026/12/20/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-ping-identity-pingam-cve-2026-133146-%e0%b9%80/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-20T16:33:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency ",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ping-Identity-PingAM-CVE-2026-133146-1024x576.jpg"
  },
@@ -1484,16 +1706,6 @@
   "imgTried": true
  },
  {
-  "title": "ม.หอการค้าไทย เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 เทคโนโลยี AI – Cyber Security แชมป์ดาวรุ่ง - Brand Buffet",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQk5rR25TR1J4RklDZkpCNm5SQ09mTXBnZnhYaExmaldRU0NWXzVweFBNd2ZxNnhMTXhxNFFUVGpIT2ZDbllVSTNwMEdmY3hpTXZQYWRqVXBYUzliZTNra0VQYTZCelRFeDJzLWVnRnZGR0VJUENCSjdheUhIRV85T0xZOA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T12:12:29+00:00",
-  "summary": "ม.หอการค้าไทย เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 เทคโนโลยี AI – Cyber Security แชมป์ดาวรุ่ง Brand Buffet",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
   "link": "https://it24hrs.com/2026/gpt-6-3-astra-guess-phone-pin/",
   "source": "IT 24HRS",
@@ -1551,53 +1763,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Oracle24Shell-1024x576.png"
  },
  {
-  "title": "10 ธุรกิจดาวรุ่ง-เสี่ยงตกงาน ปี 2027? ‘AI-Cyber Security-Longevity’ มาแรง สวนทางสิ่งพิมพ์-โรงเรียนเอกชนเผชิญวิกฤตขาลง - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81SFZveGhTdTFiVkh1WjdxbVlVTTdyRm5QMzhXQkw2b1lKaTRyajdPcWhFVzVBV2wyUURhZWpkU1padVlyQi1va09DM0dVZm9BSkJRTWFLR3lwNlphQ0ZXTlFjZk1WWHVzOGQzN2UzYVdqeXJNYVE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T08:48:45+00:00",
-  "summary": "10 ธุรกิจดาวรุ่ง-เสี่ยงตกงาน ปี 2027? ‘AI-Cyber Security-Longevity’ มาแรง สวนทางสิ่งพิมพ์-โรงเรียนเอกชนเผชิญวิกฤตขาลง thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-  "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T08:47:35+00:00",
-  "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
- },
- {
-  "title": "เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 Cyber Security และ AI ครองแชมป์ดาวรุ่งอันดับ 1 รับกระแสเทคโนโลยีที่กำลังเปลี่ยนโลกธุรกิจ ขณะที่ร้านอินเทอร์เน็ต ร้านหนังสือ และสื่อสิ่งพิมพ์ เป็นธุรกิจขาลง ท่ามกลางคลื่น Digital Di",
-  "link": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxONlZCYmZfYU9mSGhuN1N4V2hjWnh2aU9XNlNWNi1Fc3k5Zl9vRWtOYTZqc3RnUmZBeXhfZG1DUjltdVAtZ2JGaWcxVTJaSk9tNWEzQ3hsMmlOejRScnB0SmMzR2RPRHB2RkxXVW5xUDdHMmE3cmowbmo2TjFLY25XOWhBN0Ftcks0OW9KbnRHSGp4SVFjWUszUmMxamFBVWtEVkRsNWJuazJGQTNwb1NmcGNXOG1ER19McGtfdUNlcHpOX1RXVjUxOE94ai13bUc3NXlFb0Z0T3hBRHFDdmdpdEc3QjZJOFhwVUljaGJnXzRhVm5iQUFueXJ6NnNuN0RPMjZPM1BQMGpOdHp1VmwxQ2VtMUFQbjVISWd5OWxqY2JCUWoySHdsMTlneFctV0NNdHAtb0Z1Z21VZDlSZkJxbm1RU3NmcFg0YWNGMVJ1VURrbU1CV1NpUFlnME9POUFYcmhRT21ZNDh4OERObENsbER6THQxMlNIeDVwaEI2MC0yQTJ1T1pScWpFdnBmVVlWYjBzTVdETm1feGRubDZ6X0JTQjczQUlQc2dSNmJ0OWctZTlhQ1E1YnA3aEdsQTMtdFhid2VkNi1LYnE4VEpia3VBNFpnSnN5TDc2eVBLNFNWUVVhOGIzczQxT0JITU9DSkVLSktHbGFTNTR0QXkxNjhRTVNWLTVrcENlcVVHbDNqQ3UyaVdiRnpUVWNTcEc2NXB1S1czdDNSYnZQMThOMGVrY3RXZlUwWGlSVnJubk1xUDF1aUx5MGk2dUxrVzdnanVYTVN0UFhTa2ZKUEhRei1RQmdpdDY4Q0dydjIwTmNmZ002d1gtSy1IMUpCaTZNSFU3Q05CVHF2SGxVbk9fVWotRE9iVTgxSFBsV19qZFpsamc3UnNfLUw2a3puNWVRczBsdzlIVnBVR1N5NUpncmpIV1FuR1RXa0hQTDFQQVdDb2JxMUdHV3R1MUxlMEZuaS01TWROaEdvVUU?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T08:41:39+00:00",
-  "summary": "เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 Cyber Security และ AI ครองแชมป์ดาวรุ่งอันดับ 1 รับกระแสเทคโนโลยีที่กำลังเปลี่ยนโลกธุรกิจ ขณะที่ร้านอินเทอร์เน็ต ร้านหนังสือ และสื่อสิ่งพิมพ์ เป็นธุรกิจขาลง ท่ามกลางคลื่น Digital Di",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T08:36:28+00:00",
-  "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
- },
- {
-  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-  "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T08:30:11+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
- },
- {
   "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
   "link": "https://it24hrs.com/2026/thailand-business-trends-2570/",
   "source": "IT 24HRS",
@@ -1606,25 +1771,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/thailand-business-trends-2570-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "เปิด ‘ธุรกิจดาวรุ่ง-ดาวร่วง ปี’70’ คนรุ่นใหม่อยากทำธุรกิจต้องรู้ ความปลอดภัยด้านไซเบอร์มาแรง - springnews",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUXRTVnlkT0U4bmZwSnpVUk8xRHRpa3NLTHQyRl9uUVNmMGpHQUk4WE1uUEpyb1h0VTRGRlE4QUFrQlJNWnd2UWdRNHc4N1poWmluMXFmT0NjZEl1LWtr?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T08:19:43+00:00",
-  "summary": "เปิด ‘ธุรกิจดาวรุ่ง-ดาวร่วง ปี’70’ คนรุ่นใหม่อยากทำธุรกิจต้องรู้ ความปลอดภัยด้านไซเบอร์มาแรง springnews",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-  "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T08:01:26+00:00",
-  "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
  },
  {
   "title": "Nutanix .NEXT on Tour Bangkok 2026 “One Platform, One Experience” ตอบโจทย์ทุกความต้องการขององค์กรในแพลตฟอร์มเดียว",
@@ -1663,15 +1809,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-7-1024x768.png"
  },
  {
-  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-  "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T07:14:15+00:00",
-  "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg"
- },
- {
   "title": "แจ้งเตือน พบช่องโหว่ในอุปกรณ์ Apple เสี่ยงถูกดักจับรหัสผ่านขณะพิมพ์และยกระดับสิทธิ์เป็น Root",
   "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b8%ad/",
   "source": "Cyber News by thaicert.or.th",
@@ -1679,36 +1816,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบช่องโหว่ในอุปกรณ์ Apple เสี่ยงถูกดักจับรหัสผ่านขณะพิมพ์และยกระดับสิทธิ์เป็น Root first appeared on Thailand Computer Emergency Response Tea",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/แจ้งเตือน-พบช่องโหว่ในอุปกรณ์-Apple-1024x574.png"
- },
- {
-  "title": "5 เคล็ดลับความปลอดภัยและความเป็นส่วนตัวบน iPhone ในช่วงเทศกาลวันหยุด - Thisisgame",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zb0pndDlOZ1c5SXQ1eE11ZHVySm85RDduSjZfM21TNldLN244YzBVM1loS1FlNENZM3R2VGdvaXNiZUJlUHFqLU1UcE9TTTN6Z0tzMU1GX0dCZlI3NVRqS3RscGpCSGwwN01YZ2U2SmczWDBqaFJFaUtyTm1OUQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T06:04:43+00:00",
-  "summary": "5 เคล็ดลับความปลอดภัยและความเป็นส่วนตัวบน iPhone ในช่วงเทศกาลวันหยุด Thisisgame",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Okta AI Security 2026: CVE-2026-135413 ใน Open Source MCP Server - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXhuWWtHNVFSYUVCdFdXT1lHUlJkZktNeG1uSWM1emRPVlFqdE9DR1RBeFdlMWY1Y29hdC10YUtqakJNM0Y2d0pZajhYR3FhZHl3VEJDMUlFZnlRNk5yY1BVNG53bDE3VUI5b0ZHbEQ3WDRWZUN0eEt3VjAwVE1nblhMOGVKV3E2eVZ3MmlZUVF6cURpNnBwYw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:53:38+00:00",
-  "summary": "Okta AI Security 2026: CVE-2026-135413 ใน Open Source MCP Server OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ความปลอดภัยด้าน AI ของ CyberArk ในปี 2026: Idira ปกป้องอะไรได้จริง - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVJTSGI0TlIzeEs4X3BBVzg5M2M0cHdYVFJfdHRGVGk1LWt5dTdqMkFpSHZ3MDZWUl9iRTNVZjdvSkpNMXFLSWNJYXJYV2ZRT2E4SXBGSDlUZVdmanZJcUs1RkhaanZxNnRlYktFQ0pPLXIwM3ZvRDJaSl9nQ2w4ZWE4dldxeVI0V01kbk5oSWotZjlYbmduUFZ0Q3VGbFotT2ZGLQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:47:13+00:00",
-  "summary": "ความปลอดภัยด้าน AI ของ CyberArk ในปี 2026: Idira ปกป้องอะไรได้จริง OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว เปลี่ยนภาพนิ่งเป็นคลิปพร้อมเสียงได้เลย",
@@ -1719,35 +1826,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/canva-dream-lab-ai-video-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "ความปลอดภัยด้าน AI ของ Trend Micro ในปี 2026: ผลิตภัณฑ์ ราคา และข้อจำกัด - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTTVOdTlKUE1vZjF2LWw0eWQ5WDFSVGltZWtETTRtalU3SXZNeVF4R2NXRlFYLXlVR3daSkdxbjRQbWU0WFRqX0ZUcTBmZDlCQnFpZFNfWjM5SWpvQUlYX1hTYnl2TXpK?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:35:43+00:00",
-  "summary": "ความปลอดภัยด้าน AI ของ Trend Micro ในปี 2026: ผลิตภัณฑ์ ราคา และข้อจำกัด OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ความปลอดภัยด้าน AI ของ Wiz ในปี 2026: AI-SPM, AIDR, Defend และราคา - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01M19ZTEJFcmZqMjJBUWszb3E2cHdkSC02Qk4wSGhLWm5rVW1QRzZYTk00LUoxMEk4Nk9COXlyVVg5aWdxZW5OeGROb3VjdzE0Vnh5VVBVZDVqQ0ZHLUE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T05:28:14+00:00",
-  "summary": "ความปลอดภัยด้าน AI ของ Wiz ในปี 2026: AI-SPM, AIDR, Defend และราคา OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T05:16:22+00:00",
-  "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
  },
  {
   "title": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว",
@@ -1865,16 +1943,6 @@
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-titanium-benchmarks-table.gif"
  },
  {
-  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-  "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T00:21:58+00:00",
-  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
-  "imgTried": true
- },
- {
   "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
   "link": "https://www.techtalkthai.com/cisco-secure-firewall-asa-ftd-cvss-10-flaw-exploited/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1891,56 +1959,6 @@
   "summary": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับงาน Cyber Defense โดยเปิดให้เฉพาะพาร์ทเนอร์ที่ได้รับอนุมัติใช้งานผ่าน Fairwind Beacon ซึ่งเป็น tier ใหม่ที่มีการคัดกรองเพิ่มเติมและมาตรการควบคุมเข้มงวดที่สุดใน Fairwind Progr",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-titanium__blog-cover__16-9.width-1300-640x360.png"
- },
- {
-  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-  "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T22:32:21+00:00",
-  "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg",
-  "imgTried": true
- },
- {
-  "title": "Google launches Titanium, its first dedicated frontier cyber model",
-  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-16T22:01:11+00:00",
-  "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-  "severity": "critical",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
-  "imgTried": true
- },
- {
-  "title": "Hostelworld data breach exposes guest bookings, contact details",
-  "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T21:37:40+00:00",
-  "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg",
-  "imgTried": true
- },
- {
-  "title": "Resy dining reservation service taken offline after security incident",
-  "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T20:46:03+00:00",
-  "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg",
-  "imgTried": true
- },
- {
-  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-  "source": "BleepingComputer",
-  "published": "2026-12-16T20:42:34+00:00",
-  "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย",
@@ -2137,15 +2155,6 @@
   "imgTried": true
  },
  {
-  "title": "GABLE เปิด AI Outlook 2027 ชี้ยุค AI ปลาเร็วกินปลาช้า ชู 3S พลิกเกมการแข่งขันทางธุรกิจ [PR]",
-  "link": "https://www.techtalkthai.com/gable-ai-outlook-2027-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T09:47:30+00:00",
-  "summary": "GABLE เปิดมุมมองทิศทาง AI ปี 2027 ชี้เกมการแข่งขันกำลังเปลี่ยนจากปลาใหญ่กินปลาเล็กเป็นปลาเร็วกินปลาช้า ขณะที่ภาคธุรกิจกำลังก้าวจากยุคการนำ AI มาใช้ (AI Adoption) สู่ยุคการสร้างมูลค่าทางธุรกิจ (AI Value Creation) พร้อมชูแ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gableprdec-640x335.png"
- },
- {
   "title": "iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม",
   "link": "https://it24hrs.com/2026/icloud-plus-apple-tv-arcade-thailand/",
   "source": "IT 24HRS",
@@ -2154,15 +2163,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/icloud-plus-apple-tv-arcade-thailand-a.jpg",
   "imgTried": true
- },
- {
-  "title": "OpenAI เปิดตัว Skydive ให้ ChatGPT ใช้ Mac เร็วขึ้นแบบเรียลไทม์",
-  "link": "https://www.techtalkthai.com/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T05:15:47+00:00",
-  "summary": "OpenAI เปิดตัว Skydive ซึ่งเป็นอินเทอร์เฟซใหม่ภายในแอปพลิเคชันเดสก์ท็อป ChatGPT สำหรับ macOS ที่ออกแบบมาเพื่อควบคุมคอมพิวเตอร์ของผู้ใช้แบบเรียลไทม์ ความเร็วคือจุดขายหลัก โดยจากข้อมูลของ OpenAI ระบุว่า Skydive ทำงานเร็วกว",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/OpenAI-Skydive.png"
  },
  {
   "title": "Tomorrowland Thailand 2026 ดูย้อนหลังที่ไหน? เซ็ตเต็มจากทุกเวทีเตรียมทยอยลง 16 ธันวาคมนี้",
