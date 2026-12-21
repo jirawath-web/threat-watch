@@ -1,5 +1,25 @@
 [
  {
+  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+  "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-21T16:42:11+00:00",
+  "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "LastPass warns of new phishing attacks targeting master passwords",
+  "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+  "source": "BleepingComputer",
+  "published": "2026-12-21T16:01:21+00:00",
+  "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Coinbase data breach exposes customer KYC verification information",
   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
   "source": "BleepingComputer",
@@ -72,7 +92,7 @@
   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
   "source": "The Hacker News",
   "published": "2026-12-21T12:21:36+00:00",
-  "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest ",
+  "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
  },
@@ -84,6 +104,16 @@
   "summary": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร The Momentum",
   "severity": "info",
   "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "22 ธันวาคม 2569 วันเหมายัน กลางคืนยาวที่สุดในรอบปี",
+  "link": "https://it24hrs.com/2026/winter-solstice-2026-longest-night/",
+  "source": "IT 24HRS",
+  "published": "2026-12-21T11:53:16+00:00",
+  "summary": "22 ธันวาคม 2569 ตรงกับวันเหมายัน วันที่ซีกโลกเหนือมีกลา […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/winter-solstice-2026-longest-night-b.jpeg",
   "imgTried": true
  },
  {
@@ -185,6 +215,16 @@
   "imgTried": true
  },
  {
+  "title": "เมื่อ AI ฉลาดเกินไป… มนุษย์จะคุมอยู่ไหม? 5 เทรนด์ความปลอดภัยแห่งอนาคต",
+  "link": "https://it24hrs.com/2026/5-future-trends-in-safety-ai/",
+  "source": "IT 24HRS",
+  "published": "2026-12-21T10:11:18+00:00",
+  "summary": "5 เทรนด์ความปลอดภัยแห่งอนาคตที่คุณต้องรู้ก่อน AI จะฉลาด […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/5-future-trends-in-safety-ai.png",
+  "imgTried": true
+ },
+ {
   "title": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia",
   "link": "https://www.techtalkthai.com/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -201,6 +241,26 @@
   "summary": "มีรายงานว่า OpenAI Group กำลังประสบความยากลำบากอย่างมากกับบรรดาผู้ให้กู้ ในขณะที่บริษัทกำลังแสวงหาเงินทุนเพิ่มเติมเพื่อขับเคลื่อนแผนการลงทุนโครงสร้างพื้นฐานปัญญาประดิษฐ์อันทะเยอทะยาน โดยผู้ให้บริการสินเชื่อกำลังเรียกร้อง",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/10/OpenAI-logo.png"
+ },
+ {
+  "title": "เปิดตัว Gemini Helium ทำอะไรได้บ้าง? โมเดล AI รุ่นใหม่จาก Google",
+  "link": "https://it24hrs.com/2026/google-gemini-helium-ai-features-free/",
+  "source": "IT 24HRS",
+  "published": "2026-12-21T09:33:27+00:00",
+  "summary": "เปิดตัว Gemini Helium ทำอะไรได้บ้าง? Google เปิดตัว Ge […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-gemini-helium-ai-features-free-b.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ระบบแจ้งเตือนของ DOJ ถูกเจาะระบบ บทบาทของ ARTEX AI ยังไม่ได้รับการยืนยัน - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDlISHFyRmxja1psRWNaVWpaVWtLZHhPZXJ0V2RDQm9DbWRLY25YY3gwbV80S0V1dHRQQlVFc0dWaVd1UFpscEx2QWdxcmY5LW15WUY3SmZoU1F5dVlFNjRFSV9NYUtVYmNIYmY4QnBmbHVRVEtCUW5WU0Zmay1nM3NIUFg2OFJwZHZhSQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T08:38:53+00:00",
+  "summary": "ระบบแจ้งเตือนของ DOJ ถูกเจาะระบบ บทบาทของ ARTEX AI ยังไม่ได้รับการยืนยัน OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -1658,16 +1718,6 @@
   "imgTried": true
  },
  {
-  "title": "‘Cyber Security- AI Software’ แชมป์ธุรกิจดาวรุ่ง ปี 2570 ขณะที่ ‘ธุรกิจสายมู’ ก็แรงไม่แผ่ว - Positioningmag",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DNlRIZTlMbTdudk5Gb3ZmVGt0bHFoQlAzQ3dnNlNXM3J1eWxJa0xDX2hoRGpmdEk2ak10eDE2bVpHdGhuM2tjaE45Z3JTVEVRVG00?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T13:23:11+00:00",
-  "summary": "‘Cyber Security- AI Software’ แชมป์ธุรกิจดาวรุ่ง ปี 2570 ขณะที่ ‘ธุรกิจสายมู’ ก็แรงไม่แผ่ว Positioningmag",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
   "source": "The Hacker News",
@@ -1895,16 +1945,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-MSC-640x335.png"
  },
  {
-  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T01:34:34+00:00",
-  "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg",
-  "imgTried": true
- },
- {
   "title": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น",
   "link": "https://www.blognone.com/node/152441",
   "source": "Blognone News",
@@ -1912,16 +1952,6 @@
   "summary": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น Body กูเกิลเปิดตัวโมเดลสำหรับการสนทนาเสียงเรียลไทม์ Gemini Live 1 และ Gemini Live Duplex 1 ซึ่งปรับปรุงจากโมเดลเสียง Gemini 4 Live ที่เปิดตัวเมื่อต้นเ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoci79j.png",
-  "imgTried": true
- },
- {
-  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-  "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T01:09:22+00:00",
-  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
   "imgTried": true
  },
  {
