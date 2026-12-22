@@ -1,5 +1,113 @@
 [
  {
+  "title": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง",
+  "link": "https://www.blognone.com/node/152474",
+  "source": "Blognone News",
+  "published": "2026-12-22T11:27:51+00:00",
+  "summary": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง Body Meta เปิดตัว Muse Network ที่ทำให้ผู้ช่วย AI Muse ของผู้ใช้งานแต่ละคนสามารถเชื่อมต่อและคุยกับ Muse ของเพื่อนได้ แนวคิ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5535.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T11:11:31+00:00",
+  "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Apple อัปเดต iOS 27.3.1 แก้ไขช่องโหว่ความปลอดภัย - ระบบปฏิบัติการ 3 ปีก่อน ได้อัปเดตด้วย",
+  "link": "https://www.blognone.com/node/152473",
+  "source": "Blognone News",
+  "published": "2026-12-22T10:39:53+00:00",
+  "summary": "Apple อัปเดต iOS 27.3.1 แก้ไขช่องโหว่ความปลอดภัย - ระบบปฏิบัติการ 3 ปีก่อน ได้อัปเดตด้วย Body แอปเปิลออกอัปเดตซอฟต์แวร์ระบบปฏิบัติการเวอร์ชัน 27.3.1 ให้กับผู้ใช้งาน มีผลกับทุกอุปกรณ์ทั้ง iOS 27.3.1 และอื่น ๆ โดยเป็นการแก",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5530.webp",
+  "imgTried": true
+ },
+ {
+  "title": "บัญชี Social ถูกแฮกได้ไง? เช็กด่วน! แค่ลืม Logout หรือกดเมลปลอม ก็เสียบัญชีได้ทันที",
+  "link": "https://it24hrs.com/2026/how-social-media-accounts-hack/",
+  "source": "IT 24HRS",
+  "published": "2026-12-22T10:27:23+00:00",
+  "summary": "บัญชี Social ถูกแฮกได้ไง? ทั้งที่คุณไม่เคยบอกรหัสผ่านใค […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/how-social-media-accounts-hack01.png",
+  "imgTried": true
+ },
+ {
+  "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T10:05:05+00:00",
+  "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+  "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T09:01:11+00:00",
+  "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "THAI SECOM ชู AI พลิกระบบรักษาความปลอดภัยสู่ยุคไร้คนเฝ้า - posttoday",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZZjBibjhtZGtkdW1saXRuQVdhWGlpTWRXLWN1THFGSENGWU1DeXFpaHMyandPTnNvMzJocXR1bThJV3VMZ2tZVjZmaWZFVlZmUGlB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T09:01:00+00:00",
+  "summary": "THAI SECOM ชู AI พลิกระบบรักษาความปลอดภัยสู่ยุคไร้คนเฝ้า posttoday",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Cognizant ผนวกรวม Prisma AIRS ของ Palo Alto Networks เข้ากับบริการรักษาความปลอดภัย AI - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjgwa2pNbzdSbzdXT2JpeVpDSF9QQUVuZjBYOVgxUjBEWWVOUm1BWV84ckYwNm1oZWUyRnJ4VHQ0VGxEUEpDbE9xSjBHSlpmNVhuOW5uaVUySEVEenhtT2hCNnZYTjJYREoxRm93Y1BROS1MOVpmS1EzdHo0cTlZMWhiSG42NmlUaGtKWE1paXFOZUloU0dJZHkyamlXSzFnSW1vN1JRNDJUUFJZWVN0XzJTT19Sdw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T08:57:05+00:00",
+  "summary": "Cognizant ผนวกรวม Prisma AIRS ของ Palo Alto Networks เข้ากับบริการรักษาความปลอดภัย AI Moomoo",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+  "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T08:51:20+00:00",
+  "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
+ },
+ {
+  "title": "ตลาด Security โต ไทยซีคอม เร่งเกมรุก ดาต้าเซ็นเตอร์-บ้านพักอาศัย ดันรายได้ 2,000 ล้าน - Thansettakij",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcHdIUDczMC11VGw3YTlvdHZTTjFLaTNhWkFCY1l5NnhXekU5U3ZzZnZmUDJLQnVBbFllSW1zVU5nVVVkR2NQNGJObzNKVDVvWGJIb2JTSy1ZYU9mVG51dS02cEY?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T08:26:00+00:00",
+  "summary": "ตลาด Security โต ไทยซีคอม เร่งเกมรุก ดาต้าเซ็นเตอร์-บ้านพักอาศัย ดันรายได้ 2,000 ล้าน Thansettakij",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T07:33:08+00:00",
+  "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
+ },
+ {
   "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
   "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-leaderboardcoup-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1-ai/",
   "source": "Cyber News by thaicert.or.th",
@@ -42,6 +150,16 @@
   "source": "Google News: Security",
   "published": "2026-12-22T06:31:08+00:00",
   "summary": "Satya Nadella วิจารณ์ห้องทดลอง AI สร้างวิกฤตความปลอดภัยแล้วหาผลประโยชน์ iMoD",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Bybit เผยแพร่งานวิจัยจาก Security Lab เกี่ยวกับความเสี่ยงจากการอนุมัติสิทธิ์กระเป๋าเงินในธุรกรรม USDT - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTRQY3lDbGVBOFZ1dFRVTWZzZnJSd0lSY0k2WVhYa1ZzLWNuZ0UwZEN3M0ZWOUsweVJmRzlkQ3hTcUY3dGN1WmFXSGxNUmQxMmgxX25zdnR0QzZJQVdrV0U2aG8zeTdPOTE0eWh0dnhBdDZkaEtaLTlsY1JFV1libzhfREFleFVoejFXczN5U0hPaXBxM0hqdmo2NA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T04:02:33+00:00",
+  "summary": "Bybit เผยแพร่งานวิจัยจาก Security Lab เกี่ยวกับความเสี่ยงจากการอนุมัติสิทธิ์กระเป๋าเงินในธุรกรรม USDT Traders Union",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1576,46 +1694,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/15-php-1024x595.jpg"
  },
  {
-  "title": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
-  "link": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxPWDJMeFlUajVoVFdYbEl2aHJFQ0lOV2R6Qm5SaUwzV0c4Y3BmUXpzc2xUdDluUnlneFV0Vjk2WW5DamtkTktZaXRvdW5wNjFfeUY3Q0p2dlJPNXItVW1NLXQtUndCQ2V6cEU0VDdCZ3JZTFlOWnExdUIybkdqZkZSQlk4NDNVZGdVNVJXaGdvcEU2YUZCWHBqa1JZWmg1ZmUzM3Y1MGpnX1M4TUZGelhLNGtCMmVucjU3cVd4dVl2SC11Z2JtTHcxcHdUSGtkRG9mcmpWRDZNYUpQU3lxTTBYRWs0V2dXbUtEMFZsNXpNSjRIMFd3OFVpOXNIYU5xODE1ZnJiZUp3UDJyT0phelF2Y1BYTVBvWUJUVGtnaGFPZnJRa3VVQV9YQUVwajYxb0JrUUFLQlc4Z2FuOHkzdVR2OG5qaXRqY3dVc2p5Zzlod0pxLUx2Y1p5QndIVk5sMURyOGNXNkNTRDJ4SWNMcE9pWVNzd24xdjJmOUtiNTVwUmpaSW1wdTJrN2dEOW1ORFFtY2xVcml3VkdJV3NObjU3ZXFNblA4MmloMGd5NndwdWdjaU5aaERWczI1aENVUzFfdHN1LXhjTzBiQ0Y1XzladVh1MWNrOFFHekZtbGNjd1VHaUswX0dsZEVmNWhmWVFTeHBTUXVWS1lleVhsTDI3WUdPVTFZaTlvUFhGbDhiczdPUXhBUlp6c0N5eXhQcjkyakF4YlRsdFp4dk1ObnhsbGZBQ1F2M0xES1R3eEZSeFY0eDBLQlZkUUhTQjIxYzdvMnRFX0pQS3gxTjU5eUsxNHZLV2tTVWNaV0h4VHdoNmlGQ19UNnJNT1BjWU00b0ZidUVVZmNFaVRTc0g3NVJTZ29wQnhxSUJXLWJOWEh5enA5MnVJakNjVjRCVHlaMHpIZ0ZjVzFTWTJwQUJOUm1kV3lvcE5mWTFDOHlISS1lTWt5emdIRGVMZ1ZjcUw4OEVpSGZ5R0JPVTV4UXJQaWFfT05xTk4zYnVxVVVTc1BXQ3BnOTliVDF4enh4MkxWWkpsWUE5OGR5MVlUeWI0RFVYR0lUcW9pR1ZwZ3RKOW01YTVScEc5R2ZVdVhkSFUxbmlIU0NpMGVURUYwbDhBak5zNmZvQzVyX3FGeGlhUllOa0ZhRVhQSHozbWc0djh3RFQ5dVE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T03:00:08+00:00",
-  "summary": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
-  "link": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxOMk9hVGxBZFMyaFhaZnNRcU4wNnRqSl8taFJSa2lUc2RGZm5FLU55SlkzdkdIXzNWSEUycS1kNDVDNGRlVncyQm50M2JScUJQNUhEX0pfODkxNDhVMXJGb1Z6ZXhRR25CWjhWVmMzRTRUUDdENERydzlmaVZCZEVTYXctdk5RRFd1LUw3dWdleDlOc3kyeUZUQlFZWGgwcTJDVEtxRC04TXlNbVFEQ1V6Tm9iRjFEUVpRU1Z2Nm5Sd0xSNjJSVXRydGpTbWN3d3RmLTR4YTRfMkp3aWk5emw0Rlc3UlFfUkVvM2tlY3BybVV4eDNBN2x2cUJ2blU5Mi05OFF6VVUtZ0ZRWWwxQU5wVENQY25BVFBsc2RzNm4wajR4Vzh5T0d1S1VhWC1DLUhqemt6d0U4WWFuNnA5UFY3SmhXb01lRENhcWZhWGZQSURwdDN6U2x5Z3l0cnhQalZtakk3aWRZczVlNkFmN2ZVZ3VvWnhhUlpkcXVPX1otWldtVVFkYUJlU01rbzJKTFpJQ2dnc3lNbWhMdFNSM1lxcmN4VGtPc3NiRzJWaHd3MjRqZE15SkoyOXlzcWVMNF9PRFIzZzlmbFI4V2todmRGaEFFdW0zSHFyNEtHT1pnZEQ0aXg4aHMzWUp6eS0zV0xSaUE5bVJWUHZ3WDNhWlNLTVhqTHh6QXZuRlBzOFZlQ2tlRkVIMzNQZktkV1B1MUY0VDUwcXhNMXR6ODBNblRta1pRZkU3UnR0UWxFeW1MdEFpU1pVeHFwYl93ZXpsZ2hKOFVWSXMxSHlCMENVNmdJVFBITnhEVXhyMko1dlhrSV94dHBESkRhZVJQV2ZKY2JqREctSGM1a1loazRJZi1PWEFRMWNEWmsyMWNWSVNWRmZIZjdJR2gxNzRlWThkcGNKeng3RVZNcWl4bTFVREJlNmZOQjM5TGhKMnFUUjFhNXp1RXZEMUJVMjhuWmhyNlk2QUMzbHVWdlQtM3RiVlFKcy1uMFlPOThDeEVfZUJoR2FIbmlCR1VNakFsZHBfQVI5ZXlEbGhIUGs5OWloVGFYWlF6aF9NWU9yWGRSR2E2UGJraEVOVEdOcm9VM211NjFOQXFNd015TEtEVHhlUll2WjNOZXBjdTFtNHB0RWxnTGJkd0JDNy1mUXFoMEVjX1o0djZINEs3bTJ3V2kyV1E?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T03:00:08+00:00",
-  "summary": "เปิด 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 . ม.หอการค้าไทย เปิดโผ 10 ธุรกิจดาวรุ่ง-ดาวร่วง ปี 2570 \"ธุรกิจ Cyber Security และ AI Software & Service \" ครองอันดับ 1 ร่วมรับกระแสเทคโนโลยี และเศรษฐกิจดิจิทัล ขณะที่ Data Center-EV",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ไทยอันดับ 1 Pet Food Security อาหารสัตว์เลี้ยง เชื่อมวัตถุดิบเกษตรไทยสู่นวัตกรรม - จส. 100",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HSHlyU3lyZEViWnVKU3dGV1h3WFNjYnRINkFVQ2xtWk9WcnB2UlNfZnVJWnRsVWFqNHl3U1VMWVYwWG5YVHozVUNQUENCOXcxZGRWalFKTDFPUQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T02:09:03+00:00",
-  "summary": "ไทยอันดับ 1 Pet Food Security อาหารสัตว์เลี้ยง เชื่อมวัตถุดิบเกษตรไทยสู่นวัตกรรม จส. 100",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Coinbase เพิ่มความปลอดภัยบัญชี รับมือฟิชชิ่งที่ AI ทำให้ตรวจจับยากขึ้น - Bitcoin News",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNDNrNHVuLURBLXdaa2JXWndOSG8wcC1GTzUtYl9WUmJfcUR0ODZJTGY5SlV4UU9uS2hLenkyVkFDYWFfbkdidi01Zlpha05ZcF8zdEo1akxnTmdlRTBQaDV4bXBwd3hsaGxiLW1BdWpkRC1GUDFCbHhtS0lhUE92R2c0ZDBSdFhrUkFzZ3RoWUFzakRrZWkzbF9WWnVwZzFXZ0xZcHJ4UHpybU5nZXdVclp1cTBWSDZXcHdIdlQ3c3J6dw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T01:48:00+00:00",
-  "summary": "Coinbase เพิ่มความปลอดภัยบัญชี รับมือฟิชชิ่งที่ AI ทำให้ตรวจจับยากขึ้น Bitcoin News",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
   "source": "TechCrunch AI",
@@ -1705,15 +1783,6 @@
   "imgTried": true
  },
  {
-  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-  "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T19:48:21+00:00",
-  "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
- },
- {
   "title": "Small pipes could be a big business—if Autofac can automate it",
   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
   "source": "TechCrunch AI",
@@ -1732,15 +1801,6 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg",
   "imgTried": true
- },
- {
-  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-  "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T18:55:47+00:00",
-  "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
  },
  {
   "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -1792,26 +1852,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Cisco-ASA-FTD-1-1024x512.png"
  },
  {
-  "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-  "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T15:29:51+00:00",
-  "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/e1f09b73-60a2-4475-851c-572b6aab6dab.jpg",
-  "imgTried": true
- },
- {
-  "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-  "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T15:01:11+00:00",
-  "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/16/header-image.jpg",
-  "imgTried": true
- },
- {
   "title": "Google Chrome ออกอัปเดตแก้ไข 236 ช่องโหว่ พบระดับ Critical ถึง 22 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย!",
   "link": "https://www.thaicert.or.th/2026/12/17/google-chrome-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82-236-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/",
   "source": "Cyber News by thaicert.or.th",
@@ -1838,16 +1878,6 @@
   "summary": "NVIDIA เปิดตัว Nemotron 3.5 Decision โมเดลตัดสินใจแบบเปิด เน้นทำงานเร็ว Body NVIDIA ร่วมวงการแข่งขันโมเดลตัดสินใจ เปิดตัว NVIDIA Nemotron 3.5 Decision เป็นโมเดลตัดสินใจแบบเปิด (open weight) ขนาดพารามิเตอร์ 8B ถือเป็นโมเด",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/nemotron-decision.webp",
-  "imgTried": true
- },
- {
-  "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T14:27:54+00:00",
-  "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg",
   "imgTried": true
  },
  {
@@ -1989,26 +2019,6 @@
   "summary": "ทีมนักวิจัยและวิเคราะห์ระดับโลกของแคสเปอร์สกี้ (Kaspersky GReAT) ได้ให้รายละเอียดเกี่ยวกับสถานการณ์แรนซัมแวร์ที่ธุรกิจในภูมิภาคเอเชียแปซิฟิกควรเตรียมรับมือ โดยอิงจากผลการวิจัยในปี 2026 องค์กรในภูมิภาคนี้ควรเตรียมพร้อมรับ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/kasperskyransomware-640x335.png"
- },
- {
-  "title": "Adobe เพิ่มตัวเลือกปิด Generative AI ใน Photoshop และ Lightroom",
-  "link": "https://www.blognone.com/node/152443",
-  "source": "Blognone News",
-  "published": "2026-12-17T04:05:55+00:00",
-  "summary": "Adobe เพิ่มตัวเลือกปิด Generative AI ใน Photoshop และ Lightroom Body Adobe ประกาศเพิ่มตัวเลือกปิดฟีเจอร์ Generative AI ทุกอย่างในแอพ 3 ตัวได้แก่ Photoshop 28.1, Lightroom 10.1, Lightroom Classic 16.1 สำหรับคนที่ไม่ต้องกา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/adobe-ai.webp",
-  "imgTried": true
- },
- {
-  "title": "สัญญาณชัด แอปเปิลเริ่มหยุดขาย Vision Pro ทางออนไลน์ สินค้าขาดสต๊อกในร้านหลายสาขา",
-  "link": "https://www.blognone.com/node/152442",
-  "source": "Blognone News",
-  "published": "2026-12-17T03:28:31+00:00",
-  "summary": "สัญญาณชัด แอปเปิลเริ่มหยุดขาย Vision Pro ทางออนไลน์ สินค้าขาดสต๊อกในร้านหลายสาขา Body Bloomberg รายงานข่าวว่า แอปเปิลเริ่มชะลอการขายแว่น Apple Vision Pro ตามร้านค้าปลีก Apple Retail Store ในสหรัฐอเมริกาแล้ว เดิมที ผู้ที่",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/apple-vision-pro.webp",
-  "imgTried": true
  },
  {
   "title": "MSC นำ Use Case Discovery และ AI-DLC Workshop ช่วยลูกค้ากว่า 30 องค์กรต่อยอดโจทย์ธุรกิจสู่ต้นแบบ Application ด้วย Kiro [Guest Post]",
