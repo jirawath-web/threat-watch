@@ -1,15 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVmhURVQ2dURieTVNRHY4VUswWlctVHdqVTluQmNJTnJ2SW93RUhpbXdqN2tpUXhNeFdSdDlBVHlRalRrYm9tczF2UUl3blpROFNmNmtUTjI?oc=5",
- "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qZXlGcjE3UTJOMkc5MlNoNnVtbG5LUWhOOHhPOG5rX1AzdDMyNW41UEQ4RjRfMUtTSXRRdV9FWk1QVEt4MlV2N3ZnVU5RMEdUWkVj?oc=5",
- "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTUzbXlLRWFvNEFqSVd2ZDN6NnZhdExoZXVFc2E1ZFowdkFKOGVwamFZVnZ0WDNyS0MzYWVjSjgtVnUxSF9jN25FY0ZvcVhWRFBsN29tQkFvTWVTTFRhRmpTb0FicldkMTlsUEdmWVBNeXllaVp1QndQQUNNeEZtemgyNF83OFVWN194ejdn?oc=5",
- "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVFiVG9DeTd2dVlTVXQyaTNDQ1Q3YXladHJ3Z2FFVVI2WTBCRi0zQ3Vya3RENUl0NnF2QWNNZy1abkVZMEpoYno2bTd5MTRhOGFJbGFzZm9rUjdhTXBYNlZzRFZ1bnBQY0hVS19rdGlWU1pfdnFVSEh0UVhsMkh6dHNBWUtabXAxVEZZUFBibVI?oc=5",
- "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlFaZm93bG5UMEw4SDdia185eE1VM1ZzaUlYZ3JVbl95VS0zcFZnVU9mWGxzZHAxNFF4OXFpTTNqdEZ0SG13R0wzMXZpZk9UcVcyZ2tra3kwZDJpMWJaSzVSLXdmMVdSNmxMMklQUmRXa3k3c2w1azBtQTJtMUZxNmVQZWNyOUphSHZuaTFocjdsamRkTW9jdWkxeTJObzZaQTJCYnh1U3d5UHBCeUhKVw?oc=5",
- "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEFuOHFTLTV4bzUyMVNoZ3JrcnE0THZWUWZMWWRtVlF0SWJSellzdl9qX3ZERTJ3YWVhbC1VV0RLeDlfQkw4a1RqVkl0N2hPOGd4czhwcFRLSVg2TFBtUGY5b2FKb1ZMWWpDSG1GNkZlRWJLa2ZtMlVWQk5aWFZEc3FoQ1dKa0tnaUtYUkNxTnNWN0VGMkt2ekM5SlJDRWhDRnlLcDVqbkNycTlrdURSb1UwNndEamRCSXc4?oc=5",
- "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtbVhaYVNfcWlweUZ5WjYyV2ZKcUVKc0tqYjBodnlDVmtyTW9nVjRLVWZPblF0SU5iQmhzd2RZMWNNOEhDZ0RJb3lPLTZMalBKcFQ1b3JwX1lFQlhvX1hCS1hUdWRqU2U1NkFv?oc=5",
- "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSl9uaVAzendMR1pyRnZUc09uRGNVUFRwcDJSdkJxTkl4QVd0YzlFVlA3SGw2dGNTTkFGajdyMDFmWXBIZVR2N0IzX1EwcktRX3otSFR1aEZZWHg5bjRaWk1nR3pqVzNjQ09xT3JsZy1UZFZvSnduVkdZOFg3d1dWMlQzX0JGWWRpMkt5Y1pn?oc=5",
- "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IY3d3SkRaa3JreGVvUEJpOUdkX2JfeUZlMWgwOXRqd0t6U0VuUXNlSTlxaEJNUFdkY0Vva1pDU3ZCSEszbXZDdzhyV1hIZXkzd1F0TnR6aEhNbF9SWDMzMg?oc=5",
- "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
- "https://news.google.com/rss/articles/CBMickFVX3lxTE5jdGFhbWZ0aWhERmZvU2RleHVSX2dXODVOQTcyV0hsMHBoVjFVdVByQk90SEFFUFlXd0VrYUdjbFZKSEpuamdsSkdUV3Z3QTV5M0tkeFNvTDFNS2hiWnNLUEFyc3BORDNianNtNDVIYnFuUQ?oc=5",
  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wYU9rLW5YdDY5S01nWENyR2M0c1lvQnVQUGxCZ1ZfYnp4YVBMbGN4SkFWX2FMUE5hSzIxb2h6MHZXOV9hdTFWQmwweUpUZnUzUWs2WmZn?oc=5",
  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fcUtKUXVpU0d3TWtqR0hkbTNJdE5ZSmx3NWRXamVtaWlDVU5YZ3lMTjMwUkJhcG0tcHZZSTV4Nl9YU3NqZ1ZnRGpiTDhkc0tLS2FBUnFTQ0ZDVjdzQXFXUzJHYw?oc=5",
  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVBjTTNnYmw1SEM0VVJobXU5amdMRU9lWUIyN1llLURzeXFOTzlSTlhkTWVHbEZBcTlVZHNycXZOcW9rMzJnc3V4VURmQ04xUVQza1Z3cnpNclhnczFIX3R0cmh1MG1jVTNSN3BpTlNYTDgwTVNPbUZjSmdCSHVGWlNEMGlpaTMtQU1kNWFTdnZWZGplYnRXSkFDS3Z0Sk8yMExjODE2U1FFeGFGb3BF?oc=5",
@@ -2998,5 +2987,16 @@
  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
  "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
- "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+ "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+ "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+ "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yWFVQMFVaVDFLWTZHVWgyZzFQZEIyYjhBc1BVZXpjQmxIOEZncURVOWlCeV9FX3FMZzNHZ1h4M1owUTE0cnVDQW13R0dQSTZ4WERwSy1KQ01scE8wM3hqeE5VSU81alplWGU2WS1oN28tOV95YV9IY0x5YWI?oc=5",
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pM0ROTmxWZUI4T3J6dmEtajFEQVdHTWg3MFlNazhianVLeFNJaXA1Vi1hLXY1cTRJenROdUFSb3A4cFpwWkFHR1h4eE14bWRibG1JLWtoUUNaSWJ3N1MtNWFEb28?oc=5",
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDg3SUVTNkpvNXZXbWd4RTJXWU9qbzZRZ3BFaUVfeWhqbWtndTNlUWwyOGg1YVFXdTNOWkQwd1d5d3lqczRfTksyYk5PMzd4NDJwZm8yRlNMMXRHTDVkaDFwVHBkTUpReUFDTmJOMXRQN3IzR3BYZFNTZDg1a0JsZWU0c3V1VWFrLWl0a21wSjdtSkxKa1c0RXZKRDZhd25tdl9mSzJ4TU40cGZCNW1IMFJn0gG3AUFVX3lxTE1qNDFGMTB4ZUpIaGgtUDVJUUdueWxBQUVwUGVZbGszZWRuT2lvc0RLdjdscTg3MXB4UzlsaEx3NlpTRWJDbzcwdktKQ3lxQTEyVEhqaUNsQ09WWXZuU3Y3R002YVpOdHUxaTFiMXFrWW1LTHpuckVPVUVZd0lWQzZDM3RxX1JGcWM4WjFVQkNXRENnbktfSnJMcUItZ2liU3FsYkdpTXV1UVF1bVJMaTZ5VDQtal9PUQ?oc=5",
+ "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQUWsyemk3Uk5IUXFDRHk3ZkJ0RTh1aFFKTXRiWjZaUk52cWJlZnB1QlVJUm51YnBVemhCbXBCTFNrbUU1SmxLYl9YYWQyWERsX1p1dnlVNWlvVDBQNm5lQWUyNzZpaGRpWkxUak9mbDU1YWpSWmdoZ2dpWU1DczZITE5GNXdKdXp5WlpuN25HVVpUVUVNdlRXWGtacDYxd0pkNUgwUE55Ui1sczVuZkxRN3ZGM0ZjSDZjcDhOOWQ3VzJkU1RxRDlaY3JYWUtxYzl2TjBZZk91WWFXVGtGUzRiYlpfMExQUEpTd0tFMkFsVUtic0ExeDFkRWRNc1Q4dVp0S1pUTmJzU1dhb3NjTHpTWno0dFQ4YTI1VUw4QkxRVHlrOHQxamQ5UE9WeHUtSnBES0RMRzBleGxCVlNTandUaklBNXBVQ0d2YWoyR1JYalJNUGM0VlE?oc=5",
+ "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+ "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+ "https://www.techtalkthai.com/sap-to-acquire-pigment-ai-agent-business-planning/",
+ "https://www.techtalkthai.com/kimi-launches-k3-2-flash-fast-low-cost-ai-model/",
+ "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
 ]

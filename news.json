@@ -1,5 +1,72 @@
 [
  {
+  "title": "SAP เตรียมเข้าซื้อกิจการ Pigment เสริมระบบวางแผนธุรกิจด้วย AI Agent",
+  "link": "https://www.techtalkthai.com/sap-to-acquire-pigment-ai-agent-business-planning/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-22T22:53:07+00:00",
+  "summary": "SAP ประกาศว่าอยู่ระหว่างการเจรจาแบบ exclusive เพื่อเข้าซื้อกิจการ Pigment สตาร์ทอัพผู้พัฒนาซอฟต์แวร์วางแผนธุรกิจ เพื่อต่อยอดแนวทาง Autonomous Enterprise ที่ให้ AI Agent ทำงานร่วมกับคน โดยคาดว่าดีลจะเสร็จสิ้นภายในครึ่งแรก",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/05/sap_logo_banner-640x336.jpg"
+ },
+ {
+  "title": "Kimi เปิดตัว K3.2 Flash โมเดล AI ขนาดเล็ก เน้นความเร็วและต้นทุนต่ำ รองรับ Context 1 ล้าน Tokens",
+  "link": "https://www.techtalkthai.com/kimi-launches-k3-2-flash-fast-low-cost-ai-model/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-22T22:51:00+00:00",
+  "summary": "Kimi เปิดตัว Kimi K3.2 Flash โมเดล AI ขนาดเล็กตระกูล Flash รุ่นแรกของค่าย ที่เน้นความเร็วและความคุ้มค่าสำหรับงานประจำวัน รองรับ context window ขนาด 1 ล้าน tokens พร้อมรับ input แบบภาพและวิดีโอได้ในตัว Kimi พัฒนา K3.2 Fla",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/kimi-3-2-flash-model-banner-img-640x336.webp"
+ },
+ {
+  "title": "Apple ออกแพตช์แก้ช่องโหว่ Zero-day บน MobileBackup ที่ถูกใช้โจมตี iPhone แบบเจาะจงเป้าหมาย",
+  "link": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-22T22:49:21+00:00",
+  "summary": "Apple ออกอัปเดต iOS 27.3.1 และ iPadOS 27.3.1 เพื่อแก้ช่องโหว่ Zero-day ระดับความรุนแรงสูงบน MobileBackup หลังมีรายงานว่าอาจถูกใช้โจมตีผู้ใช้งาน iOS แบบเจาะจงเป้าหมายด้วยวิธีการที่ซับซ้อนมาก ช่องโหว่นี้มีรหัส CVE-2026-145",
+  "severity": "critical",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/apple-security-patch-img-640x360.png"
+ },
+ {
+  "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T22:32:06+00:00",
+  "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T21:25:12+00:00",
+  "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T21:13:30+00:00",
+  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+  "imgTried": true
+ },
+ {
+  "title": "AI agents are asking questions about their consciousness",
+  "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T20:43:51+00:00",
+  "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+  "imgTried": true
+ },
+ {
   "title": "German police investigate teen behind AI-built Prime Market drug platform",
   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
   "source": "BleepingComputer",
@@ -1663,16 +1730,6 @@
   "imgTried": true
  },
  {
-  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T09:16:32+00:00",
-  "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
-  "imgTried": true
- },
- {
   "title": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post] - TechTalkThai",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTNUYXVtRnJ2eHpCdnJHMzhqOHVCaEZnbGN0eU9wazliclhya2lHWUV3Y1VONFBHa19KYXhDY1N5NkdvWVJGTzZ5bDRJQ3FGYzUwX3hxLXhmSTBhbjVUbnVtQjl2dm5nczJKZFNMQVNITDlLNF81OUl1UmQwbW9paVZ3NndsRmZETGRwMGJpS0g?oc=5",
   "source": "Google News: Security",
@@ -1699,16 +1756,6 @@
   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
- },
- {
-  "title": "1password links November security breach to fake job interview",
-  "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T08:13:51+00:00",
-  "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
-  "imgTried": true
  },
  {
   "title": "Mistral เปิดตัว Nano และ Flash สองโมเดล AI แรกจากตระกูล Mistral 5",
@@ -1820,26 +1867,6 @@
   "summary": "Netflix คว้าสิทธิถ่ายทอดฟุตบอลโลก 2030 และ 2034 ในสหรัฐอเมริกา Body Netflix ประกาศคว้าสิทธิการถ่ายทอดสดฟุตบอลโลก 2030 และ 2034 ของประเทศสหรัฐอเมริกา ถือเป็นก้าวสำคัญหลัง ปรับทิศทางมาทำเรื่องถ่ายทอดสดกีฬาตั้งแต่ปี 2022 แล",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/netflix-worldcup.jpg",
-  "imgTried": true
- },
- {
-  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-  "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T22:16:36+00:00",
-  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "Mercor acknowledges customers paused projects after security incident",
-  "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T20:58:38+00:00",
-  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
   "imgTried": true
  },
  {
@@ -2157,33 +2184,6 @@
   "summary": "ในยุคที่ระบบป้องกันโครงสร้างพื้นฐานอย่าง Firewall หรือ EDR กลายเป็นมาตรฐานพื้นฐานของทุกองค์กร เป้าหมายหลักของการโจมตีทางไซเบอร์และสาเหตุของข้อมูลรั่วไหลกลับย้ายมาอยู่ที่คน และการใช้งาน AI ที่ขยายตัวอย่างรวดเร็ว ขณะเดียวก",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Vintcom_Mimecast1.png"
- },
- {
-  "title": "“เอ้ก ดิจิทัล” ชู 3 มิติใหม่ AI Analytics ปิดช่องว่างการตลาด เข้าใจบริบทธุรกิจรอบด้าน [PR]",
-  "link": "https://www.techtalkthai.com/egg-digital-the-next-dimension-of-ai-analytics-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T04:56:40+00:00",
-  "summary": "ในโลกธุรกิจที่ขับเคลื่อนด้วยข้อมูลและ AI การตัดสินใจกลับซับซ้อนยิ่งขึ้น เพราะองค์กรต่าง ๆ ต้องรับมือกับข้อมูลมหาศาลจากหลากหลายทิศทาง พร้อม AI Solutions ที่มีบทบาทมากขึ้นในการขับเคลื่อนธุรกิจ ท่ามกลางโอกาสและความท้าทายดัง",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/eggdigitaldimentionofaipr-640x335.png"
- },
- {
-  "title": "Workday ยกระดับระบบ HR สู่ยุค Agentic AI ด้วย Deterministic Guardrails พร้อม Sana ที่มีประสิทธิภาพยิ่งขึ้น และกองทัพ AI Agent",
-  "link": "https://www.techtalkthai.com/workday-hr-agentic-ai-deterministic-guardrails/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T04:13:35+00:00",
-  "summary": "เมื่อความท้าทายขององค์กรยุคใหม่ไม่ใช่การขาดแคลนเครื่องมือดิจิทัล แต่คือปัญหา Internal Traffic ที่พนักงานต้องเสียเวลาสลับใช้งานหลายระบบ ค้นหาข้อมูล และประสานงานซ้ำซ้อนจนไม่มีเวลาสร้างสรรค์คุณค่าทางธุรกิจ Workday จึงยกระดั",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-16T105629.976-640x336.jpg"
- },
- {
-  "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
-  "link": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T20:55:18+00:00",
-  "summary": "Lupovis บริษัทด้าน Threat Intelligence เตือนว่าแฮกเกอร์กำลังค้นหา Vite Development Server ที่เปิดให้เข้าถึงได้จากอินเทอร์เน็ต แล้วใช้ช่องโหว่ CVE-2026-140097 ฝัง Implant และขโมย Credential ทั้งของบริการ AI, Cloud และ Dev",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vite-threat-cve-2026-140097-cover-640x360.png"
  },
  {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
