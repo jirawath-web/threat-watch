@@ -1,5 +1,150 @@
 [
  {
+  "title": "German police investigate teen behind AI-built Prime Market drug platform",
+  "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T18:50:58+00:00",
+  "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T17:42:41+00:00",
+  "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
+ },
+ {
+  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+  "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T17:31:20+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
+ },
+ {
+  "title": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น",
+  "link": "https://www.blognone.com/node/152476",
+  "source": "Blognone News",
+  "published": "2026-12-22T16:42:51+00:00",
+  "summary": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น Body สภาผู้แทนฯ สหรัฐ อนุมัติร่างกฎหมายที่เกี่ยวกับการควบคุมการส่งออกชิป AI ขั้นสูงใหม่ ซึ่งปรับปรุงจากร่างกฎหมายเดิมที่แยกเป็นประเด็น ให้รวมมาเป็นฉบับ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/us_capitol_building_june_2025.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T16:41:50+00:00",
+  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+  "imgTried": true
+ },
+ {
+  "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T16:32:08+00:00",
+  "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T15:45:15+00:00",
+  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "imgTried": true
+ },
+ {
+  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+  "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T15:36:47+00:00",
+  "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Are we in the middle of the next crypto war?",
+  "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T15:00:00+00:00",
+  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+  "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T14:53:38+00:00",
+  "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+ },
+ {
+  "title": "Apple ส่อแวว ยุติอัปเดตความปลอดภัย iOS 26 สำหรับ iPhone แล้ว - iMoD",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWd3SzQ2d3N6WmlwLWk3Q08tQjVrbm9ZaU1oY29LWTVya3NvOElzMk84U2Q2NU1BeVZhb2xxQ19kbFNGX3dDVkQ3bEwzNXpsSVdLbnN6bGF2NGZMc3dCaTRfSW1URzd6RTF3TEpjNnZmY0VSYXVxeWx1UUdXWmxXZ3JGeUZpRmdT?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T14:32:34+00:00",
+  "summary": "Apple ส่อแวว ยุติอัปเดตความปลอดภัย iOS 26 สำหรับ iPhone แล้ว iMoD",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-22T13:33:18+00:00",
+  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+  "imgTried": true
+ },
+ {
+  "title": "Archetyp dark web marketplace admin gets nine years in prison",
+  "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+  "source": "BleepingComputer",
+  "published": "2026-12-22T12:17:34+00:00",
+  "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+  "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T12:01:04+00:00",
+  "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg"
+ },
+ {
+  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+  "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T12:00:00+00:00",
+  "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg"
+ },
+ {
   "title": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง",
   "link": "https://www.blognone.com/node/152474",
   "source": "Blognone News",
@@ -1584,15 +1729,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Micron-1-alpha.png"
  },
  {
-  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-  "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T06:04:58+00:00",
-  "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
- },
- {
   "title": "Google Vids เพิ่มโควตาสร้างวิดีโอ AI ฟรีสูงสุด 25 คลิป มีเงื่อนไขอะไรบ้าง?",
   "link": "https://it24hrs.com/2026/google-vids-free-25-ai-videos/",
   "source": "IT 24HRS",
@@ -1603,42 +1739,6 @@
   "imgTried": true
  },
  {
-  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T06:00:54+00:00",
-  "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
- },
- {
-  "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-  "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T05:21:43+00:00",
-  "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
- },
- {
-  "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-  "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T05:21:26+00:00",
-  "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
- },
- {
-  "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-  "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T05:18:19+00:00",
-  "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
- },
- {
   "title": "ไมโครซอฟท์เจาะลึก 7 คำถามสำคัญ ชี้ทิศทาง AI ปี 2570 จากขีดความสามารถ สู่ความไว้วางใจ การตัดสินใจของมนุษย์ และความมั่นคงปลอดภัยไซเบอร์ [PR]",
   "link": "https://www.techtalkthai.com/microsoft-7-big-question-for-2027-pr/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1646,16 +1746,6 @@
   "summary": "เมื่อก้าวเข้าสู่ปี 2570 ประเด็นสำคัญเกี่ยวกับ AI กำลังเปลี่ยนจากคำถามที่ว่า AI สามารถสร้างสรรค์อะไรได้บ้าง ไปสู่การทำความเข้าใจว่า AI จะส่งผลต่อวิธีการทำงาน การค้นพบองค์ความรู้ใหม่ การดูแลสุขภาพ และความปลอดภัยของผู้คนอย่",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/microsoftsevenbigquestionpr-640x335.png"
- },
- {
-  "title": "ผู้ช่วยรัฐมนตรีประจำกระทรวงการต่างประเทศ เข้าร่วมการประชุม Schumann Security and Defence Forum ครั้งที่ 3 และพบรองเลขาธิการกระทรวงการต่างประเทศ สหภาพยุโรป ณ กรุงบรัสเซลส์ ราชอาณาจักรเบลเยียม - กระทรวงการต่างประเทศ",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yRENja0lkX1pKaV81U05RdW9pR1JYUEZBQ0R6V2FRWTlwelZwM0tmQ2xnSXBHT2NpNU9kMENtYVBYSWYtYzY5LTJXMUhITGc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T03:35:40+00:00",
-  "summary": "ผู้ช่วยรัฐมนตรีประจำกระทรวงการต่างประเทศ เข้าร่วมการประชุม Schumann Security and Defence Forum ครั้งที่ 3 และพบรองเลขาธิการกระทรวงการต่างประเทศ สหภาพยุโรป ณ กรุงบรัสเซลส์ ราชอาณาจักรเบลเยียม กระทรวงการต่างประเทศ",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "จาก Quantum Threat สู่ Crypto-Agility : ปกป้องข้อมูลวันนี้ พร้อมรับมือภัยคุกคามในอนาคต ด้วย IBM Quantum Safe และ Certificate Lifecycle Management [Guest Post]",
@@ -1753,66 +1843,6 @@
   "imgTried": true
  },
  {
-  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-  "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T20:52:29+00:00",
-  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
-  "imgTried": true
- },
- {
-  "title": "Booking.com warns of third-party breach exposing ID verification data",
-  "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T20:19:23+00:00",
-  "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg",
-  "imgTried": true
- },
- {
-  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-  "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T19:55:41+00:00",
-  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-  "imgTried": true
- },
- {
-  "title": "Small pipes could be a big business—if Autofac can automate it",
-  "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T19:30:32+00:00",
-  "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "Redis suffers security breach exposing customer database backups",
-  "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T19:24:00+00:00",
-  "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg",
-  "imgTried": true
- },
- {
-  "title": "Mistral takes aim at China’s open AI dominance with two new models",
-  "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-17T18:29:37+00:00",
-  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "PHP ปล่อยแพตช์ตามรอบ มีช่องโหว่ระดับวิกฤติกระทบ mod_php ใน Apache",
   "link": "https://www.blognone.com/node/152449",
   "source": "Blognone News",
@@ -1820,26 +1850,6 @@
   "summary": "PHP ปล่อยแพตช์ตามรอบ มีช่องโหว่ระดับวิกฤติกระทบ mod_php ใน Apache Body PHP ปล่อยอัปเดตตามรอบรายเดือน ตั้งแต่ PHP 8.2 ถึง 8.6 โดยรอบนี้มีแพตช์อุดช่องโหว่ร้ายแรงระดับวิกฤติสองรายการ กระทบ mod_php ที่ใช้งานร่วมกับ Apache ได",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-22.webp",
-  "imgTried": true
- },
- {
-  "title": "Germany sends Android device alerts to Keenadu malware victims",
-  "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T17:32:37+00:00",
-  "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/alert.jpg",
-  "imgTried": true
- },
- {
-  "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-  "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-  "source": "BleepingComputer",
-  "published": "2026-12-17T16:38:25+00:00",
-  "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/19/php-logo-cyber.jpg",
   "imgTried": true
  },
  {
@@ -1990,16 +2000,6 @@
   "summary": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว จากเดิมที่ใช้สร้ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/canva-dream-lab-ai-video-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว",
-  "link": "https://www.blognone.com/node/152444",
-  "source": "Blognone News",
-  "published": "2026-12-17T04:55:47+00:00",
-  "summary": "กองทุน PIF ของซาอุ จะควบรวม EA เข้ากับ Savvy Entertainment เป็นบริษัทเดียว Body Public Investment Fund (PIF) กองทุนความมั่งคั่งแห่งชาติของซาอุดีอาระเบีย ประกาศควบรวมบริษัทเกมในเครือ ได้แก่ Savvy Games Group (เจ้าของ Scop",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
