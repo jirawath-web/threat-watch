@@ -1,10 +1,57 @@
 [
  {
+  "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
+  "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-leaderboardcoup-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1-ai/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-22T07:12:00+00:00",
+  "summary": "699/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 นักวิจัยด […] The post พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-9-1024x768.png"
+ },
+ {
+  "title": "พบแคมเปญ Phishing ใช้บัตรเชิญงานคริสต์มาสปลอม หลอกติดตั้ง ScreenConnect เพื่อเข้าควบคุมเครื่องคอมพิวเตอร์",
+  "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-phishing-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%9a%e0%b8%b1%e0%b8%95%e0%b8%a3%e0%b9%80%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%87%e0%b8%b2/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-22T07:11:00+00:00",
+  "summary": "698/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 นักวิจัยด […] The post พบแคมเปญ Phishing ใช้บัตรเชิญงานคริสต์มาสปลอม หลอกติดตั้ง ScreenConnect เพื่อเข้าควบคุมเครื่องคอมพิวเตอร์ first appeared on Thailand Computer Emergency",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-9-1024x768.png"
+ },
+ {
+  "title": "Apache ออกอัปเดตแก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server พบ 2 ช่องโหว่คะแนน CVSS เต็ม 10.0",
+  "link": "https://www.thaicert.or.th/2026/12/22/apache-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-22T07:10:00+00:00",
+  "summary": "697/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 Apache So […] The post Apache ออกอัปเดตแก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server พบ 2 ช่องโหว่คะแนน CVSS เต็ม 10.0 first appeared on Thailand Computer Emergency Respons",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-9-1024x768.png"
+ },
+ {
+  "title": "กล้องวงจรปิด CCTV กับ 5 สัญญาณเตือน ถึงเวลาเปลี่ยนกล้องตัวใหม่ เช็กก่อนสาย",
+  "link": "https://it24hrs.com/2026/5-signs-need-to-replace-cctv-security-camera/",
+  "source": "IT 24HRS",
+  "published": "2026-12-22T06:43:48+00:00",
+  "summary": "กล้องวงจรปิด (CCTV) เป็นอุปกรณ์สำคัญที่ช่วยดูแลความปลอด […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/5-signs-need-to-replace-cctv-security-camera-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Satya Nadella วิจารณ์ห้องทดลอง AI สร้างวิกฤตความปลอดภัยแล้วหาผลประโยชน์ - iMoD",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2s5QjRTTnlza2txUlRZc3NOcUhvbk14VVE2WHFNckhfSWZGZThQNG1vb1lTRVVVWGFYdU94RjRaRjZnVXNKM2FBQ3NBTEpTU0l4MGxyVnNwTWdXVFFOa2NHU2xGbkMxWDUzTDZHTHZxSmNpM1A0d3BqMEhGOGIzMXVYM2Q5MEU?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T06:31:08+00:00",
+  "summary": "Satya Nadella วิจารณ์ห้องทดลอง AI สร้างวิกฤตความปลอดภัยแล้วหาผลประโยชน์ iMoD",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
   "source": "The Hacker News",
   "published": "2026-12-22T02:39:40+00:00",
-  "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts ",
+  "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
  },
@@ -1638,16 +1685,6 @@
   "imgTried": true
  },
  {
-  "title": "Mercor ระบุว่า เหตุการณ์ด้านความปลอดภัยถูกควบคุมได้ภายใน 24 ชั่วโมง - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQWVINlVKeVk2SnNOaGVhbFQ2OW1DY082am9manNJangtM2FreHQ3NW5KMjNUaVhXRWpTSzFiWGdBS3E5ZnBrX0dDZnJ2bkNMZEswR25DNGpvZFV5c3FaRzI3cUoxZDhzNzkxSTVfNTNaWWxYbHBudW9hSXgxTjNPdXhJRUpjdjdEUGhyQw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T20:34:06+00:00",
-  "summary": "Mercor ระบุว่า เหตุการณ์ด้านความปลอดภัยถูกควบคุมได้ภายใน 24 ชั่วโมง Unite.AI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Booking.com warns of third-party breach exposing ID verification data",
   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
   "source": "BleepingComputer",
@@ -2075,15 +2112,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Veeam-MS365-incident-2026-FB-banner-1.png"
  },
  {
-  "title": "แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root",
-  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-16T06:55:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root first appeared on Thailand Computer Emergency Response Team (Th",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/CVE-2026-140097-ฝัง-Backdoor-1024x576.jpg"
- },
- {
   "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
   "link": "https://www.techtalkthai.com/irregular-series-b-200m/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2139,15 +2167,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-16T105629.976-640x336.jpg"
  },
  {
-  "title": "แจ้งเตือน! พบการโจมตีช่องโหว่ใน Mitel MiCollab และ MiVoice Business SVI ที่ยังไม่มีแพตช์ ผู้ดูแลระบบควรเร่งดำเนินมาตรการลดความเสี่ยงทันที",
-  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-10/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-16T01:24:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีช่องโหว่ใน Mitel MiCollab และ MiVoice Business SVI ที่ยังไม่มีแพตช์ ผู้ดูแลระบบควรเร่งดำเนินมาตรการลดความเสี่ยงทันที first a",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Mitel-1024x595.jpg"
- },
- {
   "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
   "link": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2165,15 +2184,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/k-eta-data-breach-2026-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์",
-  "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-shadowwraith/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-15T12:24:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์ first appe",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ShadowWraith-1024x576.png"
  },
  {
   "title": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้",
