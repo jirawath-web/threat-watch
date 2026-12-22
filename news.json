@@ -1,5 +1,81 @@
 [
  {
+  "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+  "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T02:39:40+00:00",
+  "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts ",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
+ },
+ {
+  "title": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ19ERWtCT01OMkw4NjlIZHJJSEY4MlVkZmVkeDI1bWs1T2gwYjlSb3hENFhyZkEybzlmSGtodEpRTzRiRi1LbHFvMEFmTWQyZ2NZLWZzVE5aLWtYaWpRclZnb29TNE5Tb05QNnZBOA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T02:35:03+00:00",
+  "summary": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+  "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T02:28:11+00:00",
+  "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg"
+ },
+ {
+  "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+  "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "source": "The Hacker News",
+  "published": "2026-12-22T02:26:28+00:00",
+  "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg"
+ },
+ {
+  "title": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล",
+  "link": "https://www.blognone.com/node/152472",
+  "source": "Blognone News",
+  "published": "2026-12-22T01:05:42+00:00",
+  "summary": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล Body กูเกิลออกแอป Google Antigravity บนสมาร์ทโฟน ทั้งบนระบบปฏิบัติการ Android และ iOS เพื่อให้นักพัฒนาสามารถควบคุมการทำงานของ Agent ได้ระยะไก",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/antigravity-mobile-wide.png",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ 3D",
+  "link": "https://www.blognone.com/node/152471",
+  "source": "Blognone News",
+  "published": "2026-12-22T00:50:59+00:00",
+  "summary": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ 3D Body Anthropic อัปเดตโมเดล AI สองรุ่นได้แก่ Claude Opus 5.6 และ Claude Sonnet 5.6 โดยเน้นเพิ่มความสามารถในงานเขียนโค้ด งานออกแบบ และงานวิ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Thai SECOM หารือเชิงกลยุทธ์ร่วมกับ AVTEL เสริมแกร่งศักยภาพความปลอดภัย Data Center ในไทย - MThai.com",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TcnBUdFVNVDZUNUNNdlY2THlqNDdtRl9IUHI0bl9KMWdFMzh6bDItV2R1ZjI5VVVvdThnTlRsbkQ4cWFHdnpXbVVnNFFFQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T00:40:00+00:00",
+  "summary": "Thai SECOM หารือเชิงกลยุทธ์ร่วมกับ AVTEL เสริมแกร่งศักยภาพความปลอดภัย Data Center ในไทย MThai.com",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "OpenAI เปิดตัว Voyager ให้พาร์ทเนอร์ใช้ GPT-Ada โมเดล AI สำหรับออกแบบชิป หุ่นยนต์ และงานวิศวกรรม",
+  "link": "https://www.techtalkthai.com/openai-launches-voyager-program-with-gpt-ada-frontier-model/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-21T23:42:21+00:00",
+  "summary": "OpenAI เปิดตัว OpenAI Voyager โครงการที่เปิดให้บริษัทและองค์กรวิจัยกลุ่มเล็กเข้าถึงความสามารถ AI ระดับ frontier ที่ยังอยู่ระหว่างพัฒนา โดยเริ่มจาก GPT-Ada ซึ่งเป็นโมเดลแรกของโครงการ ใช้งานได้ผ่าน Codex, OpenAI API และแพล",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/openai-voyager-banner-img-640x361.png"
+ },
+ {
   "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เก่งขึ้นด้าน Coding และ Vision ในราคาเดิม",
   "link": "https://www.techtalkthai.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-coding-vision/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -93,7 +169,7 @@
   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
   "source": "The Hacker News",
   "published": "2026-12-21T18:53:31+00:00",
-  "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials ",
+  "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg"
  },
@@ -102,7 +178,7 @@
   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
   "source": "The Hacker News",
   "published": "2026-12-21T18:33:29+00:00",
-  "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named ",
+  "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg"
  },
@@ -111,7 +187,7 @@
   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
   "source": "TechCrunch AI",
   "published": "2026-12-21T18:13:37+00:00",
-  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
   "imgTried": true
@@ -121,7 +197,7 @@
   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
   "source": "The Hacker News",
   "published": "2026-12-21T18:09:44+00:00",
-  "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. ",
+  "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg"
  },
@@ -1660,16 +1736,6 @@
   "imgTried": true
  },
  {
-  "title": "PHP Foundation ประกาศเตรียมปล่อยแพตช์ความปลอดภัยระดับวิกฤต กระทบทุกเวอร์ชันที่ยังซัพพอร์ต — nutlab news - Howl.Link",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPQ0RLcl9oanZQYlg3M0RpTVBQNHhxanBYd3NaOVhZdWxtZWdSZUVrZVdfMUFZUmNZVVB3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T16:59:25+00:00",
-  "summary": "PHP Foundation ประกาศเตรียมปล่อยแพตช์ความปลอดภัยระดับวิกฤต กระทบทุกเวอร์ชันที่ยังซัพพอร์ต — nutlab news Howl.Link",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
   "source": "BleepingComputer",
@@ -1709,15 +1775,6 @@
   "imgTried": true
  },
  {
-  "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-  "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T14:55:00+00:00",
-  "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg"
- },
- {
   "title": "Google Chrome ออกอัปเดตแก้ไข 236 ช่องโหว่ พบระดับ Critical ถึง 22 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย!",
   "link": "https://www.thaicert.or.th/2026/12/17/google-chrome-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82-236-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/",
   "source": "Cyber News by thaicert.or.th",
@@ -1727,15 +1784,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/About-Google-Chrome-1024x576.png"
  },
  {
-  "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-  "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T14:49:19+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
- },
- {
   "title": "Google จ่ายค่าเสียหาย 1 พันล้านดอลลาร์ จากคดีที่ FTC ฟ้อง และให้สถาบันการศึกษาปิด AI Mode ใน Search ได้",
   "link": "https://www.blognone.com/node/152447",
   "source": "Blognone News",
@@ -1743,16 +1791,6 @@
   "summary": "Google จ่ายค่าเสียหาย 1 พันล้านดอลลาร์ จากคดีที่ FTC ฟ้อง และให้สถาบันการศึกษาปิด AI Mode ใน Search ได้ Body กูเกิลประกาศว่าบัญชีของนักเรียนในสถาบันการศึกษาระดับมัธยมลงมา (K-12) ผู้ดูแลสามารถเลือกให้ Search ไม่แสดงผล AI",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/search_experience_keyword_hero.width-1300.png",
-  "imgTried": true
- },
- {
-  "title": "Transmit Security เข้าซื้อกิจการ RainGuard AI เพื่อวิจัยภัยคุกคามจากเอเจนต์ - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUN0RW9iRTVKMmtLaWxmbERpRlZlN196WF9ZVnpIUGwxT0FkVUFqZHlZTTlFWnQ5aVBwWnhETTJBZU1za2xQYl93QmM4QVFpdjhJRnhhQjM4b0EzV29aeXdrNXZxY1NuRk5zV0JGM0RyWXotQktSX1hPVkxFcnR2WVhmd2xzLXpNelJ3bFBXbXVWa2Vx?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-17T14:38:04+00:00",
-  "summary": "Transmit Security เข้าซื้อกิจการ RainGuard AI เพื่อวิจัยภัยคุกคามจากเอเจนต์ Unite.AI",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1774,15 +1812,6 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg",
   "imgTried": true
- },
- {
-  "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-  "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-  "source": "The Hacker News",
-  "published": "2026-12-17T14:24:20+00:00",
-  "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
  },
  {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
@@ -1954,16 +1983,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-MSC-640x335.png"
  },
  {
-  "title": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น",
-  "link": "https://www.blognone.com/node/152441",
-  "source": "Blognone News",
-  "published": "2026-12-17T01:25:25+00:00",
-  "summary": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น Body กูเกิลเปิดตัวโมเดลสำหรับการสนทนาเสียงเรียลไทม์ Gemini Live 1 และ Gemini Live Duplex 1 ซึ่งปรับปรุงจากโมเดลเสียง Gemini 4 Live ที่เปิดตัวเมื่อต้นเ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoci79j.png",
-  "imgTried": true
- },
- {
   "title": "ยกระดับการตัดสินใจของ AI Agent ในองค์กร ด้วยข้อมูลแบบเรียลไทม์ โดย IBM Confluent",
   "link": "https://www.techtalkthai.com/real-time-data-driven-for-agentic-with-ibm-confluent-by-cu/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1971,15 +1990,6 @@
   "summary": "โลกธุรกิจทุกวันนี้ต่างแข่งขันกันที่ความเร็ว การรอคอยเพื่อประมวลผลข้อมูลแบบข้ามคืน(Batch) เป็นเรื่องที่ยอมรับไม่ได้ในหลายกรณี เพราะทุกข้อมูลที่หลั่งไหลเข้ามาต่างส่งสัญญาณบางอย่างที่ช่วยให้ธุรกิจตัดสินใจได้เร็วขึ้น อีกมุมห",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Confluent_-CU_FB-Banner.jpg"
- },
- {
-  "title": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ",
-  "link": "https://www.blognone.com/node/152440",
-  "source": "Blognone News",
-  "published": "2026-12-17T00:55:34+00:00",
-  "summary": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ Body กูเกิลเปิดตัว Gemini Titanium โมเดล AI ความสามารถสูงสำหรับงานความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งโมเดลนี้จะเผยแพร่ให้ใช้งานเฉพาะองค์กรและหน่วยความปลอดภ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-titanium-benchmarks-table.gif"
  },
  {
   "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
@@ -2145,15 +2155,6 @@
   "summary": "Lupovis บริษัทด้าน Threat Intelligence เตือนว่าแฮกเกอร์กำลังค้นหา Vite Development Server ที่เปิดให้เข้าถึงได้จากอินเทอร์เน็ต แล้วใช้ช่องโหว่ CVE-2026-140097 ฝัง Implant และขโมย Credential ทั้งของบริการ AI, Cloud และ Dev",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vite-threat-cve-2026-140097-cover-640x360.png"
- },
- {
-  "title": "Cloudflare เปิดตัว Cloudflare Everywhere นำแพลตฟอร์มไปรันบน Data Center และ Private Cloud ขององค์กร",
-  "link": "https://www.techtalkthai.com/cloudflare-everywhere-brings-platform-to-customer-data-centers-private-clouds/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-15T20:55:16+00:00",
-  "summary": "Cloudflare เปิดตัว Cloudflare Everywhere บริการใหม่ที่ขยายแพลตฟอร์มออกนอกเครือข่ายของตัวเองเป็นครั้งแรก โดยจะเปิดให้องค์กรนำ building block ของแพลตฟอร์มไปรันบน Private Cloud หรือ On-premises Data Center ที่องค์กรควบคุมเอ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2021/11/cloudflare-banner-2021.png"
  },
  {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
