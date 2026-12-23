@@ -1,5 +1,64 @@
 [
  {
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-23T22:19:38+00:00",
+  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+  "imgTried": true
+ },
+ {
+  "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+  "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T20:56:29+00:00",
+  "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Australian agencies pause online services over holidays to thwart hackers",
+  "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T20:19:22+00:00",
+  "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+  "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "source": "The Hacker News",
+  "published": "2026-12-23T19:36:16+00:00",
+  "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg"
+ },
+ {
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-23T18:51:10+00:00",
+  "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "W3C resets all account passwords after hackers breach its systems",
+  "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T18:33:14+00:00",
+  "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
+  "imgTried": true
+ },
+ {
   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
   "source": "BleepingComputer",
@@ -33,7 +92,7 @@
   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
   "source": "The Hacker News",
   "published": "2026-12-23T16:09:00+00:00",
-  "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the ",
+  "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
  },
@@ -42,7 +101,7 @@
   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
   "source": "The Hacker News",
   "published": "2026-12-23T15:43:25+00:00",
-  "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an ",
+  "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
  },
@@ -100,7 +159,7 @@
   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
   "source": "The Hacker News",
   "published": "2026-12-23T12:56:04+00:00",
-  "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed ",
+  "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
  },
@@ -118,7 +177,7 @@
   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
   "source": "The Hacker News",
   "published": "2026-12-23T12:09:21+00:00",
-  "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the ",
+  "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
  },
@@ -1116,15 +1175,6 @@
   "imgTried": true
  },
  {
-  "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-  "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T11:30:25+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg"
- },
- {
   "title": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร - OrcaRouter",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmNBNmdkd2hrZVhJZnpoYXVjd1BESnZaZDFPZGt4dUFIUGxlRU1ZN3VmMHVMUmNjRFdJQzNpSk4yTG04SC1zczFuN0QyelMzc01hTkRoR1hYWllFZmxfVzBQZ2k5WTg2eThOLXZOLTZwaHNadFRIaGh0VXRGTEtrazd6dzZzZkVkM3N1a0gwd0FGQ0h2aHZrX0FZVUhsS0VjalM4?oc=5",
   "source": "Google News: Security",
@@ -1564,26 +1614,6 @@
   "imgTried": true
  },
  {
-  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-  "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-  "source": "BleepingComputer",
-  "published": "2026-12-19T15:26:32+00:00",
-  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-  "imgTried": true
- },
- {
-  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-  "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-  "source": "BleepingComputer",
-  "published": "2026-12-19T15:17:34+00:00",
-  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
-  "imgTried": true
- },
- {
   "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
   "link": "https://www.blognone.com/node/152460",
   "source": "Blognone News",
@@ -1708,16 +1738,6 @@
   "imgTried": true
  },
  {
-  "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-  "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T22:41:27+00:00",
-  "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg",
-  "imgTried": true
- },
- {
   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "source": "TechCrunch AI",
@@ -1744,16 +1764,6 @@
   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-  "imgTried": true
- },
- {
-  "title": "OpenAI adds live video chat to ChatGPT",
-  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-18T16:00:00+00:00",
-  "summary": "The feature is powered by a new model called GPT-Live-1.2",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
   "imgTried": true
  },
  {
@@ -1942,16 +1952,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! PHP ออกอัปเดตแก้ไข 15 ช่องโหว่ เสี่ยงถูกสั่งประมวลผลคำสั่ง เข้าถึงข้อมูลสำคัญ และระบบหยุดให้บริการ first appeared on Thailand Computer Emerg",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/15-php-1024x595.jpg"
- },
- {
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-18T01:32:25+00:00",
-  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-  "imgTried": true
  },
  {
   "title": "เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ",
