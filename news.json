@@ -1,5 +1,116 @@
 [
  {
+  "title": "DUGA ประกาศผล X Campus Ads Idea Contest 2026 ทีมลูบแมว มมส. คว้าแชมป์ไวรัลคลิปโฆษณาปีที่ 9 [Guest Post]",
+  "link": "https://www.techtalkthai.com/duga-announces-x-campus-ads-idea-contest-2026-awards/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-23T10:59:50+00:00",
+  "summary": "สมาคมผู้ใช้ดิจิทัลไทย (DUGA) ผนึกกำลังภาครัฐและเอกชนประกาศผลรางวัลโครงการประกวดผลิตคลิปไวรัลโฆษณาด้วยGenerative AI ระดับประเทศ X Campus Ads Idea Contest 2026 ต่อเนื่องเป็นปีที่ 9 ณ โรงแรม เดอะ เบอร์เคลีย์ ประตูน้ำ กรุงเท",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/e364e11f-86d7-47b8-ab13-07c137eccc1e.jpg"
+ },
+ {
+  "title": "Financial services giant Voya discloses data breach affecting advisors",
+  "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T10:40:05+00:00",
+  "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ผนึกพลังสู่ยุคอัจฉริยะ เติบโตไปด้วยกัน: H3C จัดงาน Thailand Partner Summit 2026 ณ กรุงเทพฯ [Guest Post]",
+  "link": "https://www.techtalkthai.com/h3c-thailand-partner-summit-2026-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-23T10:20:34+00:00",
+  "summary": "เมื่อวันที่ 17 ธันวาคม 2569 งาน H3C Thailand Partner Summit 2026 จัดขึ้นอย่างประสบความสำเร็จ ณ กรุงเทพฯ โดยมีผู้แทนจากภาครัฐและภาคธุรกิจของไทย องค์กรชั้นนำจากหลากหลายอุตสาหกรรม และพันธมิตรในระบบนิเวศทางธุรกิจเข้าร่วมงานเ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-H3C-640x335.png"
+ },
+ {
+  "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "source": "The Hacker News",
+  "published": "2026-12-23T10:00:46+00:00",
+  "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg"
+ },
+ {
+  "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T09:34:17+00:00",
+  "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/servicenow.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที",
+  "link": "https://www.thaicert.or.th/2026/12/23/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-apple-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-23T09:30:20+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที first appeared on Thailan",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apple-Patch-1024x576.png"
+ },
+ {
+  "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+  "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+  "source": "BleepingComputer",
+  "published": "2026-12-23T08:30:49+00:00",
+  "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+  "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "source": "The Hacker News",
+  "published": "2026-12-23T08:21:46+00:00",
+  "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
+ },
+ {
+  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "source": "The Hacker News",
+  "published": "2026-12-23T08:06:55+00:00",
+  "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg"
+ },
+ {
+  "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
+  "link": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-23T07:32:00+00:00",
+  "summary": "702/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 Apple เผยแพร […] The post Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-10-1024x768.png"
+ },
+ {
+  "title": "Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI",
+  "link": "https://www.thaicert.or.th/2026/12/23/ivanti-%e0%b8%a3%e0%b8%b0%e0%b8%87%e0%b8%b1%e0%b8%9a%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%81%e0%b8%b2%e0%b8%a3-itsm-cloud-%e0%b8%97%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%ab%e0%b8%a1%e0%b8%94%e0%b8%8a%e0%b8%b1/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-23T07:31:00+00:00",
+  "summary": "701/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 เมื่อวันที่ […] The post Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI first appeared on Thailand Computer Emergency Response Tea",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-10-1024x768.png"
+ },
+ {
+  "title": "Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows",
+  "link": "https://www.thaicert.or.th/2026/12/23/vercel-%e0%b9%80%e0%b8%a3%e0%b9%88%e0%b8%87%e0%b8%a5%e0%b8%9a-ai-agent-skills-%e0%b8%ad%e0%b8%b1%e0%b8%99%e0%b8%95%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%a7%e0%b9%88%e0%b8%b2-9100-%e0%b8%a3/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-23T07:30:00+00:00",
+  "summary": "700/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 บริษัท Verce […] The post Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows first appeared on Thailand ",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-10-1024x768.png"
+ },
+ {
   "title": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย - efin.finance",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNzVDJPNFUxMl9tZEstbjJ3RWhTSHJVTVFQOElGek9ScFVBb1c1LUhXczRiZEFlcVZ4U25vRjEtaXRwZERQREVGakNSU0dDWXF0dkJBc3Rxd1pOdTV0NzVLZDlNY2NjWTdqVmhkU1I3bk9ia21CVHZDdTVZdW84LURqQmRYRHBUMnB5ejR4MEZJTnNXMnNYdWRlTXhwLWtGSlY5QUJ3?oc=5",
   "source": "Google News: Security",
@@ -1588,16 +1699,6 @@
   "imgTried": true
  },
  {
-  "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-  "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T15:00:10+00:00",
-  "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/17/anaconda-mobile-chatbot.jpg",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ",
   "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-7/",
   "source": "Cyber News by thaicert.or.th",
@@ -1655,15 +1756,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
  },
  {
-  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-  "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T11:25:19+00:00",
-  "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications ha",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
- },
- {
   "title": "ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ",
   "link": "https://www.thaicert.or.th/2026/12/18/%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87-2/",
   "source": "Cyber News by thaicert.or.th",
@@ -1671,16 +1763,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response Te",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/JSON-1024x576.png"
- },
- {
-  "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T11:24:48+00:00",
-  "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg",
-  "imgTried": true
  },
  {
   "title": "Spotify เพิ่มระบบ Local Files ใหม่ ฟังไฟล์เสียงส่วนตัวที่อัปโหลดได้ข้ามอุปกรณ์ แชร์ให้เพื่อนกลุ่มเล็กได้",
@@ -1691,15 +1773,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design.jpeg",
   "imgTried": true
- },
- {
-  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-  "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T11:13:35+00:00",
-  "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
  },
  {
   "title": "AI เจาะรหัส Bitcoin ? นักวิจัยใช้ GPT-6.3 Astra คิดวิธีถอดรหัสได้โดยไม่ต้องใช้ Quantum Computer ในเวลาแค่ 10 ชม.",
@@ -1739,16 +1812,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1-1024x768.jpg"
  },
  {
-  "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-  "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-  "source": "BleepingComputer",
-  "published": "2026-12-18T10:20:40+00:00",
-  "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg",
-  "imgTried": true
- },
- {
   "title": "Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI",
   "link": "https://it24hrs.com/2026/microsoft-365-copilot-subscriber-growth-slowdown/",
   "source": "IT 24HRS",
@@ -1766,15 +1829,6 @@
   "summary": "การเลือกซื้อคอมพิวเตอร์สำหรับองค์กรในปัจจุบัน นอกจากประสิทธิภาพการทำงาน ความทนทาน และความคุ้มค่าแล้ว อีกหนึ่งปัจจัยสำคัญที่ไม่ควรมองข้ามคือ ความปลอดภัยที่มาพร้อมกับตัวเครื่องตั้งแต่วันแรก จะดีกว่าไหม หากคอมพิวเตอร์ทุกเคร",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-Got-Dell-640x335.png"
- },
- {
-  "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-  "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-  "source": "The Hacker News",
-  "published": "2026-12-18T08:56:08+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
  },
  {
   "title": "Mistral เปิดตัว Nano และ Flash สองโมเดล AI แรกจากตระกูล Mistral 5",
@@ -2011,24 +2065,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-7-1024x768.png"
  },
  {
-  "title": "พบการโจมตีช่องโหว่วิกฤต CVE-2026-142383 ใน Fortinet FortiWeb เพื่อฝังบัญชีผู้ดูแลระบบแอบแฝงและขโมยข้อมูลภายใน",
-  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a7%e0%b8%b4%e0%b8%81%e0%b8%a4/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T07:15:00+00:00",
-  "summary": "688/69 (IT) ประจำวันพฤหัสบดีที่ 17 ธันวาคม 2569 มีรายงา […] The post พบการโจมตีช่องโหว่วิกฤต CVE-2026-142383 ใน Fortinet FortiWeb เพื่อฝังบัญชีผู้ดูแลระบบแอบแฝงและขโมยข้อมูลภายใน first appeared on Thailand Computer Emerg",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-7-1024x768.png"
- },
- {
-  "title": "แจ้งเตือน พบช่องโหว่ในอุปกรณ์ Apple เสี่ยงถูกดักจับรหัสผ่านขณะพิมพ์และยกระดับสิทธิ์เป็น Root",
-  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b8%ad/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T06:04:44+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบช่องโหว่ในอุปกรณ์ Apple เสี่ยงถูกดักจับรหัสผ่านขณะพิมพ์และยกระดับสิทธิ์เป็น Root first appeared on Thailand Computer Emergency Response Tea",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/แจ้งเตือน-พบช่องโหว่ในอุปกรณ์-Apple-1024x574.png"
- },
- {
   "title": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว เปลี่ยนภาพนิ่งเป็นคลิปพร้อมเสียงได้เลย",
   "link": "https://it24hrs.com/2026/canva-dream-lab-ai-video/",
   "source": "IT 24HRS",
@@ -2093,15 +2129,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-titanium__blog-cover__16-9.width-1300-640x360.png"
  },
  {
-  "title": "แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย",
-  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-nemesiis-autohunt/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-16T14:39:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย first appea",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มัลแวร์-NemesIIS-Autohunt-1024x574.png"
- },
- {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
   "link": "https://it24hrs.com/2026/gpt-6-3-astra-shredded-documents/",
   "source": "IT 24HRS",
@@ -2140,15 +2167,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/iappthaiasrleaderboaradpr-640x335.png"
  },
  {
-  "title": "แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-ivanti-virtual-traffic-man/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-16T09:32:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ first appeared on Thailand Computer Emergency Respon",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-1024x595.jpg"
- },
- {
   "title": "เมื่อบริการ Cloud หยุดชะงัก องค์กรจะรับมืออย่างไร? Veeam ช่วยได้",
   "link": "https://www.techtalkthai.com/handle-cloud-outage-incident-with-veeam/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2156,24 +2174,6 @@
   "summary": "อะไรคือสิ่งที่สำคัญที่สุดขององค์กร? เหตุการณ์ Microsoft 365 หยุดชะงักเมื่อวันที่ 12–13 พฤศจิกายน 2569 ซึ่งกระทบผู้ใช้ทั่วโลกเกือบ 24 ชั่วโมง หรือเกือบหนึ่งวันทำการในประเทศไทย ทำให้หลายองค์กรได้คำตอบชัดขึ้น ข้อมูลไม่ได้สู",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Veeam-MS365-incident-2026-FB-banner-1.png"
- },
- {
-  "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
-  "link": "https://www.techtalkthai.com/irregular-series-b-200m/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T06:37:24+00:00",
-  "summary": "Irregular สตาร์ทอัพที่ช่วยห้องปฏิบัติการปัญญาประดิษฐ์เสริมความมั่นคงปลอดภัยให้กับโมเดลของตน ประกาศว่าระดมทุนได้ 200 ล้านดอลลาร์ ในรอบ Series B ที่นำโดย Greenoaks และได้ Thrive Capital, Sequoia Capital, Redpoint Ventures,",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Irregular-logo.png"
- },
- {
-  "title": "Aurascape ระดมทุน 55 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัยแอปพลิเคชัน AI องค์กร",
-  "link": "https://www.techtalkthai.com/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T06:18:03+00:00",
-  "summary": "สตาร์ทอัพด้านความมั่นคงปลอดภัยปัญญาประดิษฐ์ Aurascape ประกาศว่า บริษัทได้ปิดรอบการลงทุนมูลค่า 55 ล้านดอลลาร์ โดยมี Seligman Ventures และ Mayfield เป็นผู้นำการลงทุน การลงทุนครั้งนี้ยังมีบริษัทร่วมลงทุนอย่าง Menlo Ventures",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Aurascape-logo.png"
  },
  {
   "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
