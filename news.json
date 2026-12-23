@@ -1,5 +1,34 @@
 [
  {
+  "title": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร",
+  "link": "https://www.blognone.com/node/152477",
+  "source": "Blognone News",
+  "published": "2026-12-23T01:43:11+00:00",
+  "summary": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร Body Melvin Johnson หัวหน้าฝ่าย post-training ของ Google DeepMind ให้สัมภาษณ์ผ่านบล็อกอย่างเป็นทางการของกูเกิล ถึงเบื้องหลังการ \"กลับมา\"",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/thought_leadership_roundtable_op.width-2200.format-webp.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Apple อาจยุติการอัปเดตความปลอดภัยบน iOS 26 สำหรับ iPhone แล้ว - iPhone-Droid",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ic2ZkdnNUTkxSUnFpT0pnQ0JrLUdNM1VWdWY1Q0R2T3c0NG9aWlIxbEJJaVJaTjI3NlFlbzJZeHdRZnI0eDRoNld2aUpHTXVZanZ5bF9jTUpnN0JFekZfakFoZTl4WVlhTzNCYk0xLUNKNVZrMXNBU2NoOA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-23T01:40:49+00:00",
+  "summary": "Apple อาจยุติการอัปเดตความปลอดภัยบน iOS 26 สำหรับ iPhone แล้ว iPhone-Droid",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เจาะกลยุทธ์ Vertical Focus ของ MFEC ขับเคลื่อน Business Transformation ด้วยความเข้าใจธุรกิจเชิงลึก [Guest Post]",
+  "link": "https://www.techtalkthai.com/mfec-vertical-focus-business-transformation-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-23T01:02:49+00:00",
+  "summary": "ในยุคที่ AI และเทคโนโลยีกำลังเปลี่ยนแปลงทุกอุตสาหกรรม ความท้าทายขององค์กรไม่ได้อยู่เพียงการเข้าถึงเทคโนโลยี แต่อยู่ที่การเลือกใช้เทคโนโลยีให้เหมาะสมกับบริบทของธุรกิจ และสร้างผลลัพธ์ที่จับต้องได้จากการลงทุนบทบาทของ System",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT_Dec26-640x335.png"
+ },
+ {
   "title": "SAP เตรียมเข้าซื้อกิจการ Pigment เสริมระบบวางแผนธุรกิจด้วย AI Agent",
   "link": "https://www.techtalkthai.com/sap-to-acquire-pigment-ai-agent-business-planning/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -84,6 +113,16 @@
   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
+ },
+ {
+  "title": "Fortra เข้าซื้อ Shinobi Security เพื่อขยายการทดสอบเจาะระบบด้วย AI - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDNiTVNKM2tHdVdLTTVQMURGVzlJZjdFVW9pMTRPYzNvaWtaNUYybVR6WlBaTnlUckhLYmxmMWM3Y25XVzZMTGgzTm1mRFZaQUpWMnJYdklZV2U1NEFKczhGblZGZHdnWmVtWTN5dElGbmx2cDJMMXNHQ1ZISEtObUljMkdMcVdlNUV2dzlhZkw4aTdm?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T17:42:04+00:00",
+  "summary": "Fortra เข้าซื้อ Shinobi Security เพื่อขยายการทดสอบเจาะระบบด้วย AI Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
@@ -965,6 +1004,16 @@
   "imgTried": true
  },
  {
+  "title": "Viettel Cyber ​​​​Security กำลังสร้างระบบนิเวศการปกป้องพื้นที่ดิจิทัลแบบครบวงจร - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTk3Um4tOFF0dkxFNWlobUlBVXh6ZDFxU0gxQmJpYXZRTFdqVG12dENiY0VIaVpibGFjazV5YjNqb0RacGxGLXg5ZzdsQkpubnJaejBCQy1XUDk4YVRVVWpNZ19tRUVNNk94N2FSRWozbkVyNGo0aHNDOUgxcERUUl9OX1lURzhGcldaRzN0WWIwVWh5N2xPeE1FODhVNDlzaFBR?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-21T02:56:52+00:00",
+  "summary": "Viettel Cyber ​​​​Security กำลังสร้างระบบนิเวศการปกป้องพื้นที่ดิจิทัลแบบครบวงจร Vietnam.vn",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "วางรากฐาน Enterprise AI บน Infrastructure ที่องค์กรควบคุมได้จริง",
   "link": "https://www.techtalkthai.com/architecting-enterprise-ai-on-infrastructure-you-control-with-kirz-and-hpe/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1452,16 +1501,6 @@
   "imgTried": true
  },
  {
-  "title": "04. security cargo hkt - techhub.in.th",
-  "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaXNhWTZWZkFzVV9GLUZYTG5UY1JyaFVtM25Kc0Joc1dHN2hSMGt3TTAyZldpcjItbUJna0NQakg2bHpsZHRfdHRSN3JUZ3EwS2lUYWprdHJHaW1HNHV1dkhOdEpJcTVZeWtXZ3ozeUpvR193VUR4Vk9MWmlicURzTlNfcE5IMlR4R3ljdUN0ZjdMSWt0dHF6WFJZR0lLRzdVbWtJVURZME15WlhzTzNvRnlhNGYxUTlpUlJlaFBmNVN1TlB5Mzg1Z0NuUXBVSE51RDg2SG9oT19NcmMxREdIbEI4SV9OajRfNWh6V05OdVY0VmhBd01Lb3MxX0YyNzE2TDMtcE1WdU1fNVQzS0NtWDRkQVp6SlBEcFFxRnVoU0RBTlpVLURRRURUR0RxZWRIOHU4UE96b255OWZydnVNb3U3RVAzRFo4YmdSUmdyTTlsT1FISFpiblNua0ROUUtBeU9vbWx3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T22:38:32+00:00",
-  "summary": "04. security cargo hkt techhub.in.th",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "source": "TechCrunch AI",
@@ -1537,16 +1576,6 @@
   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
- },
- {
-  "title": "ฟอร์ติเน็ต กางแผนรับมือภัยไซเบอร์ 2027 ชู AI Firewall - FortiAgent - BiztalkNEWS",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1UxUjBza1B6RUxuVVFOeExXQ25OLTJuVEFzVU1HbDAzMml6a0U0RzJ6dzk4b05VUm50RkM4OWxwUjBSdFR0M2dGaTJqS1NpZTEwNEpraVliOWRqSldVVnNhWWx4RmZjNUZBTFBsOHJYNzljTmhBbWp4QzVXaEVXQXppRlQ2RlRNdHpGazUwT05iay1DMFpGRGlVa3dvTXplOFY4emlqa3F2a1QwMmxJNFpHQ3lnZw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T16:53:00+00:00",
-  "summary": "ฟอร์ติเน็ต กางแผนรับมือภัยไซเบอร์ 2027 ชู AI Firewall - FortiAgent BiztalkNEWS",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "OpenAI adds live video chat to ChatGPT",
@@ -1727,16 +1756,6 @@
   "summary": "Microsoft 365 Copilot โตช้าลงอย่างหนัก หลังมีรายงานว่าจ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/microsoft-365-copilot-subscriber-growth-slowdown-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post] - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTNUYXVtRnJ2eHpCdnJHMzhqOHVCaEZnbGN0eU9wazliclhya2lHWUV3Y1VONFBHa19KYXhDY1N5NkdvWVJGTzZ5bDRJQ3FGYzUwX3hxLXhmSTBhbjVUbnVtQjl2dm5nczJKZFNMQVNITDlLNF81OUl1UmQwbW9paVZ3NndsRmZETGRwMGJpS0g?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-18T09:10:10+00:00",
-  "summary": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post] TechTalkThai",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1925,16 +1944,6 @@
   "summary": "AI อยู่รอบตัวเราในทุกวันนี้ แต่ AI ส่วนใหญ่ที่มีอยู่ในตลาดอาจไม่ได้ถูกออกแบบมาเพื่อตอบโจทย์ความต้องการขององค์กรคุณโดยเฉพาะ AI สำหรับผู้ใช้งานทั่วไป (Consumer-grade AI) มักทำงานแยกส่วนกัน และยังมีความเสี่ยงในหลายด้าน ทั้ง",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/SWO.png"
- },
- {
-  "title": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น",
-  "link": "https://www.blognone.com/node/152446",
-  "source": "Blognone News",
-  "published": "2026-12-17T12:28:55+00:00",
-  "summary": "Meta อัปเดตโมเดลสร้างรูปภาพ-วิดีโอ Muse Image 2 และ Muse Video 2 ปรับปรุงรายละเอียดได้มากขึ้น Body Meta อัปเดตโมเดล AI สร้างรูปภาพและวิดีโอรุ่นใหม่ Muse Image 2 และ Muse Video 2 ต่อจากรุ่นแรกที่ ออกมาเมื่อกลางปี โมเดลสร้",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
@@ -2175,15 +2184,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "Vintcom จับมือ Mimecast เปิดตัวโซลูชัน Human Risk Management ยกระดับการป้องกันภัยคุกคามจากคน AI และเสริมแกร่ง Email Continuity ให้องค์กรไทย",
-  "link": "https://www.techtalkthai.com/vintcom-mimecast-human-risk-management/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T05:24:33+00:00",
-  "summary": "ในยุคที่ระบบป้องกันโครงสร้างพื้นฐานอย่าง Firewall หรือ EDR กลายเป็นมาตรฐานพื้นฐานของทุกองค์กร เป้าหมายหลักของการโจมตีทางไซเบอร์และสาเหตุของข้อมูลรั่วไหลกลับย้ายมาอยู่ที่คน และการใช้งาน AI ที่ขยายตัวอย่างรวดเร็ว ขณะเดียวก",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Vintcom_Mimecast1.png"
  },
  {
   "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
