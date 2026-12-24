@@ -1,5 +1,154 @@
 [
  {
+  "title": "เตือนภัย! แฮกเกอร์เจาะระบบ W3C ผ่านช่องโหว่บน Nu HTML Checker ขโมยข้อมูลควรเร่งอัปเดตแพตช์ด่วน",
+  "link": "https://www.thaicert.or.th/2026/12/24/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2-%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%80%e0%b8%88%e0%b8%b2%e0%b8%b0%e0%b8%a3%e0%b8%b0/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T09:24:56+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัย! แฮกเกอร์เจาะระบบ W3C ผ่านช่องโหว่บน Nu HTML Checker ขโมยข้อมูลควรเร่งอัปเดตแพตช์ด่วน first appeared on Thailand Computer Emergency Response T",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/w3c-1024x576.jpg"
+ },
+ {
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T09:24:19+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, ",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
+ },
+ {
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+  "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T09:24:16+00:00",
+  "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
+ },
+ {
+  "title": "AI สร้างลูกสาวและจัดงานแต่งงานกันเอง มนุษย์ควรกังวลไหม?",
+  "link": "https://it24hrs.com/2026/ai-creates-daughter-wedding/",
+  "source": "IT 24HRS",
+  "published": "2026-12-24T08:23:48+00:00",
+  "summary": "AI สร้างลูกสาว แถมยังจัดงานแต่งงานกันเอง ทั้งแต่งเพลง เ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-creates-daughter-wedding99.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "รีวิว crDroid 13.2 (Android 17) บน Poco F5",
+  "link": "https://jirawath.blogspot.com/2026/12/crdroid-132-android-17-poco-f5.html",
+  "source": "Jirawath.blog",
+  "published": "2026-12-24T08:12:17+00:00",
+  "summary": "crDroid 13.2 เป็นคัสตอมรอมสำหรับคนที่อยากได้ Android 17 พร้อมตัวเลือกปรับแต่งเยอะกว่ารอมเดิมบน Poco F5 (marble) บิลด์ที่พูดถึงนี้ลงวันที่ 23 ธันวาคม 2026 ดูแลโดย Chaitanya และมาพร้อมแพตช์ความปลอดภัยเดือนธันวาคม 2026 ข้อม",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHjk3axQOXBRdHGLyfYXiM-QKSN5_V0xF55PWUg3FcEj9Rt3TPeL6FUVGVKgFCl5ovOc3sj8D6JuaqFVN5pE2cgtLZ9RPKmcevSnnsm_cTfzqx-7mbv9v8UQwJp-swV1fZewSxs7s3boSZxrV_d5rYCO1oEzbfzVNHCTPGBM5FoW6AN3GHA59DqCs03qAG/s72-w640-h410-c/crdroid.png"
+ },
+ {
+  "title": "Trellix แก้ไข 3 ช่องโหว่ร้ายแรงในระบบ HX หลังพบการนำช่องโหว่ไปใช้โจมตีจริง",
+  "link": "https://www.thaicert.or.th/2026/12/24/trellix-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82-3-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T07:42:00+00:00",
+  "summary": "705/69 (IT) ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 ศูนย์คว […] The post Trellix แก้ไข 3 ช่องโหว่ร้ายแรงในระบบ HX หลังพบการนำช่องโหว่ไปใช้โจมตีจริง first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-11-1024x768.png"
+ },
+ {
+  "title": "ServiceNow แจ้งเตือนช่องโหว่ Zero-Day ระดับ Critical ใน AI Platform พบการโจมตี เสี่ยงถูกเข้าควบคุมระบบ",
+  "link": "https://www.thaicert.or.th/2026/12/24/servicenow-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b8%a3%e0%b8%b0/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T07:41:00+00:00",
+  "summary": "704/69 (IT) ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 บริษัท […] The post ServiceNow แจ้งเตือนช่องโหว่ Zero-Day ระดับ Critical ใน AI Platform พบการโจมตี เสี่ยงถูกเข้าควบคุมระบบ first appeared on Thailand Computer Emergency Res",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-11-1024x768.png"
+ },
+ {
+  "title": "พบแคมเปญ SyncPress โจมตีเว็บไซต์ WordPress ด้วยเทคนิค ClickFix และการดักข้อมูลบัตรชำระเงิน",
+  "link": "https://www.thaicert.or.th/2026/12/24/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-syncpress-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%80%e0%b8%a7%e0%b9%87%e0%b8%9a%e0%b9%84%e0%b8%8b%e0%b8%95%e0%b9%8c/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T07:40:00+00:00",
+  "summary": "703/69 (IT) ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 ทีมนักว […] The post พบแคมเปญ SyncPress โจมตีเว็บไซต์ WordPress ด้วยเทคนิค ClickFix และการดักข้อมูลบัตรชำระเงิน first appeared on Thailand Computer Emergency Response Team ",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-11-1024x768.png"
+ },
+ {
+  "title": "ไทยคู่ฟ้า. . นายกรัฐมนตรีมอบนโยบาย กอ.รมน. ปี 2570 ยกระดับการทำงานเชิงรุก รับมือภัยความมั่นคงรอบด้าน กำหนด 5 ภารกิจเร่งด่วน ดูแลความปลอดภัยชายแดน แก้ปัญหาจังหวัดชายแดนภาคใต้ ปราบสแกมเมอร์–ค้ามนุษย์–ยาเสพติด เตรียมพร้อมรั",
+  "link": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOcVVFMzdqWnphNTBVdDdPM1NscTI2TUEyejk3UGxfWkhneUFsOEc2RW44NVBULVFFd09hTmd0b3pTT3p0U0ZkUWNsbnZQNTRzQ1lCWmgyWEw1a0Z6clB1bUtDUnFKUmtsUU10ZVNlN2p2bGFneEUyODdFTnhMYk5mVTBhMmZJUEZSb2FJX2pwbTlRV0N3ZmxQMkNSdVdjb1dXbHNkZjMzOVRIdnYyeEhDb291amxNMzY2aHgxS1o1YjVJWlBBclhWSVlOTENTNlZXSFA1WnN3eXdncThMZmhOeFRTWnpFOVE5bmdGb1FZcVc0ME9UM0t0Y3BfYzVIV3RyMF9zR05PN2NuaFZkdFMxRkZBM0hTOWJkaVN0dTZLVDU5cGFHbnp0OXRTbkFfYlZraS1xRHN0ekltdm9SUHYyTFNMcXZHd3VvdEpTQkRtVzZPNVRpRmJaZkxadDJWOGgtRTk2cTFlQkdZSzFBNnJoSHg0QTg4b3g5VEI2UE5JZHEwSUpwNkdvWlI5TUN1WWVMT0tFQlhMLTJYNF9faUtSRmM3WWdzNGdOUmdkaVhTZmZPREJhNWZjQUlkZ0p4OUFFUlpDMkxGRnpsN0hYVWNQaFVEa2hzbkFyeGhCbXdVZzItNlVmNE4xWFBhc2ZoTDgzY096ZDh5dXVXQmpkYWJacTdQbGVPNVZzbnQwLUlnaHdlbmhiU0JDS1VaRWdlenJrUzZ2ZVFoY3NzQkZ5LS1mQWdzSWN4NG50RzRYV2RtOGpJbVNWUHlXaFpjVW4yY25iM3BleDJGbVh3SXRwMzVCYzlvbUt5Ni1QYkowbVlyQkdNRjVDeTdORkJCMm9hSjJRT0ZKQ1NBUTFIRW1oSnVJSEhMcWdsejVPVUY5TEh3ZE1UdFFQdmZ5dXJyUUtTSzNqZzNKOWloNWRZdkF5dG42djRaS2YtdkVsVF9fb0poWXgyQXdKYkE1QzFYN2xvLTFDLVFpWksza092SkdfSnBKQWdjRFJpdV9lZjlwM3h5SHdfMlRyWC1RUUJZMThMSTJyWEdRSjRMZFNiZE10bkpzMmJYYTFwWHp4ZWUxX0sxVXVOM1hsNXdZSV9HcmY4UERHcFhvSGFNdHByR1lfSEJXcDZldU1HOHFwWGZOUEV2VEJuMUtNU09QeWFzZXBlUWhUZlBva1E2a0owR1dxQVptcFRtaU0xX2tuS25VRmVOWVpvOVR6c0ZMdUhicUdzbzcwSnAxajctU3JTck9senRFSDh0M0E2SGVNZUJES2tXSkJKazVoSi1WcnQwWXZMSUFhYUhUdmVB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T06:50:56+00:00",
+  "summary": "ไทยคู่ฟ้า. . นายกรัฐมนตรีมอบนโยบาย กอ.รมน. ปี 2570 ยกระดับการทำงานเชิงรุก รับมือภัยความมั่นคงรอบด้าน กำหนด 5 ภารกิจเร่งด่วน ดูแลความปลอดภัยชายแดน แก้ปัญหาจังหวัดชายแดนภาคใต้ ปราบสแกมเมอร์–ค้ามนุษย์–ยาเสพติด เตรียมพร้อมรั",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "วิธีใช้ LINE อัดเสียงโทรและอัดวิดีโอคอล",
+  "link": "https://it24hrs.com/2026/line-call-recording-voice-video-call-line-labs/",
+  "source": "IT 24HRS",
+  "published": "2026-12-24T06:39:12+00:00",
+  "summary": "วิธีใช้ LINE อัดเสียงโทรและอัดวิดีโอคอล ทำบนแอป LINE ได […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/line-call-recording-voice-video-call-line-labs-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T06:32:03+00:00",
+  "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
+ },
+ {
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T05:48:28+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
+ },
+ {
+  "title": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOTFRQjgzeXdFaG4zUy0yaE0tZDVlUW93cFdBMU5MTnZVaU1yT0lqWmlNUmlBeXJkYm0welVoMUUwbkFnT0hPbjNQclBuRk15TDFOemt3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T05:22:31+00:00",
+  "summary": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เตือนภัยด่วน! กลุ่มแฮกเกอร์ Storm-3429 ใช้เครื่องมือ AI “ARTEX” ขโมยข้อมูลรับรองที่เชื่อมต่อกับ Ivanti ITSM เร่งเปลี่ยน Credentials ทันที",
+  "link": "https://www.thaicert.or.th/2026/12/24/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T03:40:04+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยด่วน! กลุ่มแฮกเกอร์ Storm-3429 ใช้เครื่องมือ AI “ARTEX” ขโมยข้อมูลรับรองที่เชื่อมต่อกับ Ivanti ITSM เร่งเปลี่ยน Credentials ทันที first appeare",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/แฮกเกอร์-Storm-3429-1024x576.jpg"
+ },
+ {
+  "title": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร",
+  "link": "https://www.blognone.com/node/152483",
+  "source": "Blognone News",
+  "published": "2026-12-24T03:17:14+00:00",
+  "summary": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร Body Palo Alto Networks ประกาศซื้อกิจการ Terra Security สตาร์ทอัปด้านความปลอดภัยไซเบอร์จากอิสราเอล โดยไม่ได้เปิดเผยตัวเลขเป็นทางการ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/haom6ayxoaapnag.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ฟิวชั่น โซลูชั่น คว้า Microsoft Partner of the Year 2 ปีซ้อน ชู Business Outcome เป็นหัวใจสำคัญ ผลักดันองค์กรไทยใช้ AI และ Cloud อย่างเต็มศักยภาพ [Guest Post]",
+  "link": "https://www.techtalkthai.com/fusion-solution-microsoft-partner-of-the-year-2-years-ai-cloud-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T03:15:50+00:00",
+  "summary": "ฟิวชั่น โซลูชั่น ตอกย้ำความสำเร็จในฐานะผู้ให้บริการเทคโนโลยีสำหรับองค์กรไทย หลังได้รับรางวัล Microsoft Partner of the Year ติดต่อกัน 2 ปี ในปี 2025 และ 2026 โดยความสำเร็จครั้งนี้สะท้อนแนวทางการดำเนินธุรกิจที่ไม่ได้มุ่งเน",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-Fusion-640x335.png"
+ },
+ {
   "title": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า",
   "link": "https://www.blognone.com/node/152482",
   "source": "Blognone News",
@@ -42,7 +191,7 @@
   "link": "https://www.techtalkthai.com/cloudflare-react-incident-response-requests-surge-ai-powered-attacks/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
   "published": "2026-12-23T23:20:35+00:00",
-  "summary": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที่ 1 ธันวาคม เนื่องจากแฮกเกอร์นำเครื่องมือ AI ที่ทำงานได้เองมาใช้โจมตีมากขึ้น ข้อมูลนี้มาจากบล็อกของ ",
+  "summary": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที่ 1 ธันวาคม เนื่องจากแฮกเกอร์นำเครื่องมือ AI ที่ทำงานได้เองมาใช้โจมตีมากขึ้น ข้อมูลนี้มาจากบล็อกของ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg"
  },
@@ -103,6 +252,16 @@
   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-23T18:12:10+00:00",
+  "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "severity": "high",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
   "imgTried": true
  },
  {
@@ -1046,15 +1205,6 @@
   "imgTried": true
  },
  {
-  "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-  "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T17:56:57+00:00",
-  "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian securit",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
- },
- {
   "title": "Proton takes on Google Translate with a privacy-focused translation service",
   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
   "source": "TechCrunch AI",
@@ -1115,15 +1265,6 @@
   "imgTried": true
  },
  {
-  "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-  "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T15:10:41+00:00",
-  "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
- },
- {
   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
   "source": "BleepingComputer",
@@ -1162,24 +1303,6 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg",
   "imgTried": true
- },
- {
-  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-  "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T12:29:54+00:00",
-  "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg"
- },
- {
-  "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-  "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T12:21:36+00:00",
-  "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
  },
  {
   "title": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร - The Momentum",
@@ -1444,16 +1567,6 @@
   "imgTried": true
  },
  {
-  "title": "KuCoin เปิดตัวโปรโมชันครบรอบ 1 ปี Security Guard พร้อมรางวัล Lucky Draw เพื่อยกระดับความปลอดภัยของบัญชี - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWRFNWdJcTJDSzdMVDlPTkNjV2VvY3pvbzhNbElOODMtaW9LVHdRVU9lYVNfY1lIZ3pfaHBULUJyeEYyd0t2RmduMjVBNGZvMmNoOHF0aVo2OGNNOEVLMzl6Z3RITjdySk5QTjE2NHRXNWxIUjFiVjJLMGh4N3dCR0o2RGZfaDlhNEpFcS1BSWpIMEE3UDZyQTVLWGlrT1Yw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T00:02:27+00:00",
-  "summary": "KuCoin เปิดตัวโปรโมชันครบรอบ 1 ปี Security Guard พร้อมรางวัล Lucky Draw เพื่อยกระดับความปลอดภัยของบัญชี Traders Union",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
   "source": "TechCrunch AI",
@@ -1500,16 +1613,6 @@
   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-  "imgTried": true
- },
- {
-  "title": "ผู้ดำเนินการภัยคุกคาม Pistachio Tempest (DEC-0237) | Security Insider - Microsoft",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeV9DNGgxWU1LQmM5ZlJ2WE5TbVVrd2dTSTUxUE5lR1ZVSG5kcjdOSlNYVTVPcXFJSy1BX3dXQm1ERi1NZFJxV0lMNEszbjhCbWlDTVN5RzlpMFRKN1lxUV9GZy1zMHR5OXNoRlI3blNvYW01cV9aZVdMd2xEdl92MGNWVzdBOUtVNHpNeU15YTVHb21ZWndj?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-20T15:56:06+00:00",
-  "summary": "ผู้ดำเนินการภัยคุกคาม Pistachio Tempest (DEC-0237) | Security Insider Microsoft",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1794,16 +1897,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-helium__blog-cover.width-1300-640x360.png"
  },
  {
-  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-  "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-18T20:48:26+00:00",
-  "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ",
   "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-7/",
   "source": "Cyber News by thaicert.or.th",
@@ -2000,16 +2093,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ONLYOFFICE-1024x576.png"
  },
  {
-  "title": "Netflix คว้าสิทธิถ่ายทอดฟุตบอลโลก 2030 และ 2034 ในสหรัฐอเมริกา",
-  "link": "https://www.blognone.com/node/152450",
-  "source": "Blognone News",
-  "published": "2026-12-17T23:37:53+00:00",
-  "summary": "Netflix คว้าสิทธิถ่ายทอดฟุตบอลโลก 2030 และ 2034 ในสหรัฐอเมริกา Body Netflix ประกาศคว้าสิทธิการถ่ายทอดสดฟุตบอลโลก 2030 และ 2034 ของประเทศสหรัฐอเมริกา ถือเป็นก้าวสำคัญหลัง ปรับทิศทางมาทำเรื่องถ่ายทอดสดกีฬาตั้งแต่ปี 2022 แล",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/netflix-worldcup.jpg",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน Cisco Secure Firewall ASA และ FTD เสี่ยงถูกควบคุมอุปกรณ์ผ่าน VPN โดยไม่ต้องยืนยันตัวตน",
   "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-17/",
   "source": "Cyber News by thaicert.or.th",
@@ -2017,15 +2100,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน Cisco Secure Firewall ASA และ FTD เสี่ยงถูกควบคุมอุปกรณ์ผ่าน VPN โดยไม่ต้องยืนยันตัวตน first appeared on Thailand Compu",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Cisco-ASA-FTD-1-1024x512.png"
- },
- {
-  "title": "Google Chrome ออกอัปเดตแก้ไข 236 ช่องโหว่ พบระดับ Critical ถึง 22 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย!",
-  "link": "https://www.thaicert.or.th/2026/12/17/google-chrome-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82-236-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T14:50:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post Google Chrome ออกอัปเดตแก้ไข 236 ช่องโหว่ พบระดับ Critical ถึง 22 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย! first appeared on Thailand Computer Emergen",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/About-Google-Chrome-1024x576.png"
  },
  {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
@@ -2047,24 +2121,6 @@
   "imgTried": true
  },
  {
-  "title": "GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย",
-  "link": "https://www.thaicert.or.th/2026/12/17/gitlab-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T10:35:46+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post GitLab ออกแพตช์แก้ไขช่องโหว่ระดับ Critical ใน ExifTool เสี่ยงถูกสั่งรันคำสั่งผ่านไฟล์ภาพอันตราย first appeared on Thailand Computer Emergency Response",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ExifTool-1024x576.png"
- },
- {
-  "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน",
-  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-16/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T08:57:50+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับวิกฤต Oracle24Shell เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Resp",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Oracle24Shell-1024x576.png"
- },
- {
   "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
   "link": "https://it24hrs.com/2026/thailand-business-trends-2570/",
   "source": "IT 24HRS",
@@ -2082,24 +2138,6 @@
   "summary": "Nutanix .NEXT on Tour Bangkok 2026 ถือเป็นงานใหญ่ระดับภูมิภาคที่ Nutanix ที่จัดขึ้นครั้งที่ 2 แล้วในประเทศไทย เพื่อตอกย้ำและให้ความมั่นใจว่าประเทศไทยคือฐานที่พวกเขาให้ความสำคัญ และพร้อมช่วยเหลือธุรกิจไทยให้หลุดกับดับของก",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Nutanix-Next-on-Tour-2026-FB-Banner-V1.png"
- },
- {
-  "title": "พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน",
-  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83%e0%b8%99-oracle-database-%e0%b9%80/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T07:17:00+00:00",
-  "summary": "690/69 (IT) ประจำวันพฤหัสบดีที่ 17 ธันวาคม 2569 Oracle […] The post พบช่องโหว่ร้ายแรงใน Oracle Database เสี่ยงถูกเข้าควบคุมระบบโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (ThaiCERT)",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-7-1024x768.png"
- },
- {
-  "title": "CISA แจ้งเตือนกลุ่ม Ransomware ใช้ช่องโหว่ VMware Tools เพื่อหลบเลี่ยงการยืนยันตัวตนในการโจมตีจริง",
-  "link": "https://www.thaicert.or.th/2026/12/17/cisa-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1-ransomware-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T07:16:00+00:00",
-  "summary": "689/69 (IT) ประจำวันพฤหัสบดีที่ 17 ธันวาคม 2569 สำนักงา […] The post CISA แจ้งเตือนกลุ่ม Ransomware ใช้ช่องโหว่ VMware Tools เพื่อหลบเลี่ยงการยืนยันตัวตนในการโจมตีจริง first appeared on Thailand Computer Emergency Respon",
-  "severity": "high",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-7-1024x768.png"
  },
  {
   "title": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว เปลี่ยนภาพนิ่งเป็นคลิปพร้อมเสียงได้เลย",
@@ -2155,15 +2193,6 @@
   "summary": "Cisco เตือนช่องโหว่ Remote Code Execution ระดับความรุนแรงสูงสุดบน Secure Firewall ASA และ FTD ที่กำลังถูกใช้โจมตีจริง ซึ่งอาจเปิดทางให้แฮกเกอร์เข้าควบคุมอุปกรณ์ได้ทั้งหมดโดยไม่ต้องยืนยันตัวตน ช่องโหว่ดังกล่าวมีรหัส CVE-2",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png"
- },
- {
-  "title": "Google เปิดตัว Gemini Titanium โมเดล AI ด้าน Cyber Defense สำหรับพาร์ทเนอร์ที่ผ่านการคัดกรอง",
-  "link": "https://www.techtalkthai.com/google-launches-gemini-titanium-ai-model-for-cyber-defense/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T23:39:10+00:00",
-  "summary": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับงาน Cyber Defense โดยเปิดให้เฉพาะพาร์ทเนอร์ที่ได้รับอนุมัติใช้งานผ่าน Fairwind Beacon ซึ่งเป็น tier ใหม่ที่มีการคัดกรองเพิ่มเติมและมาตรการควบคุมเข้มงวดที่สุดใน Fairwind Progr",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-titanium__blog-cover__16-9.width-1300-640x360.png"
  },
  {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
@@ -2293,26 +2322,6 @@
   "summary": "รถไฟฟ้า 17–45 บาท เตรียมเปิดลงทะเบียนผ่านแอปฯ เป๋าตัง ว […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/bangkok-train-fare-17-45-baht-paotang-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Quick Share แบ็กอัปรูปจาก Android ลง Windows อัตโนมัติ ไม่ต้องอัปขึ้นคลาวด์",
-  "link": "https://it24hrs.com/2026/android-quick-share-auto-backup-photos-windows/",
-  "source": "IT 24HRS",
-  "published": "2026-12-11T10:13:04+00:00",
-  "summary": "Quick Share เพิ่มแบ็กอัปรูปจาก Android ลง Windows อัตโน […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/android-quick-share-auto-backup-photos-windows-a2.jpeg",
-  "imgTried": true
- },
- {
-  "title": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลัง JAL ออกกฎใหม่เริ่มปี 2570",
-  "link": "https://it24hrs.com/2026/jal-power-bank-carry-on-rules-2027/",
-  "source": "IT 24HRS",
-  "published": "2026-12-11T06:06:22+00:00",
-  "summary": "กฎการนำพาวเวอร์แบงก์ขึ้นเครื่องบิน หลังสายการบิน Japan […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/jal-power-bank-carry-on-rules-2027-a.jpg",
   "imgTried": true
  },
  {
