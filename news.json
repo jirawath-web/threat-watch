@@ -1,5 +1,25 @@
 [
  {
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "source": "BleepingComputer",
+  "published": "2026-12-24T20:35:45+00:00",
+  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "อธิบายการเข้าซื้อกิจการ Terra Security ของ Palo Alto Networks - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXBXYTRTNmxmd0RLSzZ5QlI0ajNHYS1uaXdpemlZQkJrVVp1OU1ueVhDME9TZE1DanJUOFY1eThmVElxN2w4dGdneWdRaWJKZk5iZkNXaTMzSW1oZm1qRDBQUjgxR1Z5MkhCSDU0NHJNUkZlY001ZGtzNjdoYnhIcjlJYW1TVVliaElJUnU4SEQ3dE1UNnoxSEtmMTYtSlZlOGozeThiSQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T19:16:02+00:00",
+  "summary": "อธิบายการเข้าซื้อกิจการ Terra Security ของ Palo Alto Networks OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
   "source": "The Hacker News",
@@ -87,6 +107,16 @@
   "imgTried": true
  },
  {
+  "title": "All in Education คืออะไร? รัฐบาลดันตั้งเป้าเด็กไทยสื่อสารได้ 2 ภาษา รู้ทัน AI ลดภาระครูด้วย e-Office",
+  "link": "https://it24hrs.com/2026/all-in-education-thailand-ai-literacy-2028/",
+  "source": "IT 24HRS",
+  "published": "2026-12-24T12:26:18+00:00",
+  "summary": "All in Education คืออะไร? รัฐบาลประกาศเดินหน้าปรับโฉมกา […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/all-in-education-thailand-ai-literacy-2028-a.jpg",
+  "imgTried": true
+ },
+ {
   "title": "eCloudvalley คว้า AWS AI Competency ด้าน Agentic AI Consulting Services ตอกย้ำศักยภาพการขับเคลื่อน AI สู่การใช้งานจริงในระดับองค์กร [Guest Post]",
   "link": "https://www.techtalkthai.com/ecloudvalley-aws-ai-competency-agentic-ai-consulting-services-guest-post/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -122,6 +152,16 @@
   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
   "severity": "critical",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "กฎใหม่ X ปี 2027 คุมเข้มการโพสต์และแชร์คอนเทนต์",
+  "link": "https://it24hrs.com/2026/x-new-rules-2027-adult-content-consent/",
+  "source": "IT 24HRS",
+  "published": "2026-12-24T09:47:57+00:00",
+  "summary": "กฎใหม่ X ปี 2027 ประกาศปรับปรุงข้อกำหนดการให้บริการครั้ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/x-new-rules-2027-b.jpeg",
   "imgTried": true
  },
  {
@@ -1403,16 +1443,6 @@
   "imgTried": true
  },
  {
-  "title": "Nestlé data breach exposed information of 1 million accounts",
-  "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T12:56:24+00:00",
-  "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg",
-  "imgTried": true
- },
- {
   "title": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร - The Momentum",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16eGFqajNDcWpzNzhrZXExVnFwbWJ3NmdLS0NHRl9abklHUTJSdmxfenQwNS14b294OEl4cTFQNGtibkU4dUZ1OFgxcjJRQmJBTjBKM2Jmc3FBb3VNaEZZR1ZnTkYyMnBNMGc5alRQOEI?oc=5",
   "source": "Google News: Security",
@@ -1603,16 +1633,6 @@
   "summary": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้ Body ธนาคารในบังกลาเทศอย่างน้อย 10 ธนาคาร ประกาศมาตรการความปลอดภัยไซเบอร์เพิ่มเติม และหลายแห่งเลือกปิดบริการออนไลน์ไปทั้งหมด",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-26.webp",
-  "imgTried": true
- },
- {
-  "title": "Viettel Cyber ​​​​Security กำลังสร้างระบบนิเวศการปกป้องพื้นที่ดิจิทัลแบบครบวงจร - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTk3Um4tOFF0dkxFNWlobUlBVXh6ZDFxU0gxQmJpYXZRTFdqVG12dENiY0VIaVpibGFjazV5YjNqb0RacGxGLXg5ZzdsQkpubnJaejBCQy1XUDk4YVRVVWpNZ19tRUVNNk94N2FSRWozbkVyNGo0aHNDOUgxcERUUl9OX1lURzhGcldaRzN0WWIwVWh5N2xPeE1FODhVNDlzaFBR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T02:56:52+00:00",
-  "summary": "Viettel Cyber ​​​​Security กำลังสร้างระบบนิเวศการปกป้องพื้นที่ดิจิทัลแบบครบวงจร Vietnam.vn",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -2302,26 +2322,6 @@
   "summary": "เกิดเหตุการณ์สุดเหลือเชื่อเกิดขึ้นที่ประเทศอินเดีย เมื่ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/indian-teen-swallows-mobile-phone-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "แอป Edits แจกคลาวด์ฟรี 10 GB สำหรับโปรเจกต์ตัดต่อ ลดการใช้พื้นที่บนมือถือ",
-  "link": "https://it24hrs.com/2026/instagram-edits-cloud-free-10gb/",
-  "source": "IT 24HRS",
-  "published": "2026-12-12T04:39:59+00:00",
-  "summary": "ใครที่ตัดคลิป Reels บนมือถือแล้วมีโปรเจกต์ค้างอยู่จนพื้ […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/instagram-edits-cloud-free-10gb-a.jpg",
-  "imgTried": true
- },
- {
-  "title": "รถไฟฟ้า 17–45 บาท ครม. อนุมัติแล้ว จ่ายถูกลง เปลี่ยนสายโดยไม่จ่ายค่าแรกเข้าซ้ำ",
-  "link": "https://it24hrs.com/2026/bangkok-train-fare-17-45-baht-paotang/",
-  "source": "IT 24HRS",
-  "published": "2026-12-11T12:42:54+00:00",
-  "summary": "รถไฟฟ้า 17–45 บาท เตรียมเปิดลงทะเบียนผ่านแอปฯ เป๋าตัง ว […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/bangkok-train-fare-17-45-baht-paotang-b.jpeg",
   "imgTried": true
  },
  {
