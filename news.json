@@ -1,5 +1,130 @@
 [
  {
+  "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+  "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T16:02:30+00:00",
+  "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has bee",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png"
+ },
+ {
+  "title": "Why tech made us feel insane this year",
+  "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-24T16:01:28+00:00",
+  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+  "imgTried": true
+ },
+ {
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-24T15:00:00+00:00",
+  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+  "imgTried": true
+ },
+ {
+  "title": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ",
+  "link": "https://www.blognone.com/node/152485",
+  "source": "Blognone News",
+  "published": "2026-12-24T14:47:49+00:00",
+  "summary": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ Body ธนาคารแห่งประเทศไทยออกประกาศถึงสถาบันการเงินและสถาบันการเงินเฉพาะกิจให้เพิ่มความเข้มข้นในการรักษาควา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-29.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+  "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T14:09:37+00:00",
+  "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg"
+ },
+ {
+  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "source": "The Hacker News",
+  "published": "2026-12-24T14:06:20+00:00",
+  "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
+ },
+ {
+  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+  "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "source": "BleepingComputer",
+  "published": "2026-12-24T14:00:43+00:00",
+  "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "สมุดจด Password กำลังเป็นสินค้าขายดีในญี่ปุ่น",
+  "link": "https://www.blognone.com/node/152484",
+  "source": "Blognone News",
+  "published": "2026-12-24T13:14:07+00:00",
+  "summary": "สมุดจด Password กำลังเป็นสินค้าขายดีในญี่ปุ่น Body สำนักข่าว ANN ของญี่ปุ่น รายงานข้อมูลน่าสนใจจากงานเทศกาลเครื่องเขียน Bungu Joshi Haku 2026 ที่เมือง Yokohama เมื่อสุดสัปดาห์ที่ผ่านมา ว่าหนึ่งในสินค้าที่ขายดีมากในงานคือ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5942.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-24T13:02:50+00:00",
+  "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "eCloudvalley คว้า AWS AI Competency ด้าน Agentic AI Consulting Services ตอกย้ำศักยภาพการขับเคลื่อน AI สู่การใช้งานจริงในระดับองค์กร [Guest Post]",
+  "link": "https://www.techtalkthai.com/ecloudvalley-aws-ai-competency-agentic-ai-consulting-services-guest-post/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T11:10:02+00:00",
+  "summary": "สิงคโปร์, 23 ธันวาคม 2569 – eCloudvalley Digital Technology (ECV) ประกาศความสำเร็จในการได้รับการรับรอง Amazon Web Services (AWS) AI Competency ในสาขา Agentic AI Consulting Services โดยผ่านการตรวจสอบและรับรองจาก AWS ครอบค",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-13-2-640x335.png"
+ },
+ {
+  "title": "แจ้งเตือน! พบช่องโหว่ระดับ Critical ใน Trellix HX ถูกใช้โจมตีแบบ Zero-Day เสี่ยงถูกยึดควบคุมระบบโดยไม่ต้องยืนยันตัวตน ผู้ดูแลระบบเร่งตรวจสอบและติดตั้งอัปเดตความปลอดภัยทันที",
+  "link": "https://www.thaicert.or.th/2026/12/24/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0-2/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-24T11:08:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ระดับ Critical ใน Trellix HX ถูกใช้โจมตีแบบ Zero-Day เสี่ยงถูกยึดควบคุมระบบโดยไม่ต้องยืนยันตัวตน ผู้ดูแลระบบเร่งตรวจสอบและติดตั้งอ",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Trellix-HX-1024x595.jpg"
+ },
+ {
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+  "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "source": "BleepingComputer",
+  "published": "2026-12-24T10:50:25+00:00",
+  "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "MongoDB warns of critical flaw enabling admin password resets",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "source": "BleepingComputer",
+  "published": "2026-12-24T09:49:51+00:00",
+  "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
+  "imgTried": true
+ },
+ {
   "title": "เตือนภัย! แฮกเกอร์เจาะระบบ W3C ผ่านช่องโหว่บน Nu HTML Checker ขโมยข้อมูลควรเร่งอัปเดตแพตช์ด่วน",
   "link": "https://www.thaicert.or.th/2026/12/24/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2-%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%80%e0%b8%88%e0%b8%b2%e0%b8%b0%e0%b8%a3%e0%b8%b0/",
   "source": "Cyber News by thaicert.or.th",
@@ -13,7 +138,7 @@
   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
   "source": "The Hacker News",
   "published": "2026-12-24T09:24:19+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, ",
+  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog,",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
  },
@@ -34,6 +159,16 @@
   "summary": "AI สร้างลูกสาว แถมยังจัดงานแต่งงานกันเอง ทั้งแต่งเพลง เ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-creates-daughter-wedding99.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ฟิวเจอร์ส GoPlus Security (GPS): ข้อมูลตลาดแบบเรียลไทม์และคู่มือการเทรด - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiRy1mX2s5UDQwZjNhVTZUQ2tWbVR0cV85ZkRkT3BaX1h0NldXWFZlY1lWSnN2RUIxMjRlY1h3aGQ2d1Yxb1Zsc1Z0M21HVmpLbFpiMl83Z2NxWlBSemFOVlBTZkNQeUswRmgxMnlDLWhxQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T08:15:50+00:00",
+  "summary": "ฟิวเจอร์ส GoPlus Security (GPS): ข้อมูลตลาดแบบเรียลไทม์และคู่มือการเทรด WEEX",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -68,7 +203,7 @@
   "link": "https://www.thaicert.or.th/2026/12/24/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-syncpress-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%80%e0%b8%a7%e0%b9%87%e0%b8%9a%e0%b9%84%e0%b8%8b%e0%b8%95%e0%b9%8c/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-24T07:40:00+00:00",
-  "summary": "703/69 (IT) ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 ทีมนักว […] The post พบแคมเปญ SyncPress โจมตีเว็บไซต์ WordPress ด้วยเทคนิค ClickFix และการดักข้อมูลบัตรชำระเงิน first appeared on Thailand Computer Emergency Response Team ",
+  "summary": "703/69 (IT) ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 ทีมนักว […] The post พบแคมเปญ SyncPress โจมตีเว็บไซต์ WordPress ด้วยเทคนิค ClickFix และการดักข้อมูลบัตรชำระเงิน first appeared on Thailand Computer Emergency Response Team",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-11-1024x768.png"
  },
@@ -1158,24 +1293,6 @@
   "imgTried": true
  },
  {
-  "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-  "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T18:53:31+00:00",
-  "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg"
- },
- {
-  "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-  "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T18:33:29+00:00",
-  "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg"
- },
- {
   "title": "Another AI employee leaves Google over frontier pacing concerns",
   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
   "source": "TechCrunch AI",
@@ -1184,15 +1301,6 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
   "imgTried": true
- },
- {
-  "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-  "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-21T18:09:44+00:00",
-  "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg"
  },
  {
   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -1332,16 +1440,6 @@
   "summary": "การโจมตีทางไซเบอร์ต่อ Artex กระตุ้นหุ้นกลุ่มไซเบอร์ให้พุ่งขึ้น; OneSpan นำหน้า OrcaRouter",
   "severity": "info",
   "image": "",
-  "imgTried": true
- },
- {
-  "title": "European railway operator Eurostar discloses data breach",
-  "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T11:38:02+00:00",
-  "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Eurostar-hero.jpg",
   "imgTried": true
  },
  {
@@ -1508,16 +1606,6 @@
   "imgTried": true
  },
  {
-  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-  "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T03:53:54+00:00",
-  "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
-  "imgTried": true
- },
- {
   "title": "Viettel Cyber ​​​​Security กำลังสร้างระบบนิเวศการปกป้องพื้นที่ดิจิทัลแบบครบวงจร - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTk3Um4tOFF0dkxFNWlobUlBVXh6ZDFxU0gxQmJpYXZRTFdqVG12dENiY0VIaVpibGFjazV5YjNqb0RacGxGLXg5ZzdsQkpubnJaejBCQy1XUDk4YVRVVWpNZ19tRUVNNk94N2FSRWozbkVyNGo0aHNDOUgxcERUUl9OX1lURzhGcldaRzN0WWIwVWh5N2xPeE1FODhVNDlzaFBR?oc=5",
   "source": "Google News: Security",
@@ -1544,16 +1632,6 @@
   "summary": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด Body Elon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
-  "imgTried": true
- },
- {
-  "title": "การที่วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออก ซึ่งรวมถึงกฎหมายควบคุมปัญญาประดิษฐ์ (Artificial Intelligence Regulation Act) และกฎหมายความปลอดภัยของชิป (Chip Security Act) มีความเสี่ยงอะไรบ้าง? - TOP1markets",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMFhRTmM4WDg2NzJBTjFfb28wV2NKVmRrMmFLaUZ3U1hoYy1IZ1AwSTVzOXJMQzVLR1ZfSTdJdWt1ZmJyd0pGZXBnQVZNYlV1dE9IRmtZSFJsUThlbk9NZ0U3dDRzUGZjT0FHaGVaWnV3QXVuaWpqa2RuZUg5NG5VMnAwdFJocnBtS2lETnVkN19rZ2RCT3N3clpDUURoWndKWlFvMy05cHNhSnFGd01TUUN1LU9GTm9aSlFUYjI0TzNyODFKazNsUktiQUNBUXBmQUppclBoSlBLVnNOOWtBc3VKdGhZMFROcXFCUjBBSWFuTWlhVFVKNkdiMDk5Qmh6NW1Ia2N1R3lJc0k?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T01:24:43+00:00",
-  "summary": "การที่วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออก ซึ่งรวมถึงกฎหมายควบคุมปัญญาประดิษฐ์ (Artificial Intelligence Regulation Act) และกฎหมายความปลอดภัยของชิป (Chip Security Act) มีความเสี่ยงอะไรบ้าง? TOP1markets",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1613,16 +1691,6 @@
   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-  "imgTried": true
- },
- {
-  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-  "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-  "source": "BleepingComputer",
-  "published": "2026-12-20T15:26:44+00:00",
-  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
   "imgTried": true
  },
  {
@@ -1744,16 +1812,6 @@
   "imgTried": true
  },
  {
-  "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-  "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-  "source": "BleepingComputer",
-  "published": "2026-12-19T15:26:32+00:00",
-  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-  "imgTried": true
- },
- {
   "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
   "link": "https://www.blognone.com/node/152460",
   "source": "Blognone News",
@@ -1868,26 +1926,6 @@
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-helium-evals-table.gif"
  },
  {
-  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-18T23:43:27+00:00",
-  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-  "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-18T22:19:44+00:00",
-  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-  "imgTried": true
- },
- {
   "title": "Google เปิดตัว Gemini Helium โมเดล AI ที่เร็วและประหยัดกว่า Hydrogen สำหรับงานปริมาณมากและ Subagent",
   "link": "https://www.techtalkthai.com/google-launches-gemini-helium-fast-ai-model-for-high-volume-workloads/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1916,16 +1954,6 @@
   "imgTried": true
  },
  {
-  "title": "Perplexity ออกเครื่องมือ Vibe Code \"Perplexity for Engineering\" เลือกโมเดล AI ได้ตามต้องการ",
-  "link": "https://www.blognone.com/node/152452",
-  "source": "Blognone News",
-  "published": "2026-12-18T14:16:28+00:00",
-  "summary": "Perplexity ออกเครื่องมือ Vibe Code \"Perplexity for Engineering\" เลือกโมเดล AI ได้ตามต้องการ Body Perplexity เปิดตัวเครื่องมือผู้ช่วย AI สำหรับเขียนโค้ดกับเขาเช่นกันในชื่อ Perplexity for Engineering สามารถใช้งานได้ผ่านแอป",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/8b9e8cffb32fe3bb0f7a0f8c8f364b864c84217c-2160x1080.jpg",
-  "imgTried": true
- },
- {
   "title": "Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว",
   "link": "https://it24hrs.com/2026/meta-muse-ai-glasses-update/",
   "source": "IT 24HRS",
@@ -1943,16 +1971,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response Te",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/JSON-1024x576.png"
- },
- {
-  "title": "Spotify เพิ่มระบบ Local Files ใหม่ ฟังไฟล์เสียงส่วนตัวที่อัปโหลดได้ข้ามอุปกรณ์ แชร์ให้เพื่อนกลุ่มเล็กได้",
-  "link": "https://www.blognone.com/node/152451",
-  "source": "Blognone News",
-  "published": "2026-12-18T11:15:05+00:00",
-  "summary": "Spotify เพิ่มระบบ Local Files ใหม่ ฟังไฟล์เสียงส่วนตัวที่อัปโหลดได้ข้ามอุปกรณ์ แชร์ให้เพื่อนกลุ่มเล็กได้ Body Spotify ประกาศว่าผู้ใช้งานสามารถอัปโหลดไฟล์เสียงของตนเอง ไม่ว่าจะเป็น เพลงแต่งและร้องเอง, บันทึกเสียงที่ต้องกา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design.jpeg",
-  "imgTried": true
  },
  {
   "title": "AI เจาะรหัส Bitcoin ? นักวิจัยใช้ GPT-6.3 Astra คิดวิธีถอดรหัสได้โดยไม่ต้องใช้ Quantum Computer ในเวลาแค่ 10 ชม.",
@@ -2093,15 +2111,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ONLYOFFICE-1024x576.png"
  },
  {
-  "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน Cisco Secure Firewall ASA และ FTD เสี่ยงถูกควบคุมอุปกรณ์ผ่าน VPN โดยไม่ต้องยืนยันตัวตน",
-  "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-17/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-17T15:50:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน Cisco Secure Firewall ASA และ FTD เสี่ยงถูกควบคุมอุปกรณ์ผ่าน VPN โดยไม่ต้องยืนยันตัวตน first appeared on Thailand Compu",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-Cisco-ASA-FTD-1-1024x512.png"
- },
- {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
   "link": "https://www.techtalkthai.com/softwareone-microsoft-copilot-the-right-ai/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2184,15 +2193,6 @@
   "summary": "โลกธุรกิจทุกวันนี้ต่างแข่งขันกันที่ความเร็ว การรอคอยเพื่อประมวลผลข้อมูลแบบข้ามคืน(Batch) เป็นเรื่องที่ยอมรับไม่ได้ในหลายกรณี เพราะทุกข้อมูลที่หลั่งไหลเข้ามาต่างส่งสัญญาณบางอย่างที่ช่วยให้ธุรกิจตัดสินใจได้เร็วขึ้น อีกมุมห",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Confluent_-CU_FB-Banner.jpg"
- },
- {
-  "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
-  "link": "https://www.techtalkthai.com/cisco-secure-firewall-asa-ftd-cvss-10-flaw-exploited/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T23:41:27+00:00",
-  "summary": "Cisco เตือนช่องโหว่ Remote Code Execution ระดับความรุนแรงสูงสุดบน Secure Firewall ASA และ FTD ที่กำลังถูกใช้โจมตีจริง ซึ่งอาจเปิดทางให้แฮกเกอร์เข้าควบคุมอุปกรณ์ได้ทั้งหมดโดยไม่ต้องยืนยันตัวตน ช่องโหว่ดังกล่าวมีรหัส CVE-2",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png"
  },
  {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
