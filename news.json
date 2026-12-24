@@ -1,5 +1,52 @@
 [
  {
+  "title": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า",
+  "link": "https://www.blognone.com/node/152482",
+  "source": "Blognone News",
+  "published": "2026-12-24T02:36:38+00:00",
+  "summary": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า Body นินเทนโดเปิดตัวเทรลเลอร์แรกของภาพยนตร์ไลฟ์แอ็กชัน The Legend of Zelda อย่างเป็นทางการเมื่อวันก่อน เป็นเวลา 1 ปี หลังจาก ปล่อ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault_1.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNFhHbG5JYmFSWDFSaHVvUWdIQTVLemo5VTlIODdnTXVSUkNPRlVPeVoxUEl1MWNyY2FCODU4M1N5T25yX0IzLWV0MzFJdEk2eTByQmRRYW4yOWhjaEZmTHhwYWE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T02:19:50+00:00",
+  "summary": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum",
+  "link": "https://www.techtalkthai.com/ibm-quantum-safe-ibm-bob/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T02:18:04+00:00",
+  "summary": "ในยุคที่องค์กรธุรกิจเร่งนำ AI เข้ามาขับเคลื่อนการทำงาน ประกอบกับโครงสร้างพื้นฐานไอทีที่กระจายตัวทั้งบน Cloud และ On-Premises ข้อมูลสำคัญขององค์กรจึงถูกส่งต่อและประมวลผลในหลายสภาพแวดล้อมมากกว่าที่เคย สิ่งที่ตามมาคือความท้",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-24T061959.638-640x336.jpg"
+ },
+ {
+  "title": "Dakok ได้รับ AWS AI Competency ด้าน Agentic AI Consulting Services",
+  "link": "https://www.techtalkthai.com/dakok-has-achieved-aws-ai-competency-status-for-agentic-ai-consulting-services/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T02:00:12+00:00",
+  "summary": "ยืนยันศักยภาพการพัฒนา Agentic AI ที่ใช้งานจริงในระดับ Production บน AWS บริษัท เดค๊อก จำกัด (Dakok Co., Ltd.) ผู้ให้บริการและ AWS Partner ในประเทศไทย ประกาศความสำเร็จในการได้รับ AWS AI Competency หมวด Agentic AI Consulti",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover_DAKOK-AWS-AI-Competency-Re.jpg"
+ },
+ {
+  "title": "Cloudflare เผย สายแจ้งเหตุโจมตีไซเบอร์พุ่ง 3,000% ในเดือนธันวาคม หลังแฮกเกอร์หันมาใช้ AI",
+  "link": "https://www.techtalkthai.com/cloudflare-react-incident-response-requests-surge-ai-powered-attacks/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-23T23:20:35+00:00",
+  "summary": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที่ 1 ธันวาคม เนื่องจากแฮกเกอร์นำเครื่องมือ AI ที่ทำงานได้เองมาใช้โจมตีมากขึ้น ข้อมูลนี้มาจากบล็อกของ ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg"
+ },
+ {
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
   "source": "TechCrunch AI",
@@ -122,6 +169,16 @@
   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Palo Alto Networks วางแผนซื้อกิจการ Terra Security เพื่อทดสอบการโจมตีด้วย AI - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2ZBMFZIYzZxVnozaDE1Z1dINFl5c1ZERHl0NDFwY3RjRWZsUGYxb0xDUlFNeGJxRDdicVZ4d2RQQ2NDdkpkUWxVTXJhRWhjNWNWSW44cTY1cGt4eGNwcGZsNkN3aVBYUlRrY1Z5MnJxdzQxMHZRT2ZsUHlxQ1lRX3hxNkh1YWdreEg4M3BXbHZkYkhaNFE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-23T14:24:04+00:00",
+  "summary": "Palo Alto Networks วางแผนซื้อกิจการ Terra Security เพื่อทดสอบการโจมตีด้วย AI Unite.AI",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1496,16 +1553,6 @@
   "imgTried": true
  },
  {
-  "title": "OpenAI Skydive จุดชนวนฝันร้ายด้านความปลอดภัย สวมรอยเป็นตัวผู้ใช้ข้ามระบบป้องกันบอต - Thisisgame",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdmwtRmFaa2tNdW1BUVJLNW5UaFY0SzlBWGlRU0txV0xFS0hRdDN5WG84X1I0RUwzRDg5YWEtOFlWM3pCQkNtVHFFdnNBbHFkX2F6TVJXdFo2QUZvZG8tNVd3YmNVcnFiQXlLdW83TzRBVFc5OVdDU3pVdW9mMmM?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-20T05:00:00+00:00",
-  "summary": "OpenAI Skydive จุดชนวนฝันร้ายด้านความปลอดภัย สวมรอยเป็นตัวผู้ใช้ข้ามระบบป้องกันบอต Thisisgame",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว",
   "link": "https://www.blognone.com/node/152464",
   "source": "Blognone News",
@@ -1533,16 +1580,6 @@
   "summary": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini Body FInancial Times มีบทความที่เหมือนเป็นคำเฉลยว่าทำไมท่าทีของกูเกิลในช่วงหลังถึงเปลี่ยนไป เริ่มตั้งแต่ การลาออก (อีกรอบ) ของ Noam",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sergey.jpg",
-  "imgTried": true
- },
- {
-  "title": "วุฒิสภาสหรัฐผ่าน H.R. 8730 Connected Vehicle Security Act ฉบับแก้ไข คุมรถเชื่อมต่อโยงจีน เพดานถือหุ้น 25% ถึงปี 2572 - SiamCar",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZ0tHSHlHU2FaWFBFVVhlVFBidHRFRjc4SzJzUUhtdDdNR0U0TFB2ZzROSjMwdlVSYTJUZXJNd1ZGUDN1bVlKSFZLZEpqYktwakM2aFM1Y3NDbkx4V3p6Ng?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-20T04:00:13+00:00",
-  "summary": "วุฒิสภาสหรัฐผ่าน H.R. 8730 Connected Vehicle Security Act ฉบับแก้ไข คุมรถเชื่อมต่อโยงจีน เพดานถือหุ้น 25% ถึงปี 2572 SiamCar",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1973,16 +2010,6 @@
   "imgTried": true
  },
  {
-  "title": "PHP ปล่อยแพตช์ตามรอบ มีช่องโหว่ระดับวิกฤติกระทบ mod_php ใน Apache",
-  "link": "https://www.blognone.com/node/152449",
-  "source": "Blognone News",
-  "published": "2026-12-17T18:14:02+00:00",
-  "summary": "PHP ปล่อยแพตช์ตามรอบ มีช่องโหว่ระดับวิกฤติกระทบ mod_php ใน Apache Body PHP ปล่อยอัปเดตตามรอบรายเดือน ตั้งแต่ PHP 8.2 ถึง 8.6 โดยรอบนี้มีแพตช์อุดช่องโหว่ร้ายแรงระดับวิกฤติสองรายการ กระทบ mod_php ที่ใช้งานร่วมกับ Apache ได",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-22.webp",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! ช่องโหว่ระดับวิกฤตใน Cisco Secure Firewall ASA และ FTD เสี่ยงถูกควบคุมอุปกรณ์ผ่าน VPN โดยไม่ต้องยืนยันตัวตน",
   "link": "https://www.thaicert.or.th/2026/12/17/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-17/",
   "source": "Cyber News by thaicert.or.th",
@@ -2157,33 +2184,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/royal-funeral-glossary-ebook-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "OpenAI เผยโฉม Skydive สั่งไป ทำไปก้าวสู่ยุคใหม่ที่คอมพิวเตอร์ทำงานได้ทันความคิดมนุษย์ [PR]",
-  "link": "https://www.techtalkthai.com/openai-skydive-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T10:45:29+00:00",
-  "summary": "OpenAI ประกาศเปิดตัว Skydive อินเทอร์เฟซรูปแบบใหม่สำหรับคอมพิวเตอร์ที่เปลี่ยนคำสั่งให้เป็นการลงมือทำ เพียงบอกสิ่งที่คุณต้องการด้วยเสียงหรือการพิมพ์ แล้วดูสิ่งนั้นเกิดขึ้นแบบเรียลไทม์ ด้วยความเร็วที่มากกว่าความสามารถในการ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/openaiskydivepr-640x335.png"
- },
- {
-  "title": "OpenThai 2.1 ASR Offline: ศิษย์แซงครู โมเดลเปิดที่เรียนจาก Chinda ASR Pro ขึ้นอันดับ 1 บน Thai ASR Leaderboard [PR]",
-  "link": "https://www.techtalkthai.com/iapp-openthai-2-1-asr-offline-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T09:58:26+00:00",
-  "summary": "OpenThai (เดิมคือ OpenThaiGPT) และ iApp เปิดตัว OpenThai 2.1 ASR Offline โมเดลถอดเสียงพูดภาษาไทยแบบเปิดน้ำหนักขนาด 809 ล้านพารามิเตอร์ สำหรับไฟล์เสียงที่บันทึกไว้ เช่น การประชุม การบรรยาย การสัมภาษณ์ และวิดีโอ โมเดลนี้เร",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/iappthaiasrleaderboaradpr-640x335.png"
- },
- {
-  "title": "เมื่อบริการ Cloud หยุดชะงัก องค์กรจะรับมืออย่างไร? Veeam ช่วยได้",
-  "link": "https://www.techtalkthai.com/handle-cloud-outage-incident-with-veeam/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-16T08:00:30+00:00",
-  "summary": "อะไรคือสิ่งที่สำคัญที่สุดขององค์กร? เหตุการณ์ Microsoft 365 หยุดชะงักเมื่อวันที่ 12–13 พฤศจิกายน 2569 ซึ่งกระทบผู้ใช้ทั่วโลกเกือบ 24 ชั่วโมง หรือเกือบหนึ่งวันทำการในประเทศไทย ทำให้หลายองค์กรได้คำตอบชัดขึ้น ข้อมูลไม่ได้สู",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Veeam-MS365-incident-2026-FB-banner-1.png"
  },
  {
   "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
