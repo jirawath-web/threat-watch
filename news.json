@@ -1,5 +1,63 @@
 [
  {
+  "title": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน",
+  "link": "https://www.blognone.com/node/152486",
+  "source": "Blognone News",
+  "published": "2026-12-25T01:25:53+00:00",
+  "summary": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน Body ศาลของประเทศเนเธอร์แลนด์ ออกคำสั่งห้าม Meta ขายแว่นตาอัจฉริยะทุกรุ่นในประเทศ มีผลทันที โดยให้เหตุผลเรื่องแว่นตาดังกล่าว ไม่มีการป้อง",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/meta_ai_glass.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Palo Alto Networks (PANW) ปรับเพิ่มมูลค่าเหมาะสม: ไม่มีเหตุการณ์ด้านความปลอดภัย - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2xTNXl4Rm1UUFNTeXp0YVFBWnY5UzQwMlNwZTc3Y0h6UE45Ylk5Z2toTDlfbVB1d3BDZjBMaWRkRl8waEk2OS1UUnBHenVmdTZnQlhLWV92WWV0NDZEUTZYQ0NpeW82UklHQXJrMW1GalQ3VFk1a2RDbkFYWXNfbUpTTU9ldnVjVTNJR2NlU1lLWTh0TU9VZGdfa09vQUMxU0dNbmtxNA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T00:27:18+00:00",
+  "summary": "Palo Alto Networks (PANW) ปรับเพิ่มมูลค่าเหมาะสม: ไม่มีเหตุการณ์ด้านความปลอดภัย OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "พบช่องโหว่ Critical บน MongoDB Ops Manager เสี่ยงถูกรีเซ็ตรหัสผ่านผู้ดูแลระบบ",
+  "link": "https://www.techtalkthai.com/mongodb-ops-manager-critical-vulnerability-admin-password-reset/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T22:49:38+00:00",
+  "summary": "MongoDB เตือนถึงช่องโหว่ Critical บน Ops Manager ที่เปิดให้ผู้โจมตีรีเซ็ตรหัสผ่านของบัญชี Global Owner และเข้าควบคุมระบบด้วยสิทธิ์ผู้ดูแลระบบเต็มรูปแบบ พร้อมออกแพตช์แก้ไขแล้ว Ops Manager เป็นแพลตฟอร์มแบบ On-premises สำหร",
+  "severity": "critical",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2016/01/ttt_cloud_security_on_button-Maksim_Kabakou-600x330.jpg"
+ },
+ {
+  "title": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security - TechTalkThai",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTBRRmJoWnRMSlY2Y24xc19fTVRXQ1F2LVBiOXZQYnhMTkZtSTN6MFR6UXVSRjA3UDduak1NNW1hVWh0M3YxeXVLajBCRGhtclNiWjc2UVVRb0RIQzRVV3h1V3kzcW1OUnlVN1FhdVJKdXlUZ2ZhbG8yTVhwbTJFUGJqTWp1Nk96aU55cEFXQnUyT0x4OXFVMWppcGwyWGNmNGhscFJtTHBYbG4t?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T22:47:20+00:00",
+  "summary": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security TechTalkThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security",
+  "link": "https://www.techtalkthai.com/palo-alto-networks-plans-terra-security-acquisition-agentic-offensive-security/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-24T22:45:03+00:00",
+  "summary": "Palo Alto Networks ประกาศความตั้งใจเข้าซื้อกิจการ Terra Security ผู้พัฒนาโซลูชัน Agentic Offensive Security เพื่อรวมความสามารถด้าน Offensive Security และการป้องกันที่ขับเคลื่อนด้วย AI ไว้ในแพลตฟอร์มเดียว Palo Alto Networ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2024/02/palo_alto_networks_logo_banner-640x335.png"
+ },
+ {
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-24T22:32:42+00:00",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+  "imgTried": true
+ },
+ {
   "title": "Singapore healthcare data breach impacts 1.1 million people",
   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
   "source": "BleepingComputer",
@@ -312,6 +370,16 @@
   "summary": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร Body Palo Alto Networks ประกาศซื้อกิจการ Terra Security สตาร์ทอัปด้านความปลอดภัยไซเบอร์จากอิสราเอล โดยไม่ได้เปิดเผยตัวเลขเป็นทางการ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/haom6ayxoaapnag.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร - Blognone",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hbk1sbTh0RHdkQ0RFSXZHU0taZWpBdjEzZkRRTmlaM0VDdWVaR19OVmVFdXJwaV9VMXpmSmp0THRUQW9ndVpxNmwycFI?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T03:17:14+00:00",
+  "summary": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร Blognone",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1513,26 +1581,6 @@
   "imgTried": true
  },
  {
-  "title": "5 เคล็ดลับเพิ่มความปลอดภัยบน iPhone รับเทศกาลปีใหม่ - iMoD",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80LUtIcXhHTWFOdHNEQVFLbEFPZTZuNndPa19uTUlXaUlodWxEQmVQbzktMngxQmM2bkp2c3VFclMxOFo5UlJ3Z2N2MHpoc1c5V1lfTHJlNFpuSkFRRTR3dzRYUFlzbEVZOS1HMVkzdlRnQWFMUFBWc0NFdXFGNmM?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T10:59:48+00:00",
-  "summary": "5 เคล็ดลับเพิ่มความปลอดภัยบน iPhone รับเทศกาลปีใหม่ iMoD",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NxYXR0d0szMXJkeWJBNzVhUXVzdmpidVZYU3dtNm53a05XTFhNbFZrbnFINTNNVFJLQmxjdk5QWkpaYUhEb0g1NFBvYXV5Z1FDWjc4TlNmS3lIYm0zR29vV0JONEpvTU1sMWFLanZqMWo4WEphYXpuZG5tTmNSSU5qYUxiYkxwaVFabV9Dd1JOUmxNSXJtTDAtalYyUVhZdlR6bTNqZGR1OHRWTVhfZUd2RWM?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T10:12:07+00:00",
-  "summary": "วุฒิสภาสหรัฐผ่านร่างกฎหมายคุมส่งออกชิป AI หลังไต่สวนกรณีลักลอบขนชิป Nvidia TechTalkThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "เมื่อ AI ฉลาดเกินไป… มนุษย์จะคุมอยู่ไหม? 5 เทรนด์ความปลอดภัยแห่งอนาคต",
   "link": "https://it24hrs.com/2026/5-future-trends-in-safety-ai/",
   "source": "IT 24HRS",
@@ -1568,16 +1616,6 @@
   "summary": "เปิดตัว Gemini Helium ทำอะไรได้บ้าง? Google เปิดตัว Ge […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-gemini-helium-ai-features-free-b.jpg",
-  "imgTried": true
- },
- {
-  "title": "ระบบแจ้งเตือนของ DOJ ถูกเจาะระบบ บทบาทของ ARTEX AI ยังไม่ได้รับการยืนยัน - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDlISHFyRmxja1psRWNaVWpaVWtLZHhPZXJ0V2RDQm9DbWRLY25YY3gwbV80S0V1dHRQQlVFc0dWaVd1UFpscEx2QWdxcmY5LW15WUY3SmZoU1F5dVlFNjRFSV9NYUtVYmNIYmY4QnBmbHVRVEtCUW5WU0Zmay1nM3NIUFg2OFJwZHZhSQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T08:38:53+00:00",
-  "summary": "ระบบแจ้งเตือนของ DOJ ถูกเจาะระบบ บทบาทของ ARTEX AI ยังไม่ได้รับการยืนยัน OrcaRouter",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1812,16 +1850,6 @@
   "imgTried": true
  },
  {
-  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-  "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-19T20:05:57+00:00",
-  "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean",
   "link": "https://www.blognone.com/node/152461",
   "source": "Blognone News",
@@ -1962,16 +1990,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ first appeared on Thailand Computer Emergency R",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Management-API-1024x576.png"
- },
- {
-  "title": "Google Search บังคับล็อกอิน Google Account ถ้าต้องการดูผลค้นหา ที่ลึกกว่า 3 หน้าแรก",
-  "link": "https://www.blognone.com/node/152453",
-  "source": "Blognone News",
-  "published": "2026-12-18T14:36:09+00:00",
-  "summary": "Google Search บังคับล็อกอิน Google Account ถ้าต้องการดูผลค้นหา ที่ลึกกว่า 3 หน้าแรก Body Google Search บริการค้นหาข้อมูลของกูเกิล เปลี่ยนแปลงการให้บริการ หากผู้ใช้งานต้องการไล่ดูผลการค้นหาหลังจากหน้าที่ 3 เป็นต้นไป จะต้อ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/googlesearch.png",
-  "imgTried": true
  },
  {
   "title": "Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว",
@@ -2195,24 +2213,6 @@
   "summary": "ทีมนักวิจัยและวิเคราะห์ระดับโลกของแคสเปอร์สกี้ (Kaspersky GReAT) ได้ให้รายละเอียดเกี่ยวกับสถานการณ์แรนซัมแวร์ที่ธุรกิจในภูมิภาคเอเชียแปซิฟิกควรเตรียมรับมือ โดยอิงจากผลการวิจัยในปี 2026 องค์กรในภูมิภาคนี้ควรเตรียมพร้อมรับ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/kasperskyransomware-640x335.png"
- },
- {
-  "title": "MSC นำ Use Case Discovery และ AI-DLC Workshop ช่วยลูกค้ากว่า 30 องค์กรต่อยอดโจทย์ธุรกิจสู่ต้นแบบ Application ด้วย Kiro [Guest Post]",
-  "link": "https://www.techtalkthai.com/msc-use-case-discovery-ai-dlc-workshop-kiro-application-prototype-guest-post/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T01:54:00+00:00",
-  "summary": "กลุ่มธุรกิจคลาวด์ บริษัท เมโทรซิสเต็มส์คอร์ปอเรชั่น จำกัด (มหาชน) หรือ MSC จัดเวิร์กช็อปให้ลูกค้ากว่า 30 องค์กรในปี 2026 โดยนำกระบวนการ Use Case Discovery มาเชื่อมกับ AI-Driven Development Life Cycle (AI-DLC) เพื่อให้ทีม",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-MSC-640x335.png"
- },
- {
-  "title": "ยกระดับการตัดสินใจของ AI Agent ในองค์กร ด้วยข้อมูลแบบเรียลไทม์ โดย IBM Confluent",
-  "link": "https://www.techtalkthai.com/real-time-data-driven-for-agentic-with-ibm-confluent-by-cu/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T01:00:00+00:00",
-  "summary": "โลกธุรกิจทุกวันนี้ต่างแข่งขันกันที่ความเร็ว การรอคอยเพื่อประมวลผลข้อมูลแบบข้ามคืน(Batch) เป็นเรื่องที่ยอมรับไม่ได้ในหลายกรณี เพราะทุกข้อมูลที่หลั่งไหลเข้ามาต่างส่งสัญญาณบางอย่างที่ช่วยให้ธุรกิจตัดสินใจได้เร็วขึ้น อีกมุมห",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Confluent_-CU_FB-Banner.jpg"
  },
  {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
