@@ -1,5 +1,32 @@
 [
  {
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T18:28:52+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
+ },
+ {
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T17:19:21+00:00",
+  "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
+ },
+ {
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T15:53:47+00:00",
+  "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg"
+ },
+ {
   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
   "source": "BleepingComputer",
@@ -14,7 +41,7 @@
   "link": "https://www.blognone.com/node/152492",
   "source": "Blognone News",
   "published": "2026-12-25T14:01:05+00:00",
-  "summary": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน Body กระบวนการโจมตีธนาคารผ่านทางช่องทางไซเบอร์ยังแพร่กระจายไปทั่วโลก ตอนนี้ธนาคารสำคัญอีกสองธนาคารก็ประกาศมาตรการออกมาเพิ่มเติม คือ Maybank ในมาเลเซีย และ ",
+  "summary": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน Body กระบวนการโจมตีธนาคารผ่านทางช่องทางไซเบอร์ยังแพร่กระจายไปทั่วโลก ตอนนี้ธนาคารสำคัญอีกสองธนาคารก็ประกาศมาตรการออกมาเพิ่มเติม คือ Maybank ในมาเลเซีย และ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/939203507_1503234371917328_6408639252536287834_n.jpg",
   "imgTried": true
@@ -66,6 +93,16 @@
   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg"
+ },
+ {
+  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42djJRbTVtdzR5YTVfMXl2S05FQjNMcjdoRXBfOGltbGg5VFp1VHRaMlZsLTFiajZmX3BId1pQY3BDMjNSRUtjejY4SVRBTW9uVUZXdjIyWWdZNURMWmt0ZTd0ZHlWMk05YmJ6SEoxN1c1Zw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T09:00:29+00:00",
+  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที",
@@ -678,6 +715,16 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg"
  },
  {
+  "title": "SlowMist Cosmos Update on Venus Security Incident: Compromised Whale Account Targeted with a Spear Phishing Attack, Related Wallet Extension Replaced - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNWjQ5SmNOeUV5TFR0SW95eHdESnA1bk5ydkJUYW16ZHM0YnA3b1BGV0FUa2ZqZ2NvVndpcng1b0NOUENoaV9YV1Rva0dRRHh4SFRRVkJUSlo0bFV1Sk9NTDlHWTl4T3Q3WjBaSWJHVUhkdFVKdy1OLUFnZEtqbTdEMVJ6UUZSRVRxTjg0MXMzbHo1d2NGUVBKNTRROWVlZzEwUUdwZUN0dFJ0bnA4VG5wVl9ZbF9HWWduSmZwaExwUU9uWURacW1kblpmVE5GRE5jc0RPeWo3dTFPOEh4ZkNrYU9HWWQtTFRBSG5tSUZQM3hrMlVDWU9PclFwQXZXTnZsVlJkQmoyNkdnS3RFekdPNkhzbGFTNnZZcHc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-23T23:06:24+00:00",
+  "summary": "SlowMist Cosmos Update on Venus Security Incident: Compromised Whale Account Targeted with a Spear Phishing Attack, Related Wallet Extension Replaced WEEX",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
   "source": "TechCrunch AI",
@@ -1253,15 +1300,6 @@
   "imgTried": true
  },
  {
-  "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-  "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T14:53:38+00:00",
-  "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
- },
- {
   "title": "Apple ส่อแวว ยุติอัปเดตความปลอดภัย iOS 26 สำหรับ iPhone แล้ว - iMoD",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWd3SzQ2d3N6WmlwLWk3Q08tQjVrbm9ZaU1oY29LWTVya3NvOElzMk84U2Q2NU1BeVZhb2xxQ19kbFNGX3dDVkQ3bEwzNXpsSVdLbnN6bGF2NGZMc3dCaTRfSW1URzd6RTF3TEpjNnZmY0VSYXVxeWx1UUdXWmxXZ3JGeUZpRmdT?oc=5",
   "source": "Google News: Security",
@@ -1290,24 +1328,6 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg",
   "imgTried": true
- },
- {
-  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-  "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T12:01:04+00:00",
-  "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg"
- },
- {
-  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-  "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T12:00:00+00:00",
-  "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg"
  },
  {
   "title": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง",
@@ -1535,16 +1555,6 @@
   "imgTried": true
  },
  {
-  "title": "Pluto Security พบ IDE สำหรับเขียนโค้ดด้วย AI สามรายการเสี่ยงต่อการรันโค้ดจากระยะไกลผ่านโฟลเดอร์อันตราย - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEhXVUZTdmNxUV9DOWxpSXNwS2U3XzlxTG1nNUN2VjVvQXBOM3hpSjlrbUU0cU9PVWxRM2VBb3ZhOFhqMlc1OWRHakJobE5yRlNfVEp6VGVOVjQydXRmNDJSN0h5dXFadjB3bFRFOExCN0t4Q29TMXNLYVlaUkRQWkZiWVpHYk1ldWltbnljdGVacmZtZDB4OFNB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T22:40:04+00:00",
-  "summary": "Pluto Security พบ IDE สำหรับเขียนโค้ดด้วย AI สามรายการเสี่ยงต่อการรันโค้ดจากระยะไกลผ่านโฟลเดอร์อันตราย Unite.AI",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
   "source": "TechCrunch AI",
@@ -1702,16 +1712,6 @@
   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร - The Momentum",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16eGFqajNDcWpzNzhrZXExVnFwbWJ3NmdLS0NHRl9abklHUTJSdmxfenQwNS14b294OEl4cTFQNGtibkU4dUZ1OFgxcjJRQmJBTjBKM2Jmc3FBb3VNaEZZR1ZnTkYyMnBNMGc5alRQOEI?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T12:14:31+00:00",
-  "summary": "ญี่ปุ่นประกาศยุทธศาสตร์ความมั่นคงใหม่ เดินหน้าเพิ่มงบกลาโหม พัฒนาเทคโนโลยี AI จีนประท้วงหนัก หวั่นหวนคืนระบอบทหาร The Momentum",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
