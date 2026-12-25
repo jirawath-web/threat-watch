@@ -1,5 +1,146 @@
 [
  {
+  "title": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน",
+  "link": "https://www.blognone.com/node/152489",
+  "source": "Blognone News",
+  "published": "2026-12-25T07:47:00+00:00",
+  "summary": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน Body The Browser Company ประกาศปิดการทำงานของเบราว์เซอร์ Arc หลังจาก หยุดการพัฒนา มาตั้งแต่ปี 2025 โดยให้ผู้ใช้งานไปใช้ Dia ที่เป็นเบราว์เซอร์ที่พัฒนาต่อแทน Josh Mi",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/dia-browser.webp",
+  "imgTried": true
+ },
+ {
+  "title": "2027 ‘ปีแพะไฟ’ อาละวาด: ศ.ดร.สุรชาติ เปิด 10 โจทย์ความมั่นคงโลกที่ไทยต้องจับตา - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ydnlXajNReEY4ZTQ1VjZ2SjJhSExXb2Y2TUxQN0l4cF9rQllXOUV5dGtqbDZFWlg0cTl5YXh2UVB6UGlWVnNSY1U1R18zVUZwU3N3QUZxajhfN3VpUU1vbGtsRnR2T2N4Q0JTZHoydkhucm8?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T07:29:19+00:00",
+  "summary": "2027 ‘ปีแพะไฟ’ อาละวาด: ศ.ดร.สุรชาติ เปิด 10 โจทย์ความมั่นคงโลกที่ไทยต้องจับตา thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft เตือนช่องโหว่ใน Windows SMB เสี่ยงถูกเข้าถึงและแก้ไขไฟล์โดยไม่ได้รับอนุญาต",
+  "link": "https://www.thaicert.or.th/2026/12/25/microsoft-%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-windows-smb-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T07:02:00+00:00",
+  "summary": "708/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 Microsoft […] The post Microsoft เตือนช่องโหว่ใน Windows SMB เสี่ยงถูกเข้าถึงและแก้ไขไฟล์โดยไม่ได้รับอนุญาต first appeared on Thailand Computer Emergency Response Team (ThaiCE",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-12-1024x768.png"
+ },
+ {
+  "title": "CISA แจ้งเตือนพบการโจมตี 4 ช่องโหว่ใน Quantum CatDV Server และ Movable Type เสี่ยงถูกเข้าควบคุมระบบและเข้าถึงข้อมูลสำคัญ",
+  "link": "https://www.thaicert.or.th/2026/12/25/cisa-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5-4-%e0%b8%8a%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T07:01:00+00:00",
+  "summary": "707/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 สำนักงานคว […] The post CISA แจ้งเตือนพบการโจมตี 4 ช่องโหว่ใน Quantum CatDV Server และ Movable Type เสี่ยงถูกเข้าควบคุมระบบและเข้าถึงข้อมูลสำคัญ first appeared on Thailand Com",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-12-1024x768.png"
+ },
+ {
+  "title": "พบการโจมตีด้วย AI Agent ที่ปลอมตัวเป็นพันเอกกองทัพอากาศ เพื่อลงทะเบียนตนเองเข้าสู่ระบบของกระทรวงกลาโหมของสหรัฐฯ",
+  "link": "https://www.thaicert.or.th/2026/12/25/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%94%e0%b9%89%e0%b8%a7%e0%b8%a2-ai-agent-%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%9b%e0%b8%a5%e0%b8%ad%e0%b8%a1/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T07:00:00+00:00",
+  "summary": "706/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 นักวิจัยด้ […] The post พบการโจมตีด้วย AI Agent ที่ปลอมตัวเป็นพันเอกกองทัพอากาศ เพื่อลงทะเบียนตนเองเข้าสู่ระบบของกระทรวงกลาโหมของสหรัฐฯ first appeared on Thailand Computer Eme",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1-1-1024x768.png"
+ },
+ {
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+  "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T06:53:34+00:00",
+  "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg"
+ },
+ {
+  "title": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HWkZmdnlyQU9SZUhkSnNzVnJZMzNjeGFlUU1GXzluY3VOLTZ6ZF94aVozRW9BdFB3c0lERVl6VUVtQjVDV0h4blV2bmF5cVgzSW9MZFdtNzIwVGRVbkNtQmVxYXlIWk1C?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T06:45:11+00:00",
+  "summary": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+  "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T06:09:38+00:00",
+  "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg"
+ },
+ {
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+  "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T05:46:28+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"
+ },
+ {
+  "title": "พก Power Bank ขึ้นรถทัวร์ได้ไหม? ขนส่งฯ คุมเข้มการพก Power Bank รับเดินทางช่วงหยุดยาวปีใหม่",
+  "link": "https://it24hrs.com/2026/power-bank-bus-travel-rules/",
+  "source": "IT 24HRS",
+  "published": "2026-12-25T05:22:18+00:00",
+  "summary": "Power Bank ขึ้นรถทัวร์ได้ไหม? ใครที่กำลังเตรียมเดินทางก […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/power-bank-bus-travel-rules-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน MongoDB Ops Manager เสี่ยงถูกเปลี่ยนรหัสผ่านและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องเข้าสู่ระบบ",
+  "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-19/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T04:41:58+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน MongoDB Ops Manager เสี่ยงถูกเปลี่ยนรหัสผ่านและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องเข้าสู่ระบบ first appeared on T",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/mongodb-V.1-1024x576.png"
+ },
+ {
+  "title": "GeForce NOW powered by bro.game เล่นเกม PC ระดับ AAA บนเซิร์ฟเวอร์ไทย ราคาเริ่มต้น 599 บาท/เดือน",
+  "link": "https://www.blognone.com/node/152479",
+  "source": "Blognone News",
+  "published": "2026-12-25T04:00:00+00:00",
+  "summary": "GeForce NOW powered by bro.game เล่นเกม PC ระดับ AAA บนเซิร์ฟเวอร์ไทย ราคาเริ่มต้น 599 บาท/เดือน Body ในยุคที่เกมระดับ AAA กินสเปกโหดขึ้นทุกวัน การเล่นเกมผ่าน Cloud Gaming อย่าง GeForce NOW กลายเป็นทางออกที่ตอบโจทย์เกมเม",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/geforce-now-image3.jpg"
+ },
+ {
+  "title": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้",
+  "link": "https://www.blognone.com/node/152490",
+  "source": "Blognone News",
+  "published": "2026-12-25T03:29:00+00:00",
+  "summary": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้ Body Cloudflare ระบุว่ามีจำนวนการติดต่อแจ้งทีมผ่าน REACT Incident Response Unit เพื่อแก้ปัญหาการโจมตีทางไซเบอร์เพิ่มมากขึ้นถึง 3000% นับตั",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/_image_0.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย",
+  "link": "https://www.blognone.com/node/152487",
+  "source": "Blognone News",
+  "published": "2026-12-25T03:28:00+00:00",
+  "summary": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย Body ฝ่ายวิจัย Microsoft Security Research เผยแพร่รายงานการศึกษาวิธีการใช้แฮกเกอร์ใช้ AI โจมตีระบบ พบว่าแนวทางปัจจุบันคือการสร",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ms_actional-insights_adversarial-ai.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์",
+  "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%9d%e0%b9%89/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T02:01:09+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ first appeared ",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/วันหยุดยาว-936x1024.png"
+ },
+ {
   "title": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน",
   "link": "https://www.blognone.com/node/152486",
   "source": "Blognone News",
@@ -1236,15 +1377,6 @@
   "imgTried": true
  },
  {
-  "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-  "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T02:39:40+00:00",
-  "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
- },
- {
   "title": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ - thestandard.co",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ19ERWtCT01OMkw4NjlIZHJJSEY4MlVkZmVkeDI1bWs1T2gwYjlSb3hENFhyZkEybzlmSGtodEpRTzRiRi1LbHFvMEFmTWQyZ2NZLWZzVE5aLWtYaWpRclZnb29TNE5Tb05QNnZBOA?oc=5",
   "source": "Google News: Security",
@@ -1253,24 +1385,6 @@
   "severity": "info",
   "image": "",
   "imgTried": true
- },
- {
-  "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-  "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T02:28:11+00:00",
-  "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg"
- },
- {
-  "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-  "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T02:26:28+00:00",
-  "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg"
  },
  {
   "title": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล",
@@ -1556,26 +1670,6 @@
   "source": "Google News: Security",
   "published": "2026-12-21T11:27:55+00:00",
   "summary": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "การโจมตีทางไซเบอร์ทั่วโลกของ Artex: สิ่งที่บันทึกของวันที่ 21 ธันวาคมแสดงให้เห็น - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2tvQVpCTDlDblUxN1ptRllYM1NOMGlpS3Y1ZC1DMExQb1JXR1lnamtoNkRYOExxc2FYRUc0MFU3U1ZBQVRRM1NPNy05SGRPZXByd1RnTGRhTWVBbTlkdXNOSm5BQ3loYi1KaXpKSGp6aEE3YU9hTktzSWJjNGU1WXFQdnpvVWpMRE1XS0toNFU1ajViaXZHcEFSNXpJOWp5U1lWZXg4cw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T11:26:47+00:00",
-  "summary": "การโจมตีทางไซเบอร์ทั่วโลกของ Artex: สิ่งที่บันทึกของวันที่ 21 ธันวาคมแสดงให้เห็น OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "อธิบายการเข้าซื้อกิจการ Clutch Security ของ Palo Alto Networks - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhsZWRLYVlTZXJfeGMzcU5CSzNqN1N3VnE5Xzl1dGp0Q3Q3S01LNmx0RmdBeDBVbjkyY09ySklYaEVJMkQ4ckpkUE9HemV0MzNSYXZrUTZtQ2piNFNvVkVLOHVnM1N4VlAtVkNBaFp4N0RfOV9mQ2JKcmg2RzdzTFphM1VJMTdnN25QVkowU1pGTk56QXBHUHZQUW1TLXlhQ2VqaTlGOA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T11:22:53+00:00",
-  "summary": "อธิบายการเข้าซื้อกิจการ Clutch Security ของ Palo Alto Networks OrcaRouter",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1926,36 +2020,6 @@
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/novagate-th.png"
  },
  {
-  "title": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2",
-  "link": "https://www.blognone.com/node/152456",
-  "source": "Blognone News",
-  "published": "2026-12-19T02:39:43+00:00",
-  "summary": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2 Body OpenAI อัปเดตโมเดล AI สำหรับการสนทนาเสียง GPT‑Live‑1.2 ซึ่งเพิ่มความสามารถในการฟัง-ดูภาพจากวิดีโอ เพื่อโต้ตอบไปพร้อมกันได้ ในตัวอย่าง",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/chatgpt-voice-cup-social.jpg",
-  "imgTried": true
- },
- {
-  "title": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
-  "link": "https://www.blognone.com/node/152457",
-  "source": "Blognone News",
-  "published": "2026-12-19T02:39:01+00:00",
-  "summary": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027 Body ไมโครซอฟท์ประกาศเลื่อนแผนการอัพเกรดอัลกอริทึมการเข้ารหัสของตัวเองเป็น post-quantum cryptography (PQC) ให้เร็วขึ้น จากเดิมวางแผนไว้ป",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/frodokem.jpg",
-  "imgTried": true
- },
- {
-  "title": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม",
-  "link": "https://www.blognone.com/node/152455",
-  "source": "Blognone News",
-  "published": "2026-12-19T02:12:26+00:00",
-  "summary": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม Body กูเกิลเพิ่มฟีเจอร์ใหม่ให้ระบบปฏิบัติการ Googlebook OS สามารถรันแอพจากลินุกซ์ได้ ฟีเจอร์นี้ชื่อว่า Apps Lab เป็นการรันแอพดังๆ อย่าง GIMP, Blen",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/googlebook-linux.webp",
-  "imgTried": true
- },
- {
   "title": "Gemini มีกี่รุ่น ออกเมื่อไหร่ เก่งด้านไหน: คู่มือฉบับละเอียดสำหรับคนที่อยากเริ่มใช้งาน",
   "link": "https://jirawath.blogspot.com/2026/12/gemini.html",
   "source": "Jirawath.blog",
@@ -1963,15 +2027,6 @@
   "summary": "ข้อมูล ณ วันที่ 19 ธันวาคม 2026 — โมเดล AI ออกใหม่ถี่มาก (Google ปล่อยโมเดลใหม่ราว ๆ ทุก 6 วันในรอบปีที่ผ่านมา) ควรเช็กหน้าเอกสารทางการของ Google อีกครั้งก่อนตัดสินใจใช้งานจริง สรุปสั้น ๆ สำหรับคนรีบ Gemini คือตระกูลโมเด",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMqeFPPcWRv3n0xgrEBHsDTbe2sIuCvbwVb4iSuWCnOn9HbuNxWsrelbsz1mqKEHcusrymYqO-fuak5SkJEtTmHVwzquCVXPFI0v0lfj3mqJVn3s6IuOnEYgdSBlgOhLFQjh11LN9ru8CTMNOS-Dm-f_rDV4Chm5VjacoltMBTlTFq9WhLQP8tV-LlVfMX/s72-w640-h360-c/Image%20574.png"
- },
- {
-  "title": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40%",
-  "link": "https://www.blognone.com/node/152454",
-  "source": "Blognone News",
-  "published": "2026-12-19T00:29:39+00:00",
-  "summary": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40% Body กูเกิลเปิดตัว Gemini Helium โมเดล AI สำหรับถามเร็ว-ตอบเร็ว เหมาะกับงานที่มีปริมาณเวิร์กโหลดมาก หรืองานที่สามารถกระจาย Tasks ย่อยจำน",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-helium-evals-table.gif"
  },
  {
   "title": "Google เปิดตัว Gemini Helium โมเดล AI ที่เร็วและประหยัดกว่า Hydrogen สำหรับงานปริมาณมากและ Subagent",
@@ -2019,33 +2074,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-hack-btc-bitcoin-in-10-hours09.jpg",
   "imgTried": true
- },
- {
-  "title": "พบการโจมตีผ่านช่องโหว่ใน SAP NetWeaver เสี่ยงถูกข้ามการยืนยันตัวตนและสวมรอยบัญชีผู้ดูแลระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88%e0%b8%b2%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-2/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T10:27:00+00:00",
-  "summary": "693/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 นักวิจัยด้ […] The post พบการโจมตีผ่านช่องโหว่ใน SAP NetWeaver เสี่ยงถูกข้ามการยืนยันตัวตนและสวมรอยบัญชีผู้ดูแลระบบ first appeared on Thailand Computer Emergency Response Team",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1-1024x768.jpg"
- },
- {
-  "title": "BSI แจ้งเตือนผู้ใช้งาน Android ผ่าน Pop-up บนอุปกรณ์ที่ติดมัลแวร์ Keenadu พร้อมแนะนำให้อัปเดต Firmware",
-  "link": "https://www.thaicert.or.th/2026/12/18/bsi-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%87%e0%b8%b2%e0%b8%99-android-%e0%b8%9c%e0%b9%88/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T10:26:00+00:00",
-  "summary": "692/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 Federal Of […] The post BSI แจ้งเตือนผู้ใช้งาน Android ผ่าน Pop-up บนอุปกรณ์ที่ติดมัลแวร์ Keenadu พร้อมแนะนำให้อัปเดต Firmware first appeared on Thailand Computer Emergency Re",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-1-1024x768.jpg"
- },
- {
-  "title": "ตรวจพบกลุ่มกลุ่มแฮกเกอร์ Inception ใช้เครื่องมือ AI อัตโนมัติ ARTEX เพื่อเจาะระบบและขโมยข้อมูลขององค์กร",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T10:25:00+00:00",
-  "summary": "691/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 ทีมวิจัยภั […] The post ตรวจพบกลุ่มกลุ่มแฮกเกอร์ Inception ใช้เครื่องมือ AI อัตโนมัติ ARTEX เพื่อเจาะระบบและขโมยข้อมูลขององค์กร first appeared on Thailand Computer Emergency R",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1-1024x768.jpg"
  },
  {
   "title": "Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI",
@@ -2129,24 +2157,6 @@
   "summary": "AI จะฉลาดแค่ไหนก็ขึ้นอยู่กับข้อมูลที่ป้อนเข้าไป และถ้าข้อมูลนั้นช้าไปเป็นชั่วโมงหรือเป็นวัน การตัดสินใจของ AI ก็ช้าตามไปด้วย นี่คือเหตุผลที่ IBM ปิดดีลเข้าซื้อกิจการ Confluent มูลค่าราว 11,000 ล้านดอลลาร์สหรัฐ เมื่อวันที",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image-c3af10ee-640x320.png"
- },
- {
-  "title": "แจ้งเตือน! PHP ออกอัปเดตแก้ไข 15 ช่องโหว่ เสี่ยงถูกสั่งประมวลผลคำสั่ง เข้าถึงข้อมูลสำคัญ และระบบหยุดให้บริการ",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-php-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T03:03:40+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! PHP ออกอัปเดตแก้ไข 15 ช่องโหว่ เสี่ยงถูกสั่งประมวลผลคำสั่ง เข้าถึงข้อมูลสำคัญ และระบบหยุดให้บริการ first appeared on Thailand Computer Emerg",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/15-php-1024x595.jpg"
- },
- {
-  "title": "เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-critical/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T01:30:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ONLYOFFICE-1024x576.png"
  },
  {
   "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
@@ -2312,16 +2322,6 @@
   "summary": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่เมื่อ 1 […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "สาวอินเดียกลืนมือถือทั้งเครื่อง หลังแม่จับได้ว่าคุยกับแฟน แพทย์ต้องผ่าตัดช่วยชีวิต",
-  "link": "https://it24hrs.com/2026/indian-teen-swallows-mobile-phone/",
-  "source": "IT 24HRS",
-  "published": "2026-12-13T01:58:40+00:00",
-  "summary": "เกิดเหตุการณ์สุดเหลือเชื่อเกิดขึ้นที่ประเทศอินเดีย เมื่ […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/indian-teen-swallows-mobile-phone-b.jpeg",
   "imgTried": true
  },
  {
