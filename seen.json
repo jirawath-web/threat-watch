@@ -1,15 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZlRSQW5Dc1F2WVJoUzE2cThQQmwyS3gtbFpCUmE2ME5RUzJWVmhGRlFvVmE1RkdJamZWc3FYaVpEWnZkV0pITHVoZk1udXI5aG9JNkUxNXJGUVAyVDVxNGE3OVBoZllPTjVZb2t1clFfTHBIcWJPVzlKajhva2NqZXZndkVwMm91bE45Sm4zaTEzbTQ?oc=5",
- "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JalBVSWhYTzlsVE5ReXNlaXlUbWZsUUd0bEdySTNHaXExWmJWaTNRNldRV1JMVVk2YVA0Vk1BLUJETkc0Q3dZRUFlb3B2TDhzbFVDaUdxa2pyUQ?oc=5",
- "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
- "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KZU5hRTB5ZlNBU0JLUGppRk5xTFBZanJPV3Y3VTFKTjlEbnBfZTNHMWhSZmd5Qmt5TFFDMlFUTkZDcnZVOVB4TUln?oc=5",
- "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhENm5hSVFOLVA5TDFUYlhpdU83a2M0UnREazdjWXRIOGFJdjRrT0dXR2pfd2pjMnZUYkVHRkhWMDRLLVJCQjZtdDFud0xTWjZsWTl3eHVLQW9yMFlQTEFncDJkT2FnMFE3cFNpU1NyRzhpcTZkVGQ0ZXNnalVSTGRlZmJJaG5ub2c?oc=5",
- "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3h0c0JETGdfMnVNRnJGbjQ4VlQ2VkFUZTB1TThTRlVCRUp4cEJTT19aNkhlT1MxcUJPamhTc3JSZkQwNDRPN2VqSHpOSkVJR0VXUTVlWkh1bWV5QTh4UFdoVm43VkY5WEVDenVxWVlHWXpsbjRMRk1jSkxuMUVVaXhLMjBvR1dqSUJReWFoTjhmTUdYYndKZnNn?oc=5",
- "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzd3MkVwS2xPaWhsTi1IbG9UNy1JdXEzTkd0YmF6aUliclI4OW80bzFHSEtlR0QzUkUybUpSVUdRQ1hFSlNhYkZCeVByMnlVdmw2T0N0cWRIY1dfeXIxX1R6aWxyTEd6SDdwdG4yZFBDZFk3ZHpiTVQtcGFYNVI4eUhpTmo4UWkzN3NzYW5EbHE?oc=5",
- "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5",
- "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXQtSzlHQkhnb3I5MU1ZV3VYMERzZF9tbkVsdHA3MlZoUk9tYWh4VGhqTWZPXzRORm5SdzlYbzJzNGtWUHBOYUVwSGhxakR4cWh6eHNqT1dQNUxzbTJ4UExzWk5HSk54a1l5VDdWQlhRcmxCTzJrTkFSUERIYnY2eFRBNHRDRzd3?oc=5",
- "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUtHQjhIVEE0UXowelFHVFdfY0k5ZUdRLUQ3VE0tME9HT1Y4Q2taMXBxc0NWYTBUZ2dtdUg4Umx2elRmNUQ4anpiZ2NCRmdsdGJoWm54cGxhTlY1VVhtOUF3VFMxbjdCRUl4RE1YUE1qaXpMdXdRUkNoSE93dTk3NnhNaTBpem1JZmV5WnRiLTdUT0ozZGhWYnJnbjdjZ0htQ01NczluZnR0aUxNOUFKMDRsQXpFVE5fM083d1ZQT0hERmFDWF80VEp5Y1hNQjdBQUMyR1NJTkRLNjZqTDBJREpwcTQ?oc=5",
- "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVpDZjVtOXBldFgxOXpESEtXM0RseGRFY05FQ3RRWDZHdVg0cFdGWWFzWTRvd3BUdFZncDBtME0zQmh4QlBRMUJLN1BxZWFMcGV4WGw2WGZfeTB5djYzdmhtR1Z2VnA1UGVxYjg3YkFpSm05MklUR1ktbVB6aGFtX1FvbktWT0J0UE1VTkswUGNyRm5mN1BQaFNzZnlzV1h2S3VnUVh3eDZaeklzTDVxa1ZB?oc=5",
  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tUlBxZ0tyc1RhNHZvVHI5YUhnYjNiVW40ZWtBMWRBRE1IaXpObFRVbDF4bWNZeUZJbllUUWswb0gya1o3eVFXRGY5dTF0bmRzQWZv?oc=5",
@@ -2998,5 +2987,16 @@
  "https://www.thaicert.or.th/2026/12/25/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%94%e0%b9%89%e0%b8%a7%e0%b8%a2-ai-agent-%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%9b%e0%b8%a5%e0%b8%ad%e0%b8%a1/",
  "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-19/",
  "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%9d%e0%b9%89/",
- "https://it24hrs.com/2026/power-bank-bus-travel-rules/"
+ "https://it24hrs.com/2026/power-bank-bus-travel-rules/",
+ "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+ "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+ "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+ "https://www.blognone.com/node/152492",
+ "https://www.blognone.com/node/152488",
+ "https://www.blognone.com/node/152491",
+ "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNV3NpSG94ZUpFOUlBYkt1YWZKYnF4WnR1QlJuX0k0TnVvaHVMdUhkR1VvRkJJNDZYSktBb19BUDhlZ2ZJZXpnRmE4a3BhZzRWWTk5eXhKSXV5VUMzWXo0dnB3dndzUm0zdHNLSlN0eVZWVUE4OFdienhuQmJTYURfbDVDdjk4a1ZjZVIzZVZPNk5CRG4wUk9FbzViSVBvYWdrWFhWem51cmlMOHdiMFB4X0pVbG1oX2JEYU10T0NscDBhSmoxVTR5Mm5CeWcwMGFibmhPVE93OG9GejNBcDdxRkE5NFBRanc0c0UzSGdpWTZLT3p4MEtQS25JUDh3NjdpODhzSG4yU0V2YmFEeGtmbEVWSFpTanhoM21EQzZMdW0wN0hpOHZjQkhkYmVnV2VUdXVlMHdmRm1JVW1ZWXJJeXRlbTVuVlAyVWJraFVEUjJwQXI2WHQwMmZIWTd4cUt4clpRWjZxMlE5QVVvVVBoN0xWR3h2bDU1X2d0NGFLMGo5LXpCWG9JVWlwamlwd2JzcDlraks1Y1BDbUEtaDA5cDIxY21aNHJDVkJMLXZXYk1PUFFhNml1YmU5Tkc4Q1BQdS1xb3pfeGVQZk1lZGNOYmNJUTdhVG8tcUJKVkNsZjJSRnBqaUlnTTRjaUpPa2NRcUlYdjJjYlloOUFObFdwSFEzOXJGdzZCb0QxZklwVlZraTZsS2NXVnQ3RV8xczFrMmJvYml4RGhweDVBN1ZrMmN2WHAxMlNoLUVtRW83SEVzdUU3cUI2RlVWX25kZll2enZhRDFmTkpqZWZiUV9qR2k2VkZ2MDhyNVZYTjQyTnE2Q0RQYUV3RDhlRjQyb2c1VWxnVy0yMjl1Zk1nMlJQSXRraFNWNGVjalo1RkhQVWk4cUV6aVJjc1dIOXZXWUNSOVJpUkZoeFB2dnNsUktPbGNqQmdqTi12VDM5UU54aEZDY3BsajVpT0M3ajBRSUxQR3BFb19iUVUyMVNwUjRzXzRRRDBkb0JtQXpkZ1p4X1lOSm53eDZ1UGxVZVZwSWpQYTE2TGVTa09OcVJTcEtyRTFjSS1HRU1PS1RfYkthZkRwc195V2F4bjdhN0VIWVhGcExIS185b0VpQzRTVWtDbGlvRUM0Zk0xTGswdUItdGhxV1hWeFA0aHB5dnFnbVRvNEJqalRYZnl4a3RpWVhlc2VSbmtRaEs4emlSMGtuTUdQQTlkcEZmM2hNRWR6QUoxT2RzMzBfZWQ?oc=5",
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEhjUEdzdHhIQWhOMDBpYzNCQ2FDOVpwbkVxMFZuOGVQRWtFa2Zfem05NW9SU2pZNDUxNFpZQWl5bUV6TGt4eE04aEMwUzlGeDhtblQxREJid3lSZlpsVldDcEMtamhWdWF0Z1R1bDRwbEpwYkFEcGhabExqYVZJUg?oc=5",
+ "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbHQtTlAtRGZqY2VkX1VlZFczMVJnRnNlZUFtYTBBd0ZMdTROQVRlR3lmSXRyRVNNcVVQQnA2aVE0ZFJvWkVQbzBoMEIyUUh6Q2RHSFVMYllncWs3dzU3Wnp4X0NjYXpRTGg5TXB2Wmpyb1hGSlFjZEZCcnBLV0J6em5JQjVVZ3ZnaEYzRGpCaTVsc1Foc05DMnZMUi1PSFdMR3JiS0dNM0M0SzU3MHFaSV9rLTJzbnBrd29OSDlRMWkwUHFQUk5DeVExcnRkcEt2SWFnQnhHaVZxbXlab0pmRjBaQzFGSTNJYlpGcXVidGtheE13dWdKbW9lZjZmcFJYUlhHdFlLaVV4N3UzaExqbmI1TFRNU3lWX3UwNWNSZkNJLVkwYlRsVGVYcjlqQ3dELUxvbVJHWFNRa2poemd5WDkyWm0xUWlNUzdBQlVyNXd3TXVrOGc?oc=5",
+ "https://it24hrs.com/2026/netherlands-court-bans-meta-ray-ban-oakley-ai-glasses/",
+ "https://it24hrs.com/2026/bot-ai-cyberattacks-banking-security-ios-android/"
 ]

@@ -1,5 +1,93 @@
 [
  {
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "source": "BleepingComputer",
+  "published": "2026-12-25T15:21:32+00:00",
+  "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน",
+  "link": "https://www.blognone.com/node/152492",
+  "source": "Blognone News",
+  "published": "2026-12-25T14:01:05+00:00",
+  "summary": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน Body กระบวนการโจมตีธนาคารผ่านทางช่องทางไซเบอร์ยังแพร่กระจายไปทั่วโลก ตอนนี้ธนาคารสำคัญอีกสองธนาคารก็ประกาศมาตรการออกมาเพิ่มเติม คือ Maybank ในมาเลเซีย และ ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/939203507_1503234371917328_6408639252536287834_n.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "แว่น Ray-Ban Meta และ Oakley Meta ถูกระงับขายในเนเธอร์แลนด์ หวั่นโดนแอบถ่าย",
+  "link": "https://it24hrs.com/2026/netherlands-court-bans-meta-ray-ban-oakley-ai-glasses/",
+  "source": "IT 24HRS",
+  "published": "2026-12-25T12:43:18+00:00",
+  "summary": "แว่น Ray-Ban Meta และ Oakley Meta ซึ่งเป็นแว่นตา AI จาก […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/netherlands-court-bans-meta-ray-ban-oakley-ai-glasses-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T10:01:01+00:00",
+  "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg"
+ },
+ {
+  "title": "หุ้น Xerox บวกแรง หลังองค์กรเริ่มหันมาสำรองข้อมูลด้วยกระดาษมากขึ้น",
+  "link": "https://www.blognone.com/node/152488",
+  "source": "Blognone News",
+  "published": "2026-12-25T09:43:00+00:00",
+  "summary": "หุ้น Xerox บวกแรง หลังองค์กรเริ่มหันมาสำรองข้อมูลด้วยกระดาษมากขึ้น Body ต่อจากข่าว สมุดจดรหัสผ่าน ที่ญี่ปุ่น ในตลาดหุ้นสหรัฐก็มีเรื่องคล้ายกันคือราคาหุ้นของบริษัท Xerox ปรับเพิ่มขึ้นเท่าตัว ในช่วงสัปดาห์ที่ผ่านมา หลังจาก",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/paperwork.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ระวัง AI แฮกธนาคาร แบงก์ชาติสั่งเข้มทุกธนาคาร รับมือ AI โจมตีระบบการเงิน เฝ้าระวัง 24 ชั่วโมง",
+  "link": "https://it24hrs.com/2026/bot-ai-cyberattacks-banking-security-ios-android/",
+  "source": "IT 24HRS",
+  "published": "2026-12-25T09:22:42+00:00",
+  "summary": "ระวัง AI แฮกธนาคาร ธนาคารแห่งประเทศไทย (ธปท.) กำชับสถาบ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/bot-warning-banking-app-ios-android-ai-cyber-threats-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T09:15:38+00:00",
+  "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg"
+ },
+ {
+  "title": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที",
+  "link": "https://www.blognone.com/node/152491",
+  "source": "Blognone News",
+  "published": "2026-12-25T08:51:17+00:00",
+  "summary": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที Body Microsoft Edge ประกาศปรับวิธีการทำงานของฟีเจอร์ sleeping tabs หรือการสั่งให้แท็บที่ไม่ถูกใช้งานานๆ หลับไป เพื่อคืนหน่วยความจำให้ระบบปฏิบัติกา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sleeping-tabs.webp",
+  "imgTried": true
+ },
+ {
+  "title": "ต้องรอด รวม 8 ภัยไซเบอร์ ที่ต้องรับมือในปี 2027 - Techhub",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEhjUEdzdHhIQWhOMDBpYzNCQ2FDOVpwbkVxMFZuOGVQRWtFa2Zfem05NW9SU2pZNDUxNFpZQWl5bUV6TGt4eE04aEMwUzlGeDhtblQxREJid3lSZlpsVldDcEMtamhWdWF0Z1R1bDRwbEpwYkFEcGhabExqYVZJUg?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T08:21:16+00:00",
+  "summary": "ต้องรอด รวม 8 ภัยไซเบอร์ ที่ต้องรับมือในปี 2027 Techhub",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน",
   "link": "https://www.blognone.com/node/152489",
   "source": "Blognone News",
@@ -58,6 +146,16 @@
  {
   "title": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HWkZmdnlyQU9SZUhkSnNzVnJZMzNjeGFlUU1GXzluY3VOLTZ6ZF94aVozRW9BdFB3c0lERVl6VUVtQjVDV0h4blV2bmF5cVgzSW9MZFdtNzIwVGRVbkNtQmVxYXlIWk1C?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T06:45:11+00:00",
+  "summary": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
+  "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNV3NpSG94ZUpFOUlBYkt1YWZKYnF4WnR1QlJuX0k0TnVvaHVMdUhkR1VvRkJJNDZYSktBb19BUDhlZ2ZJZXpnRmE4a3BhZzRWWTk5eXhKSXV5VUMzWXo0dnB3dndzUm0zdHNLSlN0eVZWVUE4OFdienhuQmJTYURfbDVDdjk4a1ZjZVIzZVZPNk5CRG4wUk9FbzViSVBvYWdrWFhWem51cmlMOHdiMFB4X0pVbG1oX2JEYU10T0NscDBhSmoxVTR5Mm5CeWcwMGFibmhPVE93OG9GejNBcDdxRkE5NFBRanc0c0UzSGdpWTZLT3p4MEtQS25JUDh3NjdpODhzSG4yU0V2YmFEeGtmbEVWSFpTanhoM21EQzZMdW0wN0hpOHZjQkhkYmVnV2VUdXVlMHdmRm1JVW1ZWXJJeXRlbTVuVlAyVWJraFVEUjJwQXI2WHQwMmZIWTd4cUt4clpRWjZxMlE5QVVvVVBoN0xWR3h2bDU1X2d0NGFLMGo5LXpCWG9JVWlwamlwd2JzcDlraks1Y1BDbUEtaDA5cDIxY21aNHJDVkJMLXZXYk1PUFFhNml1YmU5Tkc4Q1BQdS1xb3pfeGVQZk1lZGNOYmNJUTdhVG8tcUJKVkNsZjJSRnBqaUlnTTRjaUpPa2NRcUlYdjJjYlloOUFObFdwSFEzOXJGdzZCb0QxZklwVlZraTZsS2NXVnQ3RV8xczFrMmJvYml4RGhweDVBN1ZrMmN2WHAxMlNoLUVtRW83SEVzdUU3cUI2RlVWX25kZll2enZhRDFmTkpqZWZiUV9qR2k2VkZ2MDhyNVZYTjQyTnE2Q0RQYUV3RDhlRjQyb2c1VWxnVy0yMjl1Zk1nMlJQSXRraFNWNGVjalo1RkhQVWk4cUV6aVJjc1dIOXZXWUNSOVJpUkZoeFB2dnNsUktPbGNqQmdqTi12VDM5UU54aEZDY3BsajVpT0M3ajBRSUxQR3BFb19iUVUyMVNwUjRzXzRRRDBkb0JtQXpkZ1p4X1lOSm53eDZ1UGxVZVZwSWpQYTE2TGVTa09OcVJTcEtyRTFjSS1HRU1PS1RfYkthZkRwc195V2F4bjdhN0VIWVhGcExIS185b0VpQzRTVWtDbGlvRUM0Zk0xTGswdUItdGhxV1hWeFA0aHB5dnFnbVRvNEJqalRYZnl4a3RpWVhlc2VSbmtRaEs4emlSMGtuTUdQQTlkcEZmM2hNRWR6QUoxT2RzMzBfZWQ?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-25T06:45:11+00:00",
   "summary": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
@@ -136,7 +234,7 @@
   "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%9d%e0%b9%89/",
   "source": "Cyber News by thaicert.or.th",
   "published": "2026-12-25T02:01:09+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ first appeared ",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ first appeared",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/วันหยุดยาว-936x1024.png"
  },
@@ -1292,15 +1390,6 @@
   "imgTried": true
  },
  {
-  "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-  "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T08:51:20+00:00",
-  "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
- },
- {
   "title": "ตลาด Security โต ไทยซีคอม เร่งเกมรุก ดาต้าเซ็นเตอร์-บ้านพักอาศัย ดันรายได้ 2,000 ล้าน - Thansettakij",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcHdIUDczMC11VGw3YTlvdHZTTjFLaTNhWkFCY1l5NnhXekU5U3ZzZnZmUDJLQnVBbFllSW1zVU5nVVVkR2NQNGJObzNKVDVvWGJIb2JTSy1ZYU9mVG51dS02cEY?oc=5",
   "source": "Google News: Security",
@@ -1309,15 +1398,6 @@
   "severity": "info",
   "image": "",
   "imgTried": true
- },
- {
-  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-  "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T07:33:08+00:00",
-  "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
  },
  {
   "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
@@ -1382,6 +1462,16 @@
   "source": "Google News: Security",
   "published": "2026-12-22T02:35:03+00:00",
   "summary": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Corporate America's Hidden Army of Executives With National-Security Clearances -- WSJ - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbHQtTlAtRGZqY2VkX1VlZFczMVJnRnNlZUFtYTBBd0ZMdTROQVRlR3lmSXRyRVNNcVVQQnA2aVE0ZFJvWkVQbzBoMEIyUUh6Q2RHSFVMYllncWs3dzU3Wnp4X0NjYXpRTGg5TXB2Wmpyb1hGSlFjZEZCcnBLV0J6em5JQjVVZ3ZnaEYzRGpCaTVsc1Foc05DMnZMUi1PSFdMR3JiS0dNM0M0SzU3MHFaSV9rLTJzbnBrd29OSDlRMWkwUHFQUk5DeVExcnRkcEt2SWFnQnhHaVZxbXlab0pmRjBaQzFGSTNJYlpGcXVidGtheE13dWdKbW9lZjZmcFJYUlhHdFlLaVV4N3UzaExqbmI1TFRNU3lWX3UwNWNSZkNJLVkwYlRsVGVYcjlqQ3dELUxvbVJHWFNRa2poemd5WDkyWm0xUWlNUzdBQlVyNXd3TXVrOGc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-22T02:00:00+00:00",
+  "summary": "Corporate America's Hidden Army of Executives With National-Security Clearances -- WSJ Moomoo",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1595,16 +1685,6 @@
   "imgTried": true
  },
  {
-  "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-  "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T15:01:11+00:00",
-  "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/posts/2026/12/17/specops-please-logon.jpg",
-  "imgTried": true
- },
- {
   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
   "source": "TechCrunch AI",
@@ -1642,36 +1722,6 @@
   "summary": "22 ธันวาคม 2569 ตรงกับวันเหมายัน วันที่ซีกโลกเหนือมีกลา […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/winter-solstice-2026-longest-night-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "การโจมตีทางไซเบอร์ต่อ Artex กระตุ้นหุ้นกลุ่มไซเบอร์ให้พุ่งขึ้น; OneSpan นำหน้า - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNydkI3Z05zTVAtV0lCS09RVnBDWjBZV2xtc0JCSndjQjEtRU83eGY0al9IZllGaVNYS09xVWkwQlZwNWVRTEFQeXVpU3lfX0hhZjl5dnNWQ0lxSXRoQUVYa2loTFZpQS1OTDB0WWlQUjRLYkV2anE1bXVGYnpkRzFxZVZwcHA0a0hxRjFFVy01RUxVV2o4OWNVc05NemZ0WGtsWEV0Yw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T11:41:45+00:00",
-  "summary": "การโจมตีทางไซเบอร์ต่อ Artex กระตุ้นหุ้นกลุ่มไซเบอร์ให้พุ่งขึ้น; OneSpan นำหน้า OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ARTEX ถูกนำไปใช้ในทางที่ผิดเพื่อการโจมตีทั่วโลก: สิ่งที่บันทึกไว้แสดงให้เห็น - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekZMcFNyZk9XbWlBRWwzeVBNX3RCNmlOQXpDUjFLdDlfTFZBTVVzRVZIV01fQ2V5TE9sbUF4ZklvUDNCbS1rQnk5VGoyQTJGMGNzMTRDSV9WcmdOdGE1cjh1S2Z5MzM4aEFuMllGbFl2UFJ1Y0ZqN1I2Z3g5OUIxV0xHNUxPR2NDU3g4LVpRa2RqaWdyYlBLNGZGV0dWNnZySTU1UkJYQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T11:30:26+00:00",
-  "summary": "ARTEX ถูกนำไปใช้ในทางที่ผิดเพื่อการโจมตีทั่วโลก: สิ่งที่บันทึกไว้แสดงให้เห็น OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmNBNmdkd2hrZVhJZnpoYXVjd1BESnZaZDFPZGt4dUFIUGxlRU1ZN3VmMHVMUmNjRFdJQzNpSk4yTG04SC1zczFuN0QyelMzc01hTkRoR1hYWllFZmxfVzBQZ2k5WTg2eThOLXZOLTZwaHNadFRIaGh0VXRGTEtrazd6dzZzZkVkM3N1a0gwd0FGQ0h2aHZrX0FZVUhsS0VjalM4?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-21T11:27:55+00:00",
-  "summary": "Artex Security Tool: ข้อกล่าวอ้างเรื่องการพุ่งขึ้นของการโจมตีทางไซเบอร์เผยให้เห็นอะไร OrcaRouter",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1954,16 +2004,6 @@
   "imgTried": true
  },
  {
-  "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
-  "link": "https://www.blognone.com/node/152460",
-  "source": "Blognone News",
-  "published": "2026-12-19T14:34:33+00:00",
-  "summary": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo Body ไมโครซอฟท์ประกาศจับมือกับ Skydance ( บริษัทแม่ของ Paramount และ Warner Bros. หลังควบกิจการ ) ทำซีรีส์ดัดแปลงจากเกม Warcraft เพื่อฉายทางทีวี และประกาศทำ Ha",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/xbox_skydance.jpg",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน",
   "link": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-keycloak-%e0%b9%80/",
   "source": "Cyber News by thaicert.or.th",
@@ -1992,16 +2032,6 @@
   "imgTried": true
  },
  {
-  "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
-  "link": "https://www.blognone.com/node/152459",
-  "source": "Blognone News",
-  "published": "2026-12-19T07:04:31+00:00",
-  "summary": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining ที่เป็นการสร้าง LLM ช่วงเริ่มต้นด้วยนโยบายแบบเดียวกับการใช้ Claude ในงานความปลอ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-24.webp",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย",
   "link": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-vmware-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84/",
   "source": "Cyber News by thaicert.or.th",
@@ -2009,15 +2039,6 @@
   "summary": "ดูก่อน ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเต […] The post แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailan",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/VMSA-1024x576.png"
- },
- {
-  "title": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
-  "link": "https://www.blognone.com/node/152458",
-  "source": "Blognone News",
-  "published": "2026-12-19T02:51:20+00:00",
-  "summary": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud Body กระทรวงพาณิชย์สหรัฐ (Department of Commerce) เพิ่มรายชื่อบริษัท 47 แห่งในรายชื่อ Entity List ควบคุมการส่งออกชิปจากสหรัฐไปยังบริษัท",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/novagate-th.png"
  },
  {
   "title": "Gemini มีกี่รุ่น ออกเมื่อไหร่ เก่งด้านไหน: คู่มือฉบับละเอียดสำหรับคนที่อยากเริ่มใช้งาน",
@@ -2302,26 +2323,6 @@
   "summary": "AI สร้างปัญหาได้ใหญ่กว่าที่คุณคิด? ถึงเป็นบริษัทยักษ์ให […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-trouble-problems.png",
-  "imgTried": true
- },
- {
-  "title": "ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? 10 สิ่งที่ควรหลีกเลี่ยงก่อนต่อเน็ตฟรี",
-  "link": "https://it24hrs.com/2026/public-wifi-safety-tips/",
-  "source": "IT 24HRS",
-  "published": "2026-12-14T09:25:18+00:00",
-  "summary": "ใช้ Wi-Fi สาธารณะต้องระวังอะไรบ้าง? แม้ Wi-Fi สาธารณะตา […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/public-wifi-safety-tips-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "เปิดตัว GPT-6.3 Astra วิเคราะห์วิดีโอพร้อมเสียง เขียนโค้ดและออกแบบเว็บดีขึ้น",
-  "link": "https://it24hrs.com/2026/openai-gpt-6-3-astra/",
-  "source": "IT 24HRS",
-  "published": "2026-12-14T05:30:54+00:00",
-  "summary": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่เมื่อ 1 […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-b.jpeg",
   "imgTried": true
  },
  {
