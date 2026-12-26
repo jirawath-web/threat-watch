@@ -1,5 +1,84 @@
 [
  {
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "source": "The Hacker News",
+  "published": "2026-12-26T06:46:11+00:00",
+  "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
+ },
+ {
+  "title": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว",
+  "link": "https://www.blognone.com/node/152494",
+  "source": "Blognone News",
+  "published": "2026-12-26T05:09:00+00:00",
+  "summary": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว Body X ประกาศของขวัญวันคริสต์มาสให้กับผู้ใช้งานทุกคนโดยสามารถเขียนบทความขนาดยาวในฟีเจอร์ Article ได้แล้ว จากที่ผ่านมาจำกัดเฉพาะลูกค้าพรีเมียมจ่ายเงิน ประเด็น",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/native1.png",
+  "imgTried": true
+ },
+ {
+  "title": "ผู้สร้าง Claude Code แนะนำเทคนิค 12 ข้อว่าเขาใช้งาน Claude Code อย่างไรในปี 2026",
+  "link": "https://www.blognone.com/node/152497",
+  "source": "Blognone News",
+  "published": "2026-12-26T04:50:41+00:00",
+  "summary": "ผู้สร้าง Claude Code แนะนำเทคนิค 12 ข้อว่าเขาใช้งาน Claude Code อย่างไรในปี 2026 Body Boris Cherny พนักงานของ Anthropic ผู้สร้าง Claude Code ในปี 2024 โพสต์เทคนิคการใช้งาน Claude Code เวอร์ชันล่าสุดเดือนธันวาคม 2026 ของต",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/claude-projects.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ศาลไทยตัดสิน ผู้เปิดเซิร์ฟเวอร์ Point Blank เถื่อนมีความผิดละเมิดลิขสิทธิ์",
+  "link": "https://www.blognone.com/node/152496",
+  "source": "Blognone News",
+  "published": "2026-12-26T03:24:00+00:00",
+  "summary": "ศาลไทยตัดสิน ผู้เปิดเซิร์ฟเวอร์ Point Blank เถื่อนมีความผิดละเมิดลิขสิทธิ์ Body เป็นเคสตัวอย่างอีกเคสของการเปิด \"เซิร์ฟเวอร์เกมออนไลน์เถื่อน\" ในประเทศไทย หลังศาลทรัพย์สินทางปัญญาและการค้าระหว่างประเทศกลาง ได้มีคำพิพากษาใ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/pointblank.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี",
+  "link": "https://www.blognone.com/node/152493",
+  "source": "Blognone News",
+  "published": "2026-12-26T02:58:00+00:00",
+  "summary": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี Body ทีมวิจัยความปลอดภัยของกูเกิลรายงานการค้นพบช่องโหว่แบบ backdoor ซึ่งฝังในแพ็คเกจ Anacron ของ Debian มานานหนึ่งปีแล้ว ช่องโหว่นี้ทำให้ผู้โจมตีที่มี",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/cybersec.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ",
+  "link": "https://www.blognone.com/node/152495",
+  "source": "Blognone News",
+  "published": "2026-12-26T02:55:29+00:00",
+  "summary": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ Body ธนาคารกรุงศรีอยุธยา ประกาศความร่วมมือกับ Google Pay เพิ่มการชำระเงินแบบ Account-to-Account (A2A) ซึึ่งเป็นการตัดบัญชีจากผู้ซื้อไปยังบัญชีผู้ขายโ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/google-pay.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Meta เปิดตัว Muse Network ให้ AI คุยกับ AI ด้วยกันเอง",
+  "link": "https://it24hrs.com/2026/meta-muse-network-ai-agents/",
+  "source": "IT 24HRS",
+  "published": "2026-12-26T01:23:34+00:00",
+  "summary": "Meta เปิดตัว Muse Network เมื่อวันที่ 21 ธันวาคม 2569 ฟ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/meta-muse-network-ai-agents-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "CVE-2026-110355 imperia CMS: ช่องโหว่ SSTI ระดับวิกฤต 9.2 แก้ไขแล้วในเวอร์ชัน 11.8.0 - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tWk96eE9SbEp6YzhmOTZBTl9nOExFWUlsM1hvQlpEbThFV0Flejl6R1NzdElqYml0b1FybHItZm1aN2tqV2JRYW5OR2lRbDQ4bzRQUmprbnFvbnZGMnVoanVHWWtiTDR5enV0cmFR?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-26T00:52:06+00:00",
+  "summary": "CVE-2026-110355 imperia CMS: ช่องโหว่ SSTI ระดับวิกฤต 9.2 แก้ไขแล้วในเวอร์ชัน 11.8.0 OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "2026 was the year AI pace-quitting became a thing",
   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "source": "TechCrunch AI",
@@ -1241,15 +1320,6 @@
   "imgTried": true
  },
  {
-  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-  "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T17:42:41+00:00",
-  "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
- },
- {
   "title": "Fortra เข้าซื้อ Shinobi Security เพื่อขยายการทดสอบเจาะระบบด้วย AI - Unite.AI",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDNiTVNKM2tHdVdLTTVQMURGVzlJZjdFVW9pMTRPYzNvaWtaNUYybVR6WlBaTnlUckhLYmxmMWM3Y25XVzZMTGgzTm1mRFZaQUpWMnJYdklZV2U1NEFKczhGblZGZHdnWmVtWTN5dElGbmx2cDJMMXNHQ1ZISEtObUljMkdMcVdlNUV2dzlhZkw4aTdm?oc=5",
   "source": "Google News: Security",
@@ -1502,16 +1572,6 @@
   "source": "Google News: Security",
   "published": "2026-12-22T02:35:03+00:00",
   "summary": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Corporate America's Hidden Army of Executives With National-Security Clearances -- WSJ - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbHQtTlAtRGZqY2VkX1VlZFczMVJnRnNlZUFtYTBBd0ZMdTROQVRlR3lmSXRyRVNNcVVQQnA2aVE0ZFJvWkVQbzBoMEIyUUh6Q2RHSFVMYllncWs3dzU3Wnp4X0NjYXpRTGg5TXB2Wmpyb1hGSlFjZEZCcnBLV0J6em5JQjVVZ3ZnaEYzRGpCaTVsc1Foc05DMnZMUi1PSFdMR3JiS0dNM0M0SzU3MHFaSV9rLTJzbnBrd29OSDlRMWkwUHFQUk5DeVExcnRkcEt2SWFnQnhHaVZxbXlab0pmRjBaQzFGSTNJYlpGcXVidGtheE13dWdKbW9lZjZmcFJYUlhHdFlLaVV4N3UzaExqbmI1TFRNU3lWX3UwNWNSZkNJLVkwYlRsVGVYcjlqQ3dELUxvbVJHWFNRa2poemd5WDkyWm0xUWlNUzdBQlVyNXd3TXVrOGc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T02:00:00+00:00",
-  "summary": "Corporate America's Hidden Army of Executives With National-Security Clearances -- WSJ Moomoo",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1936,16 +1996,6 @@
   "imgTried": true
  },
  {
-  "title": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว",
-  "link": "https://www.blognone.com/node/152464",
-  "source": "Blognone News",
-  "published": "2026-12-20T04:45:00+00:00",
-  "summary": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว Body Anthropic เป็นบริษัทเทคโนโลยีล่าสุดที่มีมูลค่ากิจการตามราคาหุ้น (Market Cap) สูงกว่า 2 ล้านล้านดอลลาร์ หลังจากราคาหุ้นบริษัทปิดการซื้อขายเมื่อคืนวันศุกร์ที่ผ่าน",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/0ab_1tfe.jpg",
-  "imgTried": true
- },
- {
   "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
   "link": "https://it24hrs.com/2026/chatgpt-skydive-windows-voice-control/",
   "source": "IT 24HRS",
@@ -1956,16 +2006,6 @@
   "imgTried": true
  },
  {
-  "title": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini",
-  "link": "https://www.blognone.com/node/152465",
-  "source": "Blognone News",
-  "published": "2026-12-20T04:02:59+00:00",
-  "summary": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini Body FInancial Times มีบทความที่เหมือนเป็นคำเฉลยว่าทำไมท่าทีของกูเกิลในช่วงหลังถึงเปลี่ยนไป เริ่มตั้งแต่ การลาออก (อีกรอบ) ของ Noam",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sergey.jpg",
-  "imgTried": true
- },
- {
   "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี",
   "link": "https://www.thaicert.or.th/2026/12/20/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-5/",
   "source": "Cyber News by thaicert.or.th",
@@ -1973,35 +2013,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี f",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Barracuda-Email-Security-Gateway-1024x576.png"
- },
- {
-  "title": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น",
-  "link": "https://www.blognone.com/node/152462",
-  "source": "Blognone News",
-  "published": "2026-12-20T03:23:55+00:00",
-  "summary": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น Body Anthropic เพิ่มความสามารถ Quick Write ในแอป Claude บนเดสก์ท็อป สถานะเบต้า เพื่อป้อนข้อมูลด้วยการพูดแทนการพิมพ์ รองรับการทำ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/og.png",
-  "imgTried": true
- },
- {
-  "title": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี",
-  "link": "https://www.blognone.com/node/152463",
-  "source": "Blognone News",
-  "published": "2026-12-20T03:15:54+00:00",
-  "summary": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี Body Meta เปิดตัวโมเดล Muse Glimmer 1.5 โมเดลที่ออกแบบมาเพื่อรันแบบโลคอลในพีซีหรือแมค เป็นเวอร์ชันอัพเกรดจาก Muse Glimmer 1.0 ที่ออกในเดือนสิง",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/meta-ai.jpg"
- },
- {
-  "title": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean",
-  "link": "https://www.blognone.com/node/152461",
-  "source": "Blognone News",
-  "published": "2026-12-19T18:47:07+00:00",
-  "summary": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean Body Anthropic ปล่อยซอร์สโค้ดโครงการภาษา Rattle เป็นภาษาสำหรับเขียนโปรแกรมที่ต้องการการตรวจสอบความถูกต้องอย่างละเอียด พร้อมกับรับรองความปลอ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-25.webp",
-  "imgTried": true
  },
  {
   "title": "แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน",
@@ -2313,16 +2324,6 @@
   "summary": "Tomorrowland Thailand 2026 ดูย้อนหลังได้ที่ไหน? เซ็ตการ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/tomorrowland-thailand-2026-replay-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "5 วีรกรรม AI สร้างปัญหา ที่ไม่ช่วยงาน แต่กลับสร้างเรื่องให้บริษัท",
-  "link": "https://it24hrs.com/2026/ai-trouble-problems/",
-  "source": "IT 24HRS",
-  "published": "2026-12-14T11:14:08+00:00",
-  "summary": "AI สร้างปัญหาได้ใหญ่กว่าที่คุณคิด? ถึงเป็นบริษัทยักษ์ให […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/ai-trouble-problems.png",
   "imgTried": true
  },
  {
