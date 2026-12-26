@@ -1,5 +1,45 @@
 [
  {
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-26T18:25:12+00:00",
+  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+  "imgTried": true
+ },
+ {
+  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "source": "BleepingComputer",
+  "published": "2026-12-26T16:49:38+00:00",
+  "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+  "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "source": "BleepingComputer",
+  "published": "2026-12-26T15:32:34+00:00",
+  "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency wi",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+  "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+  "source": "BleepingComputer",
+  "published": "2026-12-26T14:31:40+00:00",
+  "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "source": "The Hacker News",
@@ -1735,36 +1775,6 @@
   "imgTried": true
  },
  {
-  "title": "LastPass warns of new phishing attacks targeting master passwords",
-  "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T16:01:21+00:00",
-  "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg",
-  "imgTried": true
- },
- {
-  "title": "Coinbase data breach exposes customer KYC verification information",
-  "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T15:26:55+00:00",
-  "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
-  "imgTried": true
- },
- {
-  "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-  "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T15:26:55+00:00",
-  "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
-  "imgTried": true
- },
- {
   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
   "source": "TechCrunch AI",
@@ -1954,16 +1964,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ping-Identity-PingAM-CVE-2026-133146-1024x576.jpg"
- },
- {
-  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-  "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-20T16:10:00+00:00",
-  "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-  "imgTried": true
  },
  {
   "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
