@@ -1,5 +1,24 @@
 [
  {
+  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+  "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+  "source": "The Hacker News",
+  "published": "2026-12-26T08:47:44+00:00",
+  "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg"
+ },
+ {
+  "title": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkw2RGF1Z09fZ2JJQjFtT0pyR2djWTViTDRjMlZMd24zQ0VFQUlqb3Y0UnZtX3lNbjEzZHI4S1QwQVZxOTM5cXp1a0U4QnZsdFVyU0xKZ05nTGk0ZnpiSmI2cnMxaHFMYUE1NWVEakpzSmVnZzN4cTFFR3hVemtocl9DMlB6R0xldUhV?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-26T07:40:54+00:00",
+  "summary": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย FinanceFeeds",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "source": "The Hacker News",
@@ -96,6 +115,16 @@
   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
+ },
+ {
+  "title": "Lido ถอน Validator ของ Launchnodes หลังถูกเจาะระบบ คาดมี ETH อยู่ราว $289 ล้าน - Siam Blockchain",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2R5cTJ1aF9nV2h4Q0VfUE9hTFl1Z3NHVldfVndjUGZVeDdMc2xtWWYzSnRuR1Y5bE8wOW44NFVLVHZTVEpydThtWngxbTJ6WXN2ZUlYZ1Via0QyRTFVUXVHdGt1LUZPZnpibmFaMUFWMTFLV2pEZ1FzUElXMkQ2c1ZTRHM1R2lHay1WZVNvQlMwNEVlUTE4U3R6dmc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T22:02:39+00:00",
+  "summary": "Lido ถอน Validator ของ Launchnodes หลังถูกเจาะระบบ คาดมี ETH อยู่ราว $289 ล้าน Siam Blockchain",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -205,6 +234,16 @@
  {
   "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95MjFSak5jZHRUeW5JSDhDenVxbUZkM3pDQ0NXd2dCRlZoNFg5NXVvMVJKdElvZ2NKRlZpVHptcmJaWTgyYjkxemlCUk1kVlZwODJiaUxnQzRXOW01dGhDZEx2cjZpaFRncUV4elBVc2Y?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T09:00:29+00:00",
+  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hZEN3U21Fa0VqOHRieVFLZmg3MlVFTW9DS2dKWng1YmJhNG1XNURVOXJXaXFydlpLS2NWUFhRanZMQ25SUEt3N3VTczZMaUtyemg5dmtCdW1FYjNMWTdwUTlnU0FEWEQtazFUU2cza0k?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-25T09:00:29+00:00",
   "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
@@ -1148,15 +1187,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
  },
  {
-  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-  "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T08:06:55+00:00",
-  "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg"
- },
- {
   "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
   "link": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/",
   "source": "Cyber News by thaicert.or.th",
@@ -1544,36 +1574,6 @@
   "summary": "กล้องวงจรปิด (CCTV) เป็นอุปกรณ์สำคัญที่ช่วยดูแลความปลอด […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/5-signs-need-to-replace-cctv-security-camera-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Satya Nadella วิจารณ์ห้องทดลอง AI สร้างวิกฤตความปลอดภัยแล้วหาผลประโยชน์ - iMoD",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2s5QjRTTnlza2txUlRZc3NOcUhvbk14VVE2WHFNckhfSWZGZThQNG1vb1lTRVVVWGFYdU94RjRaRjZnVXNKM2FBQ3NBTEpTU0l4MGxyVnNwTWdXVFFOa2NHU2xGbkMxWDUzTDZHTHZxSmNpM1A0d3BqMEhGOGIzMXVYM2Q5MEU?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T06:31:08+00:00",
-  "summary": "Satya Nadella วิจารณ์ห้องทดลอง AI สร้างวิกฤตความปลอดภัยแล้วหาผลประโยชน์ iMoD",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Bybit เผยแพร่งานวิจัยจาก Security Lab เกี่ยวกับความเสี่ยงจากการอนุมัติสิทธิ์กระเป๋าเงินในธุรกรรม USDT - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTRQY3lDbGVBOFZ1dFRVTWZzZnJSd0lSY0k2WVhYa1ZzLWNuZ0UwZEN3M0ZWOUsweVJmRzlkQ3hTcUY3dGN1WmFXSGxNUmQxMmgxX25zdnR0QzZJQVdrV0U2aG8zeTdPOTE0eWh0dnhBdDZkaEtaLTlsY1JFV1libzhfREFleFVoejFXczN5U0hPaXBxM0hqdmo2NA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T04:02:33+00:00",
-  "summary": "Bybit เผยแพร่งานวิจัยจาก Security Lab เกี่ยวกับความเสี่ยงจากการอนุมัติสิทธิ์กระเป๋าเงินในธุรกรรม USDT Traders Union",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ19ERWtCT01OMkw4NjlIZHJJSEY4MlVkZmVkeDI1bWs1T2gwYjlSb3hENFhyZkEybzlmSGtodEpRTzRiRi1LbHFvMEFmTWQyZ2NZLWZzVE5aLWtYaWpRclZnb29TNE5Tb05QNnZBOA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T02:35:03+00:00",
-  "summary": "มองเทรนด์ AI Cyber Attack เมื่อสงครามไซเบอร์ก้าวพ้นหน้าจอ จาก ‘ความเร็วระดับนาที’ สู่ ‘วิกฤตความมั่นคง’ ที่ไทยต้องรับมือ thestandard.co",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
