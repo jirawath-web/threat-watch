@@ -1,5 +1,25 @@
 [
  {
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-26T21:30:32+00:00",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "WSJ แฉ Binance เคยถูกละเมิดความปลอดภัย ก่อนถูกโจรกรรม 6.3 พันล้านดอลลาร์ - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRTVyQ1QzUnVCekFhZjA0RnhPdGhFN0w5Tk9rUU9PdXFzaG9LSk1BdWlfMkk4eWo4Z3laT0p2bzVPS2xSMEF6eUYzZHV4X3JETFRyb0lSUWxTR2NiSmFxRkNyc2RqWkNWOS1aQXJiR1cxX3Jhc0U2RFJmcFZHUW40VFlVZ0ZBWUctVDhIS3paNndTSEtCS0dEOHJtaENUV1duY3VoX1Z5VmxEanIwUHdzUU1yQ2RtNDVQZU9QUjk1OA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-26T21:27:52+00:00",
+  "summary": "WSJ แฉ Binance เคยถูกละเมิดความปลอดภัย ก่อนถูกโจรกรรม 6.3 พันล้านดอลลาร์ Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "source": "TechCrunch AI",
@@ -1570,16 +1590,6 @@
   "imgTried": true
  },
  {
-  "title": "ตลาด Security โต ไทยซีคอม เร่งเกมรุก ดาต้าเซ็นเตอร์-บ้านพักอาศัย ดันรายได้ 2,000 ล้าน - Thansettakij",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcHdIUDczMC11VGw3YTlvdHZTTjFLaTNhWkFCY1l5NnhXekU5U3ZzZnZmUDJLQnVBbFllSW1zVU5nVVVkR2NQNGJObzNKVDVvWGJIb2JTSy1ZYU9mVG51dS02cEY?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T08:26:00+00:00",
-  "summary": "ตลาด Security โต ไทยซีคอม เร่งเกมรุก ดาต้าเซ็นเตอร์-บ้านพักอาศัย ดันรายได้ 2,000 ล้าน Thansettakij",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
   "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-leaderboardcoup-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1-ai/",
   "source": "Cyber News by thaicert.or.th",
@@ -1944,16 +1954,6 @@
   "summary": "The House could take up the bill on Monday.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-  "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-20T17:26:34+00:00",
-  "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
   "imgTried": true
  },
  {
