@@ -1,5 +1,24 @@
 [
  {
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-25T23:25:29+00:00",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+  "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "source": "The Hacker News",
+  "published": "2026-12-25T22:10:54+00:00",
+  "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
+ },
+ {
   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
   "source": "The Hacker News",
@@ -97,6 +116,16 @@
  {
   "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42djJRbTVtdzR5YTVfMXl2S05FQjNMcjdoRXBfOGltbGg5VFp1VHRaMlZsLTFiajZmX3BId1pQY3BDMjNSRUtjejY4SVRBTW9uVUZXdjIyWWdZNURMWmt0ZTd0ZHlWMk05YmJ6SEoxN1c1Zw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-25T09:00:29+00:00",
+  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95MjFSak5jZHRUeW5JSDhDenVxbUZkM3pDQ0NXd2dCRlZoNFg5NXVvMVJKdElvZ2NKRlZpVHptcmJaWTgyYjkxemlCUk1kVlZwODJiaUxnQzRXOW01dGhDZEx2cjZpaFRncUV4elBVc2Y?oc=5",
   "source": "Google News: Security",
   "published": "2026-12-25T09:00:29+00:00",
   "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
@@ -1231,15 +1260,6 @@
   "imgTried": true
  },
  {
-  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-  "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-  "source": "The Hacker News",
-  "published": "2026-12-22T17:31:20+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
- },
- {
   "title": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น",
   "link": "https://www.blognone.com/node/152476",
   "source": "Blognone News",
@@ -1514,16 +1534,6 @@
   "summary": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ 3D Body Anthropic อัปเดตโมเดล AI สองรุ่นได้แก่ Claude Opus 5.6 และ Claude Sonnet 5.6 โดยเน้นเพิ่มความสามารถในงานเขียนโค้ด งานออกแบบ และงานวิ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
-  "imgTried": true
- },
- {
-  "title": "Thai SECOM หารือเชิงกลยุทธ์ร่วมกับ AVTEL เสริมแกร่งศักยภาพความปลอดภัย Data Center ในไทย - MThai.com",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TcnBUdFVNVDZUNUNNdlY2THlqNDdtRl9IUHI0bl9KMWdFMzh6bDItV2R1ZjI5VVVvdThnTlRsbkQ4cWFHdnpXbVVnNFFFQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T00:40:00+00:00",
-  "summary": "Thai SECOM หารือเชิงกลยุทธ์ร่วมกับ AVTEL เสริมแกร่งศักยภาพความปลอดภัย Data Center ในไทย MThai.com",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1982,16 +1992,6 @@
   "summary": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี Body Meta เปิดตัวโมเดล Muse Glimmer 1.5 โมเดลที่ออกแบบมาเพื่อรันแบบโลคอลในพีซีหรือแมค เป็นเวอร์ชันอัพเกรดจาก Muse Glimmer 1.0 ที่ออกในเดือนสิง",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-11/meta-ai.jpg"
- },
- {
-  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-  "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-19T20:43:28+00:00",
-  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-  "imgTried": true
  },
  {
   "title": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean",
