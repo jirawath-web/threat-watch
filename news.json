@@ -1,5 +1,25 @@
 [
  {
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-27T22:15:00+00:00",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-27T19:32:22+00:00",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "imgTried": true
+ },
+ {
   "title": "Asia-Pacific ends 2026 on high cyber alert",
   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
   "source": "TechCrunch AI",
@@ -2019,26 +2039,6 @@
   "summary": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด Body Elon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
-  "imgTried": true
- },
- {
-  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-  "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T01:00:00+00:00",
-  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "‘Dune’ director says ‘there’s no AI in the film’",
-  "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-20T21:48:42+00:00",
-  "summary": "\"If it replaces human creativity, then there's a problem.\"",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
   "imgTried": true
  },
  {
