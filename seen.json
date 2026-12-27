@@ -1,12 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUXdjbVVhMzc2ZGRDNmZaWm5sVXN3eHZPT2J2Z3NNbGc4bW5NZVRlNTQ2cUxwN1dDcE1TT3ltQi1TaFpnWE9OM1ExUFF2M0RLajV1YmlyRXQwaTJ3WHN6NXc1THNSejhxQ2VTVlRiOHhNZ3hrblBETXZ0UWs5aUVOdG5EYlg4UEV5U3NSXzlhNnZreHBldFV6S0J5OVREUUwtRWZ6TnJGYw?oc=5",
- "https://www.thaicert.or.th/2026/12/05/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-13/",
- "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXZoZUM4RF9RV2tzdWs5UVRqTi0tM0lieDM5SnlPNklmekhJLUpSWGl3eVF1UFZTYnZWYTE5Y1hiOThha3hCZTRJby1oT3V2M3VYTVZtYTVOWVNhdzBMaGQybmRudDk1bGhBcXVLMU1sYTh2RE9kYU10WGdxRXkyLUEyendidw?oc=5",
- "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
- "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbGFOMDF1Qk53YzBhNXZpY09aZmNPRDA0eExUU2V6aEw3RTA1cHRyR2lZSjhkaURxaW1reUtPaVNHbTNvY0Q0cTdqYWVocmNhTWVjY2tFNGVHRG56NGxDUldvelRpenFCcUpHODBScXRBeVRkMXVEc3h2NWJWcVh4R2tjTDVqc2dRUEQwU1JUdVFWU2FHcUpvM1VLZklfWl96b1ZPek9Vem8xQzEz?oc=5",
- "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXBhdXNkVUZzVDVjUU5BTjlEUzdJdlJHTEMyeDRhUTVUaWo2OVB2UlZwTG9PNDJMc1VrQ0VRU21XQjhiLXdBdEtkZXhyWHZIRkNZeFZyWXk3by1hSkdLcWR4UWpwcnlIdURnOHRrdkhNWWs5YlE1OTcxRHZGcl9IcGxsNkdFUnQyRFRQSlNpWmdwbGVz0gGaAUFVX3lxTE5yall4OVlkN3kxRDgybHpfOW5WRGdMNTdkN1o2WG5YeURSdE10RTNaRXRBZzZ0Y0cwbzNJbXJ5Tjhhc0FkbzBNZ0pBY3RBaGF4WVg3WWV4UGFlMHdaVFBpX1R3NEl5cm5ya3dGZFBTQzRpaEhsYkl0azdVdG5yTnNGdHJyTi1PWFVtUXljSTBIZDFEdnBCNkxfSHc?oc=5",
- "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcEdHbU1BanJET1o4TVVHcndmd1Z1eDYxZ00zaU95dXE3SXQ1NDRCOXJGMlBIclNSSFpWU0lNVTloTzNveEVmQnFwZGNLSmFaN3AydzJfaWt5ZHUxVk5PbGZIOHhXbTVIS2JnQ1NpdXFDYmpzQUsyQUZTblJPRDlRaEpFeG5EbzAybkhQSmpzVXhEbUxXaXV6Ry1fRlM5SFYtTm9CaUhmeDU5Y1VXLXFnay1XQVRRajk0YWwzYw?oc=5",
- "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3RlcDlDeDFxa1NWbWdDUEdWS09hTGpHZ1J2ZEp2Mkk4R2NfalFxNk5RS3FzbVE0a0k2MXhMWWRrVlRwNDEtaExsbnV1NVpOVWJzNHBMZmktMmYtNUtWRHNGUG9yem1YcmNjdmNveS1FMUx2NWdGX1NKaHZrVkhaa1czWFJYU2MwNENONXowbXFrVUhTVmtOeGJSVE14NWc?oc=5",
  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3V2SjZhMElLeVpyVFlmREx5X19QajI3VzluLWw5VGZ0RW84X1ItdFc3TXpBaGpxZ0wwYzlXV1Y1S0c1N3FtSy1CRENGRThfR1FGb3JodGhvXzlmZXZmcm9kdjBPVE1XMWJyRzY3bmRZckVBQ1ROTnI3b3dDSDE4ZXR6Z0FyMzhITjB2cnVMcw?oc=5",
  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XWEZUY1Y4dVRGdU0wS3lPN2UxQ3pkbG5zM3V6TVNJTVRQQ3ZyMkhLYzlFOUJYSnE4eElELVRaa2lqOWNQM21ONXJOZUlRZXNKdkJPRFB0Q2c4NlZLOWpxOUZUUUltenY5YVE?oc=5",
  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0U1NwTWcxTHRwMVk5dGZqekpZaUFOcDExeVRvdV9yY2ZKM1NYdlN0R19YZXBQY0pvNXhlQ3EwOWd3THhaTmtFVVEtUmx4dw?oc=5",
@@ -2998,5 +2990,13 @@
  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRTVyQ1QzUnVCekFhZjA0RnhPdGhFN0w5Tk9rUU9PdXFzaG9LSk1BdWlfMkk4eWo4Z3laT0p2bzVPS2xSMEF6eUYzZHV4X3JETFRyb0lSUWxTR2NiSmFxRkNyc2RqWkNWOS1aQXJiR1cxX3Jhc0U2RFJmcFZHUW40VFlVZ0ZBWUctVDhIS3paNndTSEtCS0dEOHJtaENUV1duY3VoX1Z5VmxEanIwUHdzUU1yQ2RtNDVQZU9QUjk1OA?oc=5",
- "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+ "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+ "https://www.blognone.com/node/152498",
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uaFN2YzJSTUhHWHhfb2p4WWU2NkE2SV9ySXVodXZ2UFpCeGhkTTJTVWY2U1VlSGJHbDdtOVVvNFpZMWQ3UWowRkVhOExaMW81alJtcC1QeWsxNnZiclB3UlUxVkZKYkU?oc=5",
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2h1UTJhUzFMWndZUkFOa0d5Y0h6OEo3VHgyZ09lU1NzX0NEYVZWdjZXRk40YmpTclIwdWYzVVhlUEt1RTJDZjhMTGhfRVgxY1Q3OUFWRzdQdDF1YzlrOHdiS1d0SXFQeTFDMkFoUWJTdC1LcVV2VHgwVTctNmJlRm1xMGJydVR6TmhFeHpWQXNJdUJQWEFCV0N5cDhCQQ?oc=5",
+ "https://www.thaicert.or.th/2026/12/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b9%82/",
+ "https://www.thaicert.or.th/2026/12/26/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%82%e0%b8%a3%e0%b8%87/",
+ "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-20/",
+ "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-12/",
+ "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-servicenow-ai-platform/"
 ]

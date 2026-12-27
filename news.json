@@ -1,5 +1,24 @@
 [
  {
+  "title": "ผลสำรวจพบ 74% ของลูกค้า เลิกสนใจโฆษณาแบรนด์สินค้าที่รู้สึกว่าใช้ AI มากไป",
+  "link": "https://www.blognone.com/node/152498",
+  "source": "Blognone News",
+  "published": "2026-12-27T03:46:00+00:00",
+  "summary": "ผลสำรวจพบ 74% ของลูกค้า เลิกสนใจโฆษณาแบรนด์สินค้าที่รู้สึกว่าใช้ AI มากไป Body Canva ออกรายงานผลสำรวจกลุ่มตัวอย่าง 2,827 คน ในหลายประเทศเช่น สหรัฐอเมริกา ฝรั่งเศส ออสเตรเลีย สิงคโปร์ ญี่ปุ่น (ไม่มีไทย) เกี่ยวกับความเห็นข",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/friedchicken_1.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน พบช่องโหว่ในโปรโตคอล SMB บน Windows 11, Windows Server และซอฟต์แวร์ Samba เสี่ยงถูกปลอมแปลงข้อมูลและเข้าถึงไฟล์โดยไม่ได้รับอนุญาต แนะนำให้อัปเดต Samba และตั้งค่าลดความเสี่ยงชั่วคราวบน Windows ทันที",
+  "link": "https://www.thaicert.or.th/2026/12/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b9%82/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-27T01:49:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบช่องโหว่ในโปรโตคอล SMB บน Windows 11, Windows Server และซอฟต์แวร์ Samba เสี่ยงถูกปลอมแปลงข้อมูลและเข้าถึงไฟล์โดยไม่ได้รับอนุญาต แนะนำให้อัป",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/โปรโตคอล-SMB-1024x576.png"
+ },
+ {
   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
   "source": "TechCrunch AI",
@@ -48,6 +67,15 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
   "imgTried": true
+ },
+ {
+  "title": "ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์",
+  "link": "https://www.thaicert.or.th/2026/12/26/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%82%e0%b8%a3%e0%b8%87/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-26T15:04:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ first appeared on Thailand Computer Emergency Response Team (",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มาตรการโรงแรม-936x1024.png"
  },
  {
   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -118,6 +146,15 @@
   "imgTried": true
  },
  {
+  "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Grafana เสี่ยงถูกสั่งประมวลผลคำสั่งที่เป็นอันตราย",
+  "link": "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-20/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-26T03:05:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Grafana เสี่ยงถูกสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailand Computer Emergency Response Team (Tha",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Grafana-1024x597.png"
+ },
+ {
   "title": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี",
   "link": "https://www.blognone.com/node/152493",
   "source": "Blognone News",
@@ -146,6 +183,15 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/meta-muse-network-ai-agents-b.jpeg",
   "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day 2 รายการใน Quantum CatDV Server เสี่ยงถูกสร้างบัญชีผู้ดูแลระบบและสั่งประมวลผลคำสั่งบนเครื่องแม่ข่ายโดยไม่ได้รับอนุญาต",
+  "link": "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-12/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-26T01:05:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day 2 รายการใน Quantum CatDV Server เสี่ยงถูกสร้างบัญชีผู้ดูแลระบบและสั่งประมวลผลคำสั่งบนเครื่องแม่ข่ายโดยไม่ได้รับอน",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Quantum-CatDV-Server-1024x576.png"
  },
  {
   "title": "CVE-2026-110355 imperia CMS: ช่องโหว่ SSTI ระดับวิกฤต 9.2 แก้ไขแล้วในเวอร์ชัน 11.8.0 - OrcaRouter",
@@ -242,6 +288,15 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/netherlands-court-bans-meta-ray-ban-oakley-ai-glasses-b.jpeg",
   "imgTried": true
+ },
+ {
+  "title": "แจ้งเตือน! ช่องโหว่ใน ServiceNow AI Platform ถูกใช้โจมตีแบบ Zero-Day เสี่ยงถูกสั่งรันโค้ดโดยไม่ต้องยืนยันตัวตน ผู้ดูแลระบบควรเร่งอัปเดตแพตช์และตรวจสอบการบุกรุกทันที",
+  "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-servicenow-ai-platform/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-25T12:04:00+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน ServiceNow AI Platform ถูกใช้โจมตีแบบ Zero-Day เสี่ยงถูกสั่งรันโค้ดโดยไม่ต้องยืนยันตัวตน ผู้ดูแลระบบควรเร่งอัปเดตแพตช์และตรวจสอบก",
+  "severity": "critical",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ServiceNow-1024x595.jpg"
  },
  {
   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -760,6 +815,16 @@
   "summary": "crDroid 13.2 เป็นคัสตอมรอมสำหรับคนที่อยากได้ Android 17 พร้อมตัวเลือกปรับแต่งเยอะกว่ารอมเดิมบน Poco F5 (marble) บิลด์ที่พูดถึงนี้ลงวันที่ 23 ธันวาคม 2026 ดูแลโดย Chaitanya และมาพร้อมแพตช์ความปลอดภัยเดือนธันวาคม 2026 ข้อม",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHjk3axQOXBRdHGLyfYXiM-QKSN5_V0xF55PWUg3FcEj9Rt3TPeL6FUVGVKgFCl5ovOc3sj8D6JuaqFVN5pE2cgtLZ9RPKmcevSnnsm_cTfzqx-7mbv9v8UQwJp-swV1fZewSxs7s3boSZxrV_d5rYCO1oEzbfzVNHCTPGBM5FoW6AN3GHA59DqCs03qAG/s72-w640-h410-c/crdroid.png"
+ },
+ {
+  "title": "ญี่ปุ่นเตรียมเพิ่มงบประมาณ สนง.รักษาความปลอดภัยทางทะเลฯ ท่ามกลางความตึงเครียดด้านความมั่นคง - NHKニュース",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uaFN2YzJSTUhHWHhfb2p4WWU2NkE2SV9ySXVodXZ2UFpCeGhkTTJTVWY2U1VlSGJHbDdtOVVvNFpZMWQ3UWowRkVhOExaMW81alJtcC1QeWsxNnZiclB3UlUxVkZKYkU?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-24T08:00:00+00:00",
+  "summary": "ญี่ปุ่นเตรียมเพิ่มงบประมาณ สนง.รักษาความปลอดภัยทางทะเลฯ ท่ามกลางความตึงเครียดด้านความมั่นคง NHKニュース",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "Trellix แก้ไข 3 ช่องโหว่ร้ายแรงในระบบ HX หลังพบการนำช่องโหว่ไปใช้โจมตีจริง",
@@ -1304,6 +1369,16 @@
   "imgTried": true
  },
  {
+  "title": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย - efinanceThai",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2h1UTJhUzFMWndZUkFOa0d5Y0h6OEo3VHgyZ09lU1NzX0NEYVZWdjZXRk40YmpTclIwdWYzVVhlUEt1RTJDZjhMTGhfRVgxY1Q3OUFWRzdQdDF1YzlrOHdiS1d0SXFQeTFDMkFoUWJTdC1LcVV2VHgwVTctNmJlRm1xMGJydVR6TmhFeHpWQXNJdUJQWEFCV0N5cDhCQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-23T05:13:32+00:00",
+  "summary": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย efinanceThai",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร",
   "link": "https://www.blognone.com/node/152477",
   "source": "Blognone News",
@@ -1567,26 +1642,6 @@
   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
-  "imgTried": true
- },
- {
-  "title": "THAI SECOM ชู AI พลิกระบบรักษาความปลอดภัยสู่ยุคไร้คนเฝ้า - posttoday",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZZjBibjhtZGtkdW1saXRuQVdhWGlpTWRXLWN1THFGSENGWU1DeXFpaHMyandPTnNvMzJocXR1bThJV3VMZ2tZVjZmaWZFVlZmUGlB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T09:01:00+00:00",
-  "summary": "THAI SECOM ชู AI พลิกระบบรักษาความปลอดภัยสู่ยุคไร้คนเฝ้า posttoday",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "Cognizant ผนวกรวม Prisma AIRS ของ Palo Alto Networks เข้ากับบริการรักษาความปลอดภัย AI - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjgwa2pNbzdSbzdXT2JpeVpDSF9QQUVuZjBYOVgxUjBEWWVOUm1BWV84ckYwNm1oZWUyRnJ4VHQ0VGxEUEpDbE9xSjBHSlpmNVhuOW5uaVUySEVEenhtT2hCNnZYTjJYREoxRm93Y1BROS1MOVpmS1EzdHo0cTlZMWhiSG42NmlUaGtKWE1paXFOZUloU0dJZHkyamlXSzFnSW1vN1JRNDJUUFJZWVN0XzJTT19Sdw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T08:57:05+00:00",
-  "summary": "Cognizant ผนวกรวม Prisma AIRS ของ Palo Alto Networks เข้ากับบริการรักษาความปลอดภัย AI Moomoo",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1986,16 +2041,6 @@
   "imgTried": true
  },
  {
-  "title": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ",
-  "link": "https://www.blognone.com/node/152466",
-  "source": "Blognone News",
-  "published": "2026-12-20T08:55:00+00:00",
-  "summary": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ Body Grok Build ( Cursor เดิม ) ประกาศเพิ่มความสามารถให้ Cloud Agent โดยเพิ่ม macOS VM และรองรับการรัน Android Emulator ทำให้การสร้างและทดสอบแอ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/grok01.png",
-  "imgTried": true
- },
- {
   "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
   "link": "https://it24hrs.com/2026/chatgpt-skydive-windows-voice-control/",
   "source": "IT 24HRS",
@@ -2015,24 +2060,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Barracuda-Email-Security-Gateway-1024x576.png"
  },
  {
-  "title": "แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน",
-  "link": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-keycloak-%e0%b9%80/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-19T13:18:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน first appeared on Thailand Computer E",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Keycloak-1024x576.jpg"
- },
- {
-  "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-18/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-19T10:18:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Node.js-26-1024x597.png"
- },
- {
   "title": "เปิดตัว GPT-Live-1.2 ให้ ChatGPT มองเห็นคุณและสิ่งรอบข้าง พร้อมคุยโต้ตอบกันได้เลย",
   "link": "https://it24hrs.com/2026/openai-gpt-live-1-2-chatgpt-real-time-video/",
   "source": "IT 24HRS",
@@ -2041,15 +2068,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/openai-gpt-live-1-2-chatgpt-real-time-video-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย",
-  "link": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-vmware-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-19T06:18:00+00:00",
-  "summary": "ดูก่อน ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเต […] The post แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailan",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/VMSA-1024x576.png"
  },
  {
   "title": "Gemini มีกี่รุ่น ออกเมื่อไหร่ เก่งด้านไหน: คู่มือฉบับละเอียดสำหรับคนที่อยากเริ่มใช้งาน",
@@ -2070,15 +2088,6 @@
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gemini-helium__blog-cover.width-1300-640x360.png"
  },
  {
-  "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-7/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T14:44:25+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ first appeared on Thailand Computer Emergency R",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Management-API-1024x576.png"
- },
- {
   "title": "Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว",
   "link": "https://it24hrs.com/2026/meta-muse-ai-glasses-update/",
   "source": "IT 24HRS",
@@ -2087,15 +2096,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/meta-muse-ai-glasses-update-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ",
-  "link": "https://www.thaicert.or.th/2026/12/18/%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87-2/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-18T11:25:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response Te",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/JSON-1024x576.png"
  },
  {
   "title": "AI เจาะรหัส Bitcoin ? นักวิจัยใช้ GPT-6.3 Astra คิดวิธีถอดรหัสได้โดยไม่ต้องใช้ Quantum Computer ในเวลาแค่ 10 ชม.",
