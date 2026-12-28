@@ -1,5 +1,160 @@
 [
  {
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-28T20:33:01+00:00",
+  "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T19:59:35+00:00",
+  "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "พบหนังสือเดินทางจีนใช้กุญแจ RSA ที่ตัวประกอบเฉพาะซ้ำกัน เปิดทางคนร้ายปลอมข้อมูลในชิป",
+  "link": "https://www.blognone.com/node/152503",
+  "source": "Blognone News",
+  "published": "2026-12-28T17:26:07+00:00",
+  "summary": "พบหนังสือเดินทางจีนใช้กุญแจ RSA ที่ตัวประกอบเฉพาะซ้ำกัน เปิดทางคนร้ายปลอมข้อมูลในชิป Body Hanno Böck นักวิจัยด้านความปลอดภัยไซเบอร์รายงานว่ากุญแจ RSA ของทางการจีนที่ใช้ออกหนังสือเดินทางจำนวน 38 ชุดมีการใช้จำนวนเฉพาะซ้ำกั",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-32.webp",
+  "imgTried": true
+ },
+ {
+  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T17:00:39+00:00",
+  "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
+ },
+ {
+  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+  "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T16:27:40+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
+ },
+ {
+  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+  "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T16:09:24+00:00",
+  "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
+ },
+ {
+  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+  "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T16:04:50+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg"
+ },
+ {
+  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+  "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T15:47:05+00:00",
+  "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+ },
+ {
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T15:45:22+00:00",
+  "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic removes Claude app system scanner after privacy backlash",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T15:23:54+00:00",
+  "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft to disable Exchange Online basic auth by default in January",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T14:39:18+00:00",
+  "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ลามมาถึงวงการการศึกษา มหาวิทยาลัยแอริโซนาถูกแฮกต้องปิดระบบทั้งอีเมลและระบบภายในจนต้องเลื่อนเปิดเทอม",
+  "link": "https://www.blognone.com/node/152502",
+  "source": "Blognone News",
+  "published": "2026-12-28T13:30:14+00:00",
+  "summary": "ลามมาถึงวงการการศึกษา มหาวิทยาลัยแอริโซนาถูกแฮกต้องปิดระบบทั้งอีเมลและระบบภายในจนต้องเลื่อนเปิดเทอม Body มหาวิทยาลัยแอริโซนารายงานเหตุถูกโจมตีไซเบอร์จนตอนนี้ระบบต่างๆ ปิดตัวลงแทบทั้งหมด กระทบการลงทะเบียน, ระบบข้อมูลสุขภา",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-31.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Microsoft Teams now lets admins block custom file extensions",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T13:28:56+00:00",
+  "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Academic publishing giant Springer Nature hit by cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T12:23:41+00:00",
+  "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Gmail เตรียมยกเลิก POP และ Gmailify ใครได้รับผลกระทบ ต้องทำอย่างไร?",
+  "link": "https://it24hrs.com/2026/gmail-discontinue-pop-gmailify-january-2027/",
+  "source": "IT 24HRS",
+  "published": "2026-12-28T11:41:54+00:00",
+  "summary": "Gmail เตรียมยกเลิก POP และ Gmailify 2 ฟีเจอร์สำคัญในเดื […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/gmail-discontinue-pop-gmailify-january-2027-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Can a word-guessing game keep AI under control?",
+  "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-28T08:55:00+00:00",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
   "title": "สมอ. ไฟเขียว 35 มาตรฐานใหม่ คุมเข้มภัยไซเบอร์ -IoT รับเศรษฐกิจยุคดิจิทัล - thansettakij",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ZDlhd3djRXZ4Q2xNSmZvR3RHMjU4bmZzUWhkZ2FZVmdGU1BNQTBDQ2Qza2R6cmtSQjBidGR1NC1YRVdCZ3czdkVkcHprOUhUN09EbVBB?oc=5",
   "source": "Google News: Security",
@@ -178,6 +333,16 @@
   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Financial Security Institute ของเกาหลีใต้ขยายหน่วยรับมือเหตุฉุกเฉินด้านความมั่นคงปลอดภัยไซเบอร์ เสริมความพร้อมรับมือภัยคุกคามจาก AI | ข่าวคริปโตของ WEEX - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVVRNR3NyZ1lFQ2lSNzhTNE1vaHlOTDRpWXQwRU9hb0pCSEVKeUl6dGlVOU9kQzgzRWppak5oalRldVRkTzVDalBVRmJpTXpEZDN0eDBPejNqMWZLUDYxV1Nvd2xwUFpHeVZScVBVZXJDdXpaQVFLempoRTBVdFEyVERaejFxMjNkR3drdTQ5V1lvUzBPSnZKM0Jsd0FEX0diamVXMTJ4Y0l4WU96eHBINGlZY0R1eTJOSVhBVDVlRmVfTFc4eEFzeWNwa2wtRUNNU0J0YXVYYWhTREFuelRCczl6MUZZMzZxWUUyN1Y5eHdEVWhxcXlSblFldHZXMTBLODJzeG9HU2tIa1BH?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-27T11:37:23+00:00",
+  "summary": "Financial Security Institute ของเกาหลีใต้ขยายหน่วยรับมือเหตุฉุกเฉินด้านความมั่นคงปลอดภัยไซเบอร์ เสริมความพร้อมรับมือภัยคุกคามจาก AI | ข่าวคริปโตของ WEEX WEEX",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1325,33 +1490,6 @@
   "imgTried": true
  },
  {
-  "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-  "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T16:09:00+00:00",
-  "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
- },
- {
-  "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-  "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T15:43:25+00:00",
-  "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
- },
- {
-  "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-  "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T15:29:06+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
- },
- {
   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
   "source": "BleepingComputer",
@@ -1400,24 +1538,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/finno_1.jpg",
   "imgTried": true
- },
- {
-  "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-  "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T12:56:04+00:00",
-  "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
- },
- {
-  "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-  "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T12:16:48+00:00",
-  "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
  },
  {
   "title": "DUGA ประกาศผล X Campus Ads Idea Contest 2026 ทีมลูบแมว มมส. คว้าแชมป์ไวรัลคลิปโฆษณาปีที่ 9 [Guest Post]",
@@ -1541,16 +1661,6 @@
   "summary": "Google เปิดตัว Google Antigravity แอปพลิเคชันสำหรับสั่ง […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-antigravity-mobile-android-ios-ai-coding-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย - efin.finance",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNzVDJPNFUxMl9tZEstbjJ3RWhTSHJVTVFQOElGek9ScFVBb1c1LUhXczRiZEFlcVZ4U25vRjEtaXRwZERQREVGakNSU0dDWXF0dkJBc3Rxd1pOdTV0NzVLZDlNY2NjWTdqVmhkU1I3bk9ia21CVHZDdTVZdW84LURqQmRYRHBUMnB5ejR4MEZJTnNXMnNYdWRlTXhwLWtGSlY5QUJ3?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T05:18:25+00:00",
-  "summary": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย efin.finance",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1690,16 +1800,6 @@
   "imgTried": true
  },
  {
-  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-  "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T15:36:47+00:00",
-  "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
-  "imgTried": true
- },
- {
   "title": "Are we in the middle of the next crypto war?",
   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
   "source": "TechCrunch AI",
@@ -1720,16 +1820,6 @@
   "imgTried": true
  },
  {
-  "title": "Archetyp dark web marketplace admin gets nine years in prison",
-  "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T12:17:34+00:00",
-  "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg",
-  "imgTried": true
- },
- {
   "title": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง",
   "link": "https://www.blognone.com/node/152474",
   "source": "Blognone News",
@@ -1737,16 +1827,6 @@
   "summary": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง Body Meta เปิดตัว Muse Network ที่ทำให้ผู้ช่วย AI Muse ของผู้ใช้งานแต่ละคนสามารถเชื่อมต่อและคุยกับ Muse ของเพื่อนได้ แนวคิ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5535.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-  "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T11:11:31+00:00",
-  "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
   "imgTried": true
  },
  {
@@ -1767,26 +1847,6 @@
   "summary": "บัญชี Social ถูกแฮกได้ไง? ทั้งที่คุณไม่เคยบอกรหัสผ่านใค […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/how-social-media-accounts-hack01.png",
-  "imgTried": true
- },
- {
-  "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-  "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T10:05:05+00:00",
-  "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-  "severity": "critical",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
-  "imgTried": true
- },
- {
-  "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-  "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T09:01:11+00:00",
-  "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
   "imgTried": true
  },
  {
@@ -1863,16 +1923,6 @@
   "summary": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดล AI รุ่นใหม่ที่ทำงานได้ดีขึ้นในงานเขียนโค้ด การวิเคราะห์ และงานออกแบบ ในราคาต่อ token เท่ารุ่นก่อน พร้อม safeguard ที่เข้มงวดในกลุ่มงานความเสี่ยงสูง และเปิดให้",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/claude-opus-sonnet-5-6-banner-img-640x336.jpg"
- },
- {
-  "title": "Yazio data breach exposes personal data of 26.5 million users",
-  "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-  "source": "BleepingComputer",
-  "published": "2026-12-21T23:00:16+00:00",
-  "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/YAZIO.jpg",
-  "imgTried": true
  },
  {
   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -1965,26 +2015,6 @@
   "imgTried": true
  },
  {
-  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-  "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T14:52:36+00:00",
-  "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-  "imgTried": true
- },
- {
-  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T14:34:10+00:00",
-  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
   "title": "22 ธันวาคม 2569 วันเหมายัน กลางคืนยาวที่สุดในรอบปี",
   "link": "https://it24hrs.com/2026/winter-solstice-2026-longest-night/",
   "source": "IT 24HRS",
@@ -2051,16 +2081,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-8-1024x768.png"
  },
  {
-  "title": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้",
-  "link": "https://www.blognone.com/node/152470",
-  "source": "Blognone News",
-  "published": "2026-12-21T06:30:46+00:00",
-  "summary": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้ Body ธนาคารในบังกลาเทศอย่างน้อย 10 ธนาคาร ประกาศมาตรการความปลอดภัยไซเบอร์เพิ่มเติม และหลายแห่งเลือกปิดบริการออนไลน์ไปทั้งหมด",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-26.webp",
-  "imgTried": true
- },
- {
   "title": "วางรากฐาน Enterprise AI บน Infrastructure ที่องค์กรควบคุมได้จริง",
   "link": "https://www.techtalkthai.com/architecting-enterprise-ai-on-infrastructure-you-control-with-kirz-and-hpe/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -2068,16 +2088,6 @@
   "summary": "สิ่งที่เป็นประเด็นขององค์กรไม่ใช่แค่โมเดล AI นั้นจะเก่งแค่ไหน แต่ต้องคำนึงถึงความคุ้มค่าและความมั่นคงปลอดภัยควบคู่กัน ในงานสัมมนา AI & Tech Forum Bangkok 2026 by TechTalkThai ทาง KIRZ และ HPE ได้มาแนะนำการวางรากฐาน Infra",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT_ATF26_Article_KIRZ_HPE_1-640x335.jpg"
- },
- {
-  "title": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด",
-  "link": "https://www.blognone.com/node/152469",
-  "source": "Blognone News",
-  "published": "2026-12-21T01:42:46+00:00",
-  "summary": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด Body Elon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
-  "imgTried": true
  },
  {
   "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
@@ -2314,16 +2324,6 @@
   "summary": "Google เปิดตัว Lyria 4 โมเดล AI สร้างเพลงรุ่นใหม่จาก Go […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "K-ETA ข้อมูลรั่วราว 12,000 คน เกาหลีใต้เตรียมแจ้งผู้ได้รับผลกระทบรายบุคคล",
-  "link": "https://it24hrs.com/2026/k-eta-data-breach-2026/",
-  "source": "IT 24HRS",
-  "published": "2026-12-15T12:45:52+00:00",
-  "summary": "ระบบ K-ETA ข้อมูลรั่ว! กระทรวงยุติธรรมเกาหลีใต้ยืนยันว่ […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/k-eta-data-breach-2026-b.jpeg",
   "imgTried": true
  },
  {
