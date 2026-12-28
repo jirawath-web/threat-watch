@@ -1,5 +1,59 @@
 [
  {
+  "title": "แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน",
+  "link": "https://www.thaicert.or.th/2026/12/28/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-pre-authentication-rce/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-28T06:27:05+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Com",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/recreate-container-1024x576.png"
+ },
+ {
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T05:46:55+00:00",
+  "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first ",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
+ },
+ {
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T04:34:56+00:00",
+  "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its ",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
+ },
+ {
+  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+  "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T04:16:20+00:00",
+  "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
+ },
+ {
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+  "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T03:49:24+00:00",
+  "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
+ },
+ {
+  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+  "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+  "source": "The Hacker News",
+  "published": "2026-12-28T03:04:29+00:00",
+  "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
+ },
+ {
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "source": "TechCrunch AI",
@@ -1289,33 +1343,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
  },
  {
-  "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-  "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T12:09:21+00:00",
-  "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
- },
- {
-  "title": "Why Helpdesk Verification Has to Work Both Ways",
-  "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T11:43:04+00:00",
-  "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg"
- },
- {
-  "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-  "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T11:41:17+00:00",
-  "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg"
- },
- {
   "title": "DUGA ประกาศผล X Campus Ads Idea Contest 2026 ทีมลูบแมว มมส. คว้าแชมป์ไวรัลคลิปโฆษณาปีที่ 9 [Guest Post]",
   "link": "https://www.techtalkthai.com/duga-announces-x-campus-ads-idea-contest-2026-awards/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1352,15 +1379,6 @@
   "summary": "เมื่อวันที่ 17 ธันวาคม 2569 งาน H3C Thailand Partner Summit 2026 จัดขึ้นอย่างประสบความสำเร็จ ณ กรุงเทพฯ โดยมีผู้แทนจากภาครัฐและภาคธุรกิจของไทย องค์กรชั้นนำจากหลากหลายอุตสาหกรรม และพันธมิตรในระบบนิเวศทางธุรกิจเข้าร่วมงานเ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-H3C-640x335.png"
- },
- {
-  "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-  "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T10:00:46+00:00",
-  "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg"
  },
  {
   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -1400,15 +1418,6 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
   "imgTried": true
- },
- {
-  "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-  "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T08:21:46+00:00",
-  "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
  },
  {
   "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
@@ -2049,15 +2058,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
   "imgTried": true
- },
- {
-  "title": "เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน",
-  "link": "https://www.thaicert.or.th/2026/12/20/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-ping-identity-pingam-cve-2026-133146-%e0%b9%80/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-20T16:33:00+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ping-Identity-PingAM-CVE-2026-133146-1024x576.jpg"
  },
  {
   "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
