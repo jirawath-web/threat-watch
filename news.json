@@ -1,5 +1,72 @@
 [
  {
+  "title": "สมอ. ไฟเขียว 35 มาตรฐานใหม่ คุมเข้มภัยไซเบอร์ -IoT รับเศรษฐกิจยุคดิจิทัล - thansettakij",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ZDlhd3djRXZ4Q2xNSmZvR3RHMjU4bmZzUWhkZ2FZVmdGU1BNQTBDQ2Qza2R6cmtSQjBidGR1NC1YRVdCZ3czdkVkcHprOUhUN09EbVBB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T08:49:00+00:00",
+  "summary": "สมอ. ไฟเขียว 35 มาตรฐานใหม่ คุมเข้มภัยไซเบอร์ -IoT รับเศรษฐกิจยุคดิจิทัล thansettakij",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "มาแล้ว!! หุ่นยนต์ฮิวแมนนอยด์สายพันธุ์ไทยตัวแรก ARUN-T42",
+  "link": "https://it24hrs.com/2026/arun-t42-thai-first-humanoid-robot/",
+  "source": "IT 24HRS",
+  "published": "2026-12-28T07:15:38+00:00",
+  "summary": "ARUN-T42 หุ่นยนต์ฮิวแมนนอยด์สายพันธุ์ไทย สูง 177 เซนติเ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/arun-t42-thai-first-humanoid-robot99.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Google พบ Backdoor ใน Anacron บน Linux เสี่ยงถูกยกระดับสิทธิ์เป็น Root",
+  "link": "https://www.thaicert.or.th/2026/12/28/google-%e0%b8%9e%e0%b8%9a-backdoor-%e0%b9%83%e0%b8%99-anacron-%e0%b8%9a%e0%b8%99-linux-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88%e0%b8%a2%e0%b8%87%e0%b8%96%e0%b8%b9%e0%b8%81%e0%b8%a2%e0%b8%81%e0%b8%a3/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-28T07:12:00+00:00",
+  "summary": "711/69 (IT) ประจำวันจันทร์ที่ 28 ธันวาคม 2569 นักวิจัยด […] The post Google พบ Backdoor ใน Anacron บน Linux เสี่ยงถูกยกระดับสิทธิ์เป็น Root first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-13-1024x768.png"
+ },
+ {
+  "title": "Orlando Health ยืนยันเหตุโจมตีทางไซเบอร์ที่เกี่ยวข้องกับเครื่องมือ AI ชื่อ ARTEX ส่งผลกระทบต่อระบบสารสนเทศของโรงพยาบาล",
+  "link": "https://www.thaicert.or.th/2026/12/28/orlando-health-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%8b/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-28T07:11:00+00:00",
+  "summary": "710/69 (IT) ประจำวันจันทร์ที่ 28 ธันวาคม 2569 Orlando H […] The post Orlando Health ยืนยันเหตุโจมตีทางไซเบอร์ที่เกี่ยวข้องกับเครื่องมือ AI ชื่อ ARTEX ส่งผลกระทบต่อระบบสารสนเทศของโรงพยาบาล first appeared on Thailand Compu",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-13-1024x768.png"
+ },
+ {
+  "title": "เตือนภัยบอตเน็ต MOTT.ADB โจมตีมือถือและกล่องทีวี Android ทั่วโลก",
+  "link": "https://www.thaicert.or.th/2026/12/28/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9a%e0%b8%ad%e0%b8%95%e0%b9%80%e0%b8%99%e0%b9%87%e0%b8%95-mott-adb-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%a1/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-28T07:10:00+00:00",
+  "summary": "709/69 (IT) ประจำวันจันทร์ที่ 28 ธันวาคม 2569 นักวิจัยจ […] The post เตือนภัยบอตเน็ต MOTT.ADB โจมตีมือถือและกล่องทีวี Android ทั่วโลก first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-12-1024x768.png"
+ },
+ {
+  "title": "เมื่อองค์กรต้องเลือกระหว่าง AI กับคน - bangkokbiznews",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QR3o4NlBOV244dWU5RFFXc3JpWDgxWllYU3pOU29QbjBKQUp4ZFpfMTFoZU9Sb1RGemUxWjI2X04zNVFMZ0lIZW83QXBWZEdJcXZETlpjbXhhLS1yak11TDFn?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T07:00:00+00:00",
+  "summary": "เมื่อองค์กรต้องเลือกระหว่าง AI กับคน bangkokbiznews",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Maybank สิงคโปร์ถูกแฮก คนร้ายสั่งโอนเงินออกจากบัญชีผู้ใช้ 138 คน, ความเสียหาย 6 ล้านบาท",
+  "link": "https://www.blognone.com/node/152500",
+  "source": "Blognone News",
+  "published": "2026-12-28T06:27:26+00:00",
+  "summary": "Maybank สิงคโปร์ถูกแฮก คนร้ายสั่งโอนเงินออกจากบัญชีผู้ใช้ 138 คน, ความเสียหาย 6 ล้านบาท Body Maybank ในสิงคโปร์รายงานว่าบริการเว็บ Maybank2u ถูกแฮก และคนร้ายเข้าถึงข้อมูลบัญชีลูกค้าได้ 1,160 ราย จากนั้นสั่งโอนเงินของลูกค",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-30.webp",
+  "imgTried": true
+ },
+ {
   "title": "แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน",
   "link": "https://www.thaicert.or.th/2026/12/28/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-pre-authentication-rce/",
   "source": "Cyber News by thaicert.or.th",
@@ -13,7 +80,7 @@
   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
   "source": "The Hacker News",
   "published": "2026-12-28T05:46:55+00:00",
-  "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first ",
+  "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
  },
@@ -22,7 +89,7 @@
   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
   "source": "The Hacker News",
   "published": "2026-12-28T04:34:56+00:00",
-  "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its ",
+  "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
  },
@@ -71,6 +138,16 @@
   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "imgTried": true
+ },
+ {
+  "title": "โพสต์ทั้งหมด | พม. เปิดแนวคิด Human Security 2.0 ป้องกันก่อนเกิดวิกฤต - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ITHpwUzF1OXNXeGRGNjdIZld2aTdJVzdici1NcmVzQU9wcVNRWlFxYXFISU41WnA5dnpLT25zSi1yS0RCcnhSc0Z1RXd3dkNTMGZjYjJycms4WlFNMFBaMkVXdFo?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-27T17:06:40+00:00",
+  "summary": "โพสต์ทั้งหมด | พม. เปิดแนวคิด Human Security 2.0 ป้องกันก่อนเกิดวิกฤต LINE TODAY",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1477,16 +1554,6 @@
   "imgTried": true
  },
  {
-  "title": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย - efinanceThai",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2h1UTJhUzFMWndZUkFOa0d5Y0h6OEo3VHgyZ09lU1NzX0NEYVZWdjZXRk40YmpTclIwdWYzVVhlUEt1RTJDZjhMTGhfRVgxY1Q3OUFWRzdQdDF1YzlrOHdiS1d0SXFQeTFDMkFoUWJTdC1LcVV2VHgwVTctNmJlRm1xMGJydVR6TmhFeHpWQXNJdUJQWEFCV0N5cDhCQQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T05:13:32+00:00",
-  "summary": "Paribu ของตุรกีสั่งระงับฝาก-ถอนชั่วคราว หลังเจอเหตุความปลอดภัยใน Hot Wallet ยันเงินลูกค้าปลอดภัย efinanceThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร",
   "link": "https://www.blognone.com/node/152477",
   "source": "Blognone News",
@@ -1494,16 +1561,6 @@
   "summary": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร Body Melvin Johnson หัวหน้าฝ่าย post-training ของ Google DeepMind ให้สัมภาษณ์ผ่านบล็อกอย่างเป็นทางการของกูเกิล ถึงเบื้องหลังการ \"กลับมา\"",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/thought_leadership_roundtable_op.width-2200.format-webp.webp",
-  "imgTried": true
- },
- {
-  "title": "Apple อาจยุติการอัปเดตความปลอดภัยบน iOS 26 สำหรับ iPhone แล้ว - iPhone-Droid",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ic2ZkdnNUTkxSUnFpT0pnQ0JrLUdNM1VWdWY1Q0R2T3c0NG9aWlIxbEJJaVJaTjI3NlFlbzJZeHdRZnI0eDRoNld2aUpHTXVZanZ5bF9jTUpnN0JFekZfakFoZTl4WVlhTzNCYk0xLUNKNVZrMXNBU2NoOA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T01:40:49+00:00",
-  "summary": "Apple อาจยุติการอัปเดตความปลอดภัยบน iOS 26 สำหรับ iPhone แล้ว iPhone-Droid",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1590,16 +1647,6 @@
   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
-  "imgTried": true
- },
- {
-  "title": "Fortra เข้าซื้อ Shinobi Security เพื่อขยายการทดสอบเจาะระบบด้วย AI - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDNiTVNKM2tHdVdLTTVQMURGVzlJZjdFVW9pMTRPYzNvaWtaNUYybVR6WlBaTnlUckhLYmxmMWM3Y25XVzZMTGgzTm1mRFZaQUpWMnJYdklZV2U1NEFKczhGblZGZHdnWmVtWTN5dElGbmx2cDJMMXNHQ1ZISEtObUljMkdMcVdlNUV2dzlhZkw4aTdm?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-22T17:42:04+00:00",
-  "summary": "Fortra เข้าซื้อ Shinobi Security เพื่อขยายการทดสอบเจาะระบบด้วย AI Unite.AI",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -2004,33 +2051,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-8-1024x768.png"
  },
  {
-  "title": "Mitel เปิดเผยช่องโหว่ MiCollab และ MiVB SVI จำนวน 8 รายการที่ถูกโจมตีจริง ขณะที่ CISA สั่งเร่งอัปเดตแพตช์ด่วน",
-  "link": "https://www.thaicert.or.th/2026/12/21/mitel-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-micollab-%e0%b9%81%e0%b8%a5%e0%b8%b0-mivb-svi-%e0%b8%88/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-21T07:20:00+00:00",
-  "summary": "694/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 บริษัท Mi […] The post Mitel เปิดเผยช่องโหว่ MiCollab และ MiVB SVI จำนวน 8 รายการที่ถูกโจมตีจริง ขณะที่ CISA สั่งเร่งอัปเดตแพตช์ด่วน first appeared on Thailand Computer Emerg",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-8-1024x768.png"
- },
- {
-  "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI",
-  "link": "https://www.thaicert.or.th/2026/12/21/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-8/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-21T07:01:51+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI first appeared on Thailand Com",
-  "severity": "critical",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/LiteLLM-Proxy-1024x576.jpg"
- },
- {
-  "title": "Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server",
-  "link": "https://www.thaicert.or.th/2026/12/21/apache-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-39/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-21T06:57:40+00:00",
-  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apache-39-รายการ-1024x576.jpg"
- },
- {
   "title": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้",
   "link": "https://www.blognone.com/node/152470",
   "source": "Blognone News",
@@ -2057,16 +2077,6 @@
   "summary": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด Body Elon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/image.jpg",
-  "imgTried": true
- },
- {
-  "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
-  "link": "https://www.blognone.com/node/152468",
-  "source": "Blognone News",
-  "published": "2026-12-20T13:03:12+00:00",
-  "summary": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์ Body คณะกรรมาธิการแห่งสหภาพยุโรปหรือ European Commission (EC) ออกคำสั่ง ปรับ TikTok เป็นเงิน 1,910 ล้านยูโร หรือประมาณ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/1b018536d86cb533dfa3939aa37e6754_0.webp",
   "imgTried": true
  },
  {
@@ -2314,16 +2324,6 @@
   "summary": "ระบบ K-ETA ข้อมูลรั่ว! กระทรวงยุติธรรมเกาหลีใต้ยืนยันว่ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/k-eta-data-breach-2026-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง เช็ก 8 ขั้นตอนและบัตรที่ใช้ได้",
-  "link": "https://it24hrs.com/2026/paotang-train-fare-17-45-registration/",
-  "source": "IT 24HRS",
-  "published": "2026-12-15T10:22:12+00:00",
-  "summary": "วิธีลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปเป๋าตัง โดยรัฐบาล […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/paotang-train-fare-17-45-registration-a.jpg",
   "imgTried": true
  },
  {
