@@ -1,10 +1,168 @@
 [
  {
+  "title": "Microsoft Defender fails to block malicious sites on iPhones",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+  "source": "BleepingComputer",
+  "published": "2026-12-29T10:56:50+00:00",
+  "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "นายกฯ สั่ง ครม. นัดส่งท้ายปี เร่งขับเคลื่อนผลประชุมแม่โขง-ล้านช้าง กำชับสกัดภัยไซเบอร์ระบบการเงิน ดูแลประชาชนช่วงปีใหม่ - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNb2h3Z3Zwek1pWXQ0VXdRM1ZvOG1aSTFJRGYwa2hsRnRaV0pCRkhvZTYtb3FxdE96MG1mMXQtcHFjWk9qbHE5Y3RmY1VWcUJzTWRsd1BhNnV1RVdORHdISnhrbU9nUkdObzdEWXdLWGY0QmJDcjFJNg?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-29T09:33:45+00:00",
+  "summary": "นายกฯ สั่ง ครม. นัดส่งท้ายปี เร่งขับเคลื่อนผลประชุมแม่โขง-ล้านช้าง กำชับสกัดภัยไซเบอร์ระบบการเงิน ดูแลประชาชนช่วงปีใหม่ thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-29T09:16:32+00:00",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Citrix discloses breach, urges customers to rotate credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+  "source": "BleepingComputer",
+  "published": "2026-12-29T08:14:58+00:00",
+  "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T07:50:25+00:00",
+  "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 1",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
+ },
+ {
+  "title": "Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน",
+  "link": "https://www.thaicert.or.th/2026/12/29/apache-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-29T07:02:00+00:00",
+  "summary": "714/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 Apache เผ […] The post Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-14-1024x768.png"
+ },
+ {
+  "title": "ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน",
+  "link": "https://www.thaicert.or.th/2026/12/29/%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%80%e0%b8%9c%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%84%e0%b8%b8%e0%b8%81%e0%b8%84/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-29T07:01:00+00:00",
+  "summary": "713/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 มีรายงานเ […] The post ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน first appeared on Thailand Computer Emergency R",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-14-1024x768.png"
+ },
+ {
+  "title": "ญี่ปุ่นระงับบริการออนไลน์บางส่วนของระบบ My Number Portal ชั่วคราว หลังพบการเข้าถึงโดยไม่ได้รับอนุญาต กระทบข้อมูลส่วนบุคคลราว 3 แสนราย",
+  "link": "https://www.thaicert.or.th/2026/12/29/%e0%b8%8d%e0%b8%b5%e0%b9%88%e0%b8%9b%e0%b8%b8%e0%b9%88%e0%b8%99%e0%b8%a3%e0%b8%b0%e0%b8%87%e0%b8%b1%e0%b8%9a%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%ad%e0%b8%ad%e0%b8%99%e0%b9%84/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-29T07:00:00+00:00",
+  "summary": "712/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 สำนักงานด […] The post ญี่ปุ่นระงับบริการออนไลน์บางส่วนของระบบ My Number Portal ชั่วคราว หลังพบการเข้าถึงโดยไม่ได้รับอนุญาต กระทบข้อมูลส่วนบุคคลราว 3 แสนราย first appeared on",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-13-1024x768.png"
+ },
+ {
+  "title": "แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย",
+  "link": "https://www.thaicert.or.th/2026/12/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-vim/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-29T06:46:47+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย first appeared on Thailand Computer Emergency Response T",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/vim-1024x576.jpg"
+ },
+ {
+  "title": "EV Ready+ คืออะไร? ฝึกอัปสกิลยานยนต์ไฟฟ้า เรียนฟรี",
+  "link": "https://it24hrs.com/2026/mhesi-skill-ev-ready-plus-free-electric-vehicle-courses/",
+  "source": "IT 24HRS",
+  "published": "2026-12-29T05:47:03+00:00",
+  "summary": "EV Ready+ คืออะไร? หากคุณอยากทำงานในวงการรถยนต์ไฟฟ้า หร […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/mhesi-skill-ev-ready-plus-free-electric-vehicle-courses-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "Arise IDC ชนะรางวัลนานาชาติจากโครงการพัฒนา Hyperscale Data Center Campus ขนาดกว่า 100 เมกะวัตต์แห่งแรกของไทย ตอกย้ำความเป็นผู้นำด้านโครงสร้างพื้นฐานดิจิทัล",
+  "link": "https://www.techtalkthai.com/arise-idc-hyperscale-data-center-campus-development/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-29T05:20:25+00:00",
+  "summary": "Arise IDC (ชื่อเดิม True IDC) ผู้นำการให้บริการดาต้าเซ็นเตอร์และคลาวด์รายใหญ่ที่สุดของประเทศไทย คว้ารางวัล Hyperscale Data Center Campus Development ระดับภูมิภาคเอเชียตะวันออกเฉียงใต้ จากเวที w.media Awards ซึ่งจัดขึ้น ณ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/09/arise_idc_logo_2026.png"
+ },
+ {
+  "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+  "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T04:18:04+00:00",
+  "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerabilit",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg"
+ },
+ {
+  "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T04:07:44+00:00",
+  "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that sig",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png"
+ },
+ {
+  "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T03:48:40+00:00",
+  "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, bu",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg"
+ },
+ {
+  "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+  "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T03:36:54+00:00",
+  "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versio",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg"
+ },
+ {
+  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+  "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T03:18:00+00:00",
+  "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and n",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png"
+ },
+ {
+  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+  "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T03:17:05+00:00",
+  "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity sai",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png"
+ },
+ {
   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
   "source": "The Hacker News",
   "published": "2026-12-29T03:01:25+00:00",
-  "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets ",
+  "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg"
  },
@@ -1197,24 +1355,6 @@
   "imgTried": true
  },
  {
-  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-  "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T14:09:37+00:00",
-  "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg"
- },
- {
-  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-  "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T14:06:20+00:00",
-  "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
- },
- {
   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
   "source": "BleepingComputer",
@@ -1312,24 +1452,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/w3c-1024x576.jpg"
  },
  {
-  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-  "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T09:24:19+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog,",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
- },
- {
-  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-  "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T09:24:16+00:00",
-  "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
- },
- {
   "title": "AI สร้างลูกสาวและจัดงานแต่งงานกันเอง มนุษย์ควรกังวลไหม?",
   "link": "https://it24hrs.com/2026/ai-creates-daughter-wedding/",
   "source": "IT 24HRS",
@@ -1416,24 +1538,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-  "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T06:32:03+00:00",
-  "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
- },
- {
-  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-  "source": "The Hacker News",
-  "published": "2026-12-24T05:48:28+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
- },
- {
   "title": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ - LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOTFRQjgzeXdFaG4zUy0yaE0tZDVlUW93cFdBMU5MTnZVaU1yT0lqWmlNUmlBeXJkYm0welVoMUUwbkFnT0hPbjNQclBuRk15TDFOemt3?oc=5",
   "source": "Google News: Security",
@@ -1460,16 +1564,6 @@
   "summary": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร Body Palo Alto Networks ประกาศซื้อกิจการ Terra Security สตาร์ทอัปด้านความปลอดภัยไซเบอร์จากอิสราเอล โดยไม่ได้เปิดเผยตัวเลขเป็นทางการ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/haom6ayxoaapnag.jpg",
-  "imgTried": true
- },
- {
-  "title": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร - Blognone",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hbk1sbTh0RHdkQ0RFSXZHU0taZWpBdjEzZkRRTmlaM0VDdWVaR19OVmVFdXJwaV9VMXpmSmp0THRUQW9ndVpxNmwycFI?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-24T03:17:14+00:00",
-  "summary": "Palo Alto Networks ซื้อกิจการ Terra Security เสริมโซลูชันการทดสอบความปลอดภัยสำหรับองค์กร Blognone",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1547,15 +1641,6 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
   "imgTried": true
- },
- {
-  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-  "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T19:36:16+00:00",
-  "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg"
  },
  {
   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -1695,16 +1780,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apple-Patch-1024x576.png"
  },
  {
-  "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-  "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-  "source": "BleepingComputer",
-  "published": "2026-12-23T08:30:49+00:00",
-  "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
-  "imgTried": true
- },
- {
   "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
   "link": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/",
   "source": "Cyber News by thaicert.or.th",
@@ -1786,26 +1861,6 @@
   "summary": "Apple ออกอัปเดต iOS 27.3.1 และ iPadOS 27.3.1 เพื่อแก้ช่องโหว่ Zero-day ระดับความรุนแรงสูงบน MobileBackup หลังมีรายงานว่าอาจถูกใช้โจมตีผู้ใช้งาน iOS แบบเจาะจงเป้าหมายด้วยวิธีการที่ซับซ้อนมาก ช่องโหว่นี้มีรหัส CVE-2026-145",
   "severity": "critical",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/apple-security-patch-img-640x360.png"
- },
- {
-  "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T22:32:06+00:00",
-  "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg",
-  "imgTried": true
- },
- {
-  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T21:25:12+00:00",
-  "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
-  "imgTried": true
  },
  {
   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -1905,24 +1960,6 @@
   "summary": "699/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 นักวิจัยด […] The post พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-9-1024x768.png"
- },
- {
-  "title": "พบแคมเปญ Phishing ใช้บัตรเชิญงานคริสต์มาสปลอม หลอกติดตั้ง ScreenConnect เพื่อเข้าควบคุมเครื่องคอมพิวเตอร์",
-  "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-phishing-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%9a%e0%b8%b1%e0%b8%95%e0%b8%a3%e0%b9%80%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%87%e0%b8%b2/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-22T07:11:00+00:00",
-  "summary": "698/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 นักวิจัยด […] The post พบแคมเปญ Phishing ใช้บัตรเชิญงานคริสต์มาสปลอม หลอกติดตั้ง ScreenConnect เพื่อเข้าควบคุมเครื่องคอมพิวเตอร์ first appeared on Thailand Computer Emergency",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-9-1024x768.png"
- },
- {
-  "title": "Apache ออกอัปเดตแก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server พบ 2 ช่องโหว่คะแนน CVSS เต็ม 10.0",
-  "link": "https://www.thaicert.or.th/2026/12/22/apache-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-22T07:10:00+00:00",
-  "summary": "697/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 Apache So […] The post Apache ออกอัปเดตแก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server พบ 2 ช่องโหว่คะแนน CVSS เต็ม 10.0 first appeared on Thailand Computer Emergency Respons",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-9-1024x768.png"
  },
  {
   "title": "กล้องวงจรปิด CCTV กับ 5 สัญญาณเตือน ถึงเวลาเปลี่ยนกล้องตัวใหม่ เช็กก่อนสาย",
@@ -2079,24 +2116,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-gemini-helium-ai-features-free-b.jpg",
   "imgTried": true
- },
- {
-  "title": "Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP",
-  "link": "https://www.thaicert.or.th/2026/12/21/google-%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%9c%e0%b8%a5%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%94%e0%b8%aa%e0%b8%ad%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-lin/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-21T07:22:00+00:00",
-  "summary": "696/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 นักวิจัยด […] The post Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP first appeared on Thailand Computer Emergency Response Team (ThaiCERT)",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-8-1024x768.png"
- },
- {
-  "title": "Konami เปิดเผยเหตุข้อมูลรั่วไหล กระทบข้อมูลบัญชีลูกค้าสูงถึง 2.24 ล้านรายการ และข้อมูลการจัดส่งสินค้าอีก 6 ล้านรายการ",
-  "link": "https://www.thaicert.or.th/2026/12/21/konami-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-21T07:21:00+00:00",
-  "summary": "695/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 เมื่อวันท […] The post Konami เปิดเผยเหตุข้อมูลรั่วไหล กระทบข้อมูลบัญชีลูกค้าสูงถึง 2.24 ล้านรายการ และข้อมูลการจัดส่งสินค้าอีก 6 ล้านรายการ first appeared on Thailand Comput",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-8-1024x768.png"
  },
  {
   "title": "วางรากฐาน Enterprise AI บน Infrastructure ที่องค์กรควบคุมได้จริง",
@@ -2278,15 +2297,6 @@
   "imgTried": true
  },
  {
-  "title": "Nutanix .NEXT on Tour Bangkok 2026 “One Platform, One Experience” ตอบโจทย์ทุกความต้องการขององค์กรในแพลตฟอร์มเดียว",
-  "link": "https://www.techtalkthai.com/nutanix-next-on-tour-bangkok-2026-one-platform-one-experience/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T07:58:54+00:00",
-  "summary": "Nutanix .NEXT on Tour Bangkok 2026 ถือเป็นงานใหญ่ระดับภูมิภาคที่ Nutanix ที่จัดขึ้นครั้งที่ 2 แล้วในประเทศไทย เพื่อตอกย้ำและให้ความมั่นใจว่าประเทศไทยคือฐานที่พวกเขาให้ความสำคัญ และพร้อมช่วยเหลือธุรกิจไทยให้หลุดกับดับของก",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Nutanix-Next-on-Tour-2026-FB-Banner-V1.png"
- },
- {
   "title": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว เปลี่ยนภาพนิ่งเป็นคลิปพร้อมเสียงได้เลย",
   "link": "https://it24hrs.com/2026/canva-dream-lab-ai-video/",
   "source": "IT 24HRS",
@@ -2314,16 +2324,6 @@
   "summary": "รวมคำศัพท์งานพระราชพิธีพระบรมศพพระพันปีหลวง โดยกรมศิลปา […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/royal-funeral-glossary-ebook-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "เปิดตัว Lyria 4 AI สร้างเพลงด้วย AI ได้ยาว 5 นาที ฮัมเพลงก็กลายเป็นดนตรีได้",
-  "link": "https://it24hrs.com/2026/google-lyria-4-ai-music-generator/",
-  "source": "IT 24HRS",
-  "published": "2026-12-16T05:50:33+00:00",
-  "summary": "Google เปิดตัว Lyria 4 โมเดล AI สร้างเพลงรุ่นใหม่จาก Go […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-lyria-4-ai-music-generator-b.jpeg",
   "imgTried": true
  },
  {
