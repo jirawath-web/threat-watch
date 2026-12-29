@@ -1,5 +1,122 @@
 [
  {
+  "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+  "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+  "source": "The Hacker News",
+  "published": "2026-12-29T03:01:25+00:00",
+  "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets ",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg"
+ },
+ {
+  "title": "ตำรวจสิงคโปร์ตั้งข้อหาบริษัท Megaspeed ของ Alice Huang ลักลอบขนส่งเซิร์ฟเวอร์",
+  "link": "https://www.blognone.com/node/152506",
+  "source": "Blognone News",
+  "published": "2026-12-29T02:42:23+00:00",
+  "summary": "ตำรวจสิงคโปร์ตั้งข้อหาบริษัท Megaspeed ของ Alice Huang ลักลอบขนส่งเซิร์ฟเวอร์ Body ตำรวจสิงคโปร์ประกาศตั้งข้อหากับ บริษัท Megaspeed ของ Alice Huang ที่มีข่าวความสัมพันธ์กับ Jensen Huang ซีอีโอ NVIDIA บริษัทที่โดนตั้งข้อห",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/megaspeed.png",
+  "imgTried": true
+ },
+ {
+  "title": "พบ Claude Desktop แอบเก็บข้อมูลในเครื่องของผู้ใช้, Anthropic ชี้แจงเอาไว้ป้องกัน Fraud",
+  "link": "https://www.blognone.com/node/152505",
+  "source": "Blognone News",
+  "published": "2026-12-29T02:24:24+00:00",
+  "summary": "พบ Claude Desktop แอบเก็บข้อมูลในเครื่องของผู้ใช้, Anthropic ชี้แจงเอาไว้ป้องกัน Fraud Body วงการ AI เกิดดราม่าส่งท้ายปี หลังมีคนพบว่าแอพ Claude Desktop มีโมดูลชื่อ Umber Finch แอบทำ profiling เก็บข้อมูลของพีซีที่ติดตั้ง",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/claude-desktop.webp",
+  "imgTried": true
+ },
+ {
+  "title": "OpenRouter เปิดตัว Verified ZDR สำหรับผู้ให้บริการที่ผ่านการตรวจสอบว่าไม่เก็บข้อมูลจริง",
+  "link": "https://www.blognone.com/node/152504",
+  "source": "Blognone News",
+  "published": "2026-12-29T02:12:17+00:00",
+  "summary": "OpenRouter เปิดตัว Verified ZDR สำหรับผู้ให้บริการที่ผ่านการตรวจสอบว่าไม่เก็บข้อมูลจริง Body OpenRouter เพิ่มป้ายกำกับผู้ให้บริการแบบใหม่ เป็น Verified ZDR ที่ไม่ได้เชื่อคำประกาศของผู้ให้บริการอย่างเดียว แต่ต้องผ่านกระบว",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/code_generated_image-2.png",
+  "imgTried": true
+ },
+ {
+  "title": "SK hynix เริ่มผลิต HBM4E แบบ 8-High 32GB แล้ว ความเร็วเกิน 16Gbps ต่อพิน",
+  "link": "https://www.techtalkthai.com/sk-hynix-starts-hbm4e-8-high-32gb-volume-production-16gbps/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-29T01:27:41+00:00",
+  "summary": "SK hynix ประกาศว่าพัฒนา HBM4E หน่วยความจำ DRAM ประสิทธิภาพสูงสำหรับงาน AI เสร็จสมบูรณ์และเริ่มผลิตจำนวนมาก (Mass Production) แล้ว โดยเริ่มจากรุ่น 8-High ความจุ 32GB HBM4E รุ่น 8-High ใช้การวางซ้อน DRAM Die ความจุ 32Gb จำ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/SK-hynix-Completes-Development-and-Begins-Mass-Production-of-HBM4E_photo_01-640x360.png"
+ },
+ {
+  "title": "Anthropic ถอดโมดูลใน Claude Desktop หลังถูกพบว่าเก็บข้อมูลเครื่องผู้ใช้งานโดยไม่แจ้งให้ทราบ",
+  "link": "https://www.techtalkthai.com/anthropic-pulls-claude-desktop-module-gathering-device-data-without-notice/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-29T01:25:57+00:00",
+  "summary": "Anthropic ถอดโมดูลใน Claude Desktop ที่เก็บข้อมูลเครื่องคอมพิวเตอร์ของผู้ใช้งานโดยไม่ได้แจ้งให้ทราบออกแล้ว หลังมีผู้ใช้งาน X เปิดเผยการมีอยู่ของโมดูลดังกล่าว โดยอัปเดตครอบคลุมทั้ง Windows, macOS และ Linux โมดูลนี้ซึ่งมีร",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-logo-640x335.png"
+ },
+ {
+  "title": "Diplo และ Wiz Khalifa Know U Don’t: อีเวนต์ No Security - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWMyX2V6aThCYU15RlFMcV95VG5HYVZoajVGclhHRFAwdXM2QnJKTTgydUtBVW5NcXdfUndrVzVWS0N6WE9zQW1jbDZWa0pWd2xuTi1TU24zVWctXzdVQi16SGppNUhpVzRLX200cnUwQU5DUTJaVE14WHpIU0ZNQnd5bHo5WHllZDFuM3VzS1RrZ09XMW84?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-29T00:34:16+00:00",
+  "summary": "Diplo และ Wiz Khalifa Know U Don’t: อีเวนต์ No Security OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "กมอ.เคาะ175มาตรฐานCyber Securityปี’70 - แนวหน้า",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pSmtodElRMXBNWHRwUFNUXzc0MUw3b19ULUN0UHB6cW1WZ1E1UlVDc21VRHZ4ZFBFemZDU3IzRHE5aENXdzRwZDN4OXFHZDFvNHp3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T23:33:03+00:00",
+  "summary": "กมอ.เคาะ175มาตรฐานCyber Securityปี’70 แนวหน้า",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T22:51:08+00:00",
+  "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-28T22:30:28+00:00",
+  "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+  "imgTried": true
+ },
+ {
+  "title": "Blackboard confirms security breach behind global LMS outage",
+  "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "source": "BleepingComputer",
+  "published": "2026-12-28T21:37:41+00:00",
+  "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "The DAO Makes a Comeback Ten Years Later, Establishes $220 Million Security Fund - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOUxpbWFCQjFKYm9VSEduNl9uOTFoNnVsNjl5Ykhta3I5NF9ZZU9xSF9fRDdKYy0xd1dxQmVKY1h2MThpT3I1c1ZDOUNYNU16TC1NSVU1ZS11d0dMWFFrZDR3Z2xpWE5xdjRxOEk0STFqcFdCSXg3WVh5bjgzVkRfQzJtVlRBVk9sY0xrRHAxaWh3YTE2aGJzOERZQjgyRmU2YzVObWdqdS1lQ2RjSnFJcGF0NFlRRUtYS3BTNlNHYXFTRUNxWEktekRwWGhNVDMzN1g4czZB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T21:32:28+00:00",
+  "summary": "The DAO Makes a Comeback Ten Years Later, Establishes $220 Million Security Fund WEEX",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
   "source": "TechCrunch AI",
@@ -20,6 +137,16 @@
   "imgTried": true
  },
  {
+  "title": "งานวิจัยของ Rein Security เผยจุดอ่อนในผู้ช่วย Health AI ของ Amazon - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13b20tWERhbU9FUHR3a3lYaFVXWnlScHo1cml4ckxrck8zZVlMSklwaVdQMzFFU19mRUVvTUZEeEpOWGI0YjF6djJUcFNXTElWSHE2S2p5eEloOGQzTWJadk5OOEIxNjZKOGJvcURuWHpwN2xhdTRraGhBazNDb0E?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T17:55:34+00:00",
+  "summary": "งานวิจัยของ Rein Security เผยจุดอ่อนในผู้ช่วย Health AI ของ Amazon Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "พบหนังสือเดินทางจีนใช้กุญแจ RSA ที่ตัวประกอบเฉพาะซ้ำกัน เปิดทางคนร้ายปลอมข้อมูลในชิป",
   "link": "https://www.blognone.com/node/152503",
   "source": "Blognone News",
@@ -37,6 +164,16 @@
   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
+ },
+ {
+  "title": "Pluto Security เผยรายละเอียดช่องโหว่สั่งรันคำสั่งที่ถูกโจมตีใน UI-TARS - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFBlWWo4S2ROMFoycWJ5VGpiZ2dGN3hESHFHLTFlQWFPc0ZHS1RIRTFMcV9PRmFLQ3FWdFlmOTB1OHZManQxRFFXOUVhZlFjZFJRWkVSZGFlbGFFRmhfQlY4OTNJd3hUdGdkdEtNaVNFUTAzVDQ0dVlXeHR5enlaOU9pTzdQS0lMdXpDS0I4UTBfZlZ4aVE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T16:36:01+00:00",
+  "summary": "Pluto Security เผยรายละเอียดช่องโหว่สั่งรันคำสั่งที่ถูกโจมตีใน UI-TARS Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
@@ -160,6 +297,16 @@
   "source": "Google News: Security",
   "published": "2026-12-28T08:49:00+00:00",
   "summary": "สมอ. ไฟเขียว 35 มาตรฐานใหม่ คุมเข้มภัยไซเบอร์ -IoT รับเศรษฐกิจยุคดิจิทัล thansettakij",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ผู้ดำเนินการภัยคุกคาม Hazel Sandstorm | Security Insider - Microsoft",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHNNRFViTkRCQmVsWHhyXzJfSkI0Um1VVURfRDR1UXZvQ1RIVXctaXpSUDJqaFhCTTZDZXg2a0p6M2c0N1h4TFYwOHdKdXBkZl9nazU3N0JYbnA4WktsVUMyejVZelBCYXg0RTByOFpOYVdwS1BON1VqVFgtQzZBUmpQZVNYc1dRLVFJV3Zib3R2Q0pK?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T07:22:18+00:00",
+  "summary": "ผู้ดำเนินการภัยคุกคาม Hazel Sandstorm | Security Insider Microsoft",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1345,16 +1492,6 @@
   "imgTried": true
  },
  {
-  "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNFhHbG5JYmFSWDFSaHVvUWdIQTVLemo5VTlIODdnTXVSUkNPRlVPeVoxUEl1MWNyY2FCODU4M1N5T25yX0IzLWV0MzFJdEk2eTByQmRRYW4yOWhjaEZmTHhwYWE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-24T02:19:50+00:00",
-  "summary": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum TechTalkThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum",
   "link": "https://www.techtalkthai.com/ibm-quantum-safe-ibm-bob/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1380,16 +1517,6 @@
   "summary": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที่ 1 ธันวาคม เนื่องจากแฮกเกอร์นำเครื่องมือ AI ที่ทำงานได้เองมาใช้โจมตีมากขึ้น ข้อมูลนี้มาจากบล็อกของ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg"
- },
- {
-  "title": "SlowMist Cosmos Update on Venus Security Incident: Compromised Whale Account Targeted with a Spear Phishing Attack, Related Wallet Extension Replaced - WEEX",
-  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNWjQ5SmNOeUV5TFR0SW95eHdESnA1bk5ydkJUYW16ZHM0YnA3b1BGV0FUa2ZqZ2NvVndpcng1b0NOUENoaV9YV1Rva0dRRHh4SFRRVkJUSlo0bFV1Sk9NTDlHWTl4T3Q3WjBaSWJHVUhkdFVKdy1OLUFnZEtqbTdEMVJ6UUZSRVRxTjg0MXMzbHo1d2NGUVBKNTRROWVlZzEwUUdwZUN0dFJ0bnA4VG5wVl9ZbF9HWWduSmZwaExwUU9uWURacW1kblpmVE5GRE5jc0RPeWo3dTFPOEh4ZkNrYU9HWWQtTFRBSG5tSUZQM3hrMlVDWU9PclFwQXZXTnZsVlJkQmoyNkdnS3RFekdPNkhzbGFTNnZZcHc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T23:06:24+00:00",
-  "summary": "SlowMist Cosmos Update on Venus Security Incident: Compromised Whale Account Targeted with a Spear Phishing Attack, Related Wallet Extension Replaced WEEX",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -1471,15 +1598,6 @@
   "imgTried": true
  },
  {
-  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-  "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-  "source": "The Hacker News",
-  "published": "2026-12-23T16:50:51+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
- },
- {
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
   "source": "TechCrunch AI",
@@ -1497,16 +1615,6 @@
   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
-  "imgTried": true
- },
- {
-  "title": "Palo Alto Networks วางแผนซื้อกิจการ Terra Security เพื่อทดสอบการโจมตีด้วย AI - Unite.AI",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2ZBMFZIYzZxVnozaDE1Z1dINFl5c1ZERHl0NDFwY3RjRWZsUGYxb0xDUlFNeGJxRDdicVZ4d2RQQ2NDdkpkUWxVTXJhRWhjNWNWSW44cTY1cGt4eGNwcGZsNkN3aVBYUlRrY1Z5MnJxdzQxMHZRT2ZsUHlxQ1lRX3hxNkh1YWdreEg4M3BXbHZkYkhaNFE?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T14:24:04+00:00",
-  "summary": "Palo Alto Networks วางแผนซื้อกิจการ Terra Security เพื่อทดสอบการโจมตีด้วย AI Unite.AI",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1559,16 +1667,6 @@
   "imgTried": true
  },
  {
-  "title": "Crypto Today: BTC, ETH and XRP pull back after Anthropic’s quantum-security research - tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVF9VcGZxX0U4Wk14c3JPTzFodm40RmgxX1hNYUJmZGF4LTFIT1k4Yks4c1owMnpnWVJmdVNSd21lMmhGSGIyQi1MSTlWQ0NrSnpHSzhxSjFySHBjdzVRY2tzRXFLQWw2OVpqWHRfeUcxZDdIcGRNY0ZtaEZVUUxHcVloaXA3QVgzOUROUmcwRm5mc1hpQW9sN1RocVpZY1JNWHVoWENVR0pmU0ozYmJHYVVRTldsd0NvZHduWHZ5bE52N3JQQmY2Qjl0MVpZVXU2d0plaUxKbF8zV0xUc05lMg?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T10:34:39+00:00",
-  "summary": "Crypto Today: BTC, ETH and XRP pull back after Anthropic’s quantum-security research tmgm.com",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "ผนึกพลังสู่ยุคอัจฉริยะ เติบโตไปด้วยกัน: H3C จัดงาน Thailand Partner Summit 2026 ณ กรุงเทพฯ [Guest Post]",
   "link": "https://www.techtalkthai.com/h3c-thailand-partner-summit-2026-guest-post/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1595,16 +1693,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที first appeared on Thailan",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apple-Patch-1024x576.png"
- },
- {
-  "title": "ผบ.ทอ. มองจุดเสี่ยงภูมิรัฐศาสตร์ ชูความสำคัญ AI-อวกาศในความมั่นคงยุคใหม่ - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50eWY0cUhabXI2eExycnEyMng2UGtMT0toYXVuX3dXNjR4Ulk4MlVvNWd5dDBWWXQ2bWQ3OE04c0w4bnBIbmptUTI5cmVjNlJpc21OeU5jQXlvcXMtR0FpV3NOVnlCQ3kzVzNobFZCbEY5Zw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T09:20:35+00:00",
-  "summary": "ผบ.ทอ. มองจุดเสี่ยงภูมิรัฐศาสตร์ ชูความสำคัญ AI-อวกาศในความมั่นคงยุคใหม่ thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
@@ -1642,16 +1730,6 @@
   "summary": "700/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 บริษัท Verce […] The post Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows first appeared on Thailand",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-10-1024x768.png"
- },
- {
-  "title": "วีระพงศ์ เพ็ชรฉกรรจ์ ศิษย์เก่าปริญญาโทไซเบอร์ฯ ม.รังสิต คว้ารางวัลชนะเลิศถ้วยพระราชทาน และ MVP - banmuang.co.th",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3QTZjXzdhajZ4QUhBOTQxQTV1c2xKMnVLc01UZjRtWGZxbU16SXFYOUlHY1U2a0lxelNZekRrb09LNVdtT0lhQURacG9kaGJlOW5Za05iOFhaX1FQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-23T07:22:00+00:00",
-  "summary": "วีระพงศ์ เพ็ชรฉกรรจ์ ศิษย์เก่าปริญญาโทไซเบอร์ฯ ม.รังสิต คว้ารางวัลชนะเลิศถ้วยพระราชทาน และ MVP banmuang.co.th",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "แอป Antigravity บนมือถือ Android และ iOS มาแล้ว สั่ง AI เขียนโค้ดผ่านมือถือได้ แม้ปิดคอมอยู่",
@@ -1750,16 +1828,6 @@
   "imgTried": true
  },
  {
-  "title": "German police investigate teen behind AI-built Prime Market drug platform",
-  "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T18:50:58+00:00",
-  "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
-  "imgTried": true
- },
- {
   "title": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น",
   "link": "https://www.blognone.com/node/152476",
   "source": "Blognone News",
@@ -1777,16 +1845,6 @@
   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-  "imgTried": true
- },
- {
-  "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-  "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-  "source": "BleepingComputer",
-  "published": "2026-12-22T16:32:08+00:00",
-  "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg",
   "imgTried": true
  },
  {
@@ -1827,16 +1885,6 @@
   "summary": "Meta เปิดตัว Muse Network ให้ AI Agent ของผู้ใช้งานแต่ละคนคุยแลกเปลี่ยนข้อมูล-สร้างนัดหมาย ได้เอง Body Meta เปิดตัว Muse Network ที่ทำให้ผู้ช่วย AI Muse ของผู้ใช้งานแต่ละคนสามารถเชื่อมต่อและคุยกับ Muse ของเพื่อนได้ แนวคิ",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5535.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Apple อัปเดต iOS 27.3.1 แก้ไขช่องโหว่ความปลอดภัย - ระบบปฏิบัติการ 3 ปีก่อน ได้อัปเดตด้วย",
-  "link": "https://www.blognone.com/node/152473",
-  "source": "Blognone News",
-  "published": "2026-12-22T10:39:53+00:00",
-  "summary": "Apple อัปเดต iOS 27.3.1 แก้ไขช่องโหว่ความปลอดภัย - ระบบปฏิบัติการ 3 ปีก่อน ได้อัปเดตด้วย Body แอปเปิลออกอัปเดตซอฟต์แวร์ระบบปฏิบัติการเวอร์ชัน 27.3.1 ให้กับผู้ใช้งาน มีผลกับทุกอุปกรณ์ทั้ง iOS 27.3.1 และอื่น ๆ โดยเป็นการแก",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5530.webp",
   "imgTried": true
  },
  {
@@ -1884,26 +1932,6 @@
   "summary": "กล้องวงจรปิด (CCTV) เป็นอุปกรณ์สำคัญที่ช่วยดูแลความปลอด […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/5-signs-need-to-replace-cctv-security-camera-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล",
-  "link": "https://www.blognone.com/node/152472",
-  "source": "Blognone News",
-  "published": "2026-12-22T01:05:42+00:00",
-  "summary": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล Body กูเกิลออกแอป Google Antigravity บนสมาร์ทโฟน ทั้งบนระบบปฏิบัติการ Android และ iOS เพื่อให้นักพัฒนาสามารถควบคุมการทำงานของ Agent ได้ระยะไก",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/antigravity-mobile-wide.png",
-  "imgTried": true
- },
- {
-  "title": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ 3D",
-  "link": "https://www.blognone.com/node/152471",
-  "source": "Blognone News",
-  "published": "2026-12-22T00:50:59+00:00",
-  "summary": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ 3D Body Anthropic อัปเดตโมเดล AI สองรุ่นได้แก่ Claude Opus 5.6 และ Claude Sonnet 5.6 โดยเน้นเพิ่มความสามารถในงานเขียนโค้ด งานออกแบบ และงานวิ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
   "imgTried": true
  },
  {
@@ -2002,16 +2030,6 @@
   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-  "imgTried": true
- },
- {
-  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-  "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T16:42:11+00:00",
-  "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
   "imgTried": true
  },
  {
@@ -2277,24 +2295,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/canva-dream-lab-ai-video-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "หัวเว่ย คลาวด์ ยกระดับความร่วมมือด้านระบบนิเวศในเอเชียแปซิฟิก มุ่งสร้าง Agentic Cloud แบบเปิด [PR]",
-  "link": "https://www.techtalkthai.com/huawei-cloud-inspire-apac-2026-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T04:53:42+00:00",
-  "summary": "งาน Huawei Cloud INSPIRE APAC 2026 ปิดฉากลงในวันนี้ ณ ประเทศสิงคโปร์ โดยหัวเว่ย คลาวด์ ได้เปิดตัวแพลตฟอร์มและผลิตภัณฑ์ AI Agent ระดับองค์กรสำหรับตลาดเอเชียแปซิฟิก พร้อมผนึกกำลังกับลูกค้าและพันธมิตรในภูมิภาค เปิดตัวโครงกา",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/huaweiinspireapacpr-640x335.png"
- },
- {
-  "title": "แคสเปอร์สกี้คาดปี 2027 แรนซัมแวร์องค์กรในเอเชียแปซิฟิก จะเปลี่ยนเป็นการเรียกค่าไถ่โดยไม่เข้ารหัส เตือนไทยเฝ้าระวังการจารกรรมไซเบอร์ – ซัพพลายเชน [PR]",
-  "link": "https://www.techtalkthai.com/kaspersky-ransomware-attack-in-2027-prediction-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T04:24:50+00:00",
-  "summary": "ทีมนักวิจัยและวิเคราะห์ระดับโลกของแคสเปอร์สกี้ (Kaspersky GReAT) ได้ให้รายละเอียดเกี่ยวกับสถานการณ์แรนซัมแวร์ที่ธุรกิจในภูมิภาคเอเชียแปซิฟิกควรเตรียมรับมือ โดยอิงจากผลการวิจัยในปี 2026 องค์กรในภูมิภาคนี้ควรเตรียมพร้อมรับ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/kasperskyransomware-640x335.png"
  },
  {
   "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
