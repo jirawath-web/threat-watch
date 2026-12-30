@@ -1,5 +1,55 @@
 [
  {
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-30T00:02:26+00:00",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-29T23:23:56+00:00",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+  "imgTried": true
+ },
+ {
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-29T20:36:45+00:00",
+  "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-29T20:15:00+00:00",
+  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "source": "BleepingComputer",
+  "published": "2026-12-29T19:17:32+00:00",
+  "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+  "severity": "critical",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg",
+  "imgTried": true
+ },
+ {
   "title": "กูเกิลถูกแฮก คนร้ายขโมย \"โค้ด\" ของ Gemini 4 Hydrogen และ Gemini 4 Carbon",
   "link": "https://www.blognone.com/node/152509",
   "source": "Blognone News",
@@ -120,7 +170,7 @@
   "link": "https://www.blognone.com/node/152507",
   "source": "Blognone News",
   "published": "2026-12-29T12:40:36+00:00",
-  "summary": "Gmail จะยังรองรับการส่งแบบ Send As สำหรับอีเมล 3rd Party แม้ฟีเจอร์ Gmailify จะปิดการทำงานมกราคมปีหน้า Body เมื่อต้นปีกูเกิลบอกว่าจะ ปิดฟีเจอร์ Gmailify ที่สามารถใช้อีเมลค่ายอื่นเช่น Yahoo หรือ Outlook ใช้งานฟีเจอร์ต่าง ",
+  "summary": "Gmail จะยังรองรับการส่งแบบ Send As สำหรับอีเมล 3rd Party แม้ฟีเจอร์ Gmailify จะปิดการทำงานมกราคมปีหน้า Body เมื่อต้นปีกูเกิลบอกว่าจะ ปิดฟีเจอร์ Gmailify ที่สามารถใช้อีเมลค่ายอื่นเช่น Yahoo หรือ Outlook ใช้งานฟีเจอร์ต่าง",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_7886.jpeg",
   "imgTried": true
@@ -1763,16 +1813,6 @@
   "imgTried": true
  },
  {
-  "title": "W3C resets all account passwords after hackers breach its systems",
-  "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-  "source": "BleepingComputer",
-  "published": "2026-12-23T18:33:14+00:00",
-  "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
-  "imgTried": true
- },
- {
   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
   "source": "TechCrunch AI",
@@ -1780,16 +1820,6 @@
   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
   "severity": "high",
   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-  "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-  "source": "BleepingComputer",
-  "published": "2026-12-23T17:40:49+00:00",
-  "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
   "imgTried": true
  },
  {
@@ -2057,36 +2087,6 @@
   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
-  "imgTried": true
- },
- {
-  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-  "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T19:30:00+00:00",
-  "summary": "Pricing will remain the same for both models.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-  "imgTried": true
- },
- {
-  "title": "Another AI employee leaves Google over frontier pacing concerns",
-  "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T18:13:37+00:00",
-  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-  "imgTried": true
- },
- {
-  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T18:05:35+00:00",
-  "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
   "imgTried": true
  },
  {
