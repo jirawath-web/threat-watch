@@ -1,5 +1,53 @@
 [
  {
+  "title": "Princess Cruises phishing emails use real customer booking data",
+  "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+  "source": "BleepingComputer",
+  "published": "2026-12-30T16:31:42+00:00",
+  "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/princess-cruise-sun-princess.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-30T15:27:00+00:00",
+  "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "source": "BleepingComputer",
+  "published": "2026-12-30T15:26:18+00:00",
+  "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+  "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "source": "The Hacker News",
+  "published": "2026-12-30T15:18:58+00:00",
+  "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+ },
+ {
+  "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+  "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "source": "The Hacker News",
+  "published": "2026-12-30T15:07:26+00:00",
+  "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
+ },
+ {
   "title": "Apache Software Foundation discloses breach, resets credentials",
   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
   "source": "BleepingComputer",
@@ -49,11 +97,21 @@
   "imgTried": true
  },
  {
+  "title": "“ศุภจี” บูรณาการ 4 กระทรวง ขับเคลื่อน Food Security ดันไทยจาก “ครัวของโลก” สู่ “ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ” ปักธง 7 นโยบาย ยกระดับรายได้เกษตรกร-ดันแปรรูปมูลค่าสูง - กระทรวงพาณิชย์",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FT3VrcjBaQ3hxcVFyX0RLTkhvWFZIbXN2aVlZUkZnOW84d3YxMlozenpXS1RScUhUb21sQ0g4bmprZUdfY1pUTjlPRVFpeGdtcnBKWEJxZjhvdEcxalJBdHAwa0RfQ1daUnAzUVF4YWNHWkE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-30T12:03:13+00:00",
+  "summary": "“ศุภจี” บูรณาการ 4 กระทรวง ขับเคลื่อน Food Security ดันไทยจาก “ครัวของโลก” สู่ “ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ” ปักธง 7 นโยบาย ยกระดับรายได้เกษตรกร-ดันแปรรูปมูลค่าสูง กระทรวงพาณิชย์",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
   "source": "The Hacker News",
   "published": "2026-12-30T11:42:48+00:00",
-  "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat ",
+  "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat",
   "severity": "info",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
  },
@@ -65,6 +123,16 @@
   "summary": "Apple Store ญี่ปุ่น ขายกล่องสุ่มเคส AirTag ลายดารุมะ ต้อนรับปีใหม่ มีซีเคร็ตเป็นสีทอง Body แอปเปิลประกาศแคมเปญของ Apple Store ประเทศญี่ปุ่น ต้อนรับปีใหม่ 2027 จากปกติมีกิจกรรมถุงโชคดี (Lucky Bag) ที่จัดทุกปี ปีนี้แอปเปิล",
   "severity": "info",
   "image": "https://www.apple.com/newsroom/images/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/article/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family_inline.jpg.large_2x.jpg"
+ },
+ {
+  "title": "Flow Security Incident Review: Type Confusion Vulnerability in Cadence Identified as Key Factor - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2dkclFnU0thX0lXOXZYZVdtLVlOYmpkd3E5aF92RlJObXVLZTA4ODRLRHl3VFNTck51RXZzUVduXzdyLUFTSWlDVV9qcDkyNm5lZGN0dnF3SGdwSm1HRHAxVmh0dlBuV1lwSFlvTnlSSnB0THZUdGlSSjRKLWNUaEVMR1hza3dXeVQ4NUljWjNPUlZpdVhqNmVGaFJQMG0xZTdjdDVPSE16WlhweTlyYURlSDhtb0d3SFl3VkJ1RGJyOWxnMkJPVDdKZ3UyMnVZTzVv?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-30T11:35:50+00:00",
+  "summary": "Flow Security Incident Review: Type Confusion Vulnerability in Cadence Identified as Key Factor WEEX",
+  "severity": "high",
+  "image": "",
+  "imgTried": true
  },
  {
   "title": "ในช่วงวันหยุดยาวและเทศกาลปีใหม่ หลายหน่วยงานอาจมีบุคลากรปฏิบัติหน้าที่ดูแลระบบเทคโนโลยีสารสนเทศน้อยกว่าปกติ ส่งผลให้การเฝ้าระวังและตอบสนองต่อเหตุภัยคุกคามทางไซเบอร์มีข้อจำกัดผู้ไม่หวังดีจึงอาจใช้โอกาสดังกล่าวในการโจมตีระ",
@@ -90,7 +158,7 @@
   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
   "source": "BleepingComputer",
   "published": "2026-12-30T08:14:11+00:00",
-  "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly ",
+  "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
   "imgTried": true
@@ -158,6 +226,16 @@
   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities",
   "severity": "critical",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
+ },
+ {
+  "title": "Google ถูกแฮกขโมยโค้ด Gemini 4 ถึง 2 รุ่น",
+  "link": "https://it24hrs.com/2026/google-gemini-4-ai-code-stolen-hacker/",
+  "source": "IT 24HRS",
+  "published": "2026-12-30T05:01:51+00:00",
+  "summary": "Google ถูกแฮกขโมยโค้ด Gemini 4 หลังแฮกเกอร์สามารถเจาะระ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-gemini-4-ai-code-stolen-hacker-d2.jpeg",
+  "imgTried": true
  },
  {
   "title": "ธนาคาร Mizuho ในญี่ปุ่นปิดบริการออนไลน์ช่วงปีใหม่ ลดความเสี่ยงภัยไซเบอร์",
@@ -929,6 +1007,16 @@
   "imgTried": true
  },
  {
+  "title": "ส่งท้ายปี 2569 ด้วยคำขอบคุณ แด่คนที่อยู่เบื้องหลังความอุ่นใจของทุกบ้าน - thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wWkFvOHYyRUcwU2FDbDF1eDB0TU5ZSm5ISURTUjc2Q29ZeUJSd1lzQTB2MGphNXFqcnVRa1lBLW1ZbWxpQ1JJdkM1Rkk3dW1ORkdGRnJxcm5HS1RpUnpCeHlYZ1lNbC01bHc?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-28T08:18:45+00:00",
+  "summary": "ส่งท้ายปี 2569 ด้วยคำขอบคุณ แด่คนที่อยู่เบื้องหลังความอุ่นใจของทุกบ้าน thestandard.co",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "ผู้ดำเนินการภัยคุกคาม Hazel Sandstorm | Security Insider - Microsoft",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHNNRFViTkRCQmVsWHhyXzJfSkI0Um1VVURfRDR1UXZvQ1RIVXctaXpSUDJqaFhCTTZDZXg2a0p6M2c0N1h4TFYwOHdKdXBkZl9nazU3N0JYbnA4WktsVUMyejVZelBCYXg0RTByOFpOYVdwS1BON1VqVFgtQzZBUmpQZVNYc1dRLVFJV3Zib3R2Q0pK?oc=5",
   "source": "Google News: Security",
@@ -1039,15 +1127,6 @@
   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan",
   "severity": "high",
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
- },
- {
-  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-  "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T03:04:29+00:00",
-  "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
  },
  {
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1245,15 +1324,6 @@
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
   "imgTried": true
- },
- {
-  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-  "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-  "source": "The Hacker News",
-  "published": "2026-12-26T08:47:44+00:00",
-  "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg"
  },
  {
   "title": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย - FinanceFeeds",
@@ -1627,16 +1697,6 @@
   "imgTried": true
  },
  {
-  "title": "Palo Alto Networks (PANW) ปรับเพิ่มมูลค่าเหมาะสม: ไม่มีเหตุการณ์ด้านความปลอดภัย - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2xTNXl4Rm1UUFNTeXp0YVFBWnY5UzQwMlNwZTc3Y0h6UE45Ylk5Z2toTDlfbVB1d3BDZjBMaWRkRl8waEk2OS1UUnBHenVmdTZnQlhLWV92WWV0NDZEUTZYQ0NpeW82UklHQXJrMW1GalQ3VFk1a2RDbkFYWXNfbUpTTU9ldnVjVTNJR2NlU1lLWTh0TU9VZGdfa09vQUMxU0dNbmtxNA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T00:27:18+00:00",
-  "summary": "Palo Alto Networks (PANW) ปรับเพิ่มมูลค่าเหมาะสม: ไม่มีเหตุการณ์ด้านความปลอดภัย OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "พบช่องโหว่ Critical บน MongoDB Ops Manager เสี่ยงถูกรีเซ็ตรหัสผ่านผู้ดูแลระบบ",
   "link": "https://www.techtalkthai.com/mongodb-ops-manager-critical-vulnerability-admin-password-reset/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1644,16 +1704,6 @@
   "summary": "MongoDB เตือนถึงช่องโหว่ Critical บน Ops Manager ที่เปิดให้ผู้โจมตีรีเซ็ตรหัสผ่านของบัญชี Global Owner และเข้าควบคุมระบบด้วยสิทธิ์ผู้ดูแลระบบเต็มรูปแบบ พร้อมออกแพตช์แก้ไขแล้ว Ops Manager เป็นแพลตฟอร์มแบบ On-premises สำหร",
   "severity": "critical",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2016/01/ttt_cloud_security_on_button-Maksim_Kabakou-600x330.jpg"
- },
- {
-  "title": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security - TechTalkThai",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTBRRmJoWnRMSlY2Y24xc19fTVRXQ1F2LVBiOXZQYnhMTkZtSTN6MFR6UXVSRjA3UDduak1NNW1hVWh0M3YxeXVLajBCRGhtclNiWjc2UVVRb0RIQzRVV3h1V3kzcW1OUnlVN1FhdVJKdXlUZ2ZhbG8yTVhwbTJFUGJqTWp1Nk96aU55cEFXQnUyT0x4OXFVMWppcGwyWGNmNGhscFJtTHBYbG4t?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-24T22:47:20+00:00",
-  "summary": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security TechTalkThai",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "Palo Alto Networks เตรียมเข้าซื้อกิจการ Terra Security เสริม Agentic Offensive Security",
@@ -1672,26 +1722,6 @@
   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-  "imgTried": true
- },
- {
-  "title": "Singapore healthcare data breach impacts 1.1 million people",
-  "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-  "source": "BleepingComputer",
-  "published": "2026-12-24T20:35:45+00:00",
-  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
-  "imgTried": true
- },
- {
-  "title": "อธิบายการเข้าซื้อกิจการ Terra Security ของ Palo Alto Networks - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXBXYTRTNmxmd0RLSzZ5QlI0ajNHYS1uaXdpemlZQkJrVVp1OU1ueVhDME9TZE1DanJUOFY1eThmVElxN2w4dGdneWdRaWJKZk5iZkNXaTMzSW1oZm1qRDBQUjgxR1Z5MkhCSDU0NHJNUkZlY001ZGtzNjdoYnhIcjlJYW1TVVliaElJUnU4SEQ3dE1UNnoxSEtmMTYtSlZlOGozeThiSQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-24T19:16:02+00:00",
-  "summary": "อธิบายการเข้าซื้อกิจการ Terra Security ของ Palo Alto Networks OrcaRouter",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1722,16 +1752,6 @@
   "summary": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ Body ธนาคารแห่งประเทศไทยออกประกาศถึงสถาบันการเงินและสถาบันการเงินเฉพาะกิจให้เพิ่มความเข้มข้นในการรักษาควา",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-29.webp",
-  "imgTried": true
- },
- {
-  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-  "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-  "source": "BleepingComputer",
-  "published": "2026-12-24T14:00:43+00:00",
-  "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
   "imgTried": true
  },
  {
@@ -2106,16 +2126,6 @@
   "imgTried": true
  },
  {
-  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-  "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T20:14:47+00:00",
-  "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
-  "imgTried": true
- },
- {
   "title": "22 ธันวาคม 2569 วันเหมายัน กลางคืนยาวที่สุดในรอบปี",
   "link": "https://it24hrs.com/2026/winter-solstice-2026-longest-night/",
   "source": "IT 24HRS",
@@ -2313,16 +2323,6 @@
   "summary": "ศูนย์พยากรณ์เศรษฐกิจและธุรกิจ มหาวิทยาลัยหอการค้าไทย เผ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/thailand-business-trends-2570-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว เปลี่ยนภาพนิ่งเป็นคลิปพร้อมเสียงได้เลย",
-  "link": "https://it24hrs.com/2026/canva-dream-lab-ai-video/",
-  "source": "IT 24HRS",
-  "published": "2026-12-17T05:39:58+00:00",
-  "summary": "Canva Dream Lab สร้างวิดีโอ AI ได้แล้ว จากเดิมที่ใช้สร้ […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/canva-dream-lab-ai-video-b.jpeg",
   "imgTried": true
  },
  {
