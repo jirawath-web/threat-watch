@@ -1,5 +1,98 @@
 [
  {
+  "title": "PaperCut แก้ไขช่องโหว่ 7 รายการ หลังพบการโจมตีเซิร์ฟเวอร์ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต",
+  "link": "https://www.thaicert.or.th/2026/12/30/papercut-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-7-%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%b2%e0%b8%a3-%e0%b8%ab/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-30T07:02:00+00:00",
+  "summary": "717/69 (IT) ประจำวันพุธที่ 30 ธันวาคม 2569 PaperCut เผย […] The post PaperCut แก้ไขช่องโหว่ 7 รายการ หลังพบการโจมตีเซิร์ฟเวอร์ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต first appeared on Thailand Computer Emergency Response Team (",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-15-1024x768.png"
+ },
+ {
+  "title": "Citrix ยืนยันเหตุข้อมูลรั่วไหลจากบริการ Endpoint Management Cloud พร้อมแนะนำลูกค้าเร่งเปลี่ยนรหัสผ่านและ API Key",
+  "link": "https://www.thaicert.or.th/2026/12/30/citrix-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-30T07:01:00+00:00",
+  "summary": "716/69 (IT) ประจำวันพุธที่ 30 ธันวาคม 2569 บริษัท Citri […] The post Citrix ยืนยันเหตุข้อมูลรั่วไหลจากบริการ Endpoint Management Cloud พร้อมแนะนำลูกค้าเร่งเปลี่ยนรหัสผ่านและ API Key first appeared on Thailand Computer Em",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-15-1024x768.png"
+ },
+ {
+  "title": "Google ยืนยันเหตุผู้ไม่หวังดีเจาะระบบคลาวด์สำหรับทดสอบ ขโมยโค้ดของโมเดล Gemini สองรุ่น",
+  "link": "https://www.thaicert.or.th/2026/12/30/google-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b8%ab%e0%b8%a7%e0%b8%b1%e0%b8%87%e0%b8%94/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-30T07:00:00+00:00",
+  "summary": "715/69 (IT) ประจำวันพุธที่ 30 ธันวาคม 2569 Google เปิดเ […] The post Google ยืนยันเหตุผู้ไม่หวังดีเจาะระบบคลาวด์สำหรับทดสอบ ขโมยโค้ดของโมเดล Gemini สองรุ่น first appeared on Thailand Computer Emergency Response Team (Tha",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-14-1024x768.png"
+ },
+ {
+  "title": "Apache แก้ไขช่องโหว่ใน ActiveMQ Classic เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน",
+  "link": "https://www.thaicert.or.th/2026/12/30/apache-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-activemq-classic-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
+  "source": "Cyber News by thaicert.or.th",
+  "published": "2026-12-30T06:21:20+00:00",
+  "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post Apache แก้ไขช่องโหว่ใน ActiveMQ Classic เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (T",
+  "severity": "info",
+  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ActiveMQ-Classic1-1024x595.jpg"
+ },
+ {
+  "title": "Tesla บอก FSD(Supervised)* V14 จะมาในไทยเร็ว ๆ นี้",
+  "link": "https://www.blognone.com/node/152512",
+  "source": "Blognone News",
+  "published": "2026-12-30T05:30:53+00:00",
+  "summary": "Tesla บอก FSD(Supervised)* V14 จะมาในไทยเร็ว ๆ นี้ Body Tesla ประเทศไทย ประกาศสั้น ๆ ผ่านบัญชี X ว่า \"FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭\" ปัจจุบัน Tesla ที่ขายในประเทศไทย ระบุว่าการขับอัตโนมัติเต็มรูปแบบ (FSD)",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_7960.png",
+  "imgTried": true
+ },
+ {
+  "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "source": "The Hacker News",
+  "published": "2026-12-30T05:18:45+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities ",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
+ },
+ {
+  "title": "ธนาคาร Mizuho ในญี่ปุ่นปิดบริการออนไลน์ช่วงปีใหม่ ลดความเสี่ยงภัยไซเบอร์",
+  "link": "https://www.blognone.com/node/152511",
+  "source": "Blognone News",
+  "published": "2026-12-30T04:50:28+00:00",
+  "summary": "ธนาคาร Mizuho ในญี่ปุ่นปิดบริการออนไลน์ช่วงปีใหม่ ลดความเสี่ยงภัยไซเบอร์ Body ธนาคาร Mizuho ในญี่ปุ่นประกาศปิดบริการธนาคารผ่านอินเทอร์เน็ต, แอปสมาร์ตโฟน, และบริการอัตโนมัติทางโทรศัพท์ ตั้งแต่ตี 2 ของวันที่ 1 มกราคมไปจนถึ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/untitled-design_2.png",
+  "imgTried": true
+ },
+ {
+  "title": "เมื่อ AI โจมตีเร็วเกินกว่าที่คนจะรับมือทัน โลกไซเบอร์ปี 2027 จะเป็นอย่างไร? [PR]",
+  "link": "https://www.techtalkthai.com/radware-what-will-cybersecurity-look-like-in2027/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-30T02:52:33+00:00",
+  "summary": "Pascal Geenens ผู้บริหารด้านข่าวกรองภัยไซเบอร์ของ Radware เขียนบทความส่งท้ายปี 2026 ไว้น่าสนใจ และแจ้งเตือนแก่องค์กรทั่วโลก เตรียมรับมือหลังปีใหม่ปี 2026 อาจเป็นปีที่เราต้องจดจำ เพราะการโจมตีทางไซเบอร์ได้เข้าสู่ยุคอัตโนม",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/RWOriginal.png"
+ },
+ {
+  "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "source": "The Hacker News",
+  "published": "2026-12-30T02:38:42+00:00",
+  "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
+ },
+ {
+  "title": "PlayStation ปรับนโยบายความเป็นส่วนตัว ขอนำข้อมูลลูกค้าไปเทรน AI ได้",
+  "link": "https://www.blognone.com/node/152510",
+  "source": "Blognone News",
+  "published": "2026-12-30T02:23:24+00:00",
+  "summary": "PlayStation ปรับนโยบายความเป็นส่วนตัว ขอนำข้อมูลลูกค้าไปเทรน AI ได้ Body PlayStation ยุคปี 2026 ขยันสร้างดราม่าอีกแล้ว มีรายงานว่าเจ้าของบัญชี PlayStation ได้อีเมลแจ้งเตือนจาก Sony Interactive Entertainment ถึงการเปลี่ยน",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sony-privacy.png",
+  "imgTried": true
+ },
+ {
   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
   "source": "TechCrunch AI",
@@ -18,6 +111,24 @@
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
   "imgTried": true
+ },
+ {
+  "title": "Red Hat ปิดระบบ Ansible Galaxy ชั่วคราว หลังถูกเจาะผ่านช่องโหว่ Zero-day",
+  "link": "https://www.techtalkthai.com/red-hat-shuts-down-ansible-galaxy-after-zero-day-attack/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-29T23:04:07+00:00",
+  "summary": "Red Hat ปิดระบบ Ansible Galaxy ซึ่งเป็น Public Registry ของ Ansible ระหว่างสอบสวนเหตุละเมิดความปลอดภัย หลังบริษัทด้านความปลอดภัยไซเบอร์ Lava รายงานว่าผู้โจมตีใช้ช่องโหว่ Zero-day เจาะเข้าถึงระบบ Production ได้สำเร็จ Ansi",
+  "severity": "critical",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2025/07/digital-shield-breached-640x366.png"
+ },
+ {
+  "title": "Citrix เตือนลูกค้า Endpoint Management เปลี่ยน API Key และ Credential หลังระบบ Cloud ถูกเจาะ",
+  "link": "https://www.techtalkthai.com/citrix-warns-endpoint-management-customers-after-cloud-breach/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-29T23:02:15+00:00",
+  "summary": "Citrix แจ้งเตือนลูกค้าว่าบริการ Cloud ของ Citrix Endpoint Management (CEM) ถูกเจาะเมื่อวันที่ 24 ธันวาคม 2026 โดยผู้โจมตีขโมยข้อมูลสำคัญออกไปได้ ซึ่งรวมถึง Credential และ API Key พร้อมแนะนำให้ลูกค้า CEM Cloud ทุกรายเปลี่",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2020/11/techtalkthai_2020_security_hacking_11-600x399.jpg"
  },
  {
   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -230,6 +341,16 @@
   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
   "severity": "info",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ (นางศุภจี สุธรรมพันธุ์) เป็นประธานการประชุมคณะกรรมการจัดทำและกำกับดูแลแผนงานด้านความมั่นคงทางอาหาร (Food security) ครั้งที่ 1/2569 ณ ห้องประชุม 301 ตึกบัญชาการ 1 ทำเนียบรัฐบ",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YRklPSXQzSmdkaUNYZ0c1Z1pxNjVrZWg4WnltWi1zNjdCYW93VWFRWk9BYVZLX3UwWXRfdXhEZG5NclFxZTJnT3FOemZvRGllc2VITm5zWGVvQ2VWa05R?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-29T10:33:00+00:00",
+  "summary": "รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ (นางศุภจี สุธรรมพันธุ์) เป็นประธานการประชุมคณะกรรมการจัดทำและกำกับดูแลแผนงานด้านความมั่นคงทางอาหาร (Food security) ครั้งที่ 1/2569 ณ ห้องประชุม 301 ตึกบัญชาการ 1 ทำเนียบรัฐบ",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1156,24 +1277,6 @@
   "imgTried": true
  },
  {
-  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-  "source": "The Hacker News",
-  "published": "2026-12-25T18:28:52+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
- },
- {
-  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-  "source": "The Hacker News",
-  "published": "2026-12-25T17:19:21+00:00",
-  "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
- },
- {
   "title": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ - LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkotNERtN3ZBRWNkUEFfMmE1RlpDM0NsNkpRSV9JSXcxZGVoOXFjd1FOR0hiUENmV2RlTFRWSkRMNmt1d2wtMGVBS2oyTk04R3VpdzZPbnc0M2stSVE2SmtvSzBDS29XZDhWN3l6RF80bTFLOVpTSE1IeG9QMTM0Vg?oc=5",
   "source": "Google News: Security",
@@ -1688,16 +1791,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-11-1024x768.png"
  },
  {
-  "title": "ไทยคู่ฟ้า. . นายกรัฐมนตรีมอบนโยบาย กอ.รมน. ปี 2570 ยกระดับการทำงานเชิงรุก รับมือภัยความมั่นคงรอบด้าน กำหนด 5 ภารกิจเร่งด่วน ดูแลความปลอดภัยชายแดน แก้ปัญหาจังหวัดชายแดนภาคใต้ ปราบสแกมเมอร์–ค้ามนุษย์–ยาเสพติด เตรียมพร้อมรั",
-  "link": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOcVVFMzdqWnphNTBVdDdPM1NscTI2TUEyejk3UGxfWkhneUFsOEc2RW44NVBULVFFd09hTmd0b3pTT3p0U0ZkUWNsbnZQNTRzQ1lCWmgyWEw1a0Z6clB1bUtDUnFKUmtsUU10ZVNlN2p2bGFneEUyODdFTnhMYk5mVTBhMmZJUEZSb2FJX2pwbTlRV0N3ZmxQMkNSdVdjb1dXbHNkZjMzOVRIdnYyeEhDb291amxNMzY2aHgxS1o1YjVJWlBBclhWSVlOTENTNlZXSFA1WnN3eXdncThMZmhOeFRTWnpFOVE5bmdGb1FZcVc0ME9UM0t0Y3BfYzVIV3RyMF9zR05PN2NuaFZkdFMxRkZBM0hTOWJkaVN0dTZLVDU5cGFHbnp0OXRTbkFfYlZraS1xRHN0ekltdm9SUHYyTFNMcXZHd3VvdEpTQkRtVzZPNVRpRmJaZkxadDJWOGgtRTk2cTFlQkdZSzFBNnJoSHg0QTg4b3g5VEI2UE5JZHEwSUpwNkdvWlI5TUN1WWVMT0tFQlhMLTJYNF9faUtSRmM3WWdzNGdOUmdkaVhTZmZPREJhNWZjQUlkZ0p4OUFFUlpDMkxGRnpsN0hYVWNQaFVEa2hzbkFyeGhCbXdVZzItNlVmNE4xWFBhc2ZoTDgzY096ZDh5dXVXQmpkYWJacTdQbGVPNVZzbnQwLUlnaHdlbmhiU0JDS1VaRWdlenJrUzZ2ZVFoY3NzQkZ5LS1mQWdzSWN4NG50RzRYV2RtOGpJbVNWUHlXaFpjVW4yY25iM3BleDJGbVh3SXRwMzVCYzlvbUt5Ni1QYkowbVlyQkdNRjVDeTdORkJCMm9hSjJRT0ZKQ1NBUTFIRW1oSnVJSEhMcWdsejVPVUY5TEh3ZE1UdFFQdmZ5dXJyUUtTSzNqZzNKOWloNWRZdkF5dG42djRaS2YtdkVsVF9fb0poWXgyQXdKYkE1QzFYN2xvLTFDLVFpWksza092SkdfSnBKQWdjRFJpdV9lZjlwM3h5SHdfMlRyWC1RUUJZMThMSTJyWEdRSjRMZFNiZE10bkpzMmJYYTFwWHp4ZWUxX0sxVXVOM1hsNXdZSV9HcmY4UERHcFhvSGFNdHByR1lfSEJXcDZldU1HOHFwWGZOUEV2VEJuMUtNU09QeWFzZXBlUWhUZlBva1E2a0owR1dxQVptcFRtaU0xX2tuS25VRmVOWVpvOVR6c0ZMdUhicUdzbzcwSnAxajctU3JTck9senRFSDh0M0E2SGVNZUJES2tXSkJKazVoSi1WcnQwWXZMSUFhYUhUdmVB?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-24T06:50:56+00:00",
-  "summary": "ไทยคู่ฟ้า. . นายกรัฐมนตรีมอบนโยบาย กอ.รมน. ปี 2570 ยกระดับการทำงานเชิงรุก รับมือภัยความมั่นคงรอบด้าน กำหนด 5 ภารกิจเร่งด่วน ดูแลความปลอดภัยชายแดน แก้ปัญหาจังหวัดชายแดนภาคใต้ ปราบสแกมเมอร์–ค้ามนุษย์–ยาเสพติด เตรียมพร้อมรั",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "วิธีใช้ LINE อัดเสียงโทรและอัดวิดีโอคอล",
   "link": "https://it24hrs.com/2026/line-call-recording-voice-video-call-line-labs/",
   "source": "IT 24HRS",
@@ -1734,16 +1827,6 @@
   "summary": "ฟิวชั่น โซลูชั่น ตอกย้ำความสำเร็จในฐานะผู้ให้บริการเทคโนโลยีสำหรับองค์กรไทย หลังได้รับรางวัล Microsoft Partner of the Year ติดต่อกัน 2 ปี ในปี 2025 และ 2026 โดยความสำเร็จครั้งนี้สะท้อนแนวทางการดำเนินธุรกิจที่ไม่ได้มุ่งเน",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-Fusion-640x335.png"
- },
- {
-  "title": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า",
-  "link": "https://www.blognone.com/node/152482",
-  "source": "Blognone News",
-  "published": "2026-12-24T02:36:38+00:00",
-  "summary": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า Body นินเทนโดเปิดตัวเทรลเลอร์แรกของภาพยนตร์ไลฟ์แอ็กชัน The Legend of Zelda อย่างเป็นทางการเมื่อวันก่อน เป็นเวลา 1 ปี หลังจาก ปล่อ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault_1.jpg",
-  "imgTried": true
  },
  {
   "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum",
@@ -1833,26 +1916,6 @@
   "imgTried": true
  },
  {
-  "title": "สิงคโปร์ยกระดับเตือนภัยไซเบอร์ ระบุองค์กรต้องเพิ่มมาตรการป้องกันภัยทันที",
-  "link": "https://www.blognone.com/node/152481",
-  "source": "Blognone News",
-  "published": "2026-12-23T13:30:29+00:00",
-  "summary": "สิงคโปร์ยกระดับเตือนภัยไซเบอร์ ระบุองค์กรต้องเพิ่มมาตรการป้องกันภัยทันที Body สำนักงานความมั่นคงปลอดภัยไซเบอร์แห่งสิงคโปร์ (Cyber Security Agency of Singapore - CSA) ประกาศยกระดับการเตือนภัยไซเบอร์ระดับชาติ (National Cyb",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-28.webp",
-  "imgTried": true
- },
- {
-  "title": "Finnomena ไอพีโอเข้าตลาดหุ้นวันแรกแล้ว ในกลุ่มธุรกิจการเงิน",
-  "link": "https://www.blognone.com/node/152480",
-  "source": "Blognone News",
-  "published": "2026-12-23T13:14:33+00:00",
-  "summary": "Finnomena ไอพีโอเข้าตลาดหุ้นวันแรกแล้ว ในกลุ่มธุรกิจการเงิน Body บริษัท ฟินโนมีนา จำกัด (มหาชน) เจ้าของแพลตฟอร์มการลงทุน Finnomena นำบริษัทเข้าซื้อขายในตลาดหลักทรัพย์วันแรกวันนี้ (23 ธันวาคม 2569) ในกลุ่มธุรกิจการเงิน หม",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/finno_1.jpg",
-  "imgTried": true
- },
- {
   "title": "DUGA ประกาศผล X Campus Ads Idea Contest 2026 ทีมลูบแมว มมส. คว้าแชมป์ไวรัลคลิปโฆษณาปีที่ 9 [Guest Post]",
   "link": "https://www.techtalkthai.com/duga-announces-x-campus-ads-idea-contest-2026-awards/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
@@ -1878,33 +1941,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที first appeared on Thailan",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apple-Patch-1024x576.png"
- },
- {
-  "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
-  "link": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-23T07:32:00+00:00",
-  "summary": "702/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 Apple เผยแพร […] The post Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-10-1024x768.png"
- },
- {
-  "title": "Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI",
-  "link": "https://www.thaicert.or.th/2026/12/23/ivanti-%e0%b8%a3%e0%b8%b0%e0%b8%87%e0%b8%b1%e0%b8%9a%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%81%e0%b8%b2%e0%b8%a3-itsm-cloud-%e0%b8%97%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%ab%e0%b8%a1%e0%b8%94%e0%b8%8a%e0%b8%b1/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-23T07:31:00+00:00",
-  "summary": "701/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 เมื่อวันที่ […] The post Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI first appeared on Thailand Computer Emergency Response Tea",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-10-1024x768.png"
- },
- {
-  "title": "Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows",
-  "link": "https://www.thaicert.or.th/2026/12/23/vercel-%e0%b9%80%e0%b8%a3%e0%b9%88%e0%b8%87%e0%b8%a5%e0%b8%9a-ai-agent-skills-%e0%b8%ad%e0%b8%b1%e0%b8%99%e0%b8%95%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%a7%e0%b9%88%e0%b8%b2-9100-%e0%b8%a3/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-23T07:30:00+00:00",
-  "summary": "700/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 บริษัท Verce […] The post Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows first appeared on Thailand",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-10-1024x768.png"
  },
  {
   "title": "แอป Antigravity บนมือถือ Android และ iOS มาแล้ว สั่ง AI เขียนโค้ดผ่านมือถือได้ แม้ปิดคอมอยู่",
@@ -2021,15 +2057,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/how-social-media-accounts-hack01.png",
   "imgTried": true
- },
- {
-  "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
-  "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-leaderboardcoup-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1-ai/",
-  "source": "Cyber News by thaicert.or.th",
-  "published": "2026-12-22T07:12:00+00:00",
-  "summary": "699/69 (IT) ประจำวันอังคารที่ 22 ธันวาคม 2569 นักวิจัยด […] The post พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows first appeared on Thailand Computer Emergency Response Team (ThaiCERT) .",
-  "severity": "info",
-  "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-9-1024x768.png"
  },
  {
   "title": "กล้องวงจรปิด CCTV กับ 5 สัญญาณเตือน ถึงเวลาเปลี่ยนกล้องตัวใหม่ เช็กก่อนสาย",
@@ -2268,33 +2295,6 @@
   "summary": "เมื่อข้อมูลที่เข้ารหัสอย่างปลอดภัยในวันนี้ อาจถูกถอดรหัสในอนาคต องค์กรจะเตรียมความพร้อมอย่างไรให้สามารถรับมือกับภัยคุกคามจาก Quantum Computing พร้อมรักษาความปลอดภัยและความต่อเนื่องทางธุรกิจในปัจจุบัน? ปัจจุบันองค์กรต่างพ",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image-d2f03226.png"
- },
- {
-  "title": "เปิดประสบการณ์การย้ายระบบ Enterprise หลายร้อย VM สู่ AWS Thailand Region โดยทีม Arise IDC",
-  "link": "https://www.techtalkthai.com/arise-idc-aws-thailand-region-arise-idc-success-case/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-18T03:19:16+00:00",
-  "summary": "การย้ายระบบขององค์กรระดับ Enterprise ไม่ได้ท้าทายแค่เรื่องเทคโนโลยี แต่ยังต้องประสานงานหลายฝ่ายภายใต้ข้อจำกัด ทั้ง Compliance ความต่อเนื่องทางธุรกิจ และมาตรฐานความปลอดภัยขององค์กร บทความนี้รวบรวมประสบการณ์จากโครงการย้าย",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Arise-IDC-AWS-Thailand-Region-Success-Case-TTT-Cover-640x335.jpg"
- },
- {
-  "title": "IBM Confluent : เปลี่ยนข้อมูลให้เป็น Real-time เพื่อขับเคลื่อน Enterprise AI [Guest Post]",
-  "link": "https://www.techtalkthai.com/ibm-confluent-drive-your-entp-ai-with-real-time-data-by-cu/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-18T03:08:04+00:00",
-  "summary": "AI จะฉลาดแค่ไหนก็ขึ้นอยู่กับข้อมูลที่ป้อนเข้าไป และถ้าข้อมูลนั้นช้าไปเป็นชั่วโมงหรือเป็นวัน การตัดสินใจของ AI ก็ช้าตามไปด้วย นี่คือเหตุผลที่ IBM ปิดดีลเข้าซื้อกิจการ Confluent มูลค่าราว 11,000 ล้านดอลลาร์สหรัฐ เมื่อวันที",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image-c3af10ee-640x320.png"
- },
- {
-  "title": "AI ตัวไหนที่ใช่สำหรับธุรกิจคุณ? เริ่มต้นอย่างมั่นใจกับ SoftwareOne [Guest Post]",
-  "link": "https://www.techtalkthai.com/softwareone-microsoft-copilot-the-right-ai/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-17T14:05:35+00:00",
-  "summary": "AI อยู่รอบตัวเราในทุกวันนี้ แต่ AI ส่วนใหญ่ที่มีอยู่ในตลาดอาจไม่ได้ถูกออกแบบมาเพื่อตอบโจทย์ความต้องการขององค์กรคุณโดยเฉพาะ AI สำหรับผู้ใช้งานทั่วไป (Consumer-grade AI) มักทำงานแยกส่วนกัน และยังมีความเสี่ยงในหลายด้าน ทั้ง",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/SWO.png"
  },
  {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
