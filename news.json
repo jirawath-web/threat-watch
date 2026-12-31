@@ -1,5 +1,102 @@
 [
  {
+  "title": "Rapid7 NVIDIA garak integration: RPD hits 52-week high - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGM1dDQwdnRIN3NLU0dMalp6WGdwRDYyb1FoNjhnNGpaUkhMQjYyWkVfcWhMMzVOWHROTzJsRWVPcWhJMjBHbDVYdUVVenJjWHFpOW9PT1Jqa3N3b2E5QmpybWlveS05cHRQc2syRV9FV0haZ0luVHFZU0VjdXhWOUM4Qzh4YTU1VkRhRGZLTk1jaXVXUzh6S25IOUdOVm5TdDUzWTNXMA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T01:19:27+00:00",
+  "summary": "Rapid7 NVIDIA garak integration: RPD hits 52-week high OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T01:14:13+00:00",
+  "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness tha",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg"
+ },
+ {
+  "title": "Fortinet FortiAgent launch: no CVE, no price, no test - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2tpc09LTUdPTVQzZkVmdFUtU19CckZIMmxvY1hCS2F3Ry1QVmExMWlSX3U2MDF3Uzl2ekhHZzZKUlpRNG1IOVI5T1VYZFJPWDRJTDBjUWx3Vmd5U0p4aE1tUk5ySVRscjZQXzZuZUtsVkFwN09uZXlvUWZhbkxZdEZQNEJ5VUN0VHhYOWdaRWlUSnl4UU9SZmduMVRBeTN0MlE2ZjNxZw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T01:06:08+00:00",
+  "summary": "Fortinet FortiAgent launch: no CVE, no price, no test OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Okta Stock And 2 Identity Plays: No Security Event - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzhDQTRkNW5OdVVNRDltR1FyR0ZrcmxmV1VWQjMxYWlZNC1aNGNkVHM4aUN0aURraEt2aEFMMTNZa1BWWFdiR3RlVGNreEFKTVIxVy00ZVh0TmUxcmFCOHU2emxldG9YVDUtRFhxZmhnbll4U09fUmJLb3VHT3pzZm9ZN1hYSWQ0MVREY056UHVGR0NfU28zMHhYcno4a0JqRHlRSDhlUQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T01:02:49+00:00",
+  "summary": "Okta Stock And 2 Identity Plays: No Security Event OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "SentinelOne Rallies on Bank of America $412B Cyber Market - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUYyb0dNcmluT0lqdlgzcEdyWDgyTkNDOWx0Q1FYbHF5RWkya2I2Q1B0bHVibGEzWkRzZGtfZDBmWnFNUjJPbzB3ZDFqZWpzTllVWDJWS2Nqb0lKVXpaZFBWRm04LWNlQXJVNlA2Zk41cFdBT1VKZG1EWXJFZjBYZDh4R0xGTGt3ZHF0anNGNHVFTlhFTmtHN01jOTVIUTlHbDZkM19wMA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T00:35:24+00:00",
+  "summary": "SentinelOne Rallies on Bank of America $412B Cyber Market OrcaRouter",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "AppLovin, Okta IBD watchlists: no CVE or breach named - OrcaRouter",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNKTGdleDV6VUUxSDFQaUlHUV8yX3gxSy0tZkJQZEl1cTZ2RzAyX0Q1endoT2dKRGFYNlFhUjNoSU5PaWZKZjFJdmZxd3J5b1d6eWJLenlNVkthUmlTc2IxakFJLVFadkpMU3huWWlrZlgtMjZiRGd1NWdIdUpPQzhuMWhUaE1pUjhoanRsVWxPdGpsU3p6dW15cV9Da2dsZm1GbG5MNA?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T00:11:54+00:00",
+  "summary": "AppLovin, Okta IBD watchlists: no CVE or breach named OrcaRouter",
+  "severity": "high",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "‘ศุภจี’นั่งหัวโต๊ะถก 4 กระทรวงขับเคลื่อน Food Security ดันไทยจาก “ครัวโลก” - bangkokbiznews",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtNk96Nm1jWXBmQzRCak1sMXhFVjdOblVJMTYwdVhJQU9yS3YwU1FNM1ZWeFhsc3RpZzM3NFBsNVlhbmxUV1Z6eGl1bkx6VTdiOExIbHktaEVFRlRw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T00:00:00+00:00",
+  "summary": "‘ศุภจี’นั่งหัวโต๊ะถก 4 กระทรวงขับเคลื่อน Food Security ดันไทยจาก “ครัวโลก” bangkokbiznews",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "หน่วยงานสหรัฐฯ เตือนจุดอ่อนใน ECC, DSA และ Diffie-Hellman เร่งองค์กรย้ายไปใช้ Post-Quantum Cryptography",
+  "link": "https://www.techtalkthai.com/us-agencies-urge-faster-pqc-migration-over-ecc-dsa-weaknesses/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-30T23:55:08+00:00",
+  "summary": "5 หน่วยงานรัฐบาลกลางสหรัฐฯ ออกแถลงการณ์ร่วมเตือนว่า การค้นพบทางคณิตศาสตร์จากห้องวิจัย AI ทำให้อัลกอริทึมเข้ารหัสแบบ Public Key ที่ใช้กันแพร่หลายบางส่วนมีความเสี่ยง พร้อมเรียกร้องให้องค์กรเร่งเปลี่ยนไปใช้ Post-Quantum Cry",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2016/04/ttt_Security_Concept_1-Maksim_Kabakou_2-600x330.jpg"
+ },
+ {
+  "title": "Apache Software Foundation ถูกเจาะระบบภายในผ่านช่องโหว่บนเดโม Apache Syncope เปลี่ยน Credential แล้ว",
+  "link": "https://www.techtalkthai.com/asf-internal-systems-breached-via-apache-syncope-demo-flaw/",
+  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
+  "published": "2026-12-30T23:53:11+00:00",
+  "summary": "Apache Software Foundation (ASF) เปิดเผยเหตุละเมิดความปลอดภัย หลังผู้โจมตีใช้ช่องโหว่บนระบบเดโมออนไลน์ของ Apache Syncope เข้าถึงระบบภายใน ข้อมูลสำรอง และ Credential บางส่วน ASF ระบุในประกาศด้านความปลอดภัยว่า เมื่อวันที่ ",
+  "severity": "info",
+  "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_hacking-welcomia-600x313.jpg"
+ },
+ {
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "source": "BleepingComputer",
+  "published": "2026-12-30T22:47:28+00:00",
+  "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Princess Cruises phishing emails use real customer booking data",
   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
   "source": "BleepingComputer",
@@ -1120,15 +1217,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
  },
  {
-  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-  "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T03:49:24+00:00",
-  "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
- },
- {
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "source": "TechCrunch AI",
@@ -1146,6 +1234,16 @@
   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "imgTried": true
+ },
+ {
+  "title": "Balancer V2 Breach: Examining the Security Flaw in the DeFi Protocol - WEEX",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZndyY1JYa1Y4dHVXTWFqWjhMQVlnaWVPaDBpZURjQm1wMDh2Q2xYZXpGMXFHNzFFLVZWalIzQ2FtOW05RFZGMHZoRGFRVEVsLUlwdTRxZktUNzY1SHJFemVTUmkyQnFvTGhPZkNzcjFFSXI4enp0T1JoOWRGLVRJeXF3clJVbm5JUjNST25aSFJJQlIxS2hGOFZWN1JhQXd6R1hRZzVFeWE0eTNXTG13?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-27T18:44:13+00:00",
+  "summary": "Balancer V2 Breach: Examining the Security Flaw in the DeFi Protocol WEEX",
+  "severity": "high",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1454,16 +1552,6 @@
   "imgTried": true
  },
  {
-  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-  "source": "BleepingComputer",
-  "published": "2026-12-25T15:21:32+00:00",
-  "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
-  "imgTried": true
- },
- {
   "title": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน",
   "link": "https://www.blognone.com/node/152492",
   "source": "Blognone News",
@@ -1513,36 +1601,6 @@
   "imgTried": true
  },
  {
-  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42djJRbTVtdzR5YTVfMXl2S05FQjNMcjdoRXBfOGltbGg5VFp1VHRaMlZsLTFiajZmX3BId1pQY3BDMjNSRUtjejY4SVRBTW9uVUZXdjIyWWdZNURMWmt0ZTd0ZHlWMk05YmJ6SEoxN1c1Zw?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T09:00:29+00:00",
-  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95MjFSak5jZHRUeW5JSDhDenVxbUZkM3pDQ0NXd2dCRlZoNFg5NXVvMVJKdElvZ2NKRlZpVHptcmJaWTgyYjkxemlCUk1kVlZwODJiaUxnQzRXOW01dGhDZEx2cjZpaFRncUV4elBVc2Y?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T09:00:29+00:00",
-  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hZEN3U21Fa0VqOHRieVFLZmg3MlVFTW9DS2dKWng1YmJhNG1XNURVOXJXaXFydlpLS2NWUFhRanZMQ25SUEt3N3VTczZMaUtyemg5dmtCdW1FYjNMWTdwUTlnU0FEWEQtazFUU2cza0k?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T09:00:29+00:00",
-  "summary": "MEXC เปิดโครงการ Post-Quantum Security ปรับระบบ Cold Wallet รับยุคควอนตัม ตั้งเป้าเสร็จระยะแรกไตรมาส 1 ปี 2570 TradingView",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที",
   "link": "https://www.blognone.com/node/152491",
   "source": "Blognone News",
@@ -1553,16 +1611,6 @@
   "imgTried": true
  },
  {
-  "title": "ต้องรอด รวม 8 ภัยไซเบอร์ ที่ต้องรับมือในปี 2027 - Techhub",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEhjUEdzdHhIQWhOMDBpYzNCQ2FDOVpwbkVxMFZuOGVQRWtFa2Zfem05NW9SU2pZNDUxNFpZQWl5bUV6TGt4eE04aEMwUzlGeDhtblQxREJid3lSZlpsVldDcEMtamhWdWF0Z1R1bDRwbEpwYkFEcGhabExqYVZJUg?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T08:21:16+00:00",
-  "summary": "ต้องรอด รวม 8 ภัยไซเบอร์ ที่ต้องรับมือในปี 2027 Techhub",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน",
   "link": "https://www.blognone.com/node/152489",
   "source": "Blognone News",
@@ -1570,16 +1618,6 @@
   "summary": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน Body The Browser Company ประกาศปิดการทำงานของเบราว์เซอร์ Arc หลังจาก หยุดการพัฒนา มาตั้งแต่ปี 2025 โดยให้ผู้ใช้งานไปใช้ Dia ที่เป็นเบราว์เซอร์ที่พัฒนาต่อแทน Josh Mi",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/dia-browser.webp",
-  "imgTried": true
- },
- {
-  "title": "2027 ‘ปีแพะไฟ’ อาละวาด: ศ.ดร.สุรชาติ เปิด 10 โจทย์ความมั่นคงโลกที่ไทยต้องจับตา - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ydnlXajNReEY4ZTQ1VjZ2SjJhSExXb2Y2TUxQN0l4cF9rQllXOUV5dGtqbDZFWlg0cTl5YXh2UVB6UGlWVnNSY1U1R18zVUZwU3N3QUZxajhfN3VpUU1vbGtsRnR2T2N4Q0JTZHoydkhucm8?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T07:29:19+00:00",
-  "summary": "2027 ‘ปีแพะไฟ’ อาละวาด: ศ.ดร.สุรชาติ เปิด 10 โจทย์ความมั่นคงโลกที่ไทยต้องจับตา thestandard.co",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1608,26 +1646,6 @@
   "summary": "706/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 นักวิจัยด้ […] The post พบการโจมตีด้วย AI Agent ที่ปลอมตัวเป็นพันเอกกองทัพอากาศ เพื่อลงทะเบียนตนเองเข้าสู่ระบบของกระทรวงกลาโหมของสหรัฐฯ first appeared on Thailand Computer Eme",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1-1-1024x768.png"
- },
- {
-  "title": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HWkZmdnlyQU9SZUhkSnNzVnJZMzNjeGFlUU1GXzluY3VOLTZ6ZF94aVozRW9BdFB3c0lERVl6VUVtQjVDV0h4blV2bmF5cVgzSW9MZFdtNzIwVGRVbkNtQmVxYXlIWk1C?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T06:45:11+00:00",
-  "summary": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
-  "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNV3NpSG94ZUpFOUlBYkt1YWZKYnF4WnR1QlJuX0k0TnVvaHVMdUhkR1VvRkJJNDZYSktBb19BUDhlZ2ZJZXpnRmE4a3BhZzRWWTk5eXhKSXV5VUMzWXo0dnB3dndzUm0zdHNLSlN0eVZWVUE4OFdienhuQmJTYURfbDVDdjk4a1ZjZVIzZVZPNk5CRG4wUk9FbzViSVBvYWdrWFhWem51cmlMOHdiMFB4X0pVbG1oX2JEYU10T0NscDBhSmoxVTR5Mm5CeWcwMGFibmhPVE93OG9GejNBcDdxRkE5NFBRanc0c0UzSGdpWTZLT3p4MEtQS25JUDh3NjdpODhzSG4yU0V2YmFEeGtmbEVWSFpTanhoM21EQzZMdW0wN0hpOHZjQkhkYmVnV2VUdXVlMHdmRm1JVW1ZWXJJeXRlbTVuVlAyVWJraFVEUjJwQXI2WHQwMmZIWTd4cUt4clpRWjZxMlE5QVVvVVBoN0xWR3h2bDU1X2d0NGFLMGo5LXpCWG9JVWlwamlwd2JzcDlraks1Y1BDbUEtaDA5cDIxY21aNHJDVkJMLXZXYk1PUFFhNml1YmU5Tkc4Q1BQdS1xb3pfeGVQZk1lZGNOYmNJUTdhVG8tcUJKVkNsZjJSRnBqaUlnTTRjaUpPa2NRcUlYdjJjYlloOUFObFdwSFEzOXJGdzZCb0QxZklwVlZraTZsS2NXVnQ3RV8xczFrMmJvYml4RGhweDVBN1ZrMmN2WHAxMlNoLUVtRW83SEVzdUU3cUI2RlVWX25kZll2enZhRDFmTkpqZWZiUV9qR2k2VkZ2MDhyNVZYTjQyTnE2Q0RQYUV3RDhlRjQyb2c1VWxnVy0yMjl1Zk1nMlJQSXRraFNWNGVjalo1RkhQVWk4cUV6aVJjc1dIOXZXWUNSOVJpUkZoeFB2dnNsUktPbGNqQmdqTi12VDM5UU54aEZDY3BsajVpT0M3ajBRSUxQR3BFb19iUVUyMVNwUjRzXzRRRDBkb0JtQXpkZ1p4X1lOSm53eDZ1UGxVZVZwSWpQYTE2TGVTa09OcVJTcEtyRTFjSS1HRU1PS1RfYkthZkRwc195V2F4bjdhN0VIWVhGcExIS185b0VpQzRTVWtDbGlvRUM0Zk0xTGswdUItdGhxV1hWeFA0aHB5dnFnbVRvNEJqalRYZnl4a3RpWVhlc2VSbmtRaEs4emlSMGtuTUdQQTlkcEZmM2hNRWR6QUoxT2RzMzBfZWQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T06:45:11+00:00",
-  "summary": "เมื่อวันที่ 24 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ในฐานะประธานคณะกรรมการยุทธศาสตร์ด้านการพัฒนาจังหวัดชายแดนภาคใต้ (กพต.) และประธานคณะกรรมการผู้แทนพิเศษของรัฐบาลในกา",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "พก Power Bank ขึ้นรถทัวร์ได้ไหม? ขนส่งฯ คุมเข้มการพก Power Bank รับเดินทางช่วงหยุดยาวปีใหม่",
@@ -2286,24 +2304,6 @@
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/google-vids-free-25-ai-videos-b.jpeg",
   "imgTried": true
- },
- {
-  "title": "ไมโครซอฟท์เจาะลึก 7 คำถามสำคัญ ชี้ทิศทาง AI ปี 2570 จากขีดความสามารถ สู่ความไว้วางใจ การตัดสินใจของมนุษย์ และความมั่นคงปลอดภัยไซเบอร์ [PR]",
-  "link": "https://www.techtalkthai.com/microsoft-7-big-question-for-2027-pr/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-18T05:00:29+00:00",
-  "summary": "เมื่อก้าวเข้าสู่ปี 2570 ประเด็นสำคัญเกี่ยวกับ AI กำลังเปลี่ยนจากคำถามที่ว่า AI สามารถสร้างสรรค์อะไรได้บ้าง ไปสู่การทำความเข้าใจว่า AI จะส่งผลต่อวิธีการทำงาน การค้นพบองค์ความรู้ใหม่ การดูแลสุขภาพ และความปลอดภัยของผู้คนอย่",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/microsoftsevenbigquestionpr-640x335.png"
- },
- {
-  "title": "จาก Quantum Threat สู่ Crypto-Agility : ปกป้องข้อมูลวันนี้ พร้อมรับมือภัยคุกคามในอนาคต ด้วย IBM Quantum Safe และ Certificate Lifecycle Management [Guest Post]",
-  "link": "https://www.techtalkthai.com/ibm-quantum-safe-and-cert-lifecycle-management-by-cu/",
-  "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
-  "published": "2026-12-18T03:20:30+00:00",
-  "summary": "เมื่อข้อมูลที่เข้ารหัสอย่างปลอดภัยในวันนี้ อาจถูกถอดรหัสในอนาคต องค์กรจะเตรียมความพร้อมอย่างไรให้สามารถรับมือกับภัยคุกคามจาก Quantum Computing พร้อมรักษาความปลอดภัยและความต่อเนื่องทางธุรกิจในปัจจุบัน? ปัจจุบันองค์กรต่างพ",
-  "severity": "info",
-  "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/image-d2f03226.png"
  },
  {
   "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
