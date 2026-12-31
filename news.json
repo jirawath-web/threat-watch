@@ -1,5 +1,93 @@
 [
  {
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "source": "BleepingComputer",
+  "published": "2026-12-31T16:14:11+00:00",
+  "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "source": "BleepingComputer",
+  "published": "2026-12-31T15:49:47+00:00",
+  "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T15:17:26+00:00",
+  "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
+ },
+ {
+  "title": "Zoho confirms data breach after hackers compromise employee accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "source": "BleepingComputer",
+  "published": "2026-12-31T14:45:30+00:00",
+  "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Alexandr Wang หัวหน้าฝ่าย AI ของ Meta วิจารณ์ \"มนุษย์โง่กว่า AI\" เจ้าตัวขอโทษแล้ว",
+  "link": "https://www.blognone.com/node/152521",
+  "source": "Blognone News",
+  "published": "2026-12-31T14:14:51+00:00",
+  "summary": "Alexandr Wang หัวหน้าฝ่าย AI ของ Meta วิจารณ์ \"มนุษย์โง่กว่า AI\" เจ้าตัวขอโทษแล้ว Body อีกดราม่าส่งท้ายปีของวงการ AI เมื่อหนังสือพิมพ์ The New York Times รายงานข่าวว่า Alexandr Wang ประธานเจ้าหน้าที่ฝ่าย AI ของ Meta ไปพู",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/alexandr.webp",
+  "imgTried": true
+ },
+ {
+  "title": "แบงก์ชาติสิงคโปร์รายงาน Maybank ถูกแฮกเพราะมี API บางส่วนไม่ตรวจ 2-Factor",
+  "link": "https://www.blognone.com/node/152520",
+  "source": "Blognone News",
+  "published": "2026-12-31T12:41:38+00:00",
+  "summary": "แบงก์ชาติสิงคโปร์รายงาน Maybank ถูกแฮกเพราะมี API บางส่วนไม่ตรวจ 2-Factor Body Monetary Authority of Singapore (MAS) ธนาคารกลางสิงคโปร์ ร่วมกับสำนักงานความมั่นคงปลอดภัยไซเบอร์ (Cyber Security Agency of Singapore - CSA) แ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-35.webp",
+  "imgTried": true
+ },
+ {
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T11:54:01+00:00",
+  "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential se",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg"
+ },
+ {
+  "title": "“ศุภจี” บูรณาการ 4 กระทรวง ขับเคลื่อน Food Security ดันไทยจาก “ครัวของโลก” สู่ “ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ” ปักธง 7 นโยบาย ยกระดับรายได้เกษตรกร-ดันแปรรูปมูลค่าสูง - กระทรวงพาณิชย์",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92VmdhRkpDZ0cwaTJxemJFRmNZTFBrQko0T2hHQXNrQkxnZlQ5bndnR0pGZU92amJoVDR4UUYzRUdHempodGx1RDM1dE9DUkpjd2dfdVl0QzB1MWJzeWNWWkZzUkEtRlpB?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T11:14:07+00:00",
+  "summary": "“ศุภจี” บูรณาการ 4 กระทรวง ขับเคลื่อน Food Security ดันไทยจาก “ครัวของโลก” สู่ “ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ” ปักธง 7 นโยบาย ยกระดับรายได้เกษตรกร-ดันแปรรูปมูลค่าสูง กระทรวงพาณิชย์",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "สมช. ปรับแผนความมั่นคงปี 2570 เน้นป้องปราม - newswit",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ydElyYmdiekR5OThkakF4SmJ1MFJqd21BV3ZDYzNlTW1vYkFWRHF6XzUxb19qNV85b0xxMTB1RVdqYW5tTGJZeHRLandlbVV1RE9oYXZzNWt1RlpmOGtiNkFaWFhralhRLVlRY2x2RUJsLUhY?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T09:16:00+00:00",
+  "summary": "สมช. ปรับแผนความมั่นคงปี 2570 เน้นป้องปราม newswit",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
   "source": "The Hacker News",
@@ -1123,24 +1211,6 @@
   "imgTried": true
  },
  {
-  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-  "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T16:27:40+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
- },
- {
-  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-  "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T16:09:24+00:00",
-  "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
- },
- {
   "title": "Mistral AI discloses breach, asks users to rotate credentials",
   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
   "source": "BleepingComputer",
@@ -1377,16 +1447,6 @@
   "imgTried": true
  },
  {
-  "title": "Rogers warns of data breach impacting internet and TV customers",
-  "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-  "source": "BleepingComputer",
-  "published": "2026-12-27T15:37:46+00:00",
-  "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
-  "imgTried": true
- },
- {
   "title": "Financial Security Institute ของเกาหลีใต้ขยายหน่วยรับมือเหตุฉุกเฉินด้านความมั่นคงปลอดภัยไซเบอร์ เสริมความพร้อมรับมือภัยคุกคามจาก AI | ข่าวคริปโตของ WEEX - WEEX",
   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVVRNR3NyZ1lFQ2lSNzhTNE1vaHlOTDRpWXQwRU9hb0pCSEVKeUl6dGlVOU9kQzgzRWppak5oalRldVRkTzVDalBVRmJpTXpEZDN0eDBPejNqMWZLUDYxV1Nvd2xwUFpHeVZScVBVZXJDdXpaQVFLempoRTBVdFEyVERaejFxMjNkR3drdTQ5V1lvUzBPSnZKM0Jsd0FEX0diamVXMTJ4Y0l4WU96eHBINGlZY0R1eTJOSVhBVDVlRmVfTFc4eEFzeWNwa2wtRUNNU0J0YXVYYWhTREFuelRCczl6MUZZMzZxWUUyN1Y5eHdEVWhxcXlSblFldHZXMTBLODJzeG9HU2tIa1BH?oc=5",
   "source": "Google News: Security",
@@ -1465,16 +1525,6 @@
   "imgTried": true
  },
  {
-  "title": "WSJ แฉ Binance เคยถูกละเมิดความปลอดภัย ก่อนถูกโจรกรรม 6.3 พันล้านดอลลาร์ - Bitcoin News",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRTVyQ1QzUnVCekFhZjA0RnhPdGhFN0w5Tk9rUU9PdXFzaG9LSk1BdWlfMkk4eWo4Z3laT0p2bzVPS2xSMEF6eUYzZHV4X3JETFRyb0lSUWxTR2NiSmFxRkNyc2RqWkNWOS1aQXJiR1cxX3Jhc0U2RFJmcFZHUW40VFlVZ0ZBWUctVDhIS3paNndTSEtCS0dEOHJtaENUV1duY3VoX1Z5VmxEanIwUHdzUU1yQ2RtNDVQZU9QUjk1OA?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-26T21:27:52+00:00",
-  "summary": "WSJ แฉ Binance เคยถูกละเมิดความปลอดภัย ก่อนถูกโจรกรรม 6.3 พันล้านดอลลาร์ Bitcoin News",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "source": "TechCrunch AI",
@@ -1485,26 +1535,6 @@
   "imgTried": true
  },
  {
-  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-  "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-  "source": "BleepingComputer",
-  "published": "2026-12-26T16:49:38+00:00",
-  "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
-  "imgTried": true
- },
- {
-  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-  "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-  "source": "BleepingComputer",
-  "published": "2026-12-26T15:32:34+00:00",
-  "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency wi",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
-  "imgTried": true
- },
- {
   "title": "ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์",
   "link": "https://www.thaicert.or.th/2026/12/26/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%82%e0%b8%a3%e0%b8%87/",
   "source": "Cyber News by thaicert.or.th",
@@ -1512,16 +1542,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ first appeared on Thailand Computer Emergency Response Team (",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มาตรการโรงแรม-936x1024.png"
- },
- {
-  "title": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย - FinanceFeeds",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkw2RGF1Z09fZ2JJQjFtT0pyR2djWTViTDRjMlZMd24zQ0VFQUlqb3Y0UnZtX3lNbjEzZHI4S1QwQVZxOTM5cXp1a0U4QnZsdFVyU0xKZ05nTGk0ZnpiSmI2cnMxaHFMYUE1NWVEakpzSmVnZzN4cTFFR3hVemtocl9DMlB6R0xldUhV?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-26T07:40:54+00:00",
-  "summary": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย FinanceFeeds",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
  },
  {
   "title": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว",
@@ -1671,16 +1691,6 @@
   "imgTried": true
  },
  {
-  "title": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน",
-  "link": "https://www.blognone.com/node/152489",
-  "source": "Blognone News",
-  "published": "2026-12-25T07:47:00+00:00",
-  "summary": "เบราว์เซอร์ Arc ประกาศปิดการใช้งาน ให้ย้ายไปใช้ Dia แทน Body The Browser Company ประกาศปิดการทำงานของเบราว์เซอร์ Arc หลังจาก หยุดการพัฒนา มาตั้งแต่ปี 2025 โดยให้ผู้ใช้งานไปใช้ Dia ที่เป็นเบราว์เซอร์ที่พัฒนาต่อแทน Josh Mi",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/dia-browser.webp",
-  "imgTried": true
- },
- {
   "title": "Microsoft เตือนช่องโหว่ใน Windows SMB เสี่ยงถูกเข้าถึงและแก้ไขไฟล์โดยไม่ได้รับอนุญาต",
   "link": "https://www.thaicert.or.th/2026/12/25/microsoft-%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-windows-smb-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
   "source": "Cyber News by thaicert.or.th",
@@ -1725,15 +1735,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน MongoDB Ops Manager เสี่ยงถูกเปลี่ยนรหัสผ่านและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องเข้าสู่ระบบ first appeared on T",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/mongodb-V.1-1024x576.png"
- },
- {
-  "title": "GeForce NOW powered by bro.game เล่นเกม PC ระดับ AAA บนเซิร์ฟเวอร์ไทย ราคาเริ่มต้น 599 บาท/เดือน",
-  "link": "https://www.blognone.com/node/152479",
-  "source": "Blognone News",
-  "published": "2026-12-25T04:00:00+00:00",
-  "summary": "GeForce NOW powered by bro.game เล่นเกม PC ระดับ AAA บนเซิร์ฟเวอร์ไทย ราคาเริ่มต้น 599 บาท/เดือน Body ในยุคที่เกมระดับ AAA กินสเปกโหดขึ้นทุกวัน การเล่นเกมผ่าน Cloud Gaming อย่าง GeForce NOW กลายเป็นทางออกที่ตอบโจทย์เกมเม",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/geforce-now-image3.jpg"
  },
  {
   "title": "แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์",
