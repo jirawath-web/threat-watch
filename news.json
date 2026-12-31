@@ -1,5 +1,35 @@
 [
  {
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "source": "BleepingComputer",
+  "published": "2026-12-31T20:56:54+00:00",
+  "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+  "severity": "info",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "AI is coming up with math that even experts find strange",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-31T19:27:58+00:00",
+  "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+  "imgTried": true
+ },
+ {
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch AI",
+  "published": "2026-12-31T18:30:00+00:00",
+  "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+  "imgTried": true
+ },
+ {
   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
   "source": "BleepingComputer",
@@ -83,6 +113,16 @@
   "source": "Google News: Security",
   "published": "2026-12-31T09:16:00+00:00",
   "summary": "สมช. ปรับแผนความมั่นคงปี 2570 เน้นป้องปราม newswit",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Dell Security เปิดตัว SonicOS 6.2.6 - StorageReview.com",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXdCLVhDeWVrTFItaHBNbkJvQlRUQTFvM3hKQi1ZMUxhYW1GRWtYUjBzZ05jVHI5eUszWmxaNE1MYllUamFyMW1TTmlmNG5TajItenlkQjdJYUxZZWIyek1ua1dCUzdjZDY3X0FReVhUNHg2dmhIczlQS0VPbXZQQkJiUlHSAYQBQVVfeXFMTzl3Qi1YQ3lla0xSLWhwTW5Cb0JUVEExbzN4SkItWTFMYWFtRkVrWFIwc2dOY1RyOXlLM1psWjRNTGJZVGphcjFtU05pZjRuU2oyLXp5ZEI3SWFMWWViMnpNbmtXQlM3Y2Q2N19BUXlYVDR4NnZoSHM5UEtFT212UEJCYlJR?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T08:58:18+00:00",
+  "summary": "Dell Security เปิดตัว SonicOS 6.2.6 StorageReview.com",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1437,26 +1477,6 @@
   "imgTried": true
  },
  {
-  "title": "Vodafone data breach exposes banking details of some UK customers",
-  "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-  "source": "BleepingComputer",
-  "published": "2026-12-27T16:40:59+00:00",
-  "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-  "severity": "high",
-  "image": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
-  "imgTried": true
- },
- {
-  "title": "Financial Security Institute ของเกาหลีใต้ขยายหน่วยรับมือเหตุฉุกเฉินด้านความมั่นคงปลอดภัยไซเบอร์ เสริมความพร้อมรับมือภัยคุกคามจาก AI | ข่าวคริปโตของ WEEX - WEEX",
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVVRNR3NyZ1lFQ2lSNzhTNE1vaHlOTDRpWXQwRU9hb0pCSEVKeUl6dGlVOU9kQzgzRWppak5oalRldVRkTzVDalBVRmJpTXpEZDN0eDBPejNqMWZLUDYxV1Nvd2xwUFpHeVZScVBVZXJDdXpaQVFLempoRTBVdFEyVERaejFxMjNkR3drdTQ5V1lvUzBPSnZKM0Jsd0FEX0diamVXMTJ4Y0l4WU96eHBINGlZY0R1eTJOSVhBVDVlRmVfTFc4eEFzeWNwa2wtRUNNU0J0YXVYYWhTREFuelRCczl6MUZZMzZxWUUyN1Y5eHdEVWhxcXlSblFldHZXMTBLODJzeG9HU2tIa1BH?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-27T11:37:23+00:00",
-  "summary": "Financial Security Institute ของเกาหลีใต้ขยายหน่วยรับมือเหตุฉุกเฉินด้านความมั่นคงปลอดภัยไซเบอร์ เสริมความพร้อมรับมือภัยคุกคามจาก AI | ข่าวคริปโตของ WEEX WEEX",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "เปิดตัวทางรัฐเวอร์ชันใหม่ มีผู้ช่วย AI และรู้ใจคนไทยกว่าเดิม ทางรัฐทำอะไรได้บ้าง",
   "link": "https://it24hrs.com/2026/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%95%e0%b8%b1%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%a3%e0%b8%b1%e0%b8%90%e0%b9%80%e0%b8%a7%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b8%8a%e0%b8%b1%e0%b8%99%e0%b9%83/",
   "source": "IT 24HRS",
@@ -2133,26 +2153,6 @@
   "summary": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดล AI รุ่นใหม่ที่ทำงานได้ดีขึ้นในงานเขียนโค้ด การวิเคราะห์ และงานออกแบบ ในราคาต่อ token เท่ารุ่นก่อน พร้อม safeguard ที่เข้มงวดในกลุ่มงานความเสี่ยงสูง และเปิดให้",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2026/12/claude-opus-sonnet-5-6-banner-img-640x336.jpg"
- },
- {
-  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T21:55:48+00:00",
-  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-21T21:35:40+00:00",
-  "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-  "imgTried": true
  },
  {
   "title": "22 ธันวาคม 2569 วันเหมายัน กลางคืนยาวที่สุดในรอบปี",
