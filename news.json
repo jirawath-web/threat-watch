@@ -1,5 +1,141 @@
 [
  {
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T08:51:31+00:00",
+  "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breac",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
+ },
+ {
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T08:48:35+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg"
+ },
+ {
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T08:34:19+00:00",
+  "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid pos",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
+ },
+ {
+  "title": "Vim flaw lets a crafted text file run commands when opened",
+  "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+  "source": "BleepingComputer",
+  "published": "2026-12-31T08:15:23+00:00",
+  "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Document_triggers_terminal.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "กฎระเบียบ AI และความพร้อมรับมือยุค Post-quantum จะเป็นตัวกำหนดทิศทางนโยบายไซเบอร์เอเชียแปซิฟิกปี 2027 - BiztalkNEWS",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWdmLU5oTG5IblktMjE5X19oUU1xZWJxSTRZTnFDYzlWVlJTOHI3MTV6UUNPMnZaYnh1S1NCbzhVQVp5VUhNNGNsa2JpQk1oc2d4TXJ4c0gwUmdwTzFybGtibGVoY3p5V2I1VzBCVUJnTmZwbXlYVnpfV1BBMVRtc2tHU2FfMWxRaDJMTTdCX3RtcUN1RHRvTjVzdnVnQnFuQUdJ?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T06:33:00+00:00",
+  "summary": "กฎระเบียบ AI และความพร้อมรับมือยุค Post-quantum จะเป็นตัวกำหนดทิศทางนโยบายไซเบอร์เอเชียแปซิฟิกปี 2027 BiztalkNEWS",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "จีนผลิตเพชรในแล็บ ราคาถูกกว่าเพชรธรรมชาติสูงสุด 95% สะเทือนวงการเพชรโลก",
+  "link": "https://it24hrs.com/2026/china-lab-grown-diamonds-95-percent-cheaper/",
+  "source": "IT 24HRS",
+  "published": "2026-12-31T05:30:38+00:00",
+  "summary": "จีนผลิตเพชรในแล็บ (Lab-Grown Diamonds) ราคาถูกกว่าเพชรธ […]",
+  "severity": "info",
+  "image": "https://it24hrs.com/wp-content/uploads/2026/12/china-lab-grown-diamonds-95-percent-cheaper-b.jpeg",
+  "imgTried": true
+ },
+ {
+  "title": "NSA ประกาศเพิ่มให้ย้ายไปใช้การเข้ารหัสทนคอมพิวเตอร์ควอนตัม หรืออย่างน้อยให้ใช้ P-384 หรือ P-521",
+  "link": "https://www.blognone.com/node/152518",
+  "source": "Blognone News",
+  "published": "2026-12-31T05:06:21+00:00",
+  "summary": "NSA ประกาศเพิ่มให้ย้ายไปใช้การเข้ารหัสทนคอมพิวเตอร์ควอนตัม หรืออย่างน้อยให้ใช้ P-384 หรือ P-521 Body NSA ออกประกาศเสริมจาก ประกาศเดิมที่ให้ทุกองค์กรไปใช้งานการเข้ารหัสทนทานต่อคอมพิวเตอร์ควอนตัม โดยประกาศรอบใหม่ระบุรายการ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/0c430629-b424-47c8-9d37-0504678b40eb.webp",
+  "imgTried": true
+ },
+ {
+  "title": "Mozilla บอกว่ากฎหมายดิจิทัลของ EU ทำให้ Firefox มีผู้ใช้งานเพิ่มขึ้นถึง 8 ล้านคน",
+  "link": "https://www.blognone.com/node/152517",
+  "source": "Blognone News",
+  "published": "2026-12-31T04:45:05+00:00",
+  "summary": "Mozilla บอกว่ากฎหมายดิจิทัลของ EU ทำให้ Firefox มีผู้ใช้งานเพิ่มขึ้นถึง 8 ล้านคน Body Anthony Enzor-DeMeo ซีอีโอ Mozilla ให้สัมภาษณ์เกี่ยวกับกฎหมายดิจิทัลของสหภาพยุโรป DMA ว่าช่วยให้ Firefox มีผู้ใช้งานในภูมิภาคเพิ่มขึ้น",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ios_browser.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Anthropic ยอมรับ ถูกคนร้ายพยายามเจาะระบบแบบ Google ช่วงคริสต์มาสเหมือนกัน แต่ไม่พบข้อมูลใดหลุดออกไป",
+  "link": "https://www.blognone.com/node/152516",
+  "source": "Blognone News",
+  "published": "2026-12-31T04:16:19+00:00",
+  "summary": "Anthropic ยอมรับ ถูกคนร้ายพยายามเจาะระบบแบบ Google ช่วงคริสต์มาสเหมือนกัน แต่ไม่พบข้อมูลใดหลุดออกไป Body Reuters อ้างแหล่งข่าวที่เกี่ยวข้องบอกว่ากรณีการ แฮกโค้ด Gemini ของกูเกิลที่เกิดขึ้นในคืนวันคริสต์มาสนั้น ไม่ได้เกิด",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "เผย SpaceX ใช้ผลลัพธ์จาก Claude มาฝึกฝน Grok AI อีกที - Elon Musk โต้ บอกทั้งหมดจบลงด้วยดีแล้ว",
+  "link": "https://www.blognone.com/node/152515",
+  "source": "Blognone News",
+  "published": "2026-12-31T03:36:44+00:00",
+  "summary": "เผย SpaceX ใช้ผลลัพธ์จาก Claude มาฝึกฝน Grok AI อีกที - Elon Musk โต้ บอกทั้งหมดจบลงด้วยดีแล้ว Body New York Times อ้างแหล่งข่าวใน SpaceX ว่าในอดีต วิศวกรที่พัฒนา AI ได้ฝึกฝน Grok ด้วยการใช้ผลลัพธ์จาก Claude ซึ่งเรียกว่า",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/opengraph-image-18dp32.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "พบซอร์สโค้ดของ Windows 3.1 หลุดออกสู่อินเทอร์เน็ต คอมไพล์ได้ รันได้จริง",
+  "link": "https://www.blognone.com/node/152514",
+  "source": "Blognone News",
+  "published": "2026-12-31T03:06:56+00:00",
+  "summary": "พบซอร์สโค้ดของ Windows 3.1 หลุดออกสู่อินเทอร์เน็ต คอมไพล์ได้ รันได้จริง Body ในวันคริสต์มาสที่ผ่านมา มีซอร์สโค้ดของ Windows 3.1 ถูกอัพโหลดขึ้น Internet Archive โดยผู้ใช้รายหนึ่งชื่อ cysjunk ระบุว่าได้ซอร์สโค้ดนี้มาจาก CD",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/windows3.1-splash-screen.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "การผลักดันด้านความปลอดภัยที่เข้มข้นขึ้นของ Anthropic อาจทำให้การพัฒนาโมเดลช้าลง - Unite.AI",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDdsTmloLVRrcnVmYUJGOUxFNktpbGRzWXdIRmNwNkNiUDZUSVlZWEhvcEc4ZjlESWsxWVVkVktyZEhiS2dQZlhOUDlvSzYyX2hjTkhpaW9kbzUxbHZKTlAyeTJCcXZVUHE1Z3hFdVJtZnJwajZBZmdnOXVYLVZ0MTBlbWgzZldpQk5vVHV3?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T02:55:06+00:00",
+  "summary": "การผลักดันด้านความปลอดภัยที่เข้มข้นขึ้นของ Anthropic อาจทำให้การพัฒนาโมเดลช้าลง Unite.AI",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "NSA และ CISA เรียกร้องให้เปลี่ยนจากเส้นโค้งเอลลิปติกที่มีช่องโหว่ - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNm80TlVEY09rTWMzQUcyeVg2UVNXS00yeU1OTE81M0MyRzRnT0pyMExpV25JbXBJYWZicThNOW1YaHVlWDBMSzdnWEtaRTRVMUxCUGpUSTVvaW9mVWdaZUYwRzdYbklFVFBKTUtOQ2NLRmtyWGNCSDI5RllRMEZyYk11TGk4VmFodUptaVEtd19JUTM0R09faXBhSXZ5X3NvYTFTNnlvdk9nUEJvZEE?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T02:18:00+00:00",
+  "summary": "NSA และ CISA เรียกร้องให้เปลี่ยนจากเส้นโค้งเอลลิปติกที่มีช่องโหว่ Bitcoin News",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T02:17:50+00:00",
+  "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg"
+ },
+ {
   "title": "Rapid7 NVIDIA garak integration: RPD hits 52-week high - OrcaRouter",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGM1dDQwdnRIN3NLU0dMalp6WGdwRDYyb1FoNjhnNGpaUkhMQjYyWkVfcWhMMzVOWHROTzJsRWVPcWhJMjBHbDVYdUVVenJjWHFpOW9PT1Jqa3N3b2E5QmpybWlveS05cHRQc2syRV9FV0haZ0luVHFZU0VjdXhWOUM4Qzh4YTU1VkRhRGZLTk1jaXVXUzh6S25IOUdOVm5TdDUzWTNXMA?oc=5",
   "source": "Google News: Security",
@@ -8,6 +144,15 @@
   "severity": "info",
   "image": "",
   "imgTried": true
+ },
+ {
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "source": "The Hacker News",
+  "published": "2026-12-31T01:18:44+00:00",
+  "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png"
  },
  {
   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -82,7 +227,7 @@
   "link": "https://www.techtalkthai.com/asf-internal-systems-breached-via-apache-syncope-demo-flaw/",
   "source": "TechTalkThai ศูนย์รวมข่าว Enterprise IT",
   "published": "2026-12-30T23:53:11+00:00",
-  "summary": "Apache Software Foundation (ASF) เปิดเผยเหตุละเมิดความปลอดภัย หลังผู้โจมตีใช้ช่องโหว่บนระบบเดโมออนไลน์ของ Apache Syncope เข้าถึงระบบภายใน ข้อมูลสำรอง และ Credential บางส่วน ASF ระบุในประกาศด้านความปลอดภัยว่า เมื่อวันที่ ",
+  "summary": "Apache Software Foundation (ASF) เปิดเผยเหตุละเมิดความปลอดภัย หลังผู้โจมตีใช้ช่องโหว่บนระบบเดโมออนไลน์ของ Apache Syncope เข้าถึงระบบภายใน ข้อมูลสำรอง และ Credential บางส่วน ASF ระบุในประกาศด้านความปลอดภัยว่า เมื่อวันที่",
   "severity": "info",
   "image": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_hacking-welcomia-600x313.jpg"
  },
@@ -996,24 +1141,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
  },
  {
-  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-  "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T16:04:50+00:00",
-  "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg"
- },
- {
-  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-  "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T15:47:05+00:00",
-  "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
- },
- {
   "title": "Mistral AI discloses breach, asks users to rotate credentials",
   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
   "source": "BleepingComputer",
@@ -1188,33 +1315,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Com",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/recreate-container-1024x576.png"
- },
- {
-  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-  "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T05:46:55+00:00",
-  "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
- },
- {
-  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-  "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T04:34:56+00:00",
-  "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
- },
- {
-  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-  "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T04:16:20+00:00",
-  "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
  },
  {
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1414,16 +1514,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มาตรการโรงแรม-936x1024.png"
  },
  {
-  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-  "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-  "source": "BleepingComputer",
-  "published": "2026-12-26T14:31:40+00:00",
-  "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
-  "imgTried": true
- },
- {
   "title": "6 ส่วนขยายเบราว์เซอร์ความปลอดภัยที่ดีที่สุดที่เตือนก่อนเซ็นธุรกรรมคริปโตอันตราย - FinanceFeeds",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkw2RGF1Z09fZ2JJQjFtT0pyR2djWTViTDRjMlZMd24zQ0VFQUlqb3Y0UnZtX3lNbjEzZHI4S1QwQVZxOTM5cXp1a0U4QnZsdFVyU0xKZ05nTGk0ZnpiSmI2cnMxaHFMYUE1NWVEakpzSmVnZzN4cTFFR3hVemtocl9DMlB6R0xldUhV?oc=5",
   "source": "Google News: Security",
@@ -1512,16 +1602,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Quantum-CatDV-Server-1024x576.png"
  },
  {
-  "title": "CVE-2026-110355 imperia CMS: ช่องโหว่ SSTI ระดับวิกฤต 9.2 แก้ไขแล้วในเวอร์ชัน 11.8.0 - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tWk96eE9SbEp6YzhmOTZBTl9nOExFWUlsM1hvQlpEbThFV0Flejl6R1NzdElqYml0b1FybHItZm1aN2tqV2JRYW5OR2lRbDQ4bzRQUmprbnFvbnZGMnVoanVHWWtiTDR5enV0cmFR?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-26T00:52:06+00:00",
-  "summary": "CVE-2026-110355 imperia CMS: ช่องโหว่ SSTI ระดับวิกฤต 9.2 แก้ไขแล้วในเวอร์ชัน 11.8.0 OrcaRouter",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "2026 was the year AI pace-quitting became a thing",
   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "source": "TechCrunch AI",
@@ -1529,26 +1609,6 @@
   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-  "imgTried": true
- },
- {
-  "title": "Lido ถอน Validator ของ Launchnodes หลังถูกเจาะระบบ คาดมี ETH อยู่ราว $289 ล้าน - Siam Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2R5cTJ1aF9nV2h4Q0VfUE9hTFl1Z3NHVldfVndjUGZVeDdMc2xtWWYzSnRuR1Y5bE8wOW44NFVLVHZTVEpydThtWngxbTJ6WXN2ZUlYZ1Via0QyRTFVUXVHdGt1LUZPZnpibmFaMUFWMTFLV2pEZ1FzUElXMkQ2c1ZTRHM1R2lHay1WZVNvQlMwNEVlUTE4U3R6dmc?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T22:02:39+00:00",
-  "summary": "Lido ถอน Validator ของ Launchnodes หลังถูกเจาะระบบ คาดมี ETH อยู่ราว $289 ล้าน Siam Blockchain",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkotNERtN3ZBRWNkUEFfMmE1RlpDM0NsNkpRSV9JSXcxZGVoOXFjd1FOR0hiUENmV2RlTFRWSkRMNmt1d2wtMGVBS2oyTk04R3VpdzZPbnc0M2stSVE2SmtvSzBDS29XZDhWN3l6RF80bTFLOVpTSE1IeG9QMTM0Vg?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-25T15:39:50+00:00",
-  "summary": "FINNO เปิด 3 ธีมหุ้นโลกปี 70 ชู AI-Cyber Security-Healthcare Tech | ข่าวหุ้นธุรกิจ LINE TODAY",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
@@ -1676,26 +1736,6 @@
   "image": "https://www.blognone.com/sites/default/files/files-2026/2026-12/geforce-now-image3.jpg"
  },
  {
-  "title": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้",
-  "link": "https://www.blognone.com/node/152490",
-  "source": "Blognone News",
-  "published": "2026-12-25T03:29:00+00:00",
-  "summary": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้ Body Cloudflare ระบุว่ามีจำนวนการติดต่อแจ้งทีมผ่าน REACT Incident Response Unit เพื่อแก้ปัญหาการโจมตีทางไซเบอร์เพิ่มมากขึ้นถึง 3000% นับตั",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/_image_0.webp",
-  "imgTried": true
- },
- {
-  "title": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย",
-  "link": "https://www.blognone.com/node/152487",
-  "source": "Blognone News",
-  "published": "2026-12-25T03:28:00+00:00",
-  "summary": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย Body ฝ่ายวิจัย Microsoft Security Research เผยแพร่รายงานการศึกษาวิธีการใช้แฮกเกอร์ใช้ AI โจมตีระบบ พบว่าแนวทางปัจจุบันคือการสร",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/ms_actional-insights_adversarial-ai.jpg",
-  "imgTried": true
- },
- {
   "title": "แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์",
   "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%9d%e0%b9%89/",
   "source": "Cyber News by thaicert.or.th",
@@ -1703,16 +1743,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ first appeared",
   "severity": "info",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/วันหยุดยาว-936x1024.png"
- },
- {
-  "title": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน",
-  "link": "https://www.blognone.com/node/152486",
-  "source": "Blognone News",
-  "published": "2026-12-25T01:25:53+00:00",
-  "summary": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน Body ศาลของประเทศเนเธอร์แลนด์ ออกคำสั่งห้าม Meta ขายแว่นตาอัจฉริยะทุกรุ่นในประเทศ มีผลทันที โดยให้เหตุผลเรื่องแว่นตาดังกล่าว ไม่มีการป้อง",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/meta_ai_glass.jpg",
-  "imgTried": true
  },
  {
   "title": "พบช่องโหว่ Critical บน MongoDB Ops Manager เสี่ยงถูกรีเซ็ตรหัสผ่านผู้ดูแลระบบ",
@@ -1760,26 +1790,6 @@
   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-  "imgTried": true
- },
- {
-  "title": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ",
-  "link": "https://www.blognone.com/node/152485",
-  "source": "Blognone News",
-  "published": "2026-12-24T14:47:49+00:00",
-  "summary": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ Body ธนาคารแห่งประเทศไทยออกประกาศถึงสถาบันการเงินและสถาบันการเงินเฉพาะกิจให้เพิ่มความเข้มข้นในการรักษาควา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-29.webp",
-  "imgTried": true
- },
- {
-  "title": "สมุดจด Password กำลังเป็นสินค้าขายดีในญี่ปุ่น",
-  "link": "https://www.blognone.com/node/152484",
-  "source": "Blognone News",
-  "published": "2026-12-24T13:14:07+00:00",
-  "summary": "สมุดจด Password กำลังเป็นสินค้าขายดีในญี่ปุ่น Body สำนักข่าว ANN ของญี่ปุ่น รายงานข้อมูลน่าสนใจจากงานเทศกาลเครื่องเขียน Bungu Joshi Haku 2026 ที่เมือง Yokohama เมื่อสุดสัปดาห์ที่ผ่านมา ว่าหนึ่งในสินค้าที่ขายดีมากในงานคือ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_5942.jpeg",
   "imgTried": true
  },
  {
@@ -2313,16 +2323,6 @@
   "summary": "GPT-6.3 Astra เดา PIN มือถือจากวิดีโอได้จริงหรือ? Intel […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/gpt-6-3-astra-guess-phone-pin-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
-  "link": "https://it24hrs.com/2026/thailand-business-trends-2570/",
-  "source": "IT 24HRS",
-  "published": "2026-12-17T08:24:59+00:00",
-  "summary": "ศูนย์พยากรณ์เศรษฐกิจและธุรกิจ มหาวิทยาลัยหอการค้าไทย เผ […]",
-  "severity": "info",
-  "image": "https://it24hrs.com/wp-content/uploads/2026/12/thailand-business-trends-2570-b.jpeg",
   "imgTried": true
  },
  {
