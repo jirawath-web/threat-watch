@@ -1,5 +1,34 @@
 [
  {
+  "title": "“ทรัมป์” แบนรถจีนยาวถึงปี 2042 ห้ามนำเข้า-ผลิต-ขาย อ้างภัยความมั่นคง พร้อมขึ้นภาษีทองแดงนำเข้าสูงสุด 30% - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXLWYyZ1BJYV8yUUFxOXE0SFpfREI0S3gyRk11OTgtaTZUSlJoblFNdHBiN0psd3F2ZldEZDY4X3VKWVg4Z3I1VFJ1cVdON1k5cEQyUC1R?oc=5",
+  "source": "Google News: Security",
+  "published": "2027-01-01T02:36:49+00:00",
+  "summary": "“ทรัมป์” แบนรถจีนยาวถึงปี 2042 ห้ามนำเข้า-ผลิต-ขาย อ้างภัยความมั่นคง พร้อมขึ้นภาษีทองแดงนำเข้าสูงสุด 30% LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+  "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "source": "The Hacker News",
+  "published": "2027-01-01T02:03:26+00:00",
+  "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg"
+ },
+ {
+  "title": "สมรภูมิแห่งมหาสมุทร: กฎหมายกับภัยไซเบอร์ทางทะเลในยุค 4.0 - bangkokbiznews",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpME1TakhFT08tdVRYRGwtNUdxeWVTWU9seVhBd0pVa0pxUkdYR0RTdFhQQnh5ZXlWTmREdkFMUV9CODd3TUMxbzVTV1pmcDQzanpWOFJ2UDRzTmprYk5QWnN3?oc=5",
+  "source": "Google News: Security",
+  "published": "2027-01-01T01:20:00+00:00",
+  "summary": "สมรภูมิแห่งมหาสมุทร: กฎหมายกับภัยไซเบอร์ทางทะเลในยุค 4.0 bangkokbiznews",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
   "source": "BleepingComputer",
@@ -222,6 +251,16 @@
   "summary": "เผย SpaceX ใช้ผลลัพธ์จาก Claude มาฝึกฝน Grok AI อีกที - Elon Musk โต้ บอกทั้งหมดจบลงด้วยดีแล้ว Body New York Times อ้างแหล่งข่าวใน SpaceX ว่าในอดีต วิศวกรที่พัฒนา AI ได้ฝึกฝน Grok ด้วยการใช้ผลลัพธ์จาก Claude ซึ่งเรียกว่า",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/opengraph-image-18dp32.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "“ศุภจี”บูรณาการการทำงานร่วม 4 กระทรวง ดันไทยสู่ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ - ผู้จัดการออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EcWxMaDhieGVSa0JIdGxQbGdSNXlyNUQ0bS00cVQ5UWRHRllvNVl0a1ljT3VRelBWX3kwSU0yV0xtbGUtdnVPQkRWenBTalJNTkVBMUVRRlBDNHNKbFNjdw?oc=5",
+  "source": "Google News: Security",
+  "published": "2026-12-31T03:16:00+00:00",
+  "summary": "“ศุภจี”บูรณาการการทำงานร่วม 4 กระทรวง ดันไทยสู่ผู้ให้ความมั่นคงทางอาหารที่โลกไว้วางใจ ผู้จัดการออนไลน์",
+  "severity": "info",
+  "image": "",
   "imgTried": true
  },
  {
@@ -1222,15 +1261,6 @@
   "imgTried": true
  },
  {
-  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-  "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-  "source": "The Hacker News",
-  "published": "2026-12-28T17:00:39+00:00",
-  "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
- },
- {
   "title": "ข่าวด่วน: โค้ด Gemini 4 ถูกขโมย สั่นคลอนความเชื่อมั่นด้านความปลอดภัยของ AI - Moomoo",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3JPODZuWTZPMk9xQXhxX0U1TDZXWlYxcUlqVVpTVzBLZG9xUnR0YUdZWmRZb3BRRGI4S1VMZWN5VHdvSWJUSFVFVnNjOE5CMVVnQmgwVDlJY2o4U1pTS1Z1eVg4TFNaRHVTNnRoemRuNVpGSjhoN3hDR3VvdVkzSWdEUmJpcnlsclR2cnNIT1QyN3Bsc290YVpIRTk3cUpvbkpCMUF0WUpkSDRFMzdN?oc=5",
   "source": "Google News: Security",
@@ -1398,16 +1428,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-12-1024x768.png"
  },
  {
-  "title": "เมื่อองค์กรต้องเลือกระหว่าง AI กับคน - bangkokbiznews",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QR3o4NlBOV244dWU5RFFXc3JpWDgxWllYU3pOU29QbjBKQUp4ZFpfMTFoZU9Sb1RGemUxWjI2X04zNVFMZ0lIZW83QXBWZEdJcXZETlpjbXhhLS1yak11TDFn?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-28T07:00:00+00:00",
-  "summary": "เมื่อองค์กรต้องเลือกระหว่าง AI กับคน bangkokbiznews",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
   "title": "Maybank สิงคโปร์ถูกแฮก คนร้ายสั่งโอนเงินออกจากบัญชีผู้ใช้ 138 คน, ความเสียหาย 6 ล้านบาท",
   "link": "https://www.blognone.com/node/152500",
   "source": "Blognone News",
@@ -1444,26 +1464,6 @@
   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
-  "imgTried": true
- },
- {
-  "title": "Balancer V2 Breach: Examining the Security Flaw in the DeFi Protocol - WEEX",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZndyY1JYa1Y4dHVXTWFqWjhMQVlnaWVPaDBpZURjQm1wMDh2Q2xYZXpGMXFHNzFFLVZWalIzQ2FtOW05RFZGMHZoRGFRVEVsLUlwdTRxZktUNzY1SHJFemVTUmkyQnFvTGhPZkNzcjFFSXI4enp0T1JoOWRGLVRJeXF3clJVbm5JUjNST25aSFJJQlIxS2hGOFZWN1JhQXd6R1hRZzVFeWE0eTNXTG13?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-27T18:44:13+00:00",
-  "summary": "Balancer V2 Breach: Examining the Security Flaw in the DeFi Protocol WEEX",
-  "severity": "high",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "โพสต์ทั้งหมด | พม. เปิดแนวคิด Human Security 2.0 ป้องกันก่อนเกิดวิกฤต - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ITHpwUzF1OXNXeGRGNjdIZld2aTdJVzdici1NcmVzQU9wcVNRWlFxYXFISU41WnA5dnpLT25zSi1yS0RCcnhSc0Z1RXd3dkNTMGZjYjJycms4WlFNMFBaMkVXdFo?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-27T17:06:40+00:00",
-  "summary": "โพสต์ทั้งหมด | พม. เปิดแนวคิด Human Security 2.0 ป้องกันก่อนเกิดวิกฤต LINE TODAY",
-  "severity": "info",
-  "image": "",
   "imgTried": true
  },
  {
