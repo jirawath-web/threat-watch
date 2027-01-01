@@ -1,5 +1,71 @@
 [
  {
+  "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+  "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+  "source": "The Hacker News",
+  "published": "2027-01-01T10:32:44+00:00",
+  "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+ },
+ {
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "source": "The Hacker News",
+  "published": "2027-01-01T07:02:29+00:00",
+  "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers e",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
+ },
+ {
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "source": "The Hacker News",
+  "published": "2027-01-01T06:54:38+00:00",
+  "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain ac",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg"
+ },
+ {
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+  "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "source": "The Hacker News",
+  "published": "2027-01-01T05:47:13+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+ },
+ {
+  "title": "NSA เปิดรายชื่อระบบเข้ารหัส เสี่ยงถูก AI ค้นช่องโหว่ | การเงินธนาคาร - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CNEp4c1dNbVBOMWI5dU5wcGFJTDdXUWRYTy1faFpYZFVKTnJEVktVY1A4OHZaQW1PLUxMTktnLUs0VlZDUW5sQUFyS2ZZV1lRSk9kem93?oc=5",
+  "source": "Google News: Security",
+  "published": "2027-01-01T05:12:08+00:00",
+  "summary": "NSA เปิดรายชื่อระบบเข้ารหัส เสี่ยงถูก AI ค้นช่องโหว่ | การเงินธนาคาร LINE TODAY",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "พบบั๊กใน ChatGPT Desktop ส่งโค้ดที่ยังไม่ commit ไปเซิร์ฟเวอร์ OpenAI - OpenAI ยอมรับและแก้ไขแล้ว",
+  "link": "https://www.blognone.com/node/152523",
+  "source": "Blognone News",
+  "published": "2027-01-01T04:26:09+00:00",
+  "summary": "พบบั๊กใน ChatGPT Desktop ส่งโค้ดที่ยังไม่ commit ไปเซิร์ฟเวอร์ OpenAI - OpenAI ยอมรับและแก้ไขแล้ว Body Mooth สตาร์ทอัปด้านความปลอดภัย AI ออกรายงานเกี่ยวกับบั๊กในแอป ChatGPT Desktop พบว่าฟังก์ชันเขียนโค้ดที่เชื่อมต่อกับ G",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2027/2027-01/cover.webp",
+  "imgTried": true
+ },
+ {
+  "title": "เปิดตัว Grok 5 สถานะเบต้า ประสิทธิภาพสูงระดับโมเดล frontier ด้วยต้นทุนที่ต่ำกว่า",
+  "link": "https://www.blognone.com/node/152522",
+  "source": "Blognone News",
+  "published": "2027-01-01T03:37:29+00:00",
+  "summary": "เปิดตัว Grok 5 สถานะเบต้า ประสิทธิภาพสูงระดับโมเดล frontier ด้วยต้นทุนที่ต่ำกว่า Body SpaceXSI เปิดตัว Grok 5 โมเดลปัญญาประดิษฐ์รุ่นล่าสุดในสถานะเบต้า มีความสามารถรอบด้านที่สูงกว่า Grok 4.7 เวอร์ชันก่อนหน้านี้ และทำคะแนน",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2027/2027-01/grok-5.png",
+  "imgTried": true
+ },
+ {
   "title": "“ทรัมป์” แบนรถจีนยาวถึงปี 2042 ห้ามนำเข้า-ผลิต-ขาย อ้างภัยความมั่นคง พร้อมขึ้นภาษีทองแดงนำเข้าสูงสุด 30% - LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXLWYyZ1BJYV8yUUFxOXE0SFpfREI0S3gyRk11OTgtaTZUSlJoblFNdHBiN0psd3F2ZldEZDY4X3VKWVg4Z3I1VFJ1cVdON1k5cEQyUC1R?oc=5",
   "source": "Google News: Security",
@@ -1077,42 +1143,6 @@
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg"
  },
  {
-  "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-  "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T03:36:54+00:00",
-  "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versio",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg"
- },
- {
-  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-  "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T03:18:00+00:00",
-  "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and n",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png"
- },
- {
-  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-  "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T03:17:05+00:00",
-  "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity sai",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png"
- },
- {
-  "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-  "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T03:01:25+00:00",
-  "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg"
- },
- {
   "title": "ตำรวจสิงคโปร์ตั้งข้อหาบริษัท Megaspeed ของ Alice Huang ลักลอบขนส่งเซิร์ฟเวอร์",
   "link": "https://www.blognone.com/node/152506",
   "source": "Blognone News",
@@ -1376,16 +1406,6 @@
   "source": "Google News: Security",
   "published": "2026-12-28T08:18:45+00:00",
   "summary": "ส่งท้ายปี 2569 ด้วยคำขอบคุณ แด่คนที่อยู่เบื้องหลังความอุ่นใจของทุกบ้าน thestandard.co",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "ผู้ดำเนินการภัยคุกคาม Hazel Sandstorm | Security Insider - Microsoft",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHNNRFViTkRCQmVsWHhyXzJfSkI0Um1VVURfRDR1UXZvQ1RIVXctaXpSUDJqaFhCTTZDZXg2a0p6M2c0N1h4TFYwOHdKdXBkZl9nazU3N0JYbnA4WktsVUMyejVZelBCYXg0RTByOFpOYVdwS1BON1VqVFgtQzZBUmpQZVNYc1dRLVFJV3Zib3R2Q0pK?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-28T07:22:18+00:00",
-  "summary": "ผู้ดำเนินการภัยคุกคาม Hazel Sandstorm | Security Insider Microsoft",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1681,16 +1701,6 @@
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ServiceNow-1024x595.jpg"
  },
  {
-  "title": "หุ้น Xerox บวกแรง หลังองค์กรเริ่มหันมาสำรองข้อมูลด้วยกระดาษมากขึ้น",
-  "link": "https://www.blognone.com/node/152488",
-  "source": "Blognone News",
-  "published": "2026-12-25T09:43:00+00:00",
-  "summary": "หุ้น Xerox บวกแรง หลังองค์กรเริ่มหันมาสำรองข้อมูลด้วยกระดาษมากขึ้น Body ต่อจากข่าว สมุดจดรหัสผ่าน ที่ญี่ปุ่น ในตลาดหุ้นสหรัฐก็มีเรื่องคล้ายกันคือราคาหุ้นของบริษัท Xerox ปรับเพิ่มขึ้นเท่าตัว ในช่วงสัปดาห์ที่ผ่านมา หลังจาก",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/paperwork.jpg",
-  "imgTried": true
- },
- {
   "title": "ระวัง AI แฮกธนาคาร แบงก์ชาติสั่งเข้มทุกธนาคาร รับมือ AI โจมตีระบบการเงิน เฝ้าระวัง 24 ชั่วโมง",
   "link": "https://it24hrs.com/2026/bot-ai-cyberattacks-banking-security-ios-android/",
   "source": "IT 24HRS",
@@ -1698,16 +1708,6 @@
   "summary": "ระวัง AI แฮกธนาคาร ธนาคารแห่งประเทศไทย (ธปท.) กำชับสถาบ […]",
   "severity": "info",
   "image": "https://it24hrs.com/wp-content/uploads/2026/12/bot-warning-banking-app-ios-android-ai-cyber-threats-b.jpeg",
-  "imgTried": true
- },
- {
-  "title": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที",
-  "link": "https://www.blognone.com/node/152491",
-  "source": "Blognone News",
-  "published": "2026-12-25T08:51:17+00:00",
-  "summary": "Microsoft Edge ปรับแท็บที่ไม่ใช้ให้หลับเร็วขึ้น จาก 2 ชั่วโมงเป็น 15 นาที Body Microsoft Edge ประกาศปรับวิธีการทำงานของฟีเจอร์ sleeping tabs หรือการสั่งให้แท็บที่ไม่ถูกใช้งานานๆ หลับไป เพื่อคืนหน่วยความจำให้ระบบปฏิบัติกา",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/sleeping-tabs.webp",
   "imgTried": true
  },
  {
