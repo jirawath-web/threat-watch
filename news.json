@@ -1,5 +1,73 @@
 [
  {
+  "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+  "link": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+  "source": "TechCrunch AI",
+  "published": "2027-01-02T18:53:25+00:00",
+  "summary": "Asha Sharma is still bullish on AI.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-2174641784.jpg?resize=1200,800",
+  "imgTried": true
+ },
+ {
+  "title": "A bad week for Anthropic and privacy",
+  "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+  "source": "TechCrunch AI",
+  "published": "2027-01-02T18:12:30+00:00",
+  "summary": "Oops.",
+  "severity": "info",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2304538389.jpg?w=1024",
+  "imgTried": true
+ },
+ {
+  "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+  "link": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+  "source": "The Hacker News",
+  "published": "2027-01-02T17:10:18+00:00",
+  "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and p",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYx7ugomxYbhsQbc426Fd1wkplu0KrWXZvGTrRhNK-x0laqtQYApsfQ1YzGT7OoWoa-6WSnPB2uFUgsWlwlMZbcmg2eXRGEzn22NDeVb7FJVlmGYrOCD6IQOAwtCmEHOvI6LQRJNet2QiALUXcBolDCJBKXWnzQNaT3mVR7bvM9r3rJxNsLYCtSajeuNUy/s1600/project.png"
+ },
+ {
+  "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+  "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+  "source": "BleepingComputer",
+  "published": "2027-01-02T16:04:44+00:00",
+  "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2022/06/09/roblox.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Binance Wallet หยุดให้บริการ Relay หลังเกิดเหตุด้านความปลอดภัย - Siam Blockchain",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzRfU3Y3MFNIUHpCV1BfNzlQbnZPeDJDWUdSS1VnbkpyMENmV1RwQkhJTEJvYklvU0VGZTFINzNPRUdDclFvTHJIX0VLendweTF4TFFZRndqTkxQbzFQZEU1UlZ2SWVxUFBpZEpyVF81dUdPdTZjV3k2ZGpQQjMxSnBsSmZnOXIxZldCZ3VVQQ?oc=5",
+  "source": "Google News: Security",
+  "published": "2027-01-02T15:44:16+00:00",
+  "summary": "Binance Wallet หยุดให้บริการ Relay หลังเกิดเหตุด้านความปลอดภัย Siam Blockchain",
+  "severity": "info",
+  "image": "",
+  "imgTried": true
+ },
+ {
+  "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+  "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+  "source": "The Hacker News",
+  "published": "2027-01-02T15:34:53+00:00",
+  "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account,",
+  "severity": "high",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+ },
+ {
+  "title": "The biggest cybersecurity and cyberattack stories of 2026",
+  "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+  "source": "BleepingComputer",
+  "published": "2027-01-02T15:11:21+00:00",
+  "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulne",
+  "severity": "high",
+  "image": "https://www.bleepstatic.com/content/hl-images/2027/01/01/2026-header.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
   "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
   "source": "The Hacker News",
@@ -1050,15 +1118,6 @@
   "imgTried": true
  },
  {
-  "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T12:46:39+00:00",
-  "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw,",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
- },
- {
   "title": "ไมโครซอฟท์เผย Windows Photos ตัวใหม่ใช้ AI ช่วยเขียน ทำงานเร็วขึ้น ออกแอพได้เร็ว",
   "link": "https://www.blognone.com/node/152508",
   "source": "Blognone News",
@@ -1077,15 +1136,6 @@
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_7886.jpeg",
   "imgTried": true
- },
- {
-  "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-  "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T12:31:15+00:00",
-  "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identif",
-  "severity": "critical",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg"
  },
  {
   "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -1401,16 +1451,6 @@
   "imgTried": true
  },
  {
-  "title": "Microsoft to disable Exchange Online basic auth by default in January",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-  "source": "BleepingComputer",
-  "published": "2026-12-28T14:39:18+00:00",
-  "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
-  "imgTried": true
- },
- {
   "title": "ลามมาถึงวงการการศึกษา มหาวิทยาลัยแอริโซนาถูกแฮกต้องปิดระบบทั้งอีเมลและระบบภายในจนต้องเลื่อนเปิดเทอม",
   "link": "https://www.blognone.com/node/152502",
   "source": "Blognone News",
@@ -1418,16 +1458,6 @@
   "summary": "ลามมาถึงวงการการศึกษา มหาวิทยาลัยแอริโซนาถูกแฮกต้องปิดระบบทั้งอีเมลและระบบภายในจนต้องเลื่อนเปิดเทอม Body มหาวิทยาลัยแอริโซนารายงานเหตุถูกโจมตีไซเบอร์จนตอนนี้ระบบต่างๆ ปิดตัวลงแทบทั้งหมด กระทบการลงทะเบียน, ระบบข้อมูลสุขภา",
   "severity": "info",
   "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-31.webp",
-  "imgTried": true
- },
- {
-  "title": "Microsoft Teams now lets admins block custom file extensions",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-  "source": "BleepingComputer",
-  "published": "2026-12-28T13:28:56+00:00",
-  "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-  "severity": "info",
-  "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
   "imgTried": true
  },
  {
@@ -1456,16 +1486,6 @@
   "source": "Google News: Security",
   "published": "2026-12-28T08:49:00+00:00",
   "summary": "สมอ. ไฟเขียว 35 มาตรฐานใหม่ คุมเข้มภัยไซเบอร์ -IoT รับเศรษฐกิจยุคดิจิทัล thansettakij",
-  "severity": "info",
-  "image": "",
-  "imgTried": true
- },
- {
-  "title": "กรุงเทพธุรกิจ. . ‘AI’ เร่งโจมตีไซเบอร์ 2027 จะหนักกว่าเดิม!โลกต้องรีบรับมือ | กรุงเทพธุรกิจNEWS . ปี 2027 ทั่วโลกต้องเตรียมรับมือ เมื่อผู้เชี่ยวชาญเตือน การโจมตีทางไซเบอร์อาจหนักและรุนแรงกว่าเดิมเพราะเอไอ . Announcer | C",
-  "link": "https://news.google.com/rss/articles/CBMi6AZBVV95cUxPaElvcHBhQ0s3dG1CT3RSbjQtUk5QUDNCYlZEdHpCRVVQY19lZkpvR2FLNFRhQmdLQVAxMTJVVjhEM2NVcXNsY3lHRGs0Sk04VDlhQU5qR0dIYWpaZXp0QnUxQWNVNFUzNGZiNlp1WkF0SWNXYXA1LXl0TlVfWVlxWWF4TUtYaHRFUFFUMWtOY3l5QVc1Y0N4VlFlTHVsRjZuNldRTmo1N0drWjZ3aGFzT3lCdGNpZTdUd0tYLWRtd2lwTUhfM2gweFdaOGJVcDV2aHlUdmJMNS1uRTJwaVdfMkIyYVB4eHk1VF9FV0dPbnFfNjd6SVpKZnhmQ01CQlowNTdqS0RtZkhHV09WWWVTakVIMk9janZGc0lyUmZrU245SjJFTjFMMWlTcGpaeWRiVjRobG5HUUxIUGp2V3V5NUNFbWI5NEdHUnBjWWUzckx0ZVBNVjkxNGFZaGRSMVZ1UVMxeEI3MWF6Uk1pWDVIakY5M1EzQnA4ZVZscnZBNVVXOU5UNU43akh6S3FBUjJrSEo3bkJDbDkzZ2tlamFod0JRRzZwckNGcUJPZDVkZnZIeHlMV2lFSl81WTdYOV9yZDl2cTZjd1FKYjdUY3Jja3FURW5TaXlhOENsanN6MTc5UE1JZ3lfUDA2TGdlazVMMjdlcEt4UUtpMWVjYVN6eVY5SDZRMVdZcWp2amtuU05JQTRiWmo5WHlpMmxDV1Y5YTBTZXlxZEVMcHV4anpkdDBEcC1JNzFHb1dQeV9NQ0s2YVpfQmtmM2RlamFWWkUyT0w2SWRfQmloUUViTFBWVE5ITThtaXhQU2dWbmZQT2VXZC1sTllFTjdIVTdVZDl6RXc3YU85ck96LVhESUlMUWlwUks5RF9xTUN1N3BpY09qdTl4Vml6eUNsV0JTek9RUV8yZkNpUkRKM0NfOEtUYnNHaXRDcGstTTFiWmJkRWlKRzFxVTg0SnlLaWVMNTktQzFXbWxEUS1wd3ZWMk9BajNDR3JINTM1cHh3aXFpd2xaOUthd2ZrQkppNWZtdFlPRWNERWR5RFFsb3lYSDdqWlVXMHhTZmtJRmJYWTlnWWxHZERJMHdlQ2xNczJpdmdSUVJ1LTRFeFZDZTRCWHlFckZnRm80djBRZUNrbVl2MWM1R1duU095MQ?oc=5",
-  "source": "Google News: Security",
-  "published": "2026-12-28T08:32:55+00:00",
-  "summary": "กรุงเทพธุรกิจ. . ‘AI’ เร่งโจมตีไซเบอร์ 2027 จะหนักกว่าเดิม!โลกต้องรีบรับมือ | กรุงเทพธุรกิจNEWS . ปี 2027 ทั่วโลกต้องเตรียมรับมือ เมื่อผู้เชี่ยวชาญเตือน การโจมตีทางไซเบอร์อาจหนักและรุนแรงกว่าเดิมเพราะเอไอ . Announcer | C",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -2114,26 +2134,6 @@
   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
   "severity": "info",
   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-  "imgTried": true
- },
- {
-  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-  "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-22T15:45:15+00:00",
-  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-  "imgTried": true
- },
- {
-  "title": "Are we in the middle of the next crypto war?",
-  "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-  "source": "TechCrunch AI",
-  "published": "2026-12-22T15:00:00+00:00",
-  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-  "severity": "info",
-  "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
   "imgTried": true
  },
  {
