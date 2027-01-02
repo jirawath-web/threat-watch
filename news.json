@@ -1,5 +1,52 @@
 [
  {
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "source": "The Hacker News",
+  "published": "2027-01-02T12:30:52+00:00",
+  "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg"
+ },
+ {
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "source": "The Hacker News",
+  "published": "2027-01-02T12:25:16+00:00",
+  "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersec",
+  "severity": "info",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg"
+ },
+ {
+  "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "source": "The Hacker News",
+  "published": "2027-01-02T12:00:38+00:00",
+  "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community",
+  "severity": "critical",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw02BlPmqsiAOIRGNyLAzDpS4blG4Vo8FrA0NlrOaf2Dwzw-NZhyphenhyphenisgC1aJdeU2p97bpZFoFWhrrVshK4_YAuII9gb3keD51B1QWecbaJMgl8-JNuK-6bgv9Av1s1cK5MA9r-zQj_VY2-qNv3C4oUY3eznpigvgEgDp87alwqY1UYpAoimwIgMbIK2oKM/s1600/almalinux.jpg"
+ },
+ {
+  "title": "ซีอีโอ Microsoft AI คาดการณ์ 15 สิ่งที่จะเกิดขึ้นกับวงการ AI ในปี 2027",
+  "link": "https://www.blognone.com/node/152526",
+  "source": "Blognone News",
+  "published": "2027-01-02T11:36:02+00:00",
+  "summary": "ซีอีโอ Microsoft AI คาดการณ์ 15 สิ่งที่จะเกิดขึ้นกับวงการ AI ในปี 2027 Body Mustafa Suleyman ซีอีโอ Microsoft AI หน่วยงานด้านปัญญาประดิษฐ์ของไมโครซอฟท์ (เขาเป็นหนึ่งในผู้ร่วมก่อตั้ง DeepMind) โพสต์บทความบน X เกี่ยวกับการ",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2027/2027-01/msft_ceo_ai.jpg",
+  "imgTried": true
+ },
+ {
+  "title": "Tesla ประเทศไทยขึ้นราคารถรับปีใหม่ 45% วันต่อมาบอกราคาเดิมที่อยู่ในสต็อกยังมีขาย",
+  "link": "https://www.blognone.com/node/152525",
+  "source": "Blognone News",
+  "published": "2027-01-02T09:11:06+00:00",
+  "summary": "Tesla ประเทศไทยขึ้นราคารถรับปีใหม่ 45% วันต่อมาบอกราคาเดิมที่อยู่ในสต็อกยังมีขาย Body Tesla ประเทศไทยประกาศปรับขึ้นราคารถยนต์ทั้ง Model 3 และ Model Y ประมาณ 45% ซึ่งเป็นไปตามอัตราภาษีสรรพสามิตใหม่สำหรับรถยนต์ไฟฟ้าแบบนำเข",
+  "severity": "info",
+  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2027/2027-01/939768366_122148387501238045_2705658435591531853_n.jpg",
+  "imgTried": true
+ },
+ {
   "title": "Tesla ขึ้นราคาในไทย 45% แพงขึ้นสูงสุดเกือบล้านบาท พร้อมเตรียมเปิดตัว FSD ระบบ AI ช่วยขับขี่ในไทยเร็ว ๆ นี้",
   "link": "https://it24hrs.com/2027/tesla-fsd-thailand/",
   "source": "IT 24HRS",
@@ -1051,24 +1098,6 @@
   "imgTried": true
  },
  {
-  "title": "A Defensive Framework to Mitigate Agentic Attacks",
-  "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T12:15:11+00:00",
-  "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the res",
-  "severity": "info",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg"
- },
- {
-  "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-  "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T12:03:05+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Softwar",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg"
- },
- {
   "title": "Singularity คืออะไร? เมื่อผู้ร่วมก่อตั้ง Anthropic ชี้มนุษย์อาจตาม AI ไม่ทัน",
   "link": "https://it24hrs.com/2026/what-is-ai-singularity-anthropic/",
   "source": "IT 24HRS",
@@ -1127,15 +1156,6 @@
   "severity": "high",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
   "imgTried": true
- },
- {
-  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-  "source": "The Hacker News",
-  "published": "2026-12-29T07:50:25+00:00",
-  "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 1",
-  "severity": "high",
-  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
  },
  {
   "title": "Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน",
@@ -1441,11 +1461,11 @@
   "imgTried": true
  },
  {
-  "title": "ส่งท้ายปี 2569 ด้วยคำขอบคุณ แด่คนที่อยู่เบื้องหลังความอุ่นใจของทุกบ้าน - thestandard.co",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wWkFvOHYyRUcwU2FDbDF1eDB0TU5ZSm5ISURTUjc2Q29ZeUJSd1lzQTB2MGphNXFqcnVRa1lBLW1ZbWxpQ1JJdkM1Rkk3dW1ORkdGRnJxcm5HS1RpUnpCeHlYZ1lNbC01bHc?oc=5",
+  "title": "กรุงเทพธุรกิจ. . ‘AI’ เร่งโจมตีไซเบอร์ 2027 จะหนักกว่าเดิม!โลกต้องรีบรับมือ | กรุงเทพธุรกิจNEWS . ปี 2027 ทั่วโลกต้องเตรียมรับมือ เมื่อผู้เชี่ยวชาญเตือน การโจมตีทางไซเบอร์อาจหนักและรุนแรงกว่าเดิมเพราะเอไอ . Announcer | C",
+  "link": "https://news.google.com/rss/articles/CBMi6AZBVV95cUxPaElvcHBhQ0s3dG1CT3RSbjQtUk5QUDNCYlZEdHpCRVVQY19lZkpvR2FLNFRhQmdLQVAxMTJVVjhEM2NVcXNsY3lHRGs0Sk04VDlhQU5qR0dIYWpaZXp0QnUxQWNVNFUzNGZiNlp1WkF0SWNXYXA1LXl0TlVfWVlxWWF4TUtYaHRFUFFUMWtOY3l5QVc1Y0N4VlFlTHVsRjZuNldRTmo1N0drWjZ3aGFzT3lCdGNpZTdUd0tYLWRtd2lwTUhfM2gweFdaOGJVcDV2aHlUdmJMNS1uRTJwaVdfMkIyYVB4eHk1VF9FV0dPbnFfNjd6SVpKZnhmQ01CQlowNTdqS0RtZkhHV09WWWVTakVIMk9janZGc0lyUmZrU245SjJFTjFMMWlTcGpaeWRiVjRobG5HUUxIUGp2V3V5NUNFbWI5NEdHUnBjWWUzckx0ZVBNVjkxNGFZaGRSMVZ1UVMxeEI3MWF6Uk1pWDVIakY5M1EzQnA4ZVZscnZBNVVXOU5UNU43akh6S3FBUjJrSEo3bkJDbDkzZ2tlamFod0JRRzZwckNGcUJPZDVkZnZIeHlMV2lFSl81WTdYOV9yZDl2cTZjd1FKYjdUY3Jja3FURW5TaXlhOENsanN6MTc5UE1JZ3lfUDA2TGdlazVMMjdlcEt4UUtpMWVjYVN6eVY5SDZRMVdZcWp2amtuU05JQTRiWmo5WHlpMmxDV1Y5YTBTZXlxZEVMcHV4anpkdDBEcC1JNzFHb1dQeV9NQ0s2YVpfQmtmM2RlamFWWkUyT0w2SWRfQmloUUViTFBWVE5ITThtaXhQU2dWbmZQT2VXZC1sTllFTjdIVTdVZDl6RXc3YU85ck96LVhESUlMUWlwUks5RF9xTUN1N3BpY09qdTl4Vml6eUNsV0JTek9RUV8yZkNpUkRKM0NfOEtUYnNHaXRDcGstTTFiWmJkRWlKRzFxVTg0SnlLaWVMNTktQzFXbWxEUS1wd3ZWMk9BajNDR3JINTM1cHh3aXFpd2xaOUthd2ZrQkppNWZtdFlPRWNERWR5RFFsb3lYSDdqWlVXMHhTZmtJRmJYWTlnWWxHZERJMHdlQ2xNczJpdmdSUVJ1LTRFeFZDZTRCWHlFckZnRm80djBRZUNrbVl2MWM1R1duU095MQ?oc=5",
   "source": "Google News: Security",
-  "published": "2026-12-28T08:18:45+00:00",
-  "summary": "ส่งท้ายปี 2569 ด้วยคำขอบคุณ แด่คนที่อยู่เบื้องหลังความอุ่นใจของทุกบ้าน thestandard.co",
+  "published": "2026-12-28T08:32:55+00:00",
+  "summary": "กรุงเทพธุรกิจ. . ‘AI’ เร่งโจมตีไซเบอร์ 2027 จะหนักกว่าเดิม!โลกต้องรีบรับมือ | กรุงเทพธุรกิจNEWS . ปี 2027 ทั่วโลกต้องเตรียมรับมือ เมื่อผู้เชี่ยวชาญเตือน การโจมตีทางไซเบอร์อาจหนักและรุนแรงกว่าเดิมเพราะเอไอ . Announcer | C",
   "severity": "info",
   "image": "",
   "imgTried": true
@@ -1661,26 +1681,6 @@
   "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Grafana เสี่ยงถูกสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailand Computer Emergency Response Team (Tha",
   "severity": "critical",
   "image": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Grafana-1024x597.png"
- },
- {
-  "title": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี",
-  "link": "https://www.blognone.com/node/152493",
-  "source": "Blognone News",
-  "published": "2026-12-26T02:58:00+00:00",
-  "summary": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี Body ทีมวิจัยความปลอดภัยของกูเกิลรายงานการค้นพบช่องโหว่แบบ backdoor ซึ่งฝังในแพ็คเกจ Anacron ของ Debian มานานหนึ่งปีแล้ว ช่องโหว่นี้ทำให้ผู้โจมตีที่มี",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/cybersec.jpg",
-  "imgTried": true
- },
- {
-  "title": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ",
-  "link": "https://www.blognone.com/node/152495",
-  "source": "Blognone News",
-  "published": "2026-12-26T02:55:29+00:00",
-  "summary": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ Body ธนาคารกรุงศรีอยุธยา ประกาศความร่วมมือกับ Google Pay เพิ่มการชำระเงินแบบ Account-to-Account (A2A) ซึึ่งเป็นการตัดบัญชีจากผู้ซื้อไปยังบัญชีผู้ขายโ",
-  "severity": "info",
-  "image": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/google-pay.webp",
-  "imgTried": true
  },
  {
   "title": "Meta เปิดตัว Muse Network ให้ AI คุยกับ AI ด้วยกันเอง",
